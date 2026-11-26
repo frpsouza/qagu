@@ -1,7 +1,9 @@
 {
   "permissions": {
     "allow": [
-      "ClaudeInChromeDomain(www.qconcursos.com)"
+      "ClaudeInChromeDomain(www.qconcursos.com)",
+      "mcp__claude-in-chrome__tabs_create_mcp",
+      "ClaudeInChromeDomain(127.0.0.1:8766)"
     ]
   }
 }

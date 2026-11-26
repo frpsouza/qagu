@@ -1,0 +1,125 @@
+"""Gera a versão HTML (GitHub Pages) do plano: docs/ na raiz do projeto.
+
+- Converte os .md listados em PAGINAS com pandoc (página única, CSS embutido, sumário).
+- Troca cada código Q####### por um link para a questão no Qconcursos
+  (mapa em questoes/links-*.txt: "Q####### <id da URL>").
+- Reescreve links entre os .md para as páginas .html geradas.
+
+Uso:  python gerar_site.py            (rodar na pasta do concurso)
+"""
+import re
+import subprocess
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+SAIDA = AQUI.parents[1] / "docs"
+QC = "https://www.qconcursos.com/questoes-de-concursos/questoes/"
+
+# (arquivo .md, nome do .html, título curto para o menu)
+PAGINAS = [
+    ("plano/direito-constitucional.md", "direito-constitucional.html", "Direito Constitucional"),
+    ("edital/conteudo-programatico.md", "conteudo-programatico.html", "Conteúdo programático"),
+    ("banca.md", "banca.html", "Banca"),
+]
+
+CSS = """
+:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8}
+@media (prefers-color-scheme:dark){:root{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
+header.site a.ativo{color:var(--ac);font-weight:600}
+header.site .marca{font-weight:700;margin-right:auto}
+.wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
+#TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
+#TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
+#TOC>ul{padding-left:0}
+#TOC a{color:var(--mut);text-decoration:none;display:block;padding:.15rem 0}
+#TOC a:hover{color:var(--ac)}
+main{min-width:0}
+h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 1rem}
+h2{font-size:1.4rem;margin-top:2.6rem;padding-top:.6rem;border-top:2px solid var(--line)}
+h3{font-size:1.15rem;margin-top:2.2rem;color:var(--ac)}
+a{color:var(--ac)}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--ac);background:var(--card);border-radius:0 6px 6px 0}
+blockquote p{margin:.2rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--code)}
+tbody tr:nth-child(even){background:var(--card)}
+code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
+a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
+a.q::after{content:" ↗";font-size:.75em}
+li strong:first-child{color:var(--fg)}
+footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
+@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+"""
+
+
+def links_qc() -> dict[str, str]:
+    m = {}
+    for arq in (AQUI / "questoes").glob("links-*.txt"):
+        for linha in arq.read_text(encoding="utf-8").splitlines():
+            if linha.strip():
+                cod, uid = linha.split()
+                m[cod] = QC + uid
+    return m
+
+
+def main() -> None:
+    SAIDA.mkdir(exist_ok=True)
+    qc = links_qc()
+    md_para_html = {Path(md).name: html for md, html, _ in PAGINAS}
+    sem_link = set()
+    for md, html, titulo in PAGINAS:
+        texto = (AQUI / md).read_text(encoding="utf-8")
+
+        def linkar(m: re.Match) -> str:
+            cod = m.group(0)
+            if cod in qc:
+                return f'<a class="q" href="{qc[cod]}" target="_blank" rel="noopener">{cod}</a>'
+            sem_link.add(cod)
+            return cod
+        texto = re.sub(r"(?<![\w/])Q\d{5,8}(?!\w)", linkar, texto)
+        texto = re.sub(r"\]\((?:\.\./)?(?:[\w-]+/)*([\w-]+\.md)(#[^)]*)?\)",
+                       lambda m: f"]({md_para_html.get(m.group(1), m.group(1))}{m.group(2) or ''})", texto)
+        menu = "".join(f'<a href="{h}"{" class=ativo" if h == html else ""}>{t}</a>' for _, h, t in PAGINAS)
+        antes = (f'<header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a>{menu}</nav></header>'
+                 '<div class="wrap">')
+        depois = ('</div><footer>Plano de estudos pessoal. Questões: só código e tema (descrição própria); '
+                  'o enunciado e o gabarito comentado ficam no Qconcursos.</footer>')
+        tpl = AQUI / "_tpl.html"
+        tpl.write_text("""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>$pagetitle$</title>
+<style>$css$</style></head><body>$include-before$
+$if(toc)$<nav id="TOC">$table-of-contents$</nav>$endif$<main>$body$</main>$include-after$</body></html>""",
+                       encoding="utf-8")
+        (AQUI / "_antes.html").write_text(antes, encoding="utf-8")
+        (AQUI / "_depois.html").write_text(depois, encoding="utf-8")
+        subprocess.run(["pandoc", "-f", "gfm+raw_html", "-t", "html5", "--standalone", "--toc", "--toc-depth=3",
+                        "--template", str(tpl), "-V", f"css={CSS}", "-M", f"pagetitle={titulo} – AGU",
+                        "-B", str(AQUI / "_antes.html"), "-A", str(AQUI / "_depois.html"),
+                        "-o", str(SAIDA / html)], input=texto.encode("utf-8"), check=True)
+        for f in ("_tpl.html", "_antes.html", "_depois.html"):
+            (AQUI / f).unlink()
+        print("gerado:", SAIDA / html)
+
+    cards = "".join(f'<li><a href="{h}">{t}</a></li>' for _, h, t in PAGINAS)
+    (SAIDA / "index.html").write_text(f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>AGU · Advogado da União – plano de estudos</title>
+<style>{CSS} main{{max-width:760px;margin:3rem auto;padding:0 1.2rem}} main li{{margin:.5rem 0;font-size:1.1rem}}</style></head>
+<body><main><h1>AGU · Advogado da União – plano de estudos</h1>
+<p>Base: Edital nº 1 – AGU/2022 (Cebraspe), usado provisoriamente até a publicação do novo edital.</p>
+<ul>{cards}</ul></main></body></html>""", encoding="utf-8")
+    (SAIDA / ".nojekyll").write_text("", encoding="utf-8")
+    print("gerado:", SAIDA / "index.html")
+    if sem_link:
+        print("AVISO: códigos sem link:", " ".join(sorted(sem_link)))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,436 @@
+# Plano de estudos – Direito Constitucional (Advogado da União)
+
+[Programa completo](../edital/conteudo-programatico.md) · Edital nº 1 – AGU/2022 (Cebraspe), item 17 · Grupo I da prova objetiva (46 questões, mínimo de 23 acertos no grupo: itens 7.1 e 8.13.4). Constitucional também cai na prova oral (item 7.1, P5) e nas discursivas do Grupo I (P2 a P4).
+
+> **Base provisória.** O novo concurso AGU ainda não tem edital (situação em 26/11/2026; ver [banca.md](../banca.md)). Este plano segue o programa de 2022. Quando o novo edital sair, confira se os itens mudaram.
+
+## 1. O que a banca cobra
+
+Base: **133 questões de Direito Constitucional** do Cebraspe para o cargo de Advogado da União, coletadas no Qconcursos sem as anuladas e as desatualizadas: 2023 (14), 2015 (19), 2012 (28), 2009 (30) e 2004 (42). Em 2023 a prova foi de múltipla escolha, e Constitucional ocupou as questões 1 a 15 (a 7 foi anulada). As provas anteriores eram de itens Certo/Errado.
+
+| Módulo | Itens do edital | Questões na base | 2023 |
+|---|---|---|---|
+| M1 Teoria da Constituição, hermenêutica, normas, ADCT | 1–8, 33 | 13 | 2 |
+| M2 Poder constituinte, reforma, normas constitucionais inconstitucionais | 9, 13 | 8 | 1 |
+| M3 Controle de constitucionalidade: sistema, controle difuso, papel do AGU | 10–12, 25 | 7 | 1 |
+| M4 Controle concentrado: ADI, ADO, ADC, ADPF | 14–17 | 11 | 3 |
+| M5 Teoria dos direitos fundamentais e direitos individuais | 4, 18, 20–23, 25 | 2 | 0 |
+| M6 Remédios constitucionais e tutela coletiva | 24, 58 | 5 | 1 |
+| M7 Direitos sociais, saúde, SUS, princípios do trabalho | 26–30 | 4 | 0 |
+| M8 Direitos políticos, processo eleitoral, partidos | 19, 20 | 3 | 1 |
+| M9 Federação: competências, União, estados, intervenção | 31, 32, 35–37 | 13 | 1 |
+| M10 Poderes Legislativo e Executivo, processo legislativo, crimes de responsabilidade | 34, 40–43 | 19 | 2 |
+| M11 Poder Judiciário, STF, STJ, Justiças Federal e do Trabalho, MP, AGU, PGFN | 44–51 | 12 | 1 |
+| M12 Administração pública e servidores na CF | 38, 39 | 7 | 0 |
+| M13 Tributação, ordem econômica e financeira, meio ambiente, indígenas | 52–57 | 29 | 1 |
+
+Leitura dos números:
+- **Controle de constitucionalidade (M3 + M4) é o bloco mais forte da prova recente:** 4 das 14 questões válidas de 2023, mais a de poder constituinte. Na AGU ele pesa ainda mais, porque o AGU atua nas ações diretas (art. 103, § 3º).
+- **Organização do Estado e dos Poderes (M9 a M11)** soma 44 questões na base. É o volume mais estável ao longo das provas.
+- **M13** tem 29 questões, mas 13 delas são de orçamento das provas de 2004 e 2009, quando Finanças entrava em Constitucional. No edital de 2022, Orçamento está em Direito Financeiro. Aqui, estude a parte constitucional (arts. 145–192 e 225–232) e deixe a Lei 4.320 e a LRF para Financeiro.
+- **Direitos fundamentais (M5)** quase não aparece na base da AGU (2 questões), mas o Cebraspe cobra o tema em toda prova de procuradoria. Ele também cai na oral e sustenta as discursivas. Mantenha o módulo, com foco em jurisprudência.
+- Nacionalidade não está no programa de Constitucional; está em Internacional (itens 49–50). A questão Q248672 (2012) caiu mesmo assim e fica listada em M8.
+
+## 2. Cronograma
+
+Premissas (corrija se não servirem): 15 h por semana no total, das quais **cerca de 3 h para Constitucional**; início em 30/11/2026; semana do Natal leve. A cada semana: 1,5 h de lei seca e teoria, 1 h de jurisprudência (súmulas, teses, informativos) e 0,5 h de questões. **Revisão espaçada:** cada módulo volta 1 e 4 semanas depois de estudado (coluna "Revisar").
+
+| Sem. | Período | Estudar | Revisar |
+|---|---|---|---|
+| 1 | 30/11–06/12/2026 | Diagnóstico: as 14 questões de 2023 sem consulta (30 min) · **M1** | – |
+| 2 | 07/12–13/12 | **M2** · **M3** | M1 |
+| 3 | 14/12–20/12 | **M4** | M2, M3 |
+| 4 | 21/12–27/12 | *Semana leve*: só questões de M1–M4 | M4 |
+| 5 | 28/12–03/01/2027 | **M5** | M1 |
+| 6 | 04/01–10/01 | **M6** | M2, M3, M5 |
+| 7 | 11/01–17/01 | **M7** · **M8** | M4, M6 |
+| 8 | 18/01–24/01 | **M9** | M7, M8 |
+| 9 | 25/01–31/01 | **M10** (Legislativo e processo legislativo) | M5, M9 |
+| 10 | 01/02–07/02 | **M10** (Executivo, crimes de responsabilidade) · **M12** | M6, M10 |
+| 11 | 08/02–14/02 | **M11** | M7, M8, M12 |
+| 12 | 15/02–21/02 | **M13** | M9, M11 |
+| 13 | 22/02–28/02 | Revisão geral: refazer 2023 + uma prova recente de PGE/PGM do Cebraspe (ver [banca.md](../banca.md)) | M10, M13 |
+| 14 em diante | 01/03/2027 até a prova | Manutenção: 1 h/semana com súmulas vinculantes, teses novas e informativos do STF, e um bloco de questões por semana | rodízio M1–M13 |
+
+## 3. Módulos
+
+Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **Súm.** = súmula do STF; **Tema** = tese de repercussão geral do STF. Para as questões: código do Qconcursos, ano e o tema cobrado em uma linha. Gabarito oficial só para 2023 (gabarito definitivo do Cebraspe, em `questoes/provas/`). Nas de Certo/Errado, veja o gabarito no Qconcursos.
+
+---
+
+### M1 – Teoria da Constituição, hermenêutica, normas constitucionais, ADCT
+
+**Itens:** 1 (história constitucional), 2 (conceito e classificação), 3 (constitucionalismo; transnacional; transconstitucionalismo; neoconstitucionalismo e críticas), 4 (classificação das normas; eficácia direta e indireta dos direitos fundamentais, com comparação ao modelo alemão), 5 (preâmbulo, normas programáticas, princípios), 6 (ADCT), 7 (hermenêutica), 8 (princípios e regras; ponderação), 33 (Estado Democrático de Direito).
+
+**Legislação:** CF, preâmbulo e arts. 1º a 4º; ADCT (art. 2º, plebiscito de 1993; art. 3º, revisão constitucional). História: Constituições de 1824 (Poder Moderador), 1891 (federação, controle difuso), 1934 (direitos sociais, representação interventiva, suspensão pelo Senado), 1937, 1946, 1967/69 (EC 16/1965, representação de inconstitucionalidade).
+
+**Jurisprudência:**
+- ADI 2.076: o preâmbulo não tem força normativa nem é de reprodução obrigatória nas constituições estaduais.
+- ADI 815: não há normas constitucionais originárias inconstitucionais (o STF rejeita a tese de Bachof). Ver também M2.
+- ADI 2 (1992): direito anterior incompatível com a nova Constituição é **revogado** (não recepcionado). Não existe "inconstitucionalidade superveniente".
+- RE 201.819: eficácia dos direitos fundamentais nas relações privadas (exclusão de associado sem defesa). Liga-se ao item 4. Compare com o caso Lüth (BVerfG, 1958) e com as teorias alemãs da eficácia indireta (Dürig) e direta (Nipperdey).
+- Mutação constitucional: Rcl 4.335 e ADIs 3.406/3.470 (2017, amianto). Hoje o art. 52, X, serve para dar publicidade à decisão do STF. Ver M3.
+
+**Doutrina que o Cebraspe usa:** Bonavides, *Curso de Direito Constitucional* (a questão 4 de 2023 cita o livro). Métodos de interpretação: jurídico ou clássico (Forsthoff), tópico-problemático (Viehweg), hermenêutico-concretizador (Hesse), científico-espiritual (Smend) e normativo-estruturante (Müller). Princípios de Hesse e Canotilho: unidade, efeito integrador, máxima efetividade, conformidade funcional, concordância prática e força normativa. Classificação das normas segundo José Afonso da Silva (eficácia plena, contida e limitada). Transconstitucionalismo: Marcelo Neves. Críticas ao neoconstitucionalismo: Humberto Ávila e Lenio Streck. Princípios e regras: Dworkin, Alexy, Ávila (*Teoria dos princípios*) e Virgílio Afonso da Silva.
+
+**Para a AGU:** os itens 3, 4 e 8 pedem **crítica**, não só conceito ("críticas ao conceito", "crítica à doutrina prevalente"). Prepare argumentos dos dois lados, porque também servem para a dissertação (P4) e a oral.
+
+**Questões:**
+- Q2134170 (2023, questão 4) – método científico-espiritual identificado por trecho de Bonavides. **Gabarito: C**
+- Q2134175 (2023, questão 9) – constitucionalismo e sistema constitucional brasileiro. **Gabarito: C**
+- Q563847 (2015) – neoconstitucionalismo: da supremacia da lei à supremacia da Constituição
+- Q563848 (2015) – princípio da unidade e antinomias entre regras e princípios
+- Q277704 (2004) – Constituição de 1934 e a função social da propriedade
+- Q277705 (2004) – efeitos das normas programáticas
+- Q277706 (2004) – natureza das normas do ADCT
+- Q277707 (2004) – princípio da conformidade funcional
+- Q248557 (2012) – classificação das normas pela função (regra impositiva × proibitiva)
+- Q248558 (2012) – constituição material
+- Q248559 (2012) – método da tópica
+- Q248562 (2012) – inserção de normas no ADCT por emenda e controle de constitucionalidade
+- Q248569 (2012) – exceções às regras do corpo da CF previstas no ADCT
+
+---
+
+### M2 – Poder constituinte e reforma
+
+**Itens:** 9 (poder constituinte), 13 (normas constitucionais inconstitucionais).
+
+**Legislação:** CF, art. 60 (iniciativa; limites circunstanciais no § 1º; quórum de 3/5 em dois turnos no § 2º; cláusulas pétreas no § 4º; irrepetibilidade na mesma sessão legislativa no § 5º); art. 25 e ADCT, art. 11 (poder decorrente); ADCT, art. 3º (revisão).
+
+**Jurisprudência:**
+- ADI 939 (IPMF): uma emenda constitucional pode ser declarada inconstitucional, e a anterioridade tributária é cláusula pétrea (garantia individual fora do art. 5º).
+- ADI 815: não se controla norma originária. Cláusulas pétreas **implícitas** segundo a doutrina: titularidade do poder constituinte, procedimento de reforma (veda a "dupla revisão") e o próprio art. 60.
+- MS 20.257 e MS 32.033: o parlamentar tem legitimidade para impetrar MS contra o trâmite de PEC tendente a abolir cláusula pétrea (controle preventivo). Contra projeto de lei, só por vício formal.
+- Revisão constitucional (ADCT, art. 3º): exercida em 1993–1994 e não pode ser renovada.
+
+**Questões:**
+- Q2134169 (2023, questão 3) – características do poder constituinte originário. **Gabarito: D**
+- Q563849 (2015) – poder originário × derivado; limites extrajurídicos
+- Q563852 (2015) – controle de constitucionalidade de emenda constitucional
+- Q277708 (2004) – efeitos do poder derivado sobre a legislação anterior
+- Q248560 (2012) – o poder de reforma pode criar cláusulas pétreas?
+- Q248561 (2012) – cláusulas pétreas implícitas
+- Q32868 (2009) – características do poder originário (temporariedade)
+- Q32864 (2009) – normas constitucionais originárias inconstitucionais (teoria alemã)
+
+---
+
+### M3 – Controle de constitucionalidade: sistemas, controle difuso e papel do AGU
+
+**Itens:** 10 (direito comparado), 11 (sistema brasileiro e evolução histórica), 12 (papel do AGU no controle), 25 (jurisdição constitucional no Brasil e no direito comparado).
+
+**Legislação:** CF, arts. 97 (reserva de plenário), 102, I, "a", e III, 102, § 2º, 102, § 3º (repercussão geral), 103, § 3º (AGU como curador da norma), 52, X, e 125, § 2º (controle estadual); CPC, arts. 948–950 (incidente de arguição), 525, §§ 12–15, e 535, §§ 5º–8º (título fundado em lei declarada inconstitucional), 1.035–1.041.
+
+**Súmulas e teses:**
+- **SV 10** – viola a reserva de plenário a decisão de órgão fracionário que afasta a incidência da lei sem declarar a inconstitucionalidade.
+- Controle difuso com modulação: RE 197.917 (Mira Estrela). Abstrativização e efeito vinculante da declaração incidental: ADIs 3.406/3.470.
+- **Tema 484** (RE 650.898): o TJ pode controlar lei municipal tendo como parâmetro norma da CF de reprodução obrigatória.
+- **Tema 360** (RE 611.503) e ADI 2.418: são constitucionais os dispositivos do CPC que tornam inexigível título fundado em lei declarada inconstitucional.
+- **Tema 733** (RE 730.462): a decisão do STF em controle concentrado não desfaz automaticamente sentenças anteriores; é preciso recurso ou ação rescisória.
+- **Temas 881 e 885** (RE 949.297 e RE 955.227, 2023): decisões do STF em controle concentrado ou em repercussão geral interrompem os efeitos da coisa julgada tributária em relações de trato continuado. Ponto central para a Fazenda Pública.
+- O STF não adota a transcendência dos motivos determinantes (reclamação por fundamento de outra decisão).
+- Papel do AGU: ADI 1.616 e ADI 3.916 (2009). O AGU **não está obrigado** a defender a norma impugnada, sobretudo quando já há precedente do STF pela inconstitucionalidade ou quando a defesa contraria interesse da União.
+
+**Questões:**
+- Q2134172 (2023, questão 6) – controle difuso e repercussão geral. **Gabarito: B**
+- Q32872 (2009) – modulação de efeitos no controle difuso
+- Q32887 (2009) – AGU como curador da presunção de constitucionalidade: dever absoluto?
+- Q563851 (2015) – ADI do presidente da República assinada pelo AGU (capacidade postulatória)
+- Q32865 (2009) – controle preventivo de PEC por MS de parlamentar
+- Q32866 (2009) – efeito repristinatório e sua modulação
+- Q32867 (2009) – o efeito vinculante não alcança o Poder Legislativo
+
+---
+
+### M4 – Controle concentrado: ADI, ADO, ADC, ADPF
+
+**Itens:** 14 (omissão), 15 (ADI), 16 (ADC), 17 (ADPF).
+
+**Legislação:** CF, arts. 102, I, "a", e § 1º, e 103; **Lei 9.868/1999**: art. 2º (legitimados), 5º (não se admite desistência), 7º (sem intervenção de terceiros; *amicus curiae* no § 2º), 10–12 (cautelar e rito sumário), 12-A a 12-H (ADO, incluídos pela Lei 12.063/2009), 13–14 (ADC; controvérsia judicial relevante no art. 14, III), 21 (cautelar em ADC suspende processos), 22–23 (quórum: 8 ministros presentes e 6 votos), 26 (irrecorribilidade, salvo embargos de declaração), 27 (modulação por 2/3), 28, parágrafo único (efeito vinculante; interpretação conforme; declaração parcial sem redução de texto); **Lei 9.882/1999** (ADPF): arts. 1º (autônoma e incidental; direito municipal e pré-constitucional), 4º, § 1º (subsidiariedade), 5º, 10 e 11. Histórico: a ADC surgiu com a EC 3/1993, e a EC 45/2004 unificou os legitimados de ADI e ADC.
+
+**Súmulas e teses:**
+- **Súm. 642** – não cabe ADI contra lei distrital editada no exercício de competência municipal.
+- Pertinência temática para Mesa de Assembleia, governador, confederação sindical e entidade de classe de âmbito nacional. Partido político: a representação é aferida na propositura, e a perda superveniente não prejudica a ação (ADI 2.618-AgR).
+- Governador e Mesa de Assembleia têm capacidade postulatória própria (ADI 127). Partido e entidades precisam de advogado.
+- Fungibilidade entre ADI e ADO (ADI 875 e ADIs conexas, 2010).
+- Norma revogada: em regra a ADI fica prejudicada, salvo fraude processual. Na ADPF cabe impugnar norma revogada com efeitos residuais.
+- Autocomposição em controle concentrado: o STF homologou acordos (ADO 25, Lei Kandir; ADPF 165, planos econômicos).
+- ADO 26 e MI 4.733: omissão em criminalizar a homotransfobia, enquadrada na Lei 7.716/1989.
+
+**Para a AGU:** decore o art. 103 e a evolução dos legitimados. A banca cobra a "história" das ações, como mostram as questões 1 e 2 de 2023.
+
+**Questões:**
+- Q2134167 (2023, questão 1) – ADC: desistência, origem, legitimados, cautelar e modulação. **Gabarito: A**
+- Q2134168 (2023, questão 2) – autocomposição em ADI, dever de defesa do AGU, desistência da cautelar. **Gabarito: A**
+- Q2134171 (2023, questão 5) – via adequada para questionar lei federal de 1970 (pré-constitucional). **Gabarito: B**
+- Q277710 (2004) – ADI de partido que perde a representação
+- Q277711 (2004) – manifestação do AGU em ADC
+- Q277712 (2004) – ADPF autônoma e incidental
+- Q248563 (2012) – alteração do parâmetro de controle no curso da ADI
+- Q248564 (2012) – fungibilidade entre ADI e ADO
+- Q248565 (2012) – ato normativo revogado como objeto de ADPF
+- Q248566 (2012) – controvérsia judicial relevante na ADC × ADPF
+- Q32870 (2009) – efeitos da decisão de mérito em ADC
+
+---
+
+### M5 – Teoria dos direitos fundamentais e direitos individuais
+
+**Itens:** 4 (eficácia direta e indireta), 18 (declarações de direitos: histórico e teoria), 20 (direitos e garantias individuais e coletivos), 21 (legalidade), 22 (isonomia), 23 (propriedade e função social), 25 (liberdades constitucionais).
+
+**Legislação:** CF, art. 5º (com §§ 1º a 4º: aplicação imediata, cláusula de abertura, tratados com status de emenda, TPI), arts. 182–186 e 243.
+
+**Súmulas e teses:**
+- **SV 25** e RE 466.343: é ilícita a prisão do depositário infiel; tratados de direitos humanos não aprovados pelo rito do § 3º têm status **supralegal**.
+- **SV 11** (algemas), **SV 14** (acesso da defesa aos elementos do inquérito), **SV 44** (exame psicotécnico só com previsão em lei).
+- Isonomia e ações afirmativas: ADPF 186 (cotas raciais na UnB), ADC 41 (cotas em concursos federais, Lei 12.990/2014), ADPF 132 e ADI 4.277 (união homoafetiva).
+- Liberdades: ADPF 130 (Lei de Imprensa não recepcionada), ADI 4.815 (biografias não autorizadas), ADPF 187 ("marcha da maconha"), ADI 4.439 (ensino religioso confessional é constitucional). **Tema 786** (RE 1.010.606): o "direito ao esquecimento" é incompatível com a CF.
+- **Tema 280** (RE 603.616): entrada forçada em domicílio sem mandado só com fundadas razões, justificadas depois.
+- **Tema 990** (RE 1.055.941): é constitucional o compartilhamento de dados da UIF e da Receita com o MP, sem autorização judicial. A LC 105/2001 (acesso da Receita a dados bancários) foi declarada constitucional (ADI 2.390 e conexas).
+- Presunção de inocência: ADCs 43, 44 e 54 (2019).
+- Propriedade: **Tema 399** (RE 635.336). A expropriação do art. 243 é afastada se o proprietário provar que não teve culpa. Súm. 654: a garantia do art. 5º, XXXVI, não pode ser invocada pela entidade estatal que editou a lei.
+
+**Questões:**
+- Q277873 (2004) – responsabilidade internacional do Estado por violação de direitos humanos
+- Q32874 (2009) – reserva legal absoluta × relativa
+
+Poucas questões na base da AGU: complemente com Direitos Fundamentais das provas de PGE/PGM do Cebraspe.
+
+---
+
+### M6 – Remédios constitucionais e tutela coletiva
+
+**Itens:** 24 (HC, MS, MI, HD), 58 (interesses difusos e coletivos).
+
+**Legislação:** CF, art. 5º, LXVIII a LXXIII, e art. 129, III; **Lei 12.016/2009** (MS), **Lei 13.300/2016** (MI), **Lei 9.507/1997** (HD), **Lei 4.717/1965** (ação popular; art. 6º, § 3º: a pessoa jurídica pode deixar de contestar e atuar ao lado do autor), **Lei 7.347/1985** (ACP).
+
+**Súmulas e teses:**
+- HC: **Súm. 691** (contra decisão de relator que indefere liminar em tribunal superior), **693** (pena de multa), **694** (exclusão de militar, perda de patente ou de função), **695** (pena já extinta). HC coletivo: HC 143.641 (gestantes e mães presas).
+- MS: **Súm. 266** (lei em tese), **267** (ato judicial recorrível), **268** (decisão transitada), **269 e 271** (não substitui ação de cobrança; efeitos patrimoniais só a partir da impetração), **510** (ato praticado por delegação), **512** (sem honorários), **625** (controvérsia de direito não impede), **629 e 630** (MS coletivo: dispensa autorização e cabe para interesse de parte da categoria), **632** (prazo decadencial é constitucional). ADI 4.296 (2021): o STF julgou inconstitucionais a vedação de liminar do art. 7º, § 2º, e a oitiva prévia do art. 22, § 2º, da Lei 12.016.
+- O estado-membro não tem legitimidade para MS coletivo contra a União em defesa da população.
+- MI: MIs 670, 708 e 712 (greve de servidores, posição concretista geral). Efeitos *inter partes* com extensão possível (Lei 13.300, art. 9º).
+- HD: **Tema 582** (RE 673.707): cabe HD para o contribuinte obter os próprios dados em sistemas da Receita. Súm. 2 do STJ: é preciso recusa administrativa prévia.
+- Ação popular: **Súm. 365** (pessoa jurídica não pode propor). Não cabe contra ato jurisdicional.
+- ACP: **Tema 1.075** (RE 1.101.937): é inconstitucional o art. 16 da LACP (limite territorial da coisa julgada).
+
+**Para a AGU:** o art. 6º, § 3º, da Lei 4.717 (a União pode mudar de polo na ação popular) e a suspensão de segurança (ver Processo Civil, item 32) são o dia a dia do cargo.
+
+**Questões:**
+- Q2134174 (2023, questão 8) – HC e HD conforme o STF. **Gabarito: E**
+- Q277713 (2004) – ação popular contra ato jurisdicional
+- Q248568 (2012) – estado-membro e MS coletivo contra a União
+- Q32840 (2009) – Lei 4.717: abstenção de contestar e atuação ao lado do autor
+- Q277832 (2004) – alcance do HC além da liberdade de locomoção
+
+---
+
+### M7 – Direitos sociais, saúde, SUS e princípios do trabalho
+
+**Itens:** 26 (direitos sociais), 27–28 (direito à saúde, inclusive como direito humano), 29 (SUS e atribuições dos entes), 30 (princípios constitucionais do trabalho).
+
+**Legislação:** CF, arts. 6º a 11 e 194–200; **Lei 8.080/1990** (arts. 16 a 18: competências da União, dos estados e dos municípios); LC 141/2012 (mínimos em saúde); art. 239 (PIS/PASEP).
+
+**Súmulas e teses:**
+- **Tema 793** (RE 855.178): responsabilidade solidária dos entes na saúde; o juiz direciona o cumprimento conforme as regras de repartição e determina o ressarcimento.
+- **Tema 500** (RE 657.718): o Estado não é obrigado a fornecer medicamento sem registro na Anvisa, salvo exceções; nesses casos a ação vai contra a União.
+- **Tema 6** (RE 566.471) e **Tema 1.234** (RE 1.366.243), com as **SVs 60 e 61** (2024): medicamentos não incorporados ao SUS; acordos interfederativos; competência e custeio da União.
+- **Tema 698** (RE 684.612): o Judiciário pode intervir em políticas públicas de saúde apontando o fim a alcançar; a Administração apresenta o plano.
+- Reserva do possível × mínimo existencial: ADPF 45. COVID: ADI 6.341 (competência comum, com espaço para estados e municípios).
+- Trabalho: **SV 4** (salário mínimo não serve de indexador); **Tema 725** (RE 958.252) e ADPF 324 (terceirização de qualquer atividade); **Tema 1.046** (ARE 1.121.633, prevalência do negociado sobre o legislado, respeitados os direitos absolutamente indisponíveis); **Tema 531** (RE 693.456, desconto dos dias parados na greve de servidor).
+
+**Para a AGU:** a judicialização da saúde é um dos maiores contenciosos da União. Os Temas 6, 500, 793 e 1.234 têm de estar na ponta da língua, também para a peça (P3) e a oral.
+
+**Questões:**
+- Q277714 (2004) – reserva do possível e direitos prestacionais
+- Q563855 (2015) – responsabilidade de estado e município pelo atendimento de saúde
+- Q248567 (2012) – contribuição compulsória estadual para custeio de saúde
+- Q565849 (2015) – gestão da seguridade social (art. 194, parágrafo único, VII)
+
+---
+
+### M8 – Direitos políticos, processo eleitoral e partidos
+
+**Itens:** 19 (direitos políticos; elegibilidade e inelegibilidade; condutas vedadas; partidos), 20 (processo eleitoral). Complementa Direito Eleitoral (Grupo III).
+
+**Legislação:** CF, arts. 14 a 17 (EC 97/2017: cláusula de barreira e fim das coligações proporcionais; EC 111/2021); **LC 64/1990** e LC 135/2010 (Ficha Limpa); **Lei 9.096/1995** (partidos); **Lei 9.504/1997**, arts. 73 a 78 (condutas vedadas); Lei 14.208/2021 (federações partidárias).
+
+**Jurisprudência:** ADCs 29 e 30 e ADI 4.578 (Ficha Limpa é constitucional e alcança fatos anteriores); ADI 5.081 (perda do mandato por infidelidade não se aplica a cargos majoritários); ADI 4.650 (doação de pessoa jurídica a campanha é inconstitucional); ADI 7.021 (federações partidárias são constitucionais); art. 16 da CF (anualidade eleitoral, cláusula pétrea: RE 633.703 sobre a Ficha Limpa em 2010).
+
+**Questões:**
+- Q2134181 (2023, questão 15) – direitos políticos, partidos e cláusula de barreira. **Gabarito: D**
+- Q563856 (2015) – desincompatibilização de vice-governador (art. 14, § 6º)
+- Q248672 (2012) – cargos privativos de brasileiro nato (art. 12, § 3º; tema de Internacional, itens 49–50)
+
+---
+
+### M9 – Federação: repartição de competências, União, estados e intervenção
+
+**Itens:** 31 (Estado federal e repartição de competências; direito comparado), 32 (federação brasileira; intervenção federal; **Lei 12.562/2011**), 35 (União), 36 (estado-membro e poder constituinte estadual), 37 (competência e autonomia dos estados).
+
+**Legislação:** CF, arts. 1º e 18 a 36 (bens da União no art. 20; competências nos arts. 21 a 24 e 30; intervenção nos arts. 34 a 36); Lei 12.562/2011 (representação interventiva no STF).
+
+**Súmulas e teses:**
+- **SV 2** (loterias; releia com as ADPFs 492 e 493, de 2020, que permitiram loterias estaduais), **SV 38** (horário do comércio: município), **SV 39** (vencimentos das polícias do DF: União), **SV 46** (crimes de responsabilidade e seu processo: competência legislativa privativa da União), **SV 49** (lei municipal que impede estabelecimento do mesmo ramo ofende a livre concorrência).
+- **Súm. 650**: aldeamentos indígenas extintos não são bens da União.
+- Constituição estadual não pode exigir autorização da Assembleia para processar governador por crime comum (ADIs 4.764, 4.797, 4.798 e 5.540, de 2017).
+- Criação de estados: o plebiscito ouve toda a população dos estados envolvidos (ADI 2.650). Municípios: art. 18, § 4º, com a lei complementar federal ainda pendente (ADI 3.682, omissão do Congresso).
+- Competência concorrente (art. 24, §§ 1º a 4º): a superveniência de lei geral federal **suspende** a eficácia da lei estadual, não a revoga. Processo civil e recursos são competência privativa da União (art. 22, I), por isso é inconstitucional lei estadual sobre depósito recursal nos juizados.
+
+**Questões:**
+- Q2134177 (2023, questão 11) – faixa de terras: bens da União × do estado, caso concreto. **Gabarito: E**
+- Q563859 (2015) – intervenção federal por grave comprometimento da ordem pública
+- Q563860 (2015) – formação de novos estados
+- Q563861 (2015) – lei estadual sobre depósito recursal em juizado especial
+- Q277716 (2004) – federalismo de "duplo grau" e municípios
+- Q277717 (2004) – competência concorrente após revogação da norma geral federal
+- Q277718 (2004) – constituição estadual e crimes de responsabilidade do governador (SV 46)
+- Q32859 (2009) – rios e potenciais de energia: bens da União
+- Q32876 (2009) – meia-passagem em transporte municipal fixada por lei estadual
+- Q32877 (2009) – "federalização" de lei estadual
+- Q32878 (2009) – subdivisão × desmembramento de estados
+- Q32879 (2009) – suspensão da eficácia de lei estadual por norma geral superveniente
+- Q248570 (2012) – leis estaduais em matérias de competência concorrente
+
+---
+
+### M10 – Poderes Legislativo e Executivo, processo legislativo e crimes de responsabilidade
+
+**Itens:** 34 (freios e contrapesos), 40 (Legislativo: organização, atribuições, processo legislativo), 41 (presidencialismo × parlamentarismo; ministro de Estado), 42 (poder regulamentar; medidas provisórias), 43 (crimes de responsabilidade do presidente e dos ministros).
+
+**Legislação:** CF, arts. 44 a 75 (imunidades no art. 53; CPI no art. 58, § 3º; competências do CN, Câmara e Senado nos arts. 48 a 52; processo legislativo nos arts. 59 a 69; MP no art. 62, com a EC 32/2001); arts. 76 a 91 (decreto autônomo e delegação no art. 84, VI e parágrafo único; crimes de responsabilidade nos arts. 85 e 86); **Lei 1.079/1950**; **Lei 9.709/1998** (plebiscito e referendo).
+
+**Súmulas e teses:**
+- **SV 54** (reedição de MP antes da EC 32/2001).
+- ADI 4.029 (o parecer da comissão mista é obrigatório na tramitação da MP); ADI 5.127 (emenda sem pertinência temática, o "jabuti", é vedada na conversão de MP); MP não pode convocar plebiscito nem autorizar referendo (competência exclusiva do CN, art. 49, XV).
+- Vício de iniciativa: a sanção **não** convalida (Súm. 5 superada). **Tema 917** (ARE 878.911): lei de iniciativa parlamentar que cria despesa, sem tratar de estrutura ou atribuições de órgãos, não usurpa iniciativa do Executivo.
+- Imunidades e foro: AP 937 (2018) restringiu o foro a crimes cometidos no cargo e em razão dele. Em 2025, o STF passou a manter o foro depois da saída do cargo para esses crimes (HC 232.627 e Inq 4.787). Confira a tese final.
+- Impeachment: ADPF 378 (rito). Ministros de Estado respondem perante o STF nos crimes de responsabilidade, salvo se conexos com os do presidente (art. 102, I, "c", e art. 52, I).
+- Indulto: delegável a ministros, ao PGR e ao **AGU** (art. 84, XII e parágrafo único).
+- O CN pode sustar ato normativo do Executivo que exorbite o poder regulamentar (art. 49, V).
+
+**Questões:**
+- Q2134179 (2023, questão 13) – garantias e imunidades de deputados e senadores. **Gabarito: E**
+- Q2134180 (2023, questão 14) – medidas provisórias na CF e no STF. **Gabarito: D**
+- Q563826 (2015) – portaria que exorbita o poder regulamentar e sustação pelo CN
+- Q563868 (2015) – lei de iniciativa parlamentar que anistia sanções de servidores grevistas
+- Q563869 (2015) – controle judicial das razões do veto
+- Q563870 (2015) – MP para plebiscito ou referendo
+- Q277720 (2004) – vigência da MP depois de aprovado o projeto de lei de conversão
+- Q277721 (2004) – autorização da Câmara no crime de responsabilidade do presidente
+- Q248543 (2012) – delegação do indulto ao AGU
+- Q248571 (2012) – votação conclusiva em comissões
+- Q248576 (2012) – comandantes das Forças Armadas e oficiais-generais
+- Q248577 (2012) – julgamento de ministros por crime de responsabilidade
+- Q248578 (2012) – decreto que cria cargos públicos
+- Q32873 (2009) – lei de atuação exclusiva do Legislativo
+- Q32883 (2009) – decreto do governador sobre organização administrativa (simetria)
+- Q32884 (2009) – espécies normativas sem sanção ou veto
+- Q32885 (2009) – perda de eficácia da MP não convertida
+- Q277738 (2004) – competências do Senado (finanças)
+- Q277755 (2004) – Senado e avaliação das administrações tributárias (art. 52, XV)
+
+---
+
+### M11 – Poder Judiciário, Ministério Público, Advocacia Pública e PGFN
+
+**Itens:** 44 (organização; estatuto da magistratura), 45 (ativismo judicial), 46 (STF), 47 (STJ; Justiça Federal), 48 (Justiça do Trabalho), 49 (MP), 50 (**AGU**: representação, consultoria, organização; **PGFN**), 51 (advocacia pública dos estados e do DF).
+
+**Legislação:** CF, arts. 92 a 126 (EC 45/2004; CNJ no art. 103-B; quarentena no art. 95, parágrafo único, V; competências nos arts. 102, 105, 109 e 114), 127 a 130-A (MP) e **131–132** (Advocacia Pública); **LC 73/1993** (Lei Orgânica da AGU; ver também Legislação da AGU).
+
+**Súmulas e teses:**
+- ADI 3.367: o CNJ é constitucional e não tem competência sobre o STF.
+- Justiça do Trabalho: ADI 3.395 (servidor estatutário fica fora da JT); **SV 22** (ação de indenização por acidente de trabalho), **SV 23** (possessória decorrente de greve), **SV 53** (execução de ofício só das contribuições das sentenças que proferir).
+- Justiça Federal: RE 459.510 (redução a condição análoga à de escravo); **SV 36**; **Súm. 702** (prefeito: TJ ou TRF conforme o crime).
+- STF: não julga ação popular nem ACP contra o presidente (rol taxativo do art. 102).
+- Ativismo e estado de coisas inconstitucional: ADPF 347 (sistema prisional; mérito julgado em 2023).
+- Advocacia pública: **Tema 510** (RE 663.696, o teto do procurador municipal é o subsídio do desembargador); ADI 6.053 (honorários de sucumbência dos advogados públicos são constitucionais, respeitado o teto). A PGFN executa a dívida ativa tributária da União (art. 131, § 3º). O AGU é de livre nomeação entre maiores de 35 anos, com notável saber jurídico e reputação ilibada (art. 131, § 1º).
+
+**Questões:**
+- Q2134176 (2023, questão 10) – Poder Judiciário (STF e CNJ). **Gabarito: A**
+- Q563866 (2015) – competência da Justiça Federal para o crime de redução a condição análoga à de escravo
+- Q563867 (2015) – representação da União pelo advogado da União (decorre da lei)
+- Q277722 (2004) – promoção por merecimento de magistrados
+- Q277723 (2004) – competência originária do STF para HC
+- Q277725 (2004) – AGU, órgãos vinculados e PGFN
+- Q248572 (2012) – consultoria da AGU: só Poder Executivo (art. 131)
+- Q248573 (2012) – PGFN na execução da dívida ativa tributária
+- Q248574 (2012) – causas cíveis contra o presidente: competência do STF?
+- Q248575 (2012) – quarentena de juízes aposentados ou exonerados
+- Q32838 (2009) – modelo italiano de advocacia de Estado
+- Q32886 (2009) – requisitos para nomeação do AGU
+
+---
+
+### M12 – Administração pública e servidores na Constituição
+
+**Itens:** 38 (princípios constitucionais da Administração), 39 (servidores: princípios constitucionais). Complementa Direito Administrativo (itens 54 a 61).
+
+**Legislação:** CF, arts. 37 a 41 (regime de previdência dos servidores no art. 40, após a EC 103/2019).
+
+**Súmulas e teses:**
+- **SV 13** (nepotismo; não se aplica a cargos políticos, salvo fraude), **SV 37** (o Judiciário não aumenta vencimentos com base na isonomia), **SV 42** (vedada a vinculação a índices federais), **SV 43** (provimento derivado sem concurso é inconstitucional), **SV 44** (psicotécnico), **SV 55** (auxílio-alimentação não vai para inativos); **Súm. 683 e 684** (limite de idade em concurso; veto imotivado de candidato).
+- **Tema 161** (RE 598.099) e **Tema 784** (RE 837.311): direito à nomeação do aprovado dentro das vagas e situações excepcionais.
+- **Tema 384** (RE 612.975): em acumulação lícita, o teto incide sobre cada cargo isoladamente.
+- **Tema 940** (RE 1.027.633): a ação de responsabilidade do art. 37, § 6º, vai contra o Estado, não contra o agente (dupla garantia).
+- **Tema 246** (RE 760.931) e **Tema 1.118** (RE 1.298.647, 2025): não há responsabilidade subsidiária automática da Administração pelos encargos trabalhistas de terceirizada; o ônus de provar a falha na fiscalização é de quem alega.
+- **Tema 1.199** (ARE 843.989): a Lei 14.230/2021 não retroage para atingir condenações por improbidade culposa transitadas em julgado; aplica-se aos processos em curso.
+- MS 23.262 (2014): registrar nos assentamentos do servidor fatos de punição prescrita viola a presunção de inocência.
+
+**Questões:**
+- Q563854 (2015) – vantagem de função comissionada levada para o novo cargo efetivo
+- Q563864 (2015) – registro de infração prescrita nos assentamentos funcionais
+- Q277715 (2004) – irredutibilidade e aumento do salário-base
+- Q277719 (2004) – transparência e eficiência
+- Q32875 (2009) – equiparação de vencimentos pelo Judiciário (SV 37)
+- Q32880 (2009) – nepotismo sem lei formal (SV 13)
+- Q32881 (2009) – ascensão funcional (SV 43)
+
+---
+
+### M13 – Tributação, ordem econômica e financeira, meio ambiente e indígenas
+
+**Itens:** 52 (limitações ao poder de tributar), 53–54 (ordem econômica e financeira: princípios), 55 (intervenção do Estado no domínio econômico), 56 (meio ambiente), 57 (populações indígenas).
+
+**Legislação:** CF, arts. 145 a 162 (limitações nos arts. 150 a 152; **EC 132/2023**, reforma tributária com IBS, CBS e Imposto Seletivo, regulamentada pela LC 214/2025); 163 a 169 (finanças; precatórios no art. 100); 170 a 192 (minas e potenciais hidráulicos no art. 176; monopólios no art. 177; reforma agrária nos arts. 184 a 186); 225; 231–232; ADCT, arts. 101 a 107-A.
+
+**Súmulas e teses:**
+- Tributário: **SV 8, 19, 21, 28, 29, 31, 41, 48, 50, 52, 57 e 58**; **Tema 402** (RE 601.392, imunidade recíproca dos Correios). MP pode instituir ou majorar imposto, com a eficácia do art. 62, § 2º.
+- Precatórios: ADIs 7.047 e 7.064 (2023), que declararam inconstitucional o limite de pagamento das ECs 113 e 114/2021.
+- Ordem econômica: **SV 49**; ADPF 449 (é inconstitucional proibir transporte por aplicativo).
+- Meio ambiente: ADC 42 e ADIs conexas (Código Florestal); ADI 4.983 (vaquejada) e EC 96/2017; **Tema 999** (RE 654.833, reparação civil do dano ambiental é imprescritível); ADPF 760 (PPCDAm).
+- Indígenas: Pet 3.388 (Raposa Serra do Sol); **Tema 1.031** (RE 1.017.365, 2023, rejeitou o marco temporal); a Lei 14.701/2023 voltou a prever o marco e está em discussão no STF. **Confira a situação atual** antes da prova.
+
+**Questões:**
+- Q2134178 (2023, questão 12) – disposições constitucionais da ordem econômica. **Gabarito: D**
+- Q277726 (2004) – contribuição ao PASEP e imunidade recíproca
+- Q277727 (2004) – mineração: EIA e dever de recuperar
+- Q277728 (2004) – garimpo em terra indígena
+- Q277742 (2004) – planejamento determinante para o setor público
+- Q277743 (2004) – cooperativas garimpeiras
+- Q277744 (2004) – pesquisa e lavra mineral pelo proprietário do solo
+- Q277745 (2004) – potencial hidráulico de capacidade reduzida (art. 176, § 4º)
+- Q277747 (2004) – títulos da dívida agrária
+- Q277760 (2004) – CIDE sobre minerais e energia
+- Q277763 (2004) – ITR e municípios
+- Q248579 (2012) – MP em matéria tributária e anterioridade
+- Q248580 (2012) – controle de preços e livre iniciativa
+- Q248581 (2012) – patrimônio nacional (art. 225, § 4º) × propriedade privada
+- Q248588 (2012) – crime de responsabilidade do presidente de tribunal que frustra precatório
+- Q32907 (2009) – planejamento: determinante (setor público) × indicativo (setor privado)
+- Q277861 (2004) – PIS/PASEP (art. 239)
+- *Orçamento, para estudar em Direito Financeiro:* Q277729, Q277730, Q277731, Q277732, Q277733, Q277734, Q277735, Q32890, Q32891, Q32894, Q32895, Q32896
+
+---
+
+## 4. Material
+
+- **Lei seca:** CF e ADCT atualizados no Planalto, Leis 9.868/1999, 9.882/1999, 12.016/2009, 13.300/2016, 9.507/1997, 4.717/1965, 7.347/1985, 1.079/1950 e 12.562/2011, e LC 73/1993. A prova discursiva permite legislação não comentada (item 9.10.1), então estude no mesmo código que vai levar.
+- **Jurisprudência:** a lista de súmulas vinculantes e as teses de repercussão geral no site do STF ("Teses de repercussão geral"); informativos do STF a partir de 2023.
+- **Doutrina:** o edital de 2022 não indica bibliografia. Use um manual completo (Gilmar Mendes e Paulo Gonet Branco, *Curso de Direito Constitucional*) e, para os itens críticos, Bonavides (hermenêutica), Barroso (*O controle de constitucionalidade no direito brasileiro*), Marcelo Neves (*Transconstitucionalismo*) e Virgílio Afonso da Silva (*A constitucionalização do direito*, sobre eficácia horizontal).
+
+## 5. Limites deste plano
+
+- Jurisprudência levantada até a data deste plano. Confira teses e súmulas posteriores (sobretudo foro por prerrogativa, marco temporal e precatórios) nos informativos.
+- Gabaritos só para as 14 questões de 2023 (gabarito definitivo do Cebraspe). Nas de Certo/Errado, veja o gabarito comentado no Qconcursos.
+- As questões do Qconcursos são de uso pessoal: aqui só os códigos e o tema, com descrição própria.

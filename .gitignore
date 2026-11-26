@@ -1,1 +1,7 @@
 .claude/settings.local.json
+
+# Conteúdo do Qconcursos: uso pessoal, não versionar
+concursos/*/questoes/dumps/
+concursos/*/questoes/md/
+concursos/*/questoes/questoes.json
+concursos/*/tmp_*
