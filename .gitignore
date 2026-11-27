@@ -5,3 +5,8 @@ concursos/*/questoes/dumps/
 concursos/*/questoes/md/
 concursos/*/questoes/questoes.json
 concursos/*/tmp_*
+
+# HTML bruto do Planalto (o texto extraído fica em legislacao/*.json)
+concursos/*/legislacao/_html/
+concursos/*/questoes/provas/*/qc-bruto.json
+__pycache__/

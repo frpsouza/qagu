@@ -12,6 +12,9 @@ from datetime import datetime
 import subprocess
 from pathlib import Path
 
+import leis_popup
+import links_cadernos
+
 AQUI = Path(__file__).resolve().parent
 SAIDA = AQUI.parents[1] / "docs"
 QC = "https://www.qconcursos.com/questoes-de-concursos/questoes/"
@@ -28,11 +31,13 @@ CSS = """
 :root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
 :root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
 @media (prefers-color-scheme:dark){:root:not([data-tema=claro]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
-.tema{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
-.tema:hover{border-color:var(--ac);color:var(--ac)}
+.tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+.tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+.fonte{padding:.15rem .45rem}
+.controles{display:inline-flex;align-items:center;gap:.3rem}
 .barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
 header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
 header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
@@ -73,15 +78,24 @@ footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 
 
 # alternância de tema: lê a escolha salva antes de desenhar a página; o botão troca e salva
 TEMA_HEAD = ("<script>(function(){try{var t=localStorage.getItem('tema');"
-             "if(t)document.documentElement.dataset.tema=t}catch(e){}})();</script>")
+             "if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script>")
 TEMA_JS = ("<script>function temaAtual(){var t=document.documentElement.dataset.tema;"
            "return t||(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}"
            "function rotuloTema(){var b=document.querySelectorAll('.tema');"
            "b.forEach(function(x){x.textContent=temaAtual()==='escuro'?'☀ Modo claro':'☾ Modo escuro'})}"
            "function alternarTema(){var t=temaAtual()==='escuro'?'claro':'escuro';"
            "document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}rotuloTema()}"
+           "function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}"
            "rotuloTema();</script>")
-BOTAO_TEMA = '<button class="tema" type="button" onclick="alternarTema()" aria-label="Alternar modo claro ou escuro">☾ Modo escuro</button>'
+BOTAO_TEMA = ('<span class="controles">'
+              '<button class="fonte" type="button" onclick="mudarFonte(-10)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button>'
+              '<button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button>'
+              '<button class="fonte" type="button" onclick="mudarFonte(10)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button>'
+              '<button class="tema" type="button" onclick="alternarTema()" aria-label="Alternar modo claro ou escuro">☾ Modo escuro</button>'
+              '</span>')
+
+
+CSS += leis_popup.CSS
 
 
 def links_qc() -> dict[str, str]:
@@ -101,8 +115,11 @@ def main() -> None:
     qc = links_qc()
     md_para_html = {Path(md).name: html for md, html, _ in PAGINAS}
     sem_link = set()
+    lk = leis_popup.Linkador()
     for md, html, titulo in PAGINAS:
         texto = (AQUI / md).read_text(encoding="utf-8")
+
+        texto = lk.texto(texto)
 
         def linkar(m: re.Match) -> str:
             cod = m.group(0)
@@ -119,7 +136,7 @@ def main() -> None:
         menu = "".join(f'<a href="{h}"{" class=ativo" if h == html else ""}>{t}</a>' for _, h, t in PAGINAS)
         antes = (f'<header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a>{menu}{BOTAO_TEMA}</nav></header>'
                  f'{atualizado}<div class="wrap">')
-        depois = (TEMA_JS + '</div><footer>Plano de estudos pessoal. Questões: só código e tema (descrição própria); '
+        depois = (TEMA_JS + '<script src="leis.js"></script>' + leis_popup.JS + '</div><footer>Plano de estudos pessoal. Questões: só código e tema (descrição própria); '
                   'o enunciado e o gabarito comentado ficam no Qconcursos.</footer>')
         tpl = AQUI / "_tpl.html"
         tpl.write_text("""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
@@ -137,17 +154,23 @@ $if(toc)$<nav id="TOC">$table-of-contents$</nav>$endif$<main>$body$</main>$inclu
             (AQUI / f).unlink()
         print("gerado:", SAIDA / html)
 
+    (SAIDA / "leis.js").write_text(lk.js_dados(), encoding="utf-8")
+    print("gerado:", SAIDA / "leis.js", f"({len(lk.usados)} artigos)")
+
     # páginas simples para cada caderno e gabarito baixado
     (SAIDA / "provas").mkdir(exist_ok=True)
     for md in sorted((AQUI / "questoes" / "provas").glob("*/*.md")):
         destino = SAIDA / "provas" / f"{md.parent.name}-{md.stem}.html"
+        fonte = md.read_text(encoding="utf-8")
+        if md.stem == "prova":  # número de cada questão -> questão no Qconcursos
+            fonte = links_cadernos.linkar(fonte, links_cadernos.carregar(md.parent.name))
         subprocess.run(["pandoc", "-f", "gfm+raw_html", "-t", "html5", "--standalone",
                         "-M", f"pagetitle={md.parent.name} – {md.stem}",
                         "-V", f"include-before=<div class=\"barra-tema\">{BOTAO_TEMA}</div><p class=\"atualizado\">{carimbo}</p>",
                         "-V", f"include-after={TEMA_JS}",
                         "-V", f"header-includes=<style>{CSS} body{{max-width:900px;margin:auto;padding:1rem}}"
                         "table{display:table}</style>" + TEMA_HEAD,
-                        "-o", str(destino), str(md)], check=True)
+                        "-o", str(destino)], check=True, input=fonte.encode("utf-8"))
     print("gerado:", SAIDA / "provas", "(cadernos e gabaritos)")
 
     cards = "".join(f'<li><a href="{h}">{t}</a></li>' for _, h, t in PAGINAS)

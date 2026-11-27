@@ -5,11 +5,13 @@ Constitucional – AGU</title>
 :root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
 :root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
 @media (prefers-color-scheme:dark){:root:not([data-tema=claro]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
-.tema{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
-.tema:hover{border-color:var(--ac);color:var(--ac)}
+.tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+.tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+.fonte{padding:.15rem .45rem}
+.controles{display:inline-flex;align-items:center;gap:.3rem}
 .barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
 header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
 header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
@@ -44,7 +46,16 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><button class="tema" type="button" onclick="alternarTema()" aria-label="Alternar modo claro ou escuro">☾ Modo escuro</button></nav></header><p class="atualizado">Atualizado em 27/11/2026, 13:39:13</p><div class="wrap">
+@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+
+a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
+#pop-lei .tit{font-weight:600;color:var(--ac);margin-bottom:.4rem}
+#pop-lei p{margin:.25rem 0}
+#pop-lei p.inc{padding-left:1rem}
+#pop-lei p.ali{padding-left:2rem}
+#pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-10)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(10)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><button class="tema" type="button" onclick="alternarTema()" aria-label="Alternar modo claro ou escuro">☾ Modo escuro</button></span></nav></header><p class="atualizado">Atualizado em 27/11/2026, 19:09:45</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a
 href="#plano-de-estudos--direito-constitucional-advogado-da-união"
@@ -198,14 +209,19 @@ indígenas</strong></p>
 <p><strong>Controle de constitucionalidade (M3 + M4) é o bloco mais
 forte da prova recente:</strong> 4 das 14 questões válidas de 2023, mais
 a de poder constituinte. Na AGU ele pesa ainda mais, porque o AGU atua
-nas ações diretas (art. 103, § 3º).</p>
+nas ações diretas
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art103" data-k="cf:103" data-u="§ 3º">art.
+103, § 3º</a>).</p>
 <p><strong>Organização do Estado e dos Poderes (M9 a M11)</strong> soma
 44 questões na base. É o volume mais estável ao longo das provas.</p>
 <p><strong>M13</strong> tem 29 questões, mas 13 delas são de orçamento
 das provas de 2004 e 2009, quando Finanças entrava em Constitucional. No
 edital de 2022, Orçamento está em Direito Financeiro. Aqui, estude a
-parte constitucional (arts. 145–192 e 225–232) e deixe a Lei 4.320 e a
-LRF para Financeiro.</p>
+parte constitucional (arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art145" data-k="cf:145" data-u="">145</a>–<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art192" data-k="cf:192" data-u="">192</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art225" data-k="cf:225" data-u="">225</a>–<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art232" data-k="cf:232" data-u="">232</a>)
+e deixe a Lei 4.320 e a LRF para Financeiro.</p>
 <p><strong>Direitos fundamentais (M5)</strong> quase não aparece na base
 da AGU (2 questões), mas o Cebraspe cobra o tema em toda prova de
 procuradoria. Ele também cai na oral e sustenta as discursivas. Mantenha
@@ -465,7 +481,8 @@ Fabris, 1991).</p>
 constitucional (organização do Estado e do poder, direitos
 fundamentais), estejam ou não no texto. <strong>Formal</strong> é o que
 está no documento escrito e rígido, qualquer que seja o conteúdo (ex.:
-art. 242, § 2º, Colégio Pedro II). A CF/1988 é formal: tudo o que nela
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art242" data-k="cf:242" data-u="§ 2º">art.
+242, § 2º</a>, Colégio Pedro II). A CF/1988 é formal: tudo o que nela
 está tem a mesma hierarquia.</p>
 <p><strong>Classificações mais cobradas:</strong> quanto à origem
 (promulgada, outorgada, cesarista, pactuada); forma (escrita,
@@ -512,8 +529,13 @@ Estado).</p>
 incluir a <strong>ordem econômica e social</strong>: trabalho, família,
 propriedade, relações entre particulares. Bonavides inclui os direitos
 sociais no próprio conceito material.</p>
-<p>A CF/1988 confirma: art. 7º (relações de emprego), art. 170 (ordem
-econômica), art. 226 (família).</p>
+<p>A CF/1988 confirma:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art7" data-k="cf:7" data-u="">art.
+7º</a> (relações de emprego),
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art170" data-k="cf:170" data-u="">art.
+170</a> (ordem econômica),
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art226" data-k="cf:226" data-u="">art.
+226</a> (família).</p>
 <h4
 id="3-constitucionalismo-transnacional-transconstitucionalismo-neoconstitucionalismo-e-críticas">3.
 Constitucionalismo; transnacional; transconstitucionalismo;
@@ -646,9 +668,12 @@ revisão de 1989, que mexeu nos limites materiais do então art. 290.</p>
 (<em>O poder de reforma constitucional</em>, 1954), reconhecem-se
 <strong>limites implícitos</strong> ao poder de reforma: a titularidade
 do poder constituinte originário, a titularidade do poder reformador e o
-próprio <strong>procedimento de reforma</strong> do art. 60. Se o art.
-60 pudesse ser alterado para afastar seus próprios limites, as cláusulas
-pétreas seriam inúteis.</p>
+próprio <strong>procedimento de reforma</strong> do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art60" data-k="cf:60" data-u="">art.
+60</a>. Se o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art60" data-k="cf:60" data-u="">art.
+60</a> pudesse ser alterado para afastar seus próprios limites, as
+cláusulas pétreas seriam inúteis.</p>
 <p>O STF nunca admitiu a dupla revisão. Ver M2, cláusulas pétreas
 implícitas.</p>
 <div class="enunciado">
@@ -730,13 +755,22 @@ fundamentais nas relações privadas</h4>
 Silva</strong>, <em>Aplicabilidade das normas constitucionais</em>
 (1968; 8. ed., Malheiros, 2012), é a adotada pelo STF e pelas bancas. As
 normas de <strong>eficácia plena</strong> têm aplicabilidade direta,
-imediata e integral (ex.: art. 2º; art. 14, § 2º). As de
-<strong>eficácia contida</strong> são diretas e imediatas, mas a lei
-pode restringi-las (ex.: art. 5º, XIII, liberdade de profissão). As de
-<strong>eficácia limitada</strong> são indiretas e mediatas, porque
-dependem de lei, e dividem-se em normas de <strong>princípio
-institutivo</strong> (ex.: art. 18, § 2º) e de <strong>princípio
-programático</strong> (ex.: art. 196, art. 215).</p>
+imediata e integral (ex.:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="">art.
+2º</a>;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="§ 2º">art.
+14, § 2º</a>). As de <strong>eficácia contida</strong> são diretas e
+imediatas, mas a lei pode restringi-las (ex.:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="XIII">art.
+5º, XIII</a>, liberdade de profissão). As de <strong>eficácia
+limitada</strong> são indiretas e mediatas, porque dependem de lei, e
+dividem-se em normas de <strong>princípio institutivo</strong> (ex.:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="§ 2º">art.
+18, § 2º</a>) e de <strong>princípio programático</strong> (ex.:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art196" data-k="cf:196" data-u="">art.
+196</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art215" data-k="cf:215" data-u="">art.
+215</a>).</p>
 <p>Outras classificações: Maria Helena Diniz (eficácia absoluta, plena,
 relativa restringível e relativa complementável); Celso Bastos e Carlos
 Ayres Britto (normas de aplicação e de integração).</p>
@@ -795,11 +829,15 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
 </div>
 
-<p><strong>Comentário.</strong> O art. 5º, XXXIX ("não há crime sem lei
-anterior que o defina, nem pena sem prévia cominação legal"),
-<strong>proíbe</strong> o Estado de punir sem lei.</p>
+<p><strong>Comentário.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="XXXIX">art.
+5º, XXXIX</a> ("não há crime sem lei anterior que o defina, nem pena sem
+prévia cominação legal"), <strong>proíbe</strong> o Estado de punir sem
+lei.</p>
 <p>É regra <strong>proibitiva</strong>. Impositiva seria a que manda
-agir (ex.: art. 5º, LXII, comunicação imediata da prisão ao juiz).</p>
+agir (ex.:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="LXII">art.
+5º, LXII</a>, comunicação imediata da prisão ao juiz).</p>
 <p>Dica: identifique o verbo deôntico (dever, não dever, poder) antes de
 classificar.</p>
 <h4
@@ -823,9 +861,12 @@ judicial; e geram direito subjetivo <strong>negativo</strong> (exigir
 abstenção de atos contrários).</p>
 <p>O STF afastou a leitura de "promessa inconsequente" no direito à
 saúde (RE 271.286 AgR, 2000, Celso de Mello).</p>
-<p><strong>Princípios constitucionais:</strong> fundamentais (arts. 1º a
-4º), gerais e setoriais. A distinção teórica entre princípio e regra
-está no item 8.</p>
+<p><strong>Princípios constitucionais:</strong> fundamentais (arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="">1º</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">4º</a>),
+gerais e setoriais. A distinção teórica entre princípio e regra está no
+item 8.</p>
 <p><strong>Questão comentada</strong></p>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/63dce4ff-3e" target="_blank" rel="noopener">Q277705</a></strong>
 (2004, item 28, Certo/Errado)</p>
@@ -869,21 +910,33 @@ constitucionais transitórias (ADCT)</h4>
 <p><strong>Resumo.</strong> O ADCT faz parte da Constituição. Suas
 normas são <strong>formalmente constitucionais</strong>, com a
 <strong>mesma hierarquia</strong> das do corpo permanente, e só se
-alteram por emenda (art. 60).</p>
+alteram por emenda
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art60" data-k="cf:60" data-u="">art.
+60</a>).</p>
 <p>Função: regular a transição entre a ordem antiga e a nova, como
 regras de direito intertemporal, e situações temporárias. Muitas têm
-<strong>eficácia exaurida</strong> depois de aplicadas (ex.: art. 2º,
-plebiscito de 1993; art. 3º, revisão constitucional).</p>
+<strong>eficácia exaurida</strong> depois de aplicadas (ex.:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="adct:2" data-u="">ADCT,
+art. 2º</a>, plebiscito de 1993, e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="adct:3" data-u="">art.
+3º</a>, revisão constitucional).</p>
 <p>Por terem a mesma hierarquia, podem abrir <strong>exceções</strong>
-às regras permanentes. Exemplos: art. 29 (manteve transitoriamente a
-representação judicial da União pelo MPF até a criação da AGU) e art. 33
-(parcelamento de precatórios, excepcionando o art. 100).</p>
+às regras permanentes. Exemplos:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art29" data-k="adct:29" data-u="">ADCT,
+art. 29</a> (manteve transitoriamente a representação judicial da União
+pelo MPF até a criação da AGU) e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art33" data-k="adct:33" data-u="">art.
+33</a> (parcelamento de precatórios, excepcionando o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art100" data-k="cf:100" data-u="">art.
+100</a> da CF).</p>
 <p><strong>Emendas podem inserir normas no ADCT.</strong> Exemplo: EC
 95/2016, "teto de gastos", arts. 106 a 114. Essas normas são
 <strong>obra do poder derivado</strong> e se sujeitam ao controle de
-constitucionalidade pelo art. 60, § 4º. As normas
-<strong>originárias</strong> do ADCT não se sujeitam: o STF não controla
-normas do poder originário (<strong>ADI 815</strong>, 1996).</p>
+constitucionalidade pelo
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art60" data-k="cf:60" data-u="§ 4º">art.
+60, § 4º</a>. As normas <strong>originárias</strong> do ADCT não se
+sujeitam: o STF não controla normas do poder originário (<strong>ADI
+815</strong>, 1996).</p>
 <p><strong>Autores e obras:</strong> José Afonso da Silva, <em>Curso de
 direito constitucional positivo</em>; Raul Machado Horta, <em>Direito
 constitucional</em> (Del Rey), sobre a natureza do ADCT.</p>
@@ -968,8 +1021,11 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 
 <p><strong>Comentário.</strong> Mesma hierarquia mais critério da
 especialidade: a norma transitória, especial, prevalece sobre a regra
-geral permanente no seu âmbito (ex.: ADCT, art. 33, frente ao art.
-100).</p>
+geral permanente no seu âmbito (ex.:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art33" data-k="adct:33" data-u="">ADCT,
+art. 33</a>, frente ao
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art100" data-k="cf:100" data-u="">art.
+100</a> da CF).</p>
 <h4 id="7-hermenêutica-constitucional">7. Hermenêutica
 constitucional</h4>
 <p><strong>Resumo.</strong> A interpretação constitucional tem métodos
@@ -1056,7 +1112,11 @@ constitucional – a sociedade aberta dos intérpretes da Constituição</em>
 <p>Conceito: Comparação entre ordens constitucionais como elemento de
 interpretação. Na "sociedade aberta", todos os que vivem a Constituição
 são seus intérpretes (base do <em>amicus curiae</em> e das audiências
-públicas, Lei 9.868/1999, art. 7º, § 2º, e art. 9º, § 1º).</p>
+públicas,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art7" data-k="l9868:7" data-u="§ 2º">Lei
+9.868/1999, art. 7º, § 2º</a>, e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art9" data-k="l9868:9" data-u="§ 1º">art.
+9º, § 1º</a>).</p>
 <p>Palavras que denunciam o método na prova: "direito comparado",
 "sociedade aberta", "pluralismo de intérpretes".</p>
 <p><strong>Princípios de interpretação</strong> (catálogo de Hesse,
@@ -1078,9 +1138,10 @@ bens constitucionais, coordenar e combinar, sem sacrificar um deles por
 inteiro (liga-se à ponderação, item 8).</p>
 <p><strong>Força normativa</strong>: preferir as soluções que deem
 eficácia e permanência à Constituição (Hesse).</p>
-<p>Mais: interpretação conforme a Constituição (técnica de decisão, Lei
-9.868/1999, art. 28, parágrafo único), presunção de constitucionalidade
-das leis e proporcionalidade ou razoabilidade.</p>
+<p>Mais: interpretação conforme a Constituição (técnica de decisão,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art28" data-k="l9868:28" data-u="parágrafo único">Lei
+9.868/1999, art. 28, parágrafo único</a>), presunção de
+constitucionalidade das leis e proporcionalidade ou razoabilidade.</p>
 <p><strong>Questões comentadas</strong></p>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8237b1e8-e7" target="_blank" rel="noopener">Q2134170</a></strong>
 (2023, questão 4, múltipla escolha)</p>
@@ -1279,9 +1340,11 @@ href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
 </div>
 
-<p><strong>Comentário.</strong> O art. 12, § 2º, proíbe a distinção
-"<strong>salvo nos casos previstos nesta Constituição</strong>", e o §
-3º prevê os cargos privativos de natos.</p>
+<p><strong>Comentário.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="§ 2º">art.
+12, § 2º</a>, proíbe a distinção "<strong>salvo nos casos previstos
+nesta Constituição</strong>", e o § 3º prevê os cargos privativos de
+natos.</p>
 <p>A própria Constituição abre a exceção. A interpretação sistemática
 desfaz a antinomia aparente, e normas originárias não se hierarquizam
 (ADI 815).</p>
@@ -1330,10 +1393,12 @@ princípios para afastar regras sem ônus argumentativo.</p>
 <p><strong>Virgílio Afonso da Silva</strong>, "O proporcional e o
 razoável" (<em>Revista dos Tribunais</em>, n. 798, 2002): critica a
 confusão brasileira entre proporcionalidade e razoabilidade.</p>
-<p><strong>Direito positivo:</strong> o CPC, art. 489, § 2º, exige que o
-juiz, ao ponderar normas em colisão, justifique o objeto e os critérios.
-Argumento útil na discursiva da AGU para atacar decisões que invocam
-princípios contra a União sem método.</p>
+<p><strong>Direito positivo:</strong> o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art489" data-k="cpc:489" data-u="§ 2º">CPC,
+art. 489, § 2º</a>, exige que o juiz, ao ponderar normas em colisão,
+justifique o objeto e os critérios. Argumento útil na discursiva da AGU
+para atacar decisões que invocam princípios contra a União sem
+método.</p>
 <p><strong>Ligação com a base:</strong> não há questão específica do
 item 8 na base da AGU. A
 <a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e937ae04-72" target="_blank" rel="noopener">Q563848</a>
@@ -1342,23 +1407,35 @@ questões de PGE e PGM do Cebraspe sobre Alexy e Ávila (ver <a
 href="banca.html">banca.md</a>).</p>
 <h4 id="33-estado-democrático-de-direito">33. Estado Democrático de
 Direito</h4>
-<p><strong>Resumo.</strong> O art. 1º da CF combina dois princípios. O
-<strong>Estado de Direito</strong> traz legalidade, separação de
-Poderes, direitos fundamentais e controle judicial. O <strong>princípio
+<p><strong>Resumo.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="">art.
+1º</a> da CF combina dois princípios. O <strong>Estado de
+Direito</strong> traz legalidade, separação de Poderes, direitos
+fundamentais e controle judicial. O <strong>princípio
 democrático</strong> traz soberania popular, exercida por representantes
-ou diretamente (plebiscito, referendo, iniciativa popular: art. 14) e
-pluralismo político. Para José Afonso da Silva (<em>Curso</em>), não é
-mera soma: é um conceito novo, que incorpora a transformação da
-realidade (art. 3º, objetivos fundamentais). Fundamentos (art. 1º):
-soberania, cidadania, dignidade da pessoa humana, valores sociais do
-trabalho e da livre-iniciativa, pluralismo político. Objetivos (art. 3º)
-e princípios nas relações internacionais (art. 4º, inclusive o parágrafo
-único, integração latino-americana).</p>
+ou diretamente (plebiscito, referendo, iniciativa popular:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="">art.
+14</a>) e pluralismo político. Para José Afonso da Silva
+(<em>Curso</em>), não é mera soma: é um conceito novo, que incorpora a
+transformação da realidade
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+3º</a>, objetivos fundamentais). Fundamentos
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="">art.
+1º</a>): soberania, cidadania, dignidade da pessoa humana, valores
+sociais do trabalho e da livre-iniciativa, pluralismo político.
+Objetivos
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+3º</a>) e princípios nas relações internacionais
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">art.
+4º</a>, inclusive o parágrafo único, integração latino-americana).</p>
 <p><strong>Ligação com a base:</strong> a
 <a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/82473179-e7" target="_blank" rel="noopener">Q2134175</a>
 (item 3) cobra o patriotismo constitucional, ligado aos princípios do
-Estado democrático de direito (Habermas). Os arts. 1º a 4º também caem
-em questões de M8 (direitos políticos) e M9 (federação).</p>
+Estado democrático de direito (Habermas). Os arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="">1º</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">4º</a>
+também caem em questões de M8 (direitos políticos) e M9 (federação).</p>
 <h4 id="jurisprudência-do-módulo-resumo">Jurisprudência do módulo
 (resumo)</h4>
 <p>ADI 2.076: preâmbulo sem força normativa (item 5).</p>
@@ -1372,8 +1449,9 @@ privadas (item 4).</p>
 <p>RE 466.343 e SV 25: diálogo entre ordens, exemplo de
 transconstitucionalismo (item 3).</p>
 <p>Mutação constitucional: Rcl 4.335 e ADIs 3.406/3.470 (2017, amianto).
-Hoje o art. 52, X, serve para dar publicidade à decisão do STF. Ver
-M3.</p>
+Hoje o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art52" data-k="cf:52" data-u="X">art.
+52, X</a>, serve para dar publicidade à decisão do STF. Ver M3.</p>
 <h4 id="tendências-para-a-próxima-prova-cebraspe-2023-a-2026">Tendências
 para a próxima prova (Cebraspe, 2023 a 2026)</h4>
 <p><strong>Base.</strong> São 163 questões do Cebraspe de 2023 a 2026
@@ -1384,7 +1462,10 @@ Defensoria e magistratura. As demais são de tribunais de contas,
 delegado, analista e cartórios, e servem só como controle. O filtro por
 assunto não pega temas de M1 classificados em outro lugar no Qconcursos:
 eficácia horizontal fica em "direitos fundamentais", e preâmbulo e arts.
-1º a 4º em "princípios fundamentais".</p>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="">1º</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">4º</a>
+em "princípios fundamentais".</p>
 <p><strong>Poder constituinte e mutação (M2)</strong></p>
 <p>Todas: 47</p>
 <p>Procuradorias, MP, DP e magistratura: 14</p>
@@ -1516,7 +1597,8 @@ de Barroso, Neves, Habermas e Lassalle aplicados a uma situação.</p>
 <p><strong>8. ADCT cai junto com outros temas.</strong> As questões de
 ADCT vêm por revisão constitucional (PGE-AL 2026,
 <a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a9c6f7b2-bc" target="_blank" rel="noopener">Q4343981</a>:
-art. 3º, <strong>uma única vez</strong>, maioria absoluta, sessão
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="adct:3" data-u="">art.
+3º</a>, <strong>uma única vez</strong>, maioria absoluta, sessão
 unicameral) ou por <strong>precatórios</strong> (TCE-PR 2024). Na AGU,
 precatório é tema federal sensível (ver abaixo).</p>
 <p><strong>9. Formato.</strong> Em 2024–2026 cresceu a múltipla escolha
@@ -1529,32 +1611,50 @@ legislativas que alimentam o M1</h5>
 melhor exemplo atual de normas transitórias inseridas pelo poder
 derivado e, portanto, controláveis
 (<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/9f68a420-dc" target="_blank" rel="noopener">Q248562</a>).</p>
-<p><strong>EC 132/2023</strong> (reforma tributária): arts. 124 a 135 do
-ADCT, transição para IBS e CBS até 2033.</p>
-<p><strong>EC 113 e 114/2021</strong>: subteto de precatórios no art.
-107-A do ADCT. O STF o invalidou nas <strong>ADIs 7.047 e 7.064</strong>
-(julgamento virtual concluído em 30/11/2023, rel. Luiz Fux) e autorizou
-crédito extraordinário para quitar o estoque. O voto citou os "momentos
-constitucionais" de Ackerman. Para a AGU o caso é duplamente relevante:
-a própria AGU pediu ao STF que reconhecesse a inconstitucionalidade do
-regime, o que se liga ao item 12 (papel do AGU no controle, em M3).</p>
+<p><strong>EC 132/2023</strong> (reforma tributária): arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art124" data-k="adct:124" data-u="">124</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art135" data-k="adct:135" data-u="">135</a>
+do ADCT, transição para IBS e CBS até 2033.</p>
+<p><strong>EC 113 e 114/2021</strong>: subteto de precatórios no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art107a" data-k="adct:107-A" data-u="">art.
+107-A</a> do ADCT. O STF o invalidou nas <strong>ADIs 7.047 e
+7.064</strong> (julgamento virtual concluído em 30/11/2023, rel. Luiz
+Fux) e autorizou crédito extraordinário para quitar o estoque. O voto
+citou os "momentos constitucionais" de Ackerman. Para a AGU o caso é
+duplamente relevante: a própria AGU pediu ao STF que reconhecesse a
+inconstitucionalidade do regime, o que se liga ao item 12 (papel do AGU
+no controle, em M3).</p>
 <p><strong>EC 136/2025</strong> (9/9/2025): novo regime de precatórios.
-Altera os arts. 76-B, 97, 101 e 115 a 117 do ADCT. Troca o prazo de 2029
-para estados e municípios por limites anuais proporcionais à receita
-corrente líquida. Retira os precatórios do limite de despesas federais a
-partir de 2026. Adota o IPCA. A OAB a impugnou na ADI 7.873 (verificar a
-situação no STF antes da prova). Candidata forte a questão sobre ADCT,
-controle de emenda e cláusula pétrea (coisa julgada, separação de
-Poderes).</p>
+Altera os arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art76b" data-k="adct:76-B" data-u="">76-B</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art97" data-k="adct:97" data-u="">97</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art101" data-k="adct:101" data-u="">101</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art115" data-k="adct:115" data-u="">115</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art117" data-k="adct:117" data-u="">117</a>
+do ADCT. Troca o prazo de 2029 para estados e municípios por limites
+anuais proporcionais à receita corrente líquida. Retira os precatórios
+do limite de despesas federais a partir de 2026. Adota o IPCA. A OAB a
+impugnou na ADI 7.873 (verificar a situação no STF antes da prova).
+Candidata forte a questão sobre ADCT, controle de emenda e cláusula
+pétrea (coisa julgada, separação de Poderes).</p>
 <p><strong>Ritmo de reforma:</strong> a CF já tem <strong>141
 emendas</strong> (EC 141, de 16/10/2026). O dado serve à discussão sobre
 Constituição analítica, rigidez "de fachada" e
 <strong>constitucionalismo abusivo</strong> (crítica ao
 neoconstitucionalismo, item 3).</p>
-<p><strong>Lei 13.655/2018 (LINDB, arts. 20 a 22) e CPC, art. 489, §
-2º:</strong> consequencialismo e dever de fundamentar a ponderação. É a
-resposta normativa às críticas a decisões "principiológicas" (item 8) e
-argumento recorrente da advocacia pública.</p>
+<p><strong>Lei 13.655/2018 (LINDB, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art20" data-k="lindb:20" data-u="">20</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art22" data-k="lindb:22" data-u="">22</a>)
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art489" data-k="cpc:489" data-u="§ 2º">CPC,
+art. 489, § 2º</a>:</strong> consequencialismo e dever de fundamentar a
+ponderação. É a resposta normativa às críticas a decisões
+"principiológicas" (item 8) e argumento recorrente da advocacia
+pública.</p>
 <p><strong>CNJ, Recomendação 123/2022:</strong> os juízes devem observar
 os tratados de direitos humanos e a jurisprudência da Corte
 Interamericana (controle de convencionalidade). Liga-se ao <em>pro
@@ -1572,11 +1672,12 @@ inconstitucional no sistema prisional e <strong>processo
 estrutural</strong> (ver também ADPF 976, população em situação de rua).
 Serve de exemplo e de alvo das críticas ao neoconstitucionalismo e ao
 ativismo (itens 3 e 8).</p>
-<p><strong>ADI 6.457 (2024)</strong> – o art. 142 não confere às Forças
-Armadas um "poder moderador". Liga a história constitucional (Poder
-Moderador de 1824, item 1) ao Estado Democrático de Direito (item 33) e
-à doutrina da <strong>democracia defensiva</strong> depois de
-8/1/2023.</p>
+<p><strong>ADI 6.457 (2024)</strong> – o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art142" data-k="cf:142" data-u="">art.
+142</a> não confere às Forças Armadas um "poder moderador". Liga a
+história constitucional (Poder Moderador de 1824, item 1) ao Estado
+Democrático de Direito (item 33) e à doutrina da <strong>democracia
+defensiva</strong> depois de 8/1/2023.</p>
 <p><strong>Temas 987 e 533 (2025)</strong> – o STF declarou o art. 19 do
 Marco Civil da Internet parcialmente inconstitucional e ampliou a
 responsabilidade das plataformas. É o caso atual de <strong>eficácia dos
@@ -1614,7 +1715,9 @@ programáticas.</p>
 <p><strong>3. Para discursiva e oral:</strong> Tema 698, processo
 estrutural (ADPF 347), constitucionalismo abusivo e ADI 6.457, eficácia
 horizontal e plataformas (Temas 987 e 533), críticas à ponderação com a
-LINDB e o CPC, art. 489, § 2º.</p>
+LINDB e o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art489" data-k="cpc:489" data-u="§ 2º">CPC,
+art. 489, § 2º</a>.</p>
 <p><strong>4. Questões recentes para treinar M1.</strong> Números e
 gabaritos tirados do caderno original e do gabarito oficial
 definitivo:</p>
@@ -1728,7 +1831,9 @@ href="provas/mpba-2023-promotor-gabarito.html">B</a></p>
 29</a></p>
 <p>Gabarito definitivo: <a
 href="provas/pge-al-2026-gabarito.html">D</a></p>
-<p>Tema: revisão constitucional (ADCT, art. 3º).</p>
+<p>Tema: revisão constitucional
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="adct:3" data-u="">ADCT,
+art. 3º</a>).</p>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/332a01f6-73" target="_blank" rel="noopener">Q3012644</a></strong></p>
 <p>Prova: TCE/PR Auditor jurídico 2024.</p>
 <p>No caderno: <a
@@ -1741,23 +1846,35 @@ href="provas/tce-pr-2024-auditor-juridica-gabarito.html">B</a></p>
 reforma</h3>
 <p><strong>Itens:</strong> 9 (poder constituinte), 13 (normas
 constitucionais inconstitucionais).</p>
-<p><strong>Legislação:</strong> CF, art. 60 (iniciativa; limites
-circunstanciais no § 1º; quórum de 3/5 em dois turnos no § 2º; cláusulas
-pétreas no § 4º; irrepetibilidade na mesma sessão legislativa no § 5º);
-art. 25 e ADCT, art. 11 (poder decorrente); ADCT, art. 3º (revisão).</p>
+<p><strong>Legislação:</strong> CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art60" data-k="cf:60" data-u="">art.
+60</a> (iniciativa; limites circunstanciais no § 1º; quórum de 3/5 em
+dois turnos no § 2º; cláusulas pétreas no § 4º; irrepetibilidade na
+mesma sessão legislativa no § 5º);
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art25" data-k="cf:25" data-u="">art.
+25</a> e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="adct:11" data-u="">ADCT,
+art. 11</a> (poder decorrente);
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="adct:3" data-u="">ADCT,
+art. 3º</a> (revisão).</p>
 <p><strong>Jurisprudência:</strong></p>
 <p>ADI 939 (IPMF): uma emenda constitucional pode ser declarada
 inconstitucional, e a anterioridade tributária é cláusula pétrea
-(garantia individual fora do art. 5º).</p>
+(garantia individual fora do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+5º</a>).</p>
 <p>ADI 815: não se controla norma originária. Cláusulas pétreas
 <strong>implícitas</strong> segundo a doutrina: titularidade do poder
 constituinte, procedimento de reforma (veda a "dupla revisão") e o
-próprio art. 60.</p>
+próprio
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art60" data-k="cf:60" data-u="">art.
+60</a>.</p>
 <p>MS 20.257 e MS 32.033: o parlamentar tem legitimidade para impetrar
 MS contra o trâmite de PEC tendente a abolir cláusula pétrea (controle
 preventivo). Contra projeto de lei, só por vício formal.</p>
-<p>Revisão constitucional (ADCT, art. 3º): exercida em 1993–1994 e não
-pode ser renovada.</p>
+<p>Revisão constitucional
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="adct:3" data-u="">ADCT,
+art. 3º</a>): exercida em 1993–1994 e não pode ser renovada.</p>
 <p><strong>Questões:</strong></p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8234a312-e7" target="_blank" rel="noopener">Q2134169</a>
 (2023, questão 3) – características do poder constituinte originário.
@@ -1785,11 +1902,14 @@ AGU</h3>
 <p><strong>Itens:</strong> 10 (direito comparado), 11 (sistema
 brasileiro e evolução histórica), 12 (papel do AGU no controle), 25
 (jurisdição constitucional no Brasil e no direito comparado).</p>
-<p><strong>Legislação:</strong> CF, arts. 97 (reserva de plenário), 102,
-I, "a", e III, 102, § 2º, 102, § 3º (repercussão geral), 103, § 3º (AGU
-como curador da norma), 52, X, e 125, § 2º (controle estadual); CPC,
-arts. 948–950 (incidente de arguição), 525, §§ 12–15, e 535, §§ 5º–8º
-(título fundado em lei declarada inconstitucional), 1.035–1.041.</p>
+<p><strong>Legislação:</strong> CF, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art97" data-k="cf:97" data-u="">97</a>
+(reserva de plenário), 102, I, "a", e III, 102, § 2º, 102, § 3º
+(repercussão geral), 103, § 3º (AGU como curador da norma), 52, X, e
+125, § 2º (controle estadual); CPC, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art948" data-k="cpc:948" data-u="">948</a>–<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art950" data-k="cpc:950" data-u="">950</a>
+(incidente de arguição), 525, §§ 12–15, e 535, §§ 5º–8º (título fundado
+em lei declarada inconstitucional), 1.035–1.041.</p>
 <p><strong>Súmulas e teses:</strong></p>
 <p><strong>SV 10</strong> – viola a reserva de plenário a decisão de
 órgão fracionário que afasta a incidência da lei sem declarar a
@@ -1839,16 +1959,21 @@ postulatória).</p>
 concentrado: ADI, ADO, ADC, ADPF</h3>
 <p><strong>Itens:</strong> 14 (omissão), 15 (ADI), 16 (ADC), 17
 (ADPF).</p>
-<p><strong>Legislação:</strong> CF, arts. 102, I, "a", e § 1º, e 103;
-<strong>Lei 9.868/1999</strong>: art. 2º (legitimados), 5º (não se
-admite desistência), 7º (sem intervenção de terceiros; <em>amicus
-curiae</em> no § 2º), 10–12 (cautelar e rito sumário), 12-A a 12-H (ADO,
-incluídos pela Lei 12.063/2009), 13–14 (ADC; controvérsia judicial
-relevante no art. 14, III), 21 (cautelar em ADC suspende processos),
+<p><strong>Legislação:</strong> CF, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="">102</a>,
+I, "a", e § 1º, e 103; <strong>Lei 9.868/1999</strong>:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art2" data-k="l9868:2" data-u="">art.
+2º</a> (legitimados), 5º (não se admite desistência), 7º (sem
+intervenção de terceiros; <em>amicus curiae</em> no § 2º), 10–12
+(cautelar e rito sumário), 12-A a 12-H (ADO, incluídos pela Lei
+12.063/2009), 13–14 (ADC; controvérsia judicial relevante no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art14" data-k="l9868:14" data-u="III">art.
+14, III</a>, da Lei 9.868), 21 (cautelar em ADC suspende processos),
 22–23 (quórum: 8 ministros presentes e 6 votos), 26 (irrecorribilidade,
 salvo embargos de declaração), 27 (modulação por 2/3), 28, parágrafo
 único (efeito vinculante; interpretação conforme; declaração parcial sem
-redução de texto); <strong>Lei 9.882/1999</strong> (ADPF): arts. 1º
+redução de texto); <strong>Lei 9.882/1999</strong> (ADPF): arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9882.htm#art1" data-k="l9882:1" data-u="">1º</a>
 (autônoma e incidental; direito municipal e pré-constitucional), 4º, §
 1º (subsidiariedade), 5º, 10 e 11. Histórico: a ADC surgiu com a EC
 3/1993, e a EC 45/2004 unificou os legitimados de ADI e ADC.</p>
@@ -1869,9 +1994,10 @@ residuais.</p>
 25, Lei Kandir; ADPF 165, planos econômicos).</p>
 <p>ADO 26 e MI 4.733: omissão em criminalizar a homotransfobia,
 enquadrada na Lei 7.716/1989.</p>
-<p><strong>Para a AGU:</strong> decore o art. 103 e a evolução dos
-legitimados. A banca cobra a "história" das ações, como mostram as
-questões 1 e 2 de 2023.</p>
+<p><strong>Para a AGU:</strong> decore o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art103" data-k="cf:103" data-u="">art.
+103</a> e a evolução dos legitimados. A banca cobra a "história" das
+ações, como mostram as questões 1 e 2 de 2023.</p>
 <p><strong>Questões:</strong></p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/822e03fb-e7" target="_blank" rel="noopener">Q2134167</a>
 (2023, questão 1) – ADC: desistência, origem, legitimados, cautelar e
@@ -1905,9 +2031,13 @@ desistência da cautelar. <strong>Gabarito: A</strong></p>
 (declarações de direitos: histórico e teoria), 20 (direitos e garantias
 individuais e coletivos), 21 (legalidade), 22 (isonomia), 23
 (propriedade e função social), 25 (liberdades constitucionais).</p>
-<p><strong>Legislação:</strong> CF, art. 5º (com §§ 1º a 4º: aplicação
-imediata, cláusula de abertura, tratados com status de emenda, TPI),
-arts. 182–186 e 243.</p>
+<p><strong>Legislação:</strong> CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+5º</a> (com §§ 1º a 4º: aplicação imediata, cláusula de abertura,
+tratados com status de emenda, TPI), arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art182" data-k="cf:182" data-u="">182</a>–<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art186" data-k="cf:186" data-u="">186</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art243" data-k="cf:243" data-u="">243</a>.</p>
 <p><strong>Súmulas e teses:</strong></p>
 <p><strong>SV 25</strong> e RE 466.343: é ilícita a prisão do
 depositário infiel; tratados de direitos humanos não aprovados pelo rito
@@ -1931,9 +2061,13 @@ judicial. A LC 105/2001 (acesso da Receita a dados bancários) foi
 declarada constitucional (ADI 2.390 e conexas).</p>
 <p>Presunção de inocência: ADCs 43, 44 e 54 (2019).</p>
 <p>Propriedade: <strong>Tema 399</strong> (RE 635.336). A expropriação
-do art. 243 é afastada se o proprietário provar que não teve culpa. Súm.
-654: a garantia do art. 5º, XXXVI, não pode ser invocada pela entidade
-estatal que editou a lei.</p>
+do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art243" data-k="cf:243" data-u="">art.
+243</a> é afastada se o proprietário provar que não teve culpa. Súm.
+654: a garantia do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="XXXVI">art.
+5º, XXXVI</a>, não pode ser invocada pela entidade estatal que editou a
+lei.</p>
 <p><strong>Questões:</strong></p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/73bc18ef-3e" target="_blank" rel="noopener">Q277873</a>
 (2004) – responsabilidade internacional do Estado por violação de
@@ -1947,12 +2081,16 @@ das provas de PGE/PGM do Cebraspe.</p>
 constitucionais e tutela coletiva</h3>
 <p><strong>Itens:</strong> 24 (HC, MS, MI, HD), 58 (interesses difusos e
 coletivos).</p>
-<p><strong>Legislação:</strong> CF, art. 5º, LXVIII a LXXIII, e art.
-129, III; <strong>Lei 12.016/2009</strong> (MS), <strong>Lei
+<p><strong>Legislação:</strong> CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="LXVIII">art.
+5º, LXVIII</a> a LXXIII, e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art129" data-k="cf:129" data-u="III">art.
+129, III</a>; <strong>Lei 12.016/2009</strong> (MS), <strong>Lei
 13.300/2016</strong> (MI), <strong>Lei 9.507/1997</strong> (HD),
-<strong>Lei 4.717/1965</strong> (ação popular; art. 6º, § 3º: a pessoa
-jurídica pode deixar de contestar e atuar ao lado do autor), <strong>Lei
-7.347/1985</strong> (ACP).</p>
+<strong>Lei 4.717/1965</strong> (ação popular,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l4717.htm#art6" data-k="l4717:6" data-u="§ 3º">art.
+6º, § 3º</a>: a pessoa jurídica pode deixar de contestar e atuar ao lado
+do autor), <strong>Lei 7.347/1985</strong> (ACP).</p>
 <p><strong>Súmulas e teses:</strong></p>
 <p>HC: <strong>Súm. 691</strong> (contra decisão de relator que indefere
 liminar em tribunal superior), <strong>693</strong> (pena de multa),
@@ -1968,23 +2106,30 @@ praticado por delegação), <strong>512</strong> (sem honorários),
 630</strong> (MS coletivo: dispensa autorização e cabe para interesse de
 parte da categoria), <strong>632</strong> (prazo decadencial é
 constitucional). ADI 4.296 (2021): o STF julgou inconstitucionais a
-vedação de liminar do art. 7º, § 2º, e a oitiva prévia do art. 22, § 2º,
-da Lei 12.016.</p>
+vedação de liminar do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm#art7" data-k="l12016:7" data-u="§ 2º">art.
+7º, § 2º</a>, da Lei 12.016 e a oitiva prévia do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm#art22" data-k="l12016:22" data-u="§ 2º">art.
+22, § 2º</a>, da mesma lei.</p>
 <p>O estado-membro não tem legitimidade para MS coletivo contra a União
 em defesa da população.</p>
 <p>MI: MIs 670, 708 e 712 (greve de servidores, posição concretista
-geral). Efeitos <em>inter partes</em> com extensão possível (Lei 13.300,
-art. 9º).</p>
+geral). Efeitos <em>inter partes</em> com extensão possível
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13300.htm#art9" data-k="l13300:9" data-u="">Lei
+13.300, art. 9º</a>).</p>
 <p>HD: <strong>Tema 582</strong> (RE 673.707): cabe HD para o
 contribuinte obter os próprios dados em sistemas da Receita. Súm. 2 do
 STJ: é preciso recusa administrativa prévia.</p>
 <p>Ação popular: <strong>Súm. 365</strong> (pessoa jurídica não pode
 propor). Não cabe contra ato jurisdicional.</p>
 <p>ACP: <strong>Tema 1.075</strong> (RE 1.101.937): é inconstitucional o
-art. 16 da LACP (limite territorial da coisa julgada).</p>
-<p><strong>Para a AGU:</strong> o art. 6º, § 3º, da Lei 4.717 (a União
-pode mudar de polo na ação popular) e a suspensão de segurança (ver
-Processo Civil, item 32) são o dia a dia do cargo.</p>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l7347orig.htm#art16" data-k="l7347:16" data-u="">art.
+16</a> da LACP (limite territorial da coisa julgada).</p>
+<p><strong>Para a AGU:</strong> o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l4717.htm#art6" data-k="l4717:6" data-u="§ 3º">art.
+6º, § 3º</a>, da Lei 4.717 (a União pode mudar de polo na ação popular)
+e a suspensão de segurança (ver Processo Civil, item 32) são o dia a dia
+do cargo.</p>
 <p><strong>Questões:</strong></p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/82442d88-e7" target="_blank" rel="noopener">Q2134174</a>
 (2023, questão 8) – HC e HD conforme o STF. <strong>Gabarito:
@@ -2004,10 +2149,20 @@ Direitos sociais, saúde, SUS e princípios do trabalho</h3>
 <p><strong>Itens:</strong> 26 (direitos sociais), 27–28 (direito à
 saúde, inclusive como direito humano), 29 (SUS e atribuições dos entes),
 30 (princípios constitucionais do trabalho).</p>
-<p><strong>Legislação:</strong> CF, arts. 6º a 11 e 194–200; <strong>Lei
-8.080/1990</strong> (arts. 16 a 18: competências da União, dos estados e
-dos municípios); LC 141/2012 (mínimos em saúde); art. 239
-(PIS/PASEP).</p>
+<p><strong>Legislação:</strong> CF, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="">6º</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">11</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art194" data-k="cf:194" data-u="">194</a>–<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art200" data-k="cf:200" data-u="">200</a>;
+<strong>Lei 8.080/1990</strong> (arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8080.htm#art16" data-k="l8080:16" data-u="">16</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8080.htm#art18" data-k="l8080:18" data-u="">18</a>:
+competências da União, dos estados e dos municípios); LC 141/2012
+(mínimos em saúde);
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art239" data-k="cf:239" data-u="">art.
+239</a> (PIS/PASEP).</p>
 <p><strong>Súmulas e teses:</strong></p>
 <p><strong>Tema 793</strong> (RE 855.178): responsabilidade solidária
 dos entes na saúde; o juiz direciona o cumprimento conforme as regras de
@@ -2042,35 +2197,47 @@ saúde.</p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a4004047-dc" target="_blank" rel="noopener">Q248567</a>
 (2012) – contribuição compulsória estadual para custeio de saúde.</p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/b7125749-74" target="_blank" rel="noopener">Q565849</a>
-(2015) – gestão da seguridade social (art. 194, parágrafo único,
-VII).</p>
+(2015) – gestão da seguridade social
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art194" data-k="cf:194" data-u="parágrafo único, VII">art.
+194, parágrafo único, VII</a>).</p>
 <hr />
 <h3 id="m8--direitos-políticos-processo-eleitoral-e-partidos">M8 –
 Direitos políticos, processo eleitoral e partidos</h3>
 <p><strong>Itens:</strong> 19 (direitos políticos; elegibilidade e
 inelegibilidade; condutas vedadas; partidos), 20 (processo eleitoral).
 Complementa Direito Eleitoral (Grupo III).</p>
-<p><strong>Legislação:</strong> CF, arts. 14 a 17 (EC 97/2017: cláusula
-de barreira e fim das coligações proporcionais; EC 111/2021); <strong>LC
-64/1990</strong> e LC 135/2010 (Ficha Limpa); <strong>Lei
-9.096/1995</strong> (partidos); <strong>Lei 9.504/1997</strong>, arts.
-73 a 78 (condutas vedadas); Lei 14.208/2021 (federações
-partidárias).</p>
+<p><strong>Legislação:</strong> CF, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="">14</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art17" data-k="cf:17" data-u="">17</a>
+(EC 97/2017: cláusula de barreira e fim das coligações proporcionais; EC
+111/2021); <strong>LC 64/1990</strong> e LC 135/2010 (Ficha Limpa);
+<strong>Lei 9.096/1995</strong> (partidos); <strong>Lei
+9.504/1997</strong>, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9504.htm#art73" data-k="l9504:73" data-u="">73</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9504.htm#art78" data-k="l9504:78" data-u="">78</a>
+(condutas vedadas); Lei 14.208/2021 (federações partidárias).</p>
 <p><strong>Jurisprudência:</strong> ADCs 29 e 30 e ADI 4.578 (Ficha
 Limpa é constitucional e alcança fatos anteriores); ADI 5.081 (perda do
 mandato por infidelidade não se aplica a cargos majoritários); ADI 4.650
 (doação de pessoa jurídica a campanha é inconstitucional); ADI 7.021
-(federações partidárias são constitucionais); art. 16 da CF (anualidade
-eleitoral, cláusula pétrea: RE 633.703 sobre a Ficha Limpa em 2010).</p>
+(federações partidárias são constitucionais);
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art16" data-k="cf:16" data-u="">art.
+16</a> da CF (anualidade eleitoral, cláusula pétrea: RE 633.703 sobre a
+Ficha Limpa em 2010).</p>
 <p><strong>Questões:</strong></p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/825c7728-e7" target="_blank" rel="noopener">Q2134181</a>
 (2023, questão 15) – direitos políticos, partidos e cláusula de
 barreira. <strong>Gabarito: D</strong></p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e964d129-72" target="_blank" rel="noopener">Q563856</a>
-(2015) – desincompatibilização de vice-governador (art. 14, § 6º).</p>
+(2015) – desincompatibilização de vice-governador
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="§ 6º">art.
+14, § 6º</a>).</p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/0c2e856b-dc" target="_blank" rel="noopener">Q248672</a>
-(2012) – cargos privativos de brasileiro nato (art. 12, § 3º; tema de
-Internacional, itens 49–50).</p>
+(2012) – cargos privativos de brasileiro nato
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="§ 3º">art.
+12, § 3º</a>; tema de Internacional, itens 49–50).</p>
 <hr />
 <h3
 id="m9--federação-repartição-de-competências-união-estados-e-intervenção">M9
@@ -2081,9 +2248,25 @@ competências; direito comparado), 32 (federação brasileira; intervenção
 federal; <strong>Lei 12.562/2011</strong>), 35 (União), 36
 (estado-membro e poder constituinte estadual), 37 (competência e
 autonomia dos estados).</p>
-<p><strong>Legislação:</strong> CF, arts. 1º e 18 a 36 (bens da União no
-art. 20; competências nos arts. 21 a 24 e 30; intervenção nos arts. 34 a
-36); Lei 12.562/2011 (representação interventiva no STF).</p>
+<p><strong>Legislação:</strong> CF, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="">1º</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">18</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art36" data-k="cf:36" data-u="">36</a>
+(bens da União no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="">art.
+20</a>; competências nos arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="">21</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">24</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art30" data-k="cf:30" data-u="">30</a>;
+intervenção nos arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art34" data-k="cf:34" data-u="">34</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art36" data-k="cf:36" data-u="">36</a>);
+Lei 12.562/2011 (representação interventiva no STF).</p>
 <p><strong>Súmulas e teses:</strong></p>
 <p><strong>SV 2</strong> (loterias; releia com as ADPFs 492 e 493, de
 2020, que permitiram loterias estaduais), <strong>SV 38</strong>
@@ -2098,14 +2281,18 @@ bens da União.</p>
 processar governador por crime comum (ADIs 4.764, 4.797, 4.798 e 5.540,
 de 2017).</p>
 <p>Criação de estados: o plebiscito ouve toda a população dos estados
-envolvidos (ADI 2.650). Municípios: art. 18, § 4º, com a lei
-complementar federal ainda pendente (ADI 3.682, omissão do
-Congresso).</p>
-<p>Competência concorrente (art. 24, §§ 1º a 4º): a superveniência de
-lei geral federal <strong>suspende</strong> a eficácia da lei estadual,
-não a revoga. Processo civil e recursos são competência privativa da
-União (art. 22, I), por isso é inconstitucional lei estadual sobre
-depósito recursal nos juizados.</p>
+envolvidos (ADI 2.650). Municípios:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="§ 4º">art.
+18, § 4º</a>, com a lei complementar federal ainda pendente (ADI 3.682,
+omissão do Congresso).</p>
+<p>Competência concorrente
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+24</a>, §§ 1º a 4º): a superveniência de lei geral federal
+<strong>suspende</strong> a eficácia da lei estadual, não a revoga.
+Processo civil e recursos são competência privativa da União
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="I">art.
+22, I</a>), por isso é inconstitucional lei estadual sobre depósito
+recursal nos juizados.</p>
 <p><strong>Questões:</strong></p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/824d990b-e7" target="_blank" rel="noopener">Q2134177</a>
 (2023, questão 11) – faixa de terras: bens da União × do estado, caso
@@ -2149,11 +2336,34 @@ organização, atribuições, processo legislativo), 41 (presidencialismo ×
 parlamentarismo; ministro de Estado), 42 (poder regulamentar; medidas
 provisórias), 43 (crimes de responsabilidade do presidente e dos
 ministros).</p>
-<p><strong>Legislação:</strong> CF, arts. 44 a 75 (imunidades no art.
-53; CPI no art. 58, § 3º; competências do CN, Câmara e Senado nos arts.
-48 a 52; processo legislativo nos arts. 59 a 69; MP no art. 62, com a EC
-32/2001); arts. 76 a 91 (decreto autônomo e delegação no art. 84, VI e
-parágrafo único; crimes de responsabilidade nos arts. 85 e 86);
+<p><strong>Legislação:</strong> CF, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art44" data-k="cf:44" data-u="">44</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art75" data-k="cf:75" data-u="">75</a>
+(imunidades no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art53" data-k="cf:53" data-u="">art.
+53</a>; CPI no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art58" data-k="cf:58" data-u="§ 3º">art.
+58, § 3º</a>; competências do CN, Câmara e Senado nos arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art48" data-k="cf:48" data-u="">48</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art52" data-k="cf:52" data-u="">52</a>;
+processo legislativo nos arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art59" data-k="cf:59" data-u="">59</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art69" data-k="cf:69" data-u="">69</a>;
+MP no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art62" data-k="cf:62" data-u="">art.
+62</a>, com a EC 32/2001); arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art76" data-k="cf:76" data-u="">76</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art91" data-k="cf:91" data-u="">91</a>
+(decreto autônomo e delegação no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art84" data-k="cf:84" data-u="VI">art.
+84, VI</a> e parágrafo único; crimes de responsabilidade nos arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art85" data-k="cf:85" data-u="">85</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art86" data-k="cf:86" data-u="">86</a>);
 <strong>Lei 1.079/1950</strong>; <strong>Lei 9.709/1998</strong>
 (plebiscito e referendo).</p>
 <p><strong>Súmulas e teses:</strong></p>
@@ -2161,7 +2371,9 @@ parágrafo único; crimes de responsabilidade nos arts. 85 e 86);
 <p>ADI 4.029 (o parecer da comissão mista é obrigatório na tramitação da
 MP); ADI 5.127 (emenda sem pertinência temática, o "jabuti", é vedada na
 conversão de MP); MP não pode convocar plebiscito nem autorizar
-referendo (competência exclusiva do CN, art. 49, XV).</p>
+referendo (competência exclusiva do CN,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art49" data-k="cf:49" data-u="XV">art.
+49, XV</a>).</p>
 <p>Vício de iniciativa: a sanção <strong>não</strong> convalida (Súm. 5
 superada). <strong>Tema 917</strong> (ARE 878.911): lei de iniciativa
 parlamentar que cria despesa, sem tratar de estrutura ou atribuições de
@@ -2172,11 +2384,18 @@ da saída do cargo para esses crimes (HC 232.627 e Inq 4.787). Confira a
 tese final.</p>
 <p><em>Impeachment</em>: ADPF 378 (rito). Ministros de Estado respondem
 perante o STF nos crimes de responsabilidade, salvo se conexos com os do
-presidente (art. 102, I, "c", e art. 52, I).</p>
+presidente
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="I, c">art.
+102, I, "c"</a>, e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art52" data-k="cf:52" data-u="I">art.
+52, I</a>).</p>
 <p>Indulto: delegável a ministros, ao PGR e ao <strong>AGU</strong>
-(art. 84, XII e parágrafo único).</p>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art84" data-k="cf:84" data-u="XII">art.
+84, XII</a> e parágrafo único).</p>
 <p>O CN pode sustar ato normativo do Executivo que exorbite o poder
-regulamentar (art. 49, V).</p>
+regulamentar
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art49" data-k="cf:49" data-u="V">art.
+49, V</a>).</p>
 <p><strong>Questões:</strong></p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8253a8f2-e7" target="_blank" rel="noopener">Q2134179</a>
 (2023, questão 13) – garantias e imunidades de deputados e senadores.
@@ -2222,8 +2441,9 @@ presidente.</p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/c9cbe573-3e" target="_blank" rel="noopener">Q277738</a>
 (2004) – competências do Senado (finanças).</p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/fd6d5e88-3e" target="_blank" rel="noopener">Q277755</a>
-(2004) – Senado e avaliação das administrações tributárias (art. 52,
-XV).</p>
+(2004) – Senado e avaliação das administrações tributárias
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art52" data-k="cf:52" data-u="XV">art.
+52, XV</a>).</p>
 <hr />
 <h3
 id="m11--poder-judiciário-ministério-público-advocacia-pública-e-pgfn">M11
@@ -2233,11 +2453,23 @@ id="m11--poder-judiciário-ministério-público-advocacia-pública-e-pgfn">M11
 do Trabalho), 49 (MP), 50 (<strong>AGU</strong>: representação,
 consultoria, organização; <strong>PGFN</strong>), 51 (advocacia pública
 dos estados e do DF).</p>
-<p><strong>Legislação:</strong> CF, arts. 92 a 126 (EC 45/2004; CNJ no
-art. 103-B; quarentena no art. 95, parágrafo único, V; competências nos
-arts. 102, 105, 109 e 114), 127 a 130-A (MP) e <strong>131–132</strong>
-(Advocacia Pública); <strong>LC 73/1993</strong> (Lei Orgânica da AGU;
-ver também Legislação da AGU).</p>
+<p><strong>Legislação:</strong> CF, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art92" data-k="cf:92" data-u="">92</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art126" data-k="cf:126" data-u="">126</a>
+(EC 45/2004; CNJ no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art103b" data-k="cf:103-B" data-u="">art.
+103-B</a>; quarentena no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art95" data-k="cf:95" data-u="parágrafo único, V">art.
+95, parágrafo único, V</a>; competências nos arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="">102</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art105" data-k="cf:105" data-u="">105</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art109" data-k="cf:109" data-u="">109</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art114" data-k="cf:114" data-u="">114</a>),
+127 a 130-A (MP) e <strong>131–132</strong> (Advocacia Pública);
+<strong>LC 73/1993</strong> (Lei Orgânica da AGU; ver também Legislação
+da AGU).</p>
 <p><strong>Súmulas e teses:</strong></p>
 <p>ADI 3.367: o CNJ é constitucional e não tem competência sobre o
 STF.</p>
@@ -2250,15 +2482,20 @@ sentenças que proferir).</p>
 escravo); <strong>SV 36</strong>; <strong>Súm. 702</strong> (prefeito:
 TJ ou TRF conforme o crime).</p>
 <p>STF: não julga ação popular nem ACP contra o presidente (rol taxativo
-do art. 102).</p>
+do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="">art.
+102</a>).</p>
 <p>Ativismo e estado de coisas inconstitucional: ADPF 347 (sistema
 prisional; mérito julgado em 2023).</p>
 <p>Advocacia pública: <strong>Tema 510</strong> (RE 663.696, o teto do
 procurador municipal é o subsídio do desembargador); ADI 6.053
 (honorários de sucumbência dos advogados públicos são constitucionais,
 respeitado o teto). A PGFN executa a dívida ativa tributária da União
-(art. 131, § 3º). O AGU é de livre nomeação entre maiores de 35 anos,
-com notável saber jurídico e reputação ilibada (art. 131, § 1º).</p>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art131" data-k="cf:131" data-u="§ 3º">art.
+131, § 3º</a>). O AGU é de livre nomeação entre maiores de 35 anos, com
+notável saber jurídico e reputação ilibada
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art131" data-k="cf:131" data-u="§ 1º">art.
+131, § 1º</a>).</p>
 <p><strong>Questões:</strong></p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/824a8747-e7" target="_blank" rel="noopener">Q2134176</a>
 (2023, questão 10) – Poder Judiciário (STF e CNJ). <strong>Gabarito:
@@ -2276,7 +2513,9 @@ lei).</p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a1eeaf56-3e" target="_blank" rel="noopener">Q277725</a>
 (2004) – AGU, órgãos vinculados e PGFN.</p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a89d4434-dc" target="_blank" rel="noopener">Q248572</a>
-(2012) – consultoria da AGU: só Poder Executivo (art. 131).</p>
+(2012) – consultoria da AGU: só Poder Executivo
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art131" data-k="cf:131" data-u="">art.
+131</a>).</p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a99663a0-dc" target="_blank" rel="noopener">Q248573</a>
 (2012) – PGFN na execução da dívida ativa tributária.</p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/aa860707-dc" target="_blank" rel="noopener">Q248574</a>
@@ -2293,8 +2532,13 @@ Administração pública e servidores na Constituição</h3>
 <p><strong>Itens:</strong> 38 (princípios constitucionais da
 Administração), 39 (servidores: princípios constitucionais). Complementa
 Direito Administrativo (itens 54 a 61).</p>
-<p><strong>Legislação:</strong> CF, arts. 37 a 41 (regime de previdência
-dos servidores no art. 40, após a EC 103/2019).</p>
+<p><strong>Legislação:</strong> CF, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="">37</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art41" data-k="cf:41" data-u="">41</a>
+(regime de previdência dos servidores no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art40" data-k="cf:40" data-u="">art.
+40</a>, após a EC 103/2019).</p>
 <p><strong>Súmulas e teses:</strong></p>
 <p><strong>SV 13</strong> (nepotismo; não se aplica a cargos políticos,
 salvo fraude), <strong>SV 37</strong> (o Judiciário não aumenta
@@ -2310,7 +2554,9 @@ situações excepcionais.</p>
 <p><strong>Tema 384</strong> (RE 612.975): em acumulação lícita, o teto
 incide sobre cada cargo isoladamente.</p>
 <p><strong>Tema 940</strong> (RE 1.027.633): a ação de responsabilidade
-do art. 37, § 6º, vai contra o Estado, não contra o agente (dupla
+do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="§ 6º">art.
+37, § 6º</a>, vai contra o Estado, não contra o agente (dupla
 garantia).</p>
 <p><strong>Tema 246</strong> (RE 760.931) e <strong>Tema 1.118</strong>
 (RE 1.298.647, 2025): não há responsabilidade subsidiária automática da
@@ -2346,17 +2592,36 @@ indígenas</h3>
 <p><strong>Itens:</strong> 52 (limitações ao poder de tributar), 53–54
 (ordem econômica e financeira: princípios), 55 (intervenção do Estado no
 domínio econômico), 56 (meio ambiente), 57 (populações indígenas).</p>
-<p><strong>Legislação:</strong> CF, arts. 145 a 162 (limitações nos
-arts. 150 a 152; <strong>EC 132/2023</strong>, reforma tributária com
-IBS, CBS e Imposto Seletivo, regulamentada pela LC 214/2025); 163 a 169
-(finanças; precatórios no art. 100); 170 a 192 (minas e potenciais
-hidráulicos no art. 176; monopólios no art. 177; reforma agrária nos
-arts. 184 a 186); 225; 231–232; ADCT, arts. 101 a 107-A.</p>
+<p><strong>Legislação:</strong> CF, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art145" data-k="cf:145" data-u="">145</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art162" data-k="cf:162" data-u="">162</a>
+(limitações nos arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art150" data-k="cf:150" data-u="">150</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art152" data-k="cf:152" data-u="">152</a>;
+<strong>EC 132/2023</strong>, reforma tributária com IBS, CBS e Imposto
+Seletivo, regulamentada pela LC 214/2025); 163 a 169 (finanças;
+precatórios no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art100" data-k="cf:100" data-u="">art.
+100</a>); 170 a 192 (minas e potenciais hidráulicos no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art176" data-k="cf:176" data-u="">art.
+176</a>; monopólios no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art177" data-k="cf:177" data-u="">art.
+177</a>; reforma agrária nos arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art184" data-k="cf:184" data-u="">184</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art186" data-k="cf:186" data-u="">186</a>);
+225; 231–232; ADCT, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art101" data-k="adct:101" data-u="">101</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art107a" data-k="adct:107-A" data-u="">107-A</a>.</p>
 <p><strong>Súmulas e teses:</strong></p>
 <p>Tributário: <strong>SV 8, 19, 21, 28, 29, 31, 41, 48, 50, 52, 57 e
 58</strong>; <strong>Tema 402</strong> (RE 601.392, imunidade recíproca
 dos Correios). MP pode instituir ou majorar imposto, com a eficácia do
-art. 62, § 2º.</p>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art62" data-k="cf:62" data-u="§ 2º">art.
+62, § 2º</a>.</p>
 <p>Precatórios: ADIs 7.047 e 7.064 (2023), que declararam
 inconstitucional o limite de pagamento das ECs 113 e 114/2021.</p>
 <p>Ordem econômica: <strong>SV 49</strong>; ADPF 449 (é inconstitucional
@@ -2386,8 +2651,9 @@ reparação civil do dano ambiental é imprescritível); ADPF 760
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/dc0a3586-3e" target="_blank" rel="noopener">Q277744</a>
 (2004) – pesquisa e lavra mineral pelo proprietário do solo.</p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/df0862fa-3e" target="_blank" rel="noopener">Q277745</a>
-(2004) – potencial hidráulico de capacidade reduzida (art. 176, §
-4º).</p>
+(2004) – potencial hidráulico de capacidade reduzida
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art176" data-k="cf:176" data-u="§ 4º">art.
+176, § 4º</a>).</p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e5031c31-3e" target="_blank" rel="noopener">Q277747</a>
 (2004) – títulos da dívida agrária.</p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/0de9e9d0-3e" target="_blank" rel="noopener">Q277760</a>
@@ -2399,7 +2665,9 @@ reparação civil do dano ambiental é imprescritível); ADPF 760
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/b01e6552-dc" target="_blank" rel="noopener">Q248580</a>
 (2012) – controle de preços e livre iniciativa.</p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/b10dc3ce-dc" target="_blank" rel="noopener">Q248581</a>
-(2012) – patrimônio nacional (art. 225, § 4º) × propriedade privada.</p>
+(2012) – patrimônio nacional
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art225" data-k="cf:225" data-u="§ 4º">art.
+225, § 4º</a>) × propriedade privada.</p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/b7e053af-dc" target="_blank" rel="noopener">Q248588</a>
 (2012) – crime de responsabilidade do presidente de tribunal que frustra
 precatório.</p>
@@ -2407,7 +2675,9 @@ precatório.</p>
 (2009) – planejamento: determinante (setor público) × indicativo (setor
 privado).</p>
 <p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/538e3317-3e" target="_blank" rel="noopener">Q277861</a>
-(2004) – PIS/PASEP (art. 239).</p>
+(2004) – PIS/PASEP
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art239" data-k="cf:239" data-u="">art.
+239</a>).</p>
 <p><em>Orçamento, para estudar em Direito Financeiro:</em>
 <a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/aea2110c-3e" target="_blank" rel="noopener">Q277729</a>,
 <a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/b16ffee9-3e" target="_blank" rel="noopener">Q277730</a>,
@@ -2447,4 +2717,31 @@ Cebraspe). Nas de Certo/Errado, veja o gabarito comentado no
 Qconcursos.</p>
 <p>As questões do Qconcursos são de uso pessoal: aqui só os códigos e o
 tema, com descrição
-própria.</p></main><script>function temaAtual(){var t=document.documentElement.dataset.tema;return t||(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function rotuloTema(){var b=document.querySelectorAll('.tema');b.forEach(function(x){x.textContent=temaAtual()==='escuro'?'☀ Modo claro':'☾ Modo escuro'})}function alternarTema(){var t=temaAtual()==='escuro'?'claro':'escuro';document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}rotuloTema()}rotuloTema();</script></div><footer>Plano de estudos pessoal. Questões: só código e tema (descrição própria); o enunciado e o gabarito comentado ficam no Qconcursos.</footer></body></html>
+própria.</p></main><script>function temaAtual(){var t=document.documentElement.dataset.tema;return t||(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function rotuloTema(){var b=document.querySelectorAll('.tema');b.forEach(function(x){x.textContent=temaAtual()==='escuro'?'☀ Modo claro':'☾ Modo escuro'})}function alternarTema(){var t=temaAtual()==='escuro'?'claro':'escuro';document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}rotuloTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}rotuloTema();</script><script src="leis.js"></script><div id="pop-lei" role="dialog"></div><script>
+(function(){
+var pop=document.getElementById('pop-lei'),tm=null,atual=null;
+function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function classe(l){return /^[IVXLC]+ ?[-–]/.test(l)?'inc':(/^[a-z]\)/.test(l)?'ali':'')}
+function alvos(ls,u){if(!u)return[];var partes=u.split(/\s*,\s*/),i=0,res=[];
+ partes.forEach(function(p){var re=p==='parágrafo único'?/^Parágrafo único/i:(p[0]==='§'?new RegExp('^§\\s*'+p.replace(/\D/g,'')+'\\s*º?\\b'):(/^[IVXLC]+$/.test(p)?new RegExp('^'+p+' ?[-–]'):new RegExp('^'+p+'\\)')));
+  for(var j=i;j<ls.length;j++){if(re.test(ls[j])){i=j;res=[j];return}}});return res}
+function mostrar(a){var d=(window.LEIS||{})[a.dataset.k];if(!d)return;atual=a;
+ var al=alvos(d.l,a.dataset.u),h='<div class="tit">'+esc(d.n)+'</div>';
+ d.l.forEach(function(l,i){h+='<p class="'+classe(l)+(al.indexOf(i)>=0?' alvo':'')+'">'+esc(l)+'</p>'});
+ h+='<div class="rod">Texto compilado do Planalto, sem trechos revogados. <a href="'+a.href+'" target="_blank" rel="noopener">Abrir no Planalto ↗</a></div>';
+ pop.innerHTML=h;pop.style.display='block';
+ var r=a.getBoundingClientRect(),w=pop.offsetWidth,x=Math.max(8,Math.min(r.left+scrollX,scrollX+document.documentElement.clientWidth-w-8));
+ var y=r.bottom+scrollY+6;if(r.bottom+pop.offsetHeight>innerHeight&&r.top>pop.offsetHeight)y=r.top+scrollY-pop.offsetHeight-6;
+ pop.style.left=x+'px';pop.style.top=y+'px';
+ var t=pop.querySelector('.alvo');pop.scrollTop=t?t.offsetTop-40:0}
+function fechar(){pop.style.display='none';atual=null}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a.lei');
+ if(a){clearTimeout(tm);if(a!==atual)tm=setTimeout(function(){mostrar(a)},180)}
+ else if(e.target.closest&&e.target.closest('#pop-lei')){clearTimeout(tm)}
+ else if(atual){clearTimeout(tm);tm=setTimeout(fechar,300)}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lei');
+ if(a){e.preventDefault();clearTimeout(tm);a===atual&&pop.style.display==='block'?fechar():mostrar(a)}
+ else if(!(e.target.closest&&e.target.closest('#pop-lei')))fechar()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
+})();
+</script></div><footer>Plano de estudos pessoal. Questões: só código e tema (descrição própria); o enunciado e o gabarito comentado ficam no Qconcursos.</footer></body></html>

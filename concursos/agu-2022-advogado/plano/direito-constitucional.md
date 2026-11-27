@@ -602,9 +602,9 @@ A pegadinha comum é dizer que a programática "não produz efeito algum até a 
 
 **Resumo.** O ADCT faz parte da Constituição. Suas normas são **formalmente constitucionais**, com a **mesma hierarquia** das do corpo permanente, e só se alteram por emenda (art. 60).
 
-Função: regular a transição entre a ordem antiga e a nova, como regras de direito intertemporal, e situações temporárias. Muitas têm **eficácia exaurida** depois de aplicadas (ex.: art. 2º, plebiscito de 1993; art. 3º, revisão constitucional).
+Função: regular a transição entre a ordem antiga e a nova, como regras de direito intertemporal, e situações temporárias. Muitas têm **eficácia exaurida** depois de aplicadas (ex.: ADCT, art. 2º, plebiscito de 1993, e art. 3º, revisão constitucional).
 
-Por terem a mesma hierarquia, podem abrir **exceções** às regras permanentes. Exemplos: art. 29 (manteve transitoriamente a representação judicial da União pelo MPF até a criação da AGU) e art. 33 (parcelamento de precatórios, excepcionando o art. 100).
+Por terem a mesma hierarquia, podem abrir **exceções** às regras permanentes. Exemplos: ADCT, art. 29 (manteve transitoriamente a representação judicial da União pelo MPF até a criação da AGU) e art. 33 (parcelamento de precatórios, excepcionando o art. 100 da CF).
 
 **Emendas podem inserir normas no ADCT.** Exemplo: EC 95/2016, "teto de gastos", arts. 106 a 114. Essas normas são **obra do poder derivado** e se sujeitam ao controle de constitucionalidade pelo art. 60, § 4º. As normas **originárias** do ADCT não se sujeitam: o STF não controla normas do poder originário (**ADI 815**, 1996).
 
@@ -672,7 +672,7 @@ Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gaba
 
 </div>
 
-**Comentário.** Mesma hierarquia mais critério da especialidade: a norma transitória, especial, prevalece sobre a regra geral permanente no seu âmbito (ex.: ADCT, art. 33, frente ao art. 100).
+**Comentário.** Mesma hierarquia mais critério da especialidade: a norma transitória, especial, prevalece sobre a regra geral permanente no seu âmbito (ex.: ADCT, art. 33, frente ao art. 100 da CF).
 
 #### 7. Hermenêutica constitucional
 
@@ -1342,7 +1342,7 @@ Q32867 (2009) – o efeito vinculante não alcança o Poder Legislativo.
 
 **Itens:** 14 (omissão), 15 (ADI), 16 (ADC), 17 (ADPF).
 
-**Legislação:** CF, arts. 102, I, "a", e § 1º, e 103; **Lei 9.868/1999**: art. 2º (legitimados), 5º (não se admite desistência), 7º (sem intervenção de terceiros; *amicus curiae* no § 2º), 10–12 (cautelar e rito sumário), 12-A a 12-H (ADO, incluídos pela Lei 12.063/2009), 13–14 (ADC; controvérsia judicial relevante no art. 14, III), 21 (cautelar em ADC suspende processos), 22–23 (quórum: 8 ministros presentes e 6 votos), 26 (irrecorribilidade, salvo embargos de declaração), 27 (modulação por 2/3), 28, parágrafo único (efeito vinculante; interpretação conforme; declaração parcial sem redução de texto); **Lei 9.882/1999** (ADPF): arts. 1º (autônoma e incidental; direito municipal e pré-constitucional), 4º, § 1º (subsidiariedade), 5º, 10 e 11. Histórico: a ADC surgiu com a EC 3/1993, e a EC 45/2004 unificou os legitimados de ADI e ADC.
+**Legislação:** CF, arts. 102, I, "a", e § 1º, e 103; **Lei 9.868/1999**: art. 2º (legitimados), 5º (não se admite desistência), 7º (sem intervenção de terceiros; *amicus curiae* no § 2º), 10–12 (cautelar e rito sumário), 12-A a 12-H (ADO, incluídos pela Lei 12.063/2009), 13–14 (ADC; controvérsia judicial relevante no art. 14, III, da Lei 9.868), 21 (cautelar em ADC suspende processos), 22–23 (quórum: 8 ministros presentes e 6 votos), 26 (irrecorribilidade, salvo embargos de declaração), 27 (modulação por 2/3), 28, parágrafo único (efeito vinculante; interpretação conforme; declaração parcial sem redução de texto); **Lei 9.882/1999** (ADPF): arts. 1º (autônoma e incidental; direito municipal e pré-constitucional), 4º, § 1º (subsidiariedade), 5º, 10 e 11. Histórico: a ADC surgiu com a EC 3/1993, e a EC 45/2004 unificou os legitimados de ADI e ADC.
 
 **Súmulas e teses:**
 
@@ -1426,13 +1426,13 @@ Poucas questões na base da AGU: complemente com Direitos Fundamentais das prova
 
 **Itens:** 24 (HC, MS, MI, HD), 58 (interesses difusos e coletivos).
 
-**Legislação:** CF, art. 5º, LXVIII a LXXIII, e art. 129, III; **Lei 12.016/2009** (MS), **Lei 13.300/2016** (MI), **Lei 9.507/1997** (HD), **Lei 4.717/1965** (ação popular; art. 6º, § 3º: a pessoa jurídica pode deixar de contestar e atuar ao lado do autor), **Lei 7.347/1985** (ACP).
+**Legislação:** CF, art. 5º, LXVIII a LXXIII, e art. 129, III; **Lei 12.016/2009** (MS), **Lei 13.300/2016** (MI), **Lei 9.507/1997** (HD), **Lei 4.717/1965** (ação popular, art. 6º, § 3º: a pessoa jurídica pode deixar de contestar e atuar ao lado do autor), **Lei 7.347/1985** (ACP).
 
 **Súmulas e teses:**
 
 HC: **Súm. 691** (contra decisão de relator que indefere liminar em tribunal superior), **693** (pena de multa), **694** (exclusão de militar, perda de patente ou de função), **695** (pena já extinta). HC coletivo: HC 143.641 (gestantes e mães presas).
 
-MS: **Súm. 266** (lei em tese), **267** (ato judicial recorrível), **268** (decisão transitada), **269 e 271** (não substitui ação de cobrança; efeitos patrimoniais só a partir da impetração), **510** (ato praticado por delegação), **512** (sem honorários), **625** (controvérsia de direito não impede), **629 e 630** (MS coletivo: dispensa autorização e cabe para interesse de parte da categoria), **632** (prazo decadencial é constitucional). ADI 4.296 (2021): o STF julgou inconstitucionais a vedação de liminar do art. 7º, § 2º, e a oitiva prévia do art. 22, § 2º, da Lei 12.016.
+MS: **Súm. 266** (lei em tese), **267** (ato judicial recorrível), **268** (decisão transitada), **269 e 271** (não substitui ação de cobrança; efeitos patrimoniais só a partir da impetração), **510** (ato praticado por delegação), **512** (sem honorários), **625** (controvérsia de direito não impede), **629 e 630** (MS coletivo: dispensa autorização e cabe para interesse de parte da categoria), **632** (prazo decadencial é constitucional). ADI 4.296 (2021): o STF julgou inconstitucionais a vedação de liminar do art. 7º, § 2º, da Lei 12.016 e a oitiva prévia do art. 22, § 2º, da mesma lei.
 
 O estado-membro não tem legitimidade para MS coletivo contra a União em defesa da população.
 

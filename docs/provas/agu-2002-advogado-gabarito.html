@@ -171,11 +171,13 @@
   :root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
   :root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
   @media (prefers-color-scheme:dark){:root:not([data-tema=claro]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
-  .tema{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
-  .tema:hover{border-color:var(--ac);color:var(--ac)}
+  .tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+  .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+  .fonte{padding:.15rem .45rem}
+  .controles{display:inline-flex;align-items:center;gap:.3rem}
   .barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
   *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
   header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
   header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
   header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
@@ -211,10 +213,19 @@
   footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
   @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
   @media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
-   body{max-width:900px;margin:auto;padding:1rem}table{display:table}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t}catch(e){}})();</script>
+
+  a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+  #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
+  #pop-lei .tit{font-weight:600;color:var(--ac);margin-bottom:.4rem}
+  #pop-lei p{margin:.25rem 0}
+  #pop-lei p.inc{padding-left:1rem}
+  #pop-lei p.ali{padding-left:2rem}
+  #pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
+  #pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}
+   body{max-width:900px;margin:auto;padding:1rem}table{display:table}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script>
 </head>
 <body>
-<div class="barra-tema"><button class="tema" type="button" onclick="alternarTema()" aria-label="Alternar modo claro ou escuro">☾ Modo escuro</button></div><p class="atualizado">Atualizado em 27/11/2026, 13:39:13</p>
+<div class="barra-tema"><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-10)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(10)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><button class="tema" type="button" onclick="alternarTema()" aria-label="Alternar modo claro ou escuro">☾ Modo escuro</button></span></div><p class="atualizado">Atualizado em 27/11/2026, 19:09:45</p>
 <h1
 id="cebraspe--agu--advogado-da-união-aplicação-23112002--gabarito-oficial-definitivo">Cebraspe
 – AGU – Advogado da União (aplicação 23/11/2002) – gabarito oficial
@@ -1338,6 +1349,6 @@ I  T  E  N  S
  
 =  ITEM ALTERADO/ATUALIZADO</code></pre>
 </details>
-<script>function temaAtual(){var t=document.documentElement.dataset.tema;return t||(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function rotuloTema(){var b=document.querySelectorAll('.tema');b.forEach(function(x){x.textContent=temaAtual()==='escuro'?'☀ Modo claro':'☾ Modo escuro'})}function alternarTema(){var t=temaAtual()==='escuro'?'claro':'escuro';document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}rotuloTema()}rotuloTema();</script>
+<script>function temaAtual(){var t=document.documentElement.dataset.tema;return t||(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function rotuloTema(){var b=document.querySelectorAll('.tema');b.forEach(function(x){x.textContent=temaAtual()==='escuro'?'☀ Modo claro':'☾ Modo escuro'})}function alternarTema(){var t=temaAtual()==='escuro'?'claro':'escuro';document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}rotuloTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}rotuloTema();</script>
 </body>
 </html>
