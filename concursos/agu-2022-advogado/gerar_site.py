@@ -25,8 +25,8 @@ PAGINAS = [
 ]
 
 CSS = """
-:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8}
-@media (prefers-color-scheme:dark){:root{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31}}
+:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
+@media (prefers-color-scheme:dark){:root{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
@@ -53,6 +53,10 @@ th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical
 th{background:var(--code)}
 tbody tr:nth-child(even){background:var(--card)}
 code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+.enunciado{color:var(--enun);border-left:3px solid var(--enunbar);padding:.1rem 0 .1rem .9rem;margin:.8rem 0}
+.enunciado p{margin:.4rem 0}
+.gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
+.gabarito a{color:inherit}
 hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
 a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
 a.q::after{content:" ↗";font-size:.75em}

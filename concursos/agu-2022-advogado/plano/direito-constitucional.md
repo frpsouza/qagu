@@ -326,7 +326,27 @@ Marca para a prova: "Constituição cidadã": direitos fundamentais no início d
 
 **Questão comentada**
 
-**Q277704 (2004, item 26, C/E)** – "A Constituição de 1934 disciplinou a subordinação do direito de propriedade ao interesse social." **Certo** ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)). O art. 113, n. 17, da CF/1934 garantia a propriedade, que "não poderá ser exercido contra o interesse social ou collectivo". É a entrada, no Brasil, da ideia de Weimar ("a propriedade obriga", art. 153). Pegadinhas parecidas trocam o ano para 1891 (liberal, propriedade "em toda a sua plenitude") ou atribuem a 1934 o controle abstrato, que só veio com a EC 16/1965.
+**Q277704** (2004, item 26, Certo/Errado)
+
+<div class="enunciado">
+
+Com a promulgação da Constituição de 16 de julho de 1934, inaugurou o Brasil a terceira grande época constitucional de sua história; época marcada por crises, golpes de Estado, insurreição, impedimentos, renúncia e suicídio de presidente, bem como pela queda de governos, repúblicas e constituições. Sua mais recente manifestação formal veio a ser a Carta de 5 de outubro de 1988.
+
+Paulo Bonavides. *Curso de direito constitucional*, 10.ª ed. São Paulo: Malheiros Editores, 2000, p. 332 (com adaptações).
+
+Tendo o texto acima como referência inicial, julgue os itens a seguir, acerca da evolução constitucional do Brasil, das normas constitucionais programáticas, das disposições constitucionais transitórias, da hermenêutica constitucional e do poder constituinte.
+
+**26** A Constituição de 1934 disciplinou a subordinação do direito de propriedade ao interesse social.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** O art. 113, n. 17, da CF/1934 garantia a propriedade, que "não poderá ser exercido contra o interesse social ou collectivo". É a entrada, no Brasil, da ideia de Weimar ("a propriedade obriga", art. 153). Pegadinhas parecidas trocam o ano para 1891 (liberal, propriedade "em toda a sua plenitude") ou atribuem a 1934 o controle abstrato, que só veio com a EC 16/1965.
 
 #### 2. Constituição: conceito e classificação
 
@@ -364,7 +384,23 @@ Ideia central: A Constituição não se reduz aos fatores de poder: tem **força
 
 **Questão comentada**
 
-**Q248558 (2012, item 27, C/E)** – Pela concepção moderna de Constituição material, o texto trataria só das relações das pessoas com o poder público, sem abranger as relações das pessoas e dos grupos sociais entre si. **Errado** ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gabarito.md), [caderno](../questoes/provas/agu-2012-advogado/prova.md)). Esse era o conteúdo do constitucionalismo liberal (organização do poder e liberdades contra o Estado). Desde México (1917) e Weimar (1919), a Constituição material passou a incluir a **ordem econômica e social**: trabalho, família, propriedade, relações entre particulares. Bonavides inclui os direitos sociais no próprio conceito material. A CF/1988 confirma: art. 7º (relações de emprego), art. 170 (ordem econômica), art. 226 (família).
+**Q248558** (2012, item 27, Certo/Errado)
+
+<div class="enunciado">
+
+No que se refere ao conceito e à classificação das constituições bem como das normas constitucionais, julgue os itens que se seguem.
+
+**27** Consoante a concepção moderna de constituição material, ou substancial, o texto constitucional trata da normatização de aspectos essenciais vinculados às conexões das pessoas com os poderes públicos, não abrangendo os fatores relacionados ao contato das pessoas e dos grupos sociais entre si.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gabarito.md), [caderno](../questoes/provas/agu-2012-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Esse era o conteúdo do constitucionalismo liberal (organização do poder e liberdades contra o Estado). Desde México (1917) e Weimar (1919), a Constituição material passou a incluir a **ordem econômica e social**: trabalho, família, propriedade, relações entre particulares. Bonavides inclui os direitos sociais no próprio conceito material. A CF/1988 confirma: art. 7º (relações de emprego), art. 170 (ordem econômica), art. 226 (família).
 
 #### 3. Constitucionalismo; transnacional; transconstitucionalismo; neoconstitucionalismo e críticas
 
@@ -384,19 +420,77 @@ Ideia central: A Constituição não se reduz aos fatores de poder: tem **força
 
 **Questões comentadas**
 
-**Q563847 (2015, item 28, C/E)** – No neoconstitucionalismo, passou-se da supremacia da lei à supremacia da Constituição, com ênfase na força normativa e na concretização das normas constitucionais. **Certo** ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gabarito.md), [caderno](../questoes/provas/agu-2015-advogado/prova.md)). É a síntese do marco teórico de Barroso: a Constituição deixa de ser documento político dependente do legislador e passa a ser norma jurídica aplicável diretamente pelo juiz (Hesse, força normativa).
+**Q563847** (2015, item 28, Certo/Errado)
 
-**Q2134175 (2023, questão 9; [caderno](../questoes/provas/agu-2023-advogado/prova.md), [gabarito definitivo](../questoes/provas/agu-2023-advogado/gabarito.md))** – Constitucionalismo e sistema constitucional brasileiro. **Gabarito: C** (letra da prova oficial). Alternativa por alternativa:
+<div class="enunciado">
 
-**A** (errada) inverte o conceito de Constituição simbólica. Para Marcelo Neves, nela **falta eficácia normativa** e sobra função simbólica. A alternativa diz que ela se preocupa com a eficácia "em detrimento" dos valores.
+Com relação a constitucionalismo, classificação e histórico das Constituições brasileiras, julgue os itens que se seguem.
 
-**B** (errada): o Brasil **não** admite a **dupla revisão** (dupla reforma). Seria alterar primeiro o art. 60 (por exemplo, retirar uma cláusula pétrea ou reduzir o quórum) e depois aprovar a mudança antes proibida. A doutrina (Jorge Miranda, *Manual de direito constitucional*, t. II; no Brasil, a maioria dos autores) vê no próprio procedimento de reforma uma **cláusula pétrea implícita**. Ver M2.
+**28** No neoconstitucionalismo, passou-se da supremacia da lei à supremacia da Constituição, com ênfase na força normativa do texto constitucional e na concretização das normas constitucionais.
 
-**C** (correta): patriotismo constitucional (Sternberger e Habermas), tal como resumido acima.
+</div>
 
-**D** (errada): a constitucionalização do direito tem origem no pós-guerra europeu, sobretudo na Alemanha (caso Lüth, 1958). A Constituição de 1824 não era "analítica e casuística" nesse sentido; era semirrígida.
+<div class="gabarito">
 
-**E** (errada): o marco histórico do neoconstitucionalismo no Brasil é a **CF/1988**, e não a de 1946 (Barroso, 2005).
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gabarito.md), [caderno](../questoes/provas/agu-2015-advogado/prova.md)).
+
+</div>
+
+**Comentário.** É a síntese do marco teórico de Barroso: a Constituição deixa de ser documento político dependente do legislador e passa a ser norma jurídica aplicável diretamente pelo juiz (Hesse, força normativa).
+
+**Q2134175** (2023, questão 9, múltipla escolha)
+
+<div class="enunciado">
+
+Em relação ao constitucionalismo e ao sistema constitucional brasileiro, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** As Constituições simbólicas são aquelas que se preocupam com a eficácia das normas constitucionais em detrimento do reconhecimento dos valores sociais que elas impliquem.
+
+</div>
+
+Errada. A alternativa inverte o conceito de Constituição simbólica. Para Marcelo Neves, nela **falta eficácia normativa** e sobra função simbólica; não é uma Constituição que se preocupa com a eficácia "em detrimento" dos valores.
+
+<div class="enunciado">
+
+**B** No Brasil, adota-se o sistema de dupla revisão das normas constitucionais.
+
+</div>
+
+Errada. O Brasil **não** admite a **dupla revisão** (dupla reforma), que seria alterar primeiro o art. 60 (por exemplo, retirar uma cláusula pétrea ou reduzir o quórum) e depois aprovar a mudança antes proibida. A doutrina (Jorge Miranda, *Manual de direito constitucional*, t. II; no Brasil, a maioria dos autores) vê no próprio procedimento de reforma uma **cláusula pétrea implícita**. Ver M2.
+
+<div class="enunciado">
+
+**C** O denominado patriotismo constitucional apregoa o abandono de ideias nacionalistas e a busca de uma identidade política coletiva conciliada com uma perspectiva universalista comprometida com os princípios do Estado democrático de direito.
+
+</div>
+
+Correta. É o **patriotismo constitucional** (*Verfassungspatriotismus*) de Dolf Sternberger, desenvolvido por Habermas: a identidade coletiva se funda na adesão aos princípios do Estado democrático de direito e aos direitos fundamentais, e não na etnia ou na nação (ver o resumo deste item).
+
+<div class="enunciado">
+
+**D** De acordo com a doutrina, em geral, a origem da constitucionalização do direito encontra-se na primeira Constituição Federal Brasileira, haja vista o seu conteúdo analítico e casuístico.
+
+</div>
+
+Errada. A constitucionalização do direito tem origem no pós-guerra europeu, sobretudo na Alemanha (caso Lüth, 1958). A Constituição de 1824 não era "analítica e casuística" nesse sentido; era semirrígida.
+
+<div class="enunciado">
+
+**E** O marco histórico do neoconstitucionalismo no direito brasileiro data do reconhecimento dos preceitos democráticos e dos direitos básicos à liberdade, à propriedade e à segurança pela Constituição Federal de 1946.
+
+</div>
+
+Errada. O marco histórico do neoconstitucionalismo no Brasil é a **CF/1988**, e não a de 1946 (Barroso, 2005).
+
+<div class="gabarito">
+
+Gabarito: C, letra da prova oficial ([gabarito definitivo](../questoes/provas/agu-2023-advogado/gabarito.md), [caderno](../questoes/provas/agu-2023-advogado/prova.md)).
+
+</div>
 
 #### 4. Normas constitucionais: classificação; eficácia dos direitos fundamentais nas relações privadas
 
@@ -422,7 +516,23 @@ Outras classificações: Maria Helena Diniz (eficácia absoluta, plena, relativa
 
 **Questão comentada**
 
-**Q248557 (2012, item 26, C/E)** – Pelo critério da função, seria **impositiva** a regra que veda sanção penal sem lei anterior que defina o crime. **Errado** ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gabarito.md), [caderno](../questoes/provas/agu-2012-advogado/prova.md)). O art. 5º, XXXIX ("não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal"), **proíbe** o Estado de punir sem lei. É regra **proibitiva**. Impositiva seria a que manda agir (ex.: art. 5º, LXII, comunicação imediata da prisão ao juiz). Dica: identifique o verbo deôntico (dever, não dever, poder) antes de classificar.
+**Q248557** (2012, item 26, Certo/Errado)
+
+<div class="enunciado">
+
+No que se refere ao conceito e à classificação das constituições bem como das normas constitucionais, julgue os itens que se seguem.
+
+**26** De acordo com o critério da função exercida pela norma constitucional, considera-se impositiva a regra que veda a imposição de sanção penal ao indivíduo no caso de inexistir lei anterior que defina como crime conduta por ele praticada.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gabarito.md), [caderno](../questoes/provas/agu-2012-advogado/prova.md)).
+
+</div>
+
+**Comentário.** O art. 5º, XXXIX ("não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal"), **proíbe** o Estado de punir sem lei. É regra **proibitiva**. Impositiva seria a que manda agir (ex.: art. 5º, LXII, comunicação imediata da prisão ao juiz). Dica: identifique o verbo deôntico (dever, não dever, poder) antes de classificar.
 
 #### 5. Preâmbulo, normas programáticas e princípios constitucionais
 
@@ -436,7 +546,27 @@ O STF afastou a leitura de "promessa inconsequente" no direito à saúde (RE 271
 
 **Questão comentada**
 
-**Q277705 (2004, item 28, C/E)** – São efeitos concretos das normas programáticas condicionar a atividade discricionária da administração e do Judiciário e condicionar o conteúdo da legislação futura. **Certo** ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)). É a lista de efeitos de José Afonso da Silva (*Aplicabilidade das normas constitucionais*): eficácia **negativa** (vincula e limita o legislador futuro, invalida lei contrária) e eficácia **interpretativa** (orienta a discricionariedade administrativa e judicial). A pegadinha comum é dizer que a programática "não produz efeito algum até a lei".
+**Q277705** (2004, item 28, Certo/Errado)
+
+<div class="enunciado">
+
+Com a promulgação da Constituição de 16 de julho de 1934, inaugurou o Brasil a terceira grande época constitucional de sua história; época marcada por crises, golpes de Estado, insurreição, impedimentos, renúncia e suicídio de presidente, bem como pela queda de governos, repúblicas e constituições. Sua mais recente manifestação formal veio a ser a Carta de 5 de outubro de 1988.
+
+Paulo Bonavides. *Curso de direito constitucional*, 10.ª ed. São Paulo: Malheiros Editores, 2000, p. 332 (com adaptações).
+
+Tendo o texto acima como referência inicial, julgue os itens a seguir, acerca da evolução constitucional do Brasil, das normas constitucionais programáticas, das disposições constitucionais transitórias, da hermenêutica constitucional e do poder constituinte.
+
+**28** São efeitos concretos das normas constitucionais programáticas, entre outros, condicionar a atividade discricionária da administração e do Poder Judiciário e condicionar o conteúdo da legislação futura.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** É a lista de efeitos de José Afonso da Silva (*Aplicabilidade das normas constitucionais*): eficácia **negativa** (vincula e limita o legislador futuro, invalida lei contrária) e eficácia **interpretativa** (orienta a discricionariedade administrativa e judicial). A pegadinha comum é dizer que a programática "não produz efeito algum até a lei".
 
 #### 6. Disposições constitucionais transitórias (ADCT)
 
@@ -452,11 +582,63 @@ Por terem a mesma hierarquia, podem abrir **exceções** às regras permanentes.
 
 **Questões comentadas**
 
-**Q277706 (2004, item 27, C/E)** – Por conter normas de transição ou normas que perdem vigência após exaurida a eficácia, o ADCT seria **independente** em relação à Constituição. **Errado** ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)). O ADCT **integra** a Constituição, tem a mesma hierarquia e só se altera por emenda. A transitoriedade diz respeito à duração dos efeitos, não à natureza da norma.
+**Q277706** (2004, item 27, Certo/Errado)
 
-**Q248562 (2012, item 31, C/E)** – Tanto o poder de reforma quanto o originário podem inserir normas no ADCT, admitindo-se, **em ambas as hipóteses**, o controle de constitucionalidade. **Errado** ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gabarito.md), [caderno](../questoes/provas/agu-2012-advogado/prova.md)). A primeira parte está certa (ex.: EC 95/2016). O erro está em "ambas": só as normas incluídas por **emenda** se submetem a controle. As originárias não, porque não há normas constitucionais originárias inconstitucionais (ADI 815; tese de Otto Bachof rejeitada, ver M2).
+<div class="enunciado">
 
-**Q248569 (2012, item 38, C/E)** – Pela natureza jurídica das normas do ADCT, elas podem estabelecer exceções às regras do corpo principal da CF. **Certo** ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gabarito.md), [caderno](../questoes/provas/agu-2012-advogado/prova.md)). Mesma hierarquia mais critério da especialidade: a norma transitória, especial, prevalece sobre a regra geral permanente no seu âmbito (ex.: ADCT, art. 33, frente ao art. 100).
+Com a promulgação da Constituição de 16 de julho de 1934, inaugurou o Brasil a terceira grande época constitucional de sua história; época marcada por crises, golpes de Estado, insurreição, impedimentos, renúncia e suicídio de presidente, bem como pela queda de governos, repúblicas e constituições. Sua mais recente manifestação formal veio a ser a Carta de 5 de outubro de 1988.
+
+Paulo Bonavides. *Curso de direito constitucional*, 10.ª ed. São Paulo: Malheiros Editores, 2000, p. 332 (com adaptações).
+
+Tendo o texto acima como referência inicial, julgue os itens a seguir, acerca da evolução constitucional do Brasil, das normas constitucionais programáticas, das disposições constitucionais transitórias, da hermenêutica constitucional e do poder constituinte.
+
+**27** O Ato das Disposições Constitucionais Transitórias, por conter normas que disciplinam situações de transição entre o texto constitucional anterior e o novo texto ou normas que perdem sua vigência após exaurida a sua eficácia provisória, é independente em relação à Constituição.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** O ADCT **integra** a Constituição, tem a mesma hierarquia e só se altera por emenda. A transitoriedade diz respeito à duração dos efeitos, não à natureza da norma.
+
+**Q248562** (2012, item 31, Certo/Errado)
+
+<div class="enunciado">
+
+A respeito das disposições constitucionais transitórias, da hermenêutica constitucional e do poder constituinte, julgue os itens subsequentes.
+
+**31** Pelo poder constituinte de reforma, assim como pelo poder constituinte originário, podem ser inseridas normas no ADCT, admitindo-se, em ambas as hipóteses, a incidência do controle de constitucionalidade.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gabarito.md), [caderno](../questoes/provas/agu-2012-advogado/prova.md)).
+
+</div>
+
+**Comentário.** A primeira parte está certa (ex.: EC 95/2016). O erro está em "ambas": só as normas incluídas por **emenda** se submetem a controle. As originárias não, porque não há normas constitucionais originárias inconstitucionais (ADI 815; tese de Otto Bachof rejeitada, ver M2).
+
+**Q248569** (2012, item 38, Certo/Errado)
+
+<div class="enunciado">
+
+Julgue o item seguinte, a respeito do ADCT.
+
+**38** Dada a natureza jurídica das normas prescritas no ADCT, por meio delas podem ser estabelecidas exceções às regras constantes no corpo principal da CF.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gabarito.md), [caderno](../questoes/provas/agu-2012-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Mesma hierarquia mais critério da especialidade: a norma transitória, especial, prevalece sobre a regra geral permanente no seu âmbito (ex.: ADCT, art. 33, frente ao art. 100).
 
 #### 7. Hermenêutica constitucional
 
@@ -530,25 +712,123 @@ Mais: interpretação conforme a Constituição (técnica de decisão, Lei 9.868
 
 **Questões comentadas**
 
-**Q2134170 (2023, questão 4; [caderno](../questoes/provas/agu-2023-advogado/prova.md), [gabarito definitivo](../questoes/provas/agu-2023-advogado/gabarito.md))** – A prova reproduz um trecho de Bonavides (*Curso de direito constitucional*, 17. ed., Malheiros, p. 178) sobre uma teoria que tenta superar o contraste rígido entre norma e fato, desloca o problema para o debate entre estática e dinâmica na teoria do Estado e vê a Constituição como "realidade integrante". Pergunta-se o método. **Gabarito: C – científico-espiritual** (letra da prova oficial; no Qconcursos aparece como D).
+**Q2134170** (2023, questão 4, múltipla escolha)
 
-**Por que é o científico-espiritual:** as palavras-chave são de Rudolf Smend e da sua **teoria da integração**. Para Smend, o Estado não é uma realidade estática, mas um processo contínuo de integração (pessoal, funcional e material). A Constituição é a ordem jurídica desse processo, uma realidade **integrante**, e por isso não se separa norma (dever-ser) de fato (ser). Bonavides atribui o método a Smend exatamente nesses termos.
+<div class="enunciado">
 
-**A – tópico-problemático (Viehweg)** está errada: o centro seria o **problema** e os *topoi*. O trecho não fala de problema concreto nem de argumentação.
+(...) representa a tentativa de superar o contraste rígido entre norma e fato, deslocando o problema para o debate sobre estática e dinâmica na teoria do Estado. Nessa teoria, a Constituição é uma realidade integrante.
 
-**B – hermenêutico-concretizador (Hesse)** está errada: o centro seria a **pré-compreensão** e a concretização a partir do texto.
+Paulo Bonavides. *Curso de direito constitucional*. 17.ª ed. São Paulo: Editora Malheiros, p. 178 (com adaptações).
 
-**D – hermenêutico clássico (Forsthoff)** está errada: é justamente o método que trata a Constituição como lei e separa norma e fato. O trecho descreve a tentativa de superar essa separação.
+O fragmento de texto apresentado diz respeito ao método interpretativo
 
-**E – normativo-estruturante (Müller)** é a distratora mais forte, porque Müller também une norma e realidade (o âmbito normativo). Mas Müller faz isso por uma **teoria da norma** (texto ≠ norma; programa + âmbito normativo), não pela teoria do **Estado** como integração. "Estática e dinâmica na teoria do Estado" e "realidade integrante" só cabem em Smend.
+</div>
 
-**Como estudar:** decore a coluna "palavras que denunciam" da tabela acima. O Cebraspe tende a cobrar o método a partir de uma citação doutrinária sem nomear o autor.
+<div class="enunciado">
 
-**Q248559 (2012, item 28, C/E)** – "De acordo com o método da tópica, sendo a constituição a representação do sistema cultural e de valores de um povo, sujeito a flutuações, a interpretação constitucional deve ser elástica e flexível." **Errado** ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gabarito.md), [caderno](../questoes/provas/agu-2012-advogado/prova.md)). A descrição (sistema cultural e de valores, interpretação elástica e flexível) é do método **científico-espiritual** (Smend). A tópica (Viehweg) parte do problema concreto e dos *topoi*. É a mesma confusão que a banca explorou em 2023: aprenda a separar os dois.
+**A** tópico-problemático.
 
-**Q277707 (2004, item 29, C/E)** – O princípio da **conformidade funcional** imporia considerar a Constituição em sua globalidade, evitando antinomias entre as normas constitucionais. **Errado** ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)). A definição é do princípio da **unidade da Constituição**. A conformidade (ou correção) funcional proíbe o intérprete de alterar a **repartição de funções** constitucionalmente estabelecida (Canotilho; Hesse). A banca troca as definições entre si. Treine com pares: unidade ↔ conformidade funcional; concordância prática ↔ efeito integrador.
+</div>
 
-**Q563848 (2015, item 29, C/E)** – Pelo princípio da unidade, não são contraditórias a norma que veda distinção, pela lei, entre brasileiros natos e naturalizados e a que reserva certos cargos a brasileiros natos. **Certo** ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gabarito.md), [caderno](../questoes/provas/agu-2015-advogado/prova.md)). O art. 12, § 2º, proíbe a distinção "**salvo nos casos previstos nesta Constituição**", e o § 3º prevê os cargos privativos de natos. A própria Constituição abre a exceção. A interpretação sistemática desfaz a antinomia aparente, e normas originárias não se hierarquizam (ADI 815).
+Errada. Na tópica (Viehweg), o centro é o **problema** concreto e a discussão de *topoi*. O trecho não fala de problema nem de argumentação.
+
+<div class="enunciado">
+
+**B** hermenêutico-concretizador.
+
+</div>
+
+Errada. No método de Hesse, o centro é a **pré-compreensão** do intérprete e a concretização a partir do texto.
+
+<div class="enunciado">
+
+**C** científico-espiritual.
+
+</div>
+
+Correta. As palavras-chave são de Rudolf Smend e da sua **teoria da integração**. Para Smend, o Estado não é uma realidade estática, mas um processo contínuo de integração (pessoal, funcional e material). A Constituição é a ordem jurídica desse processo, uma realidade **integrante**, e por isso não se separa norma (dever-ser) de fato (ser). Bonavides atribui o método a Smend exatamente nesses termos.
+
+<div class="enunciado">
+
+**D** hermenêutico clássico.
+
+</div>
+
+Errada. É justamente o método de Forsthoff, que trata a Constituição como lei e separa norma e fato. O trecho descreve a tentativa de superar essa separação.
+
+<div class="enunciado">
+
+**E** normativo-estruturante.
+
+</div>
+
+Errada, mas é a distratora mais forte, porque Müller também une norma e realidade (o âmbito normativo). Só que Müller faz isso por uma **teoria da norma** (texto ≠ norma; programa e âmbito normativo), não pela teoria do **Estado** como integração. "Estática e dinâmica na teoria do Estado" e "realidade integrante" só cabem em Smend.
+
+<div class="gabarito">
+
+Gabarito: C, científico-espiritual. A letra é a da prova oficial; no Qconcursos aparece como D ([gabarito definitivo](../questoes/provas/agu-2023-advogado/gabarito.md), [caderno](../questoes/provas/agu-2023-advogado/prova.md)).
+
+</div>
+
+**Como estudar:** decore as palavras que denunciam cada método, listadas acima. O Cebraspe tende a cobrar o método a partir de uma citação doutrinária sem nomear o autor.
+
+**Q248559** (2012, item 28, Certo/Errado)
+
+<div class="enunciado">
+
+A respeito das disposições constitucionais transitórias, da hermenêutica constitucional e do poder constituinte, julgue os itens subsequentes.
+
+**28** De acordo com o denominado método da tópica, sendo a constituição a representação do sistema cultural e de valores de um povo, sujeito a flutuações, a interpretação constitucional deve ser elástica e flexível.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gabarito.md), [caderno](../questoes/provas/agu-2012-advogado/prova.md)).
+
+</div>
+
+**Comentário.** A descrição (sistema cultural e de valores, interpretação elástica e flexível) é do método **científico-espiritual** (Smend). A tópica (Viehweg) parte do problema concreto e dos *topoi*. É a mesma confusão que a banca explorou em 2023: aprenda a separar os dois.
+
+**Q277707** (2004, item 29, Certo/Errado)
+
+<div class="enunciado">
+
+Com a promulgação da Constituição de 16 de julho de 1934, inaugurou o Brasil a terceira grande época constitucional de sua história; época marcada por crises, golpes de Estado, insurreição, impedimentos, renúncia e suicídio de presidente, bem como pela queda de governos, repúblicas e constituições. Sua mais recente manifestação formal veio a ser a Carta de 5 de outubro de 1988.
+
+Paulo Bonavides. *Curso de direito constitucional*, 10.ª ed. São Paulo: Malheiros Editores, 2000, p. 332 (com adaptações).
+
+Tendo o texto acima como referência inicial, julgue os itens a seguir, acerca da evolução constitucional do Brasil, das normas constitucionais programáticas, das disposições constitucionais transitórias, da hermenêutica constitucional e do poder constituinte.
+
+**29** O princípio da conformidade funcional impõe que, na concretização constitucional, o intérprete-aplicador considere a Constituição em sua globalidade, evitando que o resultado da tarefa interpretativa crie antinomias ou antagonismos entre as normas constitucionais.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** A definição é do princípio da **unidade da Constituição**. A conformidade (ou correção) funcional proíbe o intérprete de alterar a **repartição de funções** constitucionalmente estabelecida (Canotilho; Hesse). A banca troca as definições entre si. Treine com pares: unidade ↔ conformidade funcional; concordância prática ↔ efeito integrador.
+
+**Q563848** (2015, item 29, Certo/Errado)
+
+<div class="enunciado">
+
+Julgue os itens a seguir, relativos a normas constitucionais, hermenêutica constitucional e poder constituinte.
+
+**29** De acordo com o princípio da unidade da CF, a interpretação das normas constitucionais deve ser feita de forma sistemática, afastando-se aparentes antinomias entre as regras e os princípios que a compõem, razão por que não devem ser consideradas contraditórias a norma constitucional que veda o estabelecimento de distinção pela lei entre os brasileiros natos e os naturalizados e a norma constitucional que estabelece que determinados cargos públicos devam ser privativos de brasileiros natos.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gabarito.md), [caderno](../questoes/provas/agu-2015-advogado/prova.md)).
+
+</div>
+
+**Comentário.** O art. 12, § 2º, proíbe a distinção "**salvo nos casos previstos nesta Constituição**", e o § 3º prevê os cargos privativos de natos. A própria Constituição abre a exceção. A interpretação sistemática desfaz a antinomia aparente, e normas originárias não se hierarquizam (ADI 815).
 
 #### 8. Princípios e regras; ponderação; modelos e críticas
 
