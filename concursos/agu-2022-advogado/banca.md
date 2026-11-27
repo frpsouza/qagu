@@ -19,7 +19,7 @@ Fontes (blogs, conferir no DOU): [Estratégia – AGU Unificado](https://cj.estr
 
 | Prova | Por quê | Onde |
 |---|---|---|
-| Cebraspe 2023 – AGU – Advogado da União | Mesmo cargo, mesmo programa, formato atual | `questoes/provas/804_AGU_ADVOGADO_001_01.pdf` + gabarito definitivo; Qconcursos |
+| Cebraspe 2023 – AGU – Advogado da União | Mesmo cargo, mesmo programa, formato atual | [caderno](questoes/provas/agu-2023-advogado/prova.md) + [gabarito definitivo](questoes/provas/agu-2023-advogado/gabarito.md); Qconcursos |
 | Cebraspe 2015, 2012 e 2009 – AGU – Advogado da União | Mesmo cargo; Certo/Errado | Qconcursos (filtro cargo "Advogado da União") |
 | Cebraspe 2024 – PGM Cuiabá – Procurador | Advocacia pública, Cebraspe, múltipla escolha | [caderno](https://cdn.cebraspe.org.br/concursos/pgm_cuiaba_24_procurador/arquivos/983_PGM_CUIABA_001_01.PDF) |
 | Cebraspe 2024 – PGE/PR – Procurador | Advocacia pública estadual, Cebraspe | [caderno](https://cdn.cebraspe.org.br/concursos/PGE_PR_24_PROCURADOR/arquivos/007_PGEPR_001_01.PDF) |

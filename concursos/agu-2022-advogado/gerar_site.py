@@ -20,6 +20,7 @@ PAGINAS = [
     ("plano/direito-constitucional.md", "direito-constitucional.html", "Direito Constitucional"),
     ("edital/conteudo-programatico.md", "conteudo-programatico.html", "Conteúdo programático"),
     ("banca.md", "banca.html", "Banca"),
+    ("questoes/provas/README.md", "provas.html", "Provas oficiais"),
 ]
 
 CSS = """
@@ -85,6 +86,9 @@ def main() -> None:
             sem_link.add(cod)
             return cod
         texto = re.sub(r"(?<![\w/])Q\d{5,8}(?!\w)", linkar, texto)
+        # cadernos e gabaritos baixados (questoes/provas/<slug>/prova.md) -> provas/<slug>-prova.html
+        texto = re.sub(r"\]\((?:\.\./)*(?:questoes/)?(?:provas/)?([\w-]+)/(prova|gabarito)\.md(#[^)]*)?\)",
+                       lambda m: f"](provas/{m.group(1)}-{m.group(2)}.html{m.group(3) or ''})", texto)
         texto = re.sub(r"\]\((?:\.\./)?(?:[\w-]+/)*([\w-]+\.md)(#[^)]*)?\)",
                        lambda m: f"]({md_para_html.get(m.group(1), m.group(1))}{m.group(2) or ''})", texto)
         menu = "".join(f'<a href="{h}"{" class=ativo" if h == html else ""}>{t}</a>' for _, h, t in PAGINAS)
@@ -107,6 +111,17 @@ $if(toc)$<nav id="TOC">$table-of-contents$</nav>$endif$<main>$body$</main>$inclu
         for f in ("_tpl.html", "_antes.html", "_depois.html"):
             (AQUI / f).unlink()
         print("gerado:", SAIDA / html)
+
+    # páginas simples para cada caderno e gabarito baixado
+    (SAIDA / "provas").mkdir(exist_ok=True)
+    for md in sorted((AQUI / "questoes" / "provas").glob("*/*.md")):
+        destino = SAIDA / "provas" / f"{md.parent.name}-{md.stem}.html"
+        subprocess.run(["pandoc", "-f", "gfm+raw_html", "-t", "html5", "--standalone",
+                        "-M", f"pagetitle={md.parent.name} – {md.stem}",
+                        "-V", "header-includes=<style>body{max-width:900px;margin:auto;padding:1rem;font:16px/1.55 system-ui,sans-serif}"
+                        "table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:.2rem .6rem}</style>",
+                        "-o", str(destino), str(md)], check=True)
+    print("gerado:", SAIDA / "provas", "(cadernos e gabaritos)")
 
     cards = "".join(f'<li><a href="{h}">{t}</a></li>' for _, h, t in PAGINAS)
     (SAIDA / "index.html").write_text(f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
