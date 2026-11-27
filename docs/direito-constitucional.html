@@ -3,7 +3,11 @@
 Constitucional – AGU</title>
 <style>
 :root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
-@media (prefers-color-scheme:dark){:root{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
+:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
+@media (prefers-color-scheme:dark){:root:not([data-tema=claro]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
+.tema{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+.tema:hover{border-color:var(--ac);color:var(--ac)}
+.barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
@@ -40,7 +44,7 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}</style></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a></nav></header><p class="atualizado">Atualizado em 27/11/2026, 11:16:03</p><div class="wrap">
+@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><button class="tema" type="button" onclick="alternarTema()" aria-label="Alternar modo claro ou escuro">☾ Modo escuro</button></nav></header><p class="atualizado">Atualizado em 27/11/2026, 12:50:17</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a
 href="#plano-de-estudos--direito-constitucional-advogado-da-união"
@@ -2353,4 +2357,4 @@ Cebraspe). Nas de Certo/Errado, veja o gabarito comentado no
 Qconcursos.</p>
 <p>As questões do Qconcursos são de uso pessoal: aqui só os códigos e o
 tema, com descrição
-própria.</p></main></div><footer>Plano de estudos pessoal. Questões: só código e tema (descrição própria); o enunciado e o gabarito comentado ficam no Qconcursos.</footer></body></html>
+própria.</p></main><script>function temaAtual(){var t=document.documentElement.dataset.tema;return t||(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function rotuloTema(){var b=document.querySelectorAll('.tema');b.forEach(function(x){x.textContent=temaAtual()==='escuro'?'☀ Modo claro':'☾ Modo escuro'})}function alternarTema(){var t=temaAtual()==='escuro'?'claro':'escuro';document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}rotuloTema()}rotuloTema();</script></div><footer>Plano de estudos pessoal. Questões: só código e tema (descrição própria); o enunciado e o gabarito comentado ficam no Qconcursos.</footer></body></html>

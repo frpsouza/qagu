@@ -167,10 +167,54 @@
     }
     .display.math{display: block; text-align: center; margin: 0.5rem auto;}
   </style>
-  <style>body{max-width:900px;margin:auto;padding:1rem;font:16px/1.55 system-ui,sans-serif}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:.2rem .6rem}</style>
+  <style>
+  :root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
+  :root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
+  @media (prefers-color-scheme:dark){:root:not([data-tema=claro]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
+  .tema{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+  .tema:hover{border-color:var(--ac);color:var(--ac)}
+  .barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+  header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+  header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
+  header.site a.ativo{color:var(--ac);font-weight:600}
+  header.site .marca{font-weight:700;margin-right:auto}
+  .atualizado{max-width:1180px;margin:.6rem auto 0;padding:0 1.2rem;color:var(--mut);font-size:.85rem}
+  .wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
+  #TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
+  #TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
+  #TOC>ul{padding-left:0}
+  #TOC a{color:var(--mut);text-decoration:none;display:block;padding:.15rem 0}
+  #TOC a:hover{color:var(--ac)}
+  main{min-width:0}
+  h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 1rem}
+  h2{font-size:1.4rem;margin-top:2.6rem;padding-top:.6rem;border-top:2px solid var(--line)}
+  h3{font-size:1.15rem;margin-top:2.2rem;color:var(--ac)}
+  a{color:var(--ac)}
+  blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--ac);background:var(--card);border-radius:0 6px 6px 0}
+  blockquote p{margin:.2rem 0}
+  table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+  th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+  th{background:var(--code)}
+  tbody tr:nth-child(even){background:var(--card)}
+  code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+  .enunciado{color:var(--enun);border-left:3px solid var(--enunbar);padding:.1rem 0 .1rem .9rem;margin:.8rem 0}
+  .enunciado p{margin:.4rem 0}
+  .gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
+  .gabarito a{color:inherit}
+  hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
+  a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
+  a.q::after{content:" ↗";font-size:.75em}
+  li strong:first-child{color:var(--fg)}
+  footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
+  @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
+  @media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+   body{max-width:900px;margin:auto;padding:1rem}table{display:table}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t}catch(e){}})();</script>
 </head>
 <body>
-<p style="color:#666;font-size:.85rem">Atualizado em 27/11/2026, 11:16:03</p>
+<div class="barra-tema"><button class="tema" type="button" onclick="alternarTema()" aria-label="Alternar modo claro ou escuro">☾ Modo escuro</button></div><p class="atualizado">Atualizado em 27/11/2026, 12:50:17</p>
 <h1
 id="cebraspe--agu--advogado-da-união-edital-2022-prova-2023--prova-objetiva">Cebraspe
 – AGU – Advogado da União (edital 2022; prova 2023) – prova
@@ -2007,5 +2051,6 @@ reincidência. Assinale a opção correta.</p>
 certos. C Apenas os itens I, IV e V estão certos. D Apenas os itens II,
 III, IV e V estão certos. E Todos os itens estão certos. Espaço
 livre</p>
+<script>function temaAtual(){var t=document.documentElement.dataset.tema;return t||(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function rotuloTema(){var b=document.querySelectorAll('.tema');b.forEach(function(x){x.textContent=temaAtual()==='escuro'?'☀ Modo claro':'☾ Modo escuro'})}function alternarTema(){var t=temaAtual()==='escuro'?'claro':'escuro';document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}rotuloTema()}rotuloTema();</script>
 </body>
 </html>

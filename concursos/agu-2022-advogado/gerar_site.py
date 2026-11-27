@@ -26,7 +26,11 @@ PAGINAS = [
 
 CSS = """
 :root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
-@media (prefers-color-scheme:dark){:root{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
+:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
+@media (prefers-color-scheme:dark){:root:not([data-tema=claro]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
+.tema{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+.tema:hover{border-color:var(--ac);color:var(--ac)}
+.barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
@@ -67,6 +71,19 @@ footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 
 """
 
 
+# alternância de tema: lê a escolha salva antes de desenhar a página; o botão troca e salva
+TEMA_HEAD = ("<script>(function(){try{var t=localStorage.getItem('tema');"
+             "if(t)document.documentElement.dataset.tema=t}catch(e){}})();</script>")
+TEMA_JS = ("<script>function temaAtual(){var t=document.documentElement.dataset.tema;"
+           "return t||(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}"
+           "function rotuloTema(){var b=document.querySelectorAll('.tema');"
+           "b.forEach(function(x){x.textContent=temaAtual()==='escuro'?'☀ Modo claro':'☾ Modo escuro'})}"
+           "function alternarTema(){var t=temaAtual()==='escuro'?'claro':'escuro';"
+           "document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}rotuloTema()}"
+           "rotuloTema();</script>")
+BOTAO_TEMA = '<button class="tema" type="button" onclick="alternarTema()" aria-label="Alternar modo claro ou escuro">☾ Modo escuro</button>'
+
+
 def links_qc() -> dict[str, str]:
     m = {}
     for arq in (AQUI / "questoes").glob("links-*.txt"):
@@ -100,14 +117,14 @@ def main() -> None:
         texto = re.sub(r"\]\((?:\.\./)?(?:[\w-]+/)*([\w-]+\.md)(#[^)]*)?\)",
                        lambda m: f"]({md_para_html.get(m.group(1), m.group(1))}{m.group(2) or ''})", texto)
         menu = "".join(f'<a href="{h}"{" class=ativo" if h == html else ""}>{t}</a>' for _, h, t in PAGINAS)
-        antes = (f'<header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a>{menu}</nav></header>'
+        antes = (f'<header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a>{menu}{BOTAO_TEMA}</nav></header>'
                  f'{atualizado}<div class="wrap">')
-        depois = ('</div><footer>Plano de estudos pessoal. Questões: só código e tema (descrição própria); '
+        depois = (TEMA_JS + '</div><footer>Plano de estudos pessoal. Questões: só código e tema (descrição própria); '
                   'o enunciado e o gabarito comentado ficam no Qconcursos.</footer>')
         tpl = AQUI / "_tpl.html"
         tpl.write_text("""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>$pagetitle$</title>
-<style>$css$</style></head><body>$include-before$
+<style>$css$</style>""" + TEMA_HEAD + """</head><body>$include-before$
 $if(toc)$<nav id="TOC">$table-of-contents$</nav>$endif$<main>$body$</main>$include-after$</body></html>""",
                        encoding="utf-8")
         (AQUI / "_antes.html").write_text(antes, encoding="utf-8")
@@ -126,19 +143,20 @@ $if(toc)$<nav id="TOC">$table-of-contents$</nav>$endif$<main>$body$</main>$inclu
         destino = SAIDA / "provas" / f"{md.parent.name}-{md.stem}.html"
         subprocess.run(["pandoc", "-f", "gfm+raw_html", "-t", "html5", "--standalone",
                         "-M", f"pagetitle={md.parent.name} – {md.stem}",
-                        "-V", f"include-before=<p style=\"color:#666;font-size:.85rem\">{carimbo}</p>",
-                        "-V", "header-includes=<style>body{max-width:900px;margin:auto;padding:1rem;font:16px/1.55 system-ui,sans-serif}"
-                        "table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:.2rem .6rem}</style>",
+                        "-V", f"include-before=<div class=\"barra-tema\">{BOTAO_TEMA}</div><p class=\"atualizado\">{carimbo}</p>",
+                        "-V", f"include-after={TEMA_JS}",
+                        "-V", f"header-includes=<style>{CSS} body{{max-width:900px;margin:auto;padding:1rem}}"
+                        "table{display:table}</style>" + TEMA_HEAD,
                         "-o", str(destino), str(md)], check=True)
     print("gerado:", SAIDA / "provas", "(cadernos e gabaritos)")
 
     cards = "".join(f'<li><a href="{h}">{t}</a></li>' for _, h, t in PAGINAS)
     (SAIDA / "index.html").write_text(f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>AGU · Advogado da União – plano de estudos</title>
-<style>{CSS} main{{max-width:760px;margin:3rem auto;padding:0 1.2rem}} main li{{margin:.5rem 0;font-size:1.1rem}}</style></head>
-<body>{atualizado}<main><h1>AGU · Advogado da União – plano de estudos</h1>
+<style>{CSS} main{{max-width:760px;margin:3rem auto;padding:0 1.2rem}} main li{{margin:.5rem 0;font-size:1.1rem}}</style>{TEMA_HEAD}</head>
+<body><div class="barra-tema">{BOTAO_TEMA}</div>{atualizado}<main><h1>AGU · Advogado da União – plano de estudos</h1>
 <p>Base: Edital nº 1 – AGU/2022 (Cebraspe), usado provisoriamente até a publicação do novo edital.</p>
-<ul>{cards}</ul></main></body></html>""", encoding="utf-8")
+<ul>{cards}</ul></main>{TEMA_JS}</body></html>""", encoding="utf-8")
     (SAIDA / ".nojekyll").write_text("", encoding="utf-8")
     print("gerado:", SAIDA / "index.html")
     if sem_link:
