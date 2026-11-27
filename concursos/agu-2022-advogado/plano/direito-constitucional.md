@@ -346,7 +346,11 @@ Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gaba
 
 </div>
 
-**Comentário.** O art. 113, n. 17, da CF/1934 garantia a propriedade, que "não poderá ser exercido contra o interesse social ou collectivo". É a entrada, no Brasil, da ideia de Weimar ("a propriedade obriga", art. 153). Pegadinhas parecidas trocam o ano para 1891 (liberal, propriedade "em toda a sua plenitude") ou atribuem a 1934 o controle abstrato, que só veio com a EC 16/1965.
+**Comentário.** O art. 113, n. 17, da CF/1934 garantia a propriedade, que "não poderá ser exercido contra o interesse social ou collectivo".
+
+É a entrada, no Brasil, da ideia de Weimar ("a propriedade obriga", art. 153).
+
+Pegadinhas parecidas trocam o ano para 1891 (liberal, propriedade "em toda a sua plenitude") ou atribuem a 1934 o controle abstrato, que só veio com a EC 16/1965.
 
 #### 2. Constituição: conceito e classificação
 
@@ -400,7 +404,11 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gab
 
 </div>
 
-**Comentário.** Esse era o conteúdo do constitucionalismo liberal (organização do poder e liberdades contra o Estado). Desde México (1917) e Weimar (1919), a Constituição material passou a incluir a **ordem econômica e social**: trabalho, família, propriedade, relações entre particulares. Bonavides inclui os direitos sociais no próprio conceito material. A CF/1988 confirma: art. 7º (relações de emprego), art. 170 (ordem econômica), art. 226 (família).
+**Comentário.** Esse era o conteúdo do constitucionalismo liberal (organização do poder e liberdades contra o Estado).
+
+Desde México (1917) e Weimar (1919), a Constituição material passou a incluir a **ordem econômica e social**: trabalho, família, propriedade, relações entre particulares. Bonavides inclui os direitos sociais no próprio conceito material.
+
+A CF/1988 confirma: art. 7º (relações de emprego), art. 170 (ordem econômica), art. 226 (família).
 
 #### 3. Constitucionalismo; transnacional; transconstitucionalismo; neoconstitucionalismo e críticas
 
@@ -532,7 +540,11 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gab
 
 </div>
 
-**Comentário.** O art. 5º, XXXIX ("não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal"), **proíbe** o Estado de punir sem lei. É regra **proibitiva**. Impositiva seria a que manda agir (ex.: art. 5º, LXII, comunicação imediata da prisão ao juiz). Dica: identifique o verbo deôntico (dever, não dever, poder) antes de classificar.
+**Comentário.** O art. 5º, XXXIX ("não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal"), **proíbe** o Estado de punir sem lei.
+
+É regra **proibitiva**. Impositiva seria a que manda agir (ex.: art. 5º, LXII, comunicação imediata da prisão ao juiz).
+
+Dica: identifique o verbo deôntico (dever, não dever, poder) antes de classificar.
 
 #### 5. Preâmbulo, normas programáticas e princípios constitucionais
 
@@ -566,7 +578,9 @@ Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gaba
 
 </div>
 
-**Comentário.** É a lista de efeitos de José Afonso da Silva (*Aplicabilidade das normas constitucionais*): eficácia **negativa** (vincula e limita o legislador futuro, invalida lei contrária) e eficácia **interpretativa** (orienta a discricionariedade administrativa e judicial). A pegadinha comum é dizer que a programática "não produz efeito algum até a lei".
+**Comentário.** É a lista de efeitos de José Afonso da Silva (*Aplicabilidade das normas constitucionais*): eficácia **negativa** (vincula e limita o legislador futuro, invalida lei contrária) e eficácia **interpretativa** (orienta a discricionariedade administrativa e judicial).
+
+A pegadinha comum é dizer que a programática "não produz efeito algum até a lei".
 
 #### 6. Disposições constitucionais transitórias (ADCT)
 
@@ -602,7 +616,9 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gab
 
 </div>
 
-**Comentário.** O ADCT **integra** a Constituição, tem a mesma hierarquia e só se altera por emenda. A transitoriedade diz respeito à duração dos efeitos, não à natureza da norma.
+**Comentário.** O ADCT **integra** a Constituição, tem a mesma hierarquia e só se altera por emenda.
+
+A transitoriedade diz respeito à duração dos efeitos, não à natureza da norma.
 
 **Q248562** (2012, item 31, Certo/Errado)
 
@@ -620,7 +636,9 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gab
 
 </div>
 
-**Comentário.** A primeira parte está certa (ex.: EC 95/2016). O erro está em "ambas": só as normas incluídas por **emenda** se submetem a controle. As originárias não, porque não há normas constitucionais originárias inconstitucionais (ADI 815; tese de Otto Bachof rejeitada, ver M2).
+**Comentário.** A primeira parte está certa (ex.: EC 95/2016).
+
+O erro está em "ambas": só as normas incluídas por **emenda** se submetem a controle. As originárias não, porque não há normas constitucionais originárias inconstitucionais (ADI 815; tese de Otto Bachof rejeitada, ver M2).
 
 **Q248569** (2012, item 38, Certo/Errado)
 
@@ -788,7 +806,11 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gab
 
 </div>
 
-**Comentário.** A descrição (sistema cultural e de valores, interpretação elástica e flexível) é do método **científico-espiritual** (Smend). A tópica (Viehweg) parte do problema concreto e dos *topoi*. É a mesma confusão que a banca explorou em 2023: aprenda a separar os dois.
+**Comentário.** A descrição (sistema cultural e de valores, interpretação elástica e flexível) é do método **científico-espiritual** (Smend).
+
+A tópica (Viehweg) parte do problema concreto e dos *topoi*.
+
+É a mesma confusão que a banca explorou em 2023: aprenda a separar os dois.
 
 **Q277707** (2004, item 29, Certo/Errado)
 
@@ -810,7 +832,11 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gab
 
 </div>
 
-**Comentário.** A definição é do princípio da **unidade da Constituição**. A conformidade (ou correção) funcional proíbe o intérprete de alterar a **repartição de funções** constitucionalmente estabelecida (Canotilho; Hesse). A banca troca as definições entre si. Treine com pares: unidade ↔ conformidade funcional; concordância prática ↔ efeito integrador.
+**Comentário.** A definição é do princípio da **unidade da Constituição**.
+
+A conformidade (ou correção) funcional proíbe o intérprete de alterar a **repartição de funções** constitucionalmente estabelecida (Canotilho; Hesse).
+
+A banca troca as definições entre si. Treine com pares: unidade ↔ conformidade funcional; concordância prática ↔ efeito integrador.
 
 **Q563848** (2015, item 29, Certo/Errado)
 
@@ -828,7 +854,9 @@ Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gaba
 
 </div>
 
-**Comentário.** O art. 12, § 2º, proíbe a distinção "**salvo nos casos previstos nesta Constituição**", e o § 3º prevê os cargos privativos de natos. A própria Constituição abre a exceção. A interpretação sistemática desfaz a antinomia aparente, e normas originárias não se hierarquizam (ADI 815).
+**Comentário.** O art. 12, § 2º, proíbe a distinção "**salvo nos casos previstos nesta Constituição**", e o § 3º prevê os cargos privativos de natos.
+
+A própria Constituição abre a exceção. A interpretação sistemática desfaz a antinomia aparente, e normas originárias não se hierarquizam (ADI 815).
 
 #### 8. Princípios e regras; ponderação; modelos e críticas
 
