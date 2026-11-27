@@ -8,6 +8,7 @@
 Uso:  python gerar_site.py            (rodar na pasta do concurso)
 """
 import re
+from datetime import datetime
 import subprocess
 from pathlib import Path
 
@@ -33,6 +34,7 @@ header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;g
 header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
 header.site a.ativo{color:var(--ac);font-weight:600}
 header.site .marca{font-weight:700;margin-right:auto}
+.atualizado{max-width:1180px;margin:.6rem auto 0;padding:0 1.2rem;color:var(--mut);font-size:.85rem}
 .wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
 #TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
 #TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
@@ -73,6 +75,8 @@ def links_qc() -> dict[str, str]:
 
 def main() -> None:
     SAIDA.mkdir(exist_ok=True)
+    carimbo = datetime.now().strftime("Atualizado em %d/%m/%Y, %H:%M:%S")
+    atualizado = f'<p class="atualizado">{carimbo}</p>'
     qc = links_qc()
     md_para_html = {Path(md).name: html for md, html, _ in PAGINAS}
     sem_link = set()
@@ -93,7 +97,7 @@ def main() -> None:
                        lambda m: f"]({md_para_html.get(m.group(1), m.group(1))}{m.group(2) or ''})", texto)
         menu = "".join(f'<a href="{h}"{" class=ativo" if h == html else ""}>{t}</a>' for _, h, t in PAGINAS)
         antes = (f'<header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a>{menu}</nav></header>'
-                 '<div class="wrap">')
+                 f'{atualizado}<div class="wrap">')
         depois = ('</div><footer>Plano de estudos pessoal. Questões: só código e tema (descrição própria); '
                   'o enunciado e o gabarito comentado ficam no Qconcursos.</footer>')
         tpl = AQUI / "_tpl.html"
@@ -118,6 +122,7 @@ $if(toc)$<nav id="TOC">$table-of-contents$</nav>$endif$<main>$body$</main>$inclu
         destino = SAIDA / "provas" / f"{md.parent.name}-{md.stem}.html"
         subprocess.run(["pandoc", "-f", "gfm+raw_html", "-t", "html5", "--standalone",
                         "-M", f"pagetitle={md.parent.name} – {md.stem}",
+                        "-V", f"include-before=<p style=\"color:#666;font-size:.85rem\">{carimbo}</p>",
                         "-V", "header-includes=<style>body{max-width:900px;margin:auto;padding:1rem;font:16px/1.55 system-ui,sans-serif}"
                         "table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:.2rem .6rem}</style>",
                         "-o", str(destino), str(md)], check=True)
@@ -127,7 +132,7 @@ $if(toc)$<nav id="TOC">$table-of-contents$</nav>$endif$<main>$body$</main>$inclu
     (SAIDA / "index.html").write_text(f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>AGU · Advogado da União – plano de estudos</title>
 <style>{CSS} main{{max-width:760px;margin:3rem auto;padding:0 1.2rem}} main li{{margin:.5rem 0;font-size:1.1rem}}</style></head>
-<body><main><h1>AGU · Advogado da União – plano de estudos</h1>
+<body>{atualizado}<main><h1>AGU · Advogado da União – plano de estudos</h1>
 <p>Base: Edital nº 1 – AGU/2022 (Cebraspe), usado provisoriamente até a publicação do novo edital.</p>
 <ul>{cards}</ul></main></body></html>""", encoding="utf-8")
     (SAIDA / ".nojekyll").write_text("", encoding="utf-8")
