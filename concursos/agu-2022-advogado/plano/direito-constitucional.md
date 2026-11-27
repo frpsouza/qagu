@@ -460,7 +460,11 @@ Em relação ao constitucionalismo e ao sistema constitucional brasileiro, assin
 
 </div>
 
-Errada. A alternativa inverte o conceito de Constituição simbólica. Para Marcelo Neves, nela **falta eficácia normativa** e sobra função simbólica; não é uma Constituição que se preocupa com a eficácia "em detrimento" dos valores.
+**Errada.** A alternativa inverte o conceito. Para Marcelo Neves (*A constitucionalização simbólica*, 1994; 3. ed., WMF Martins Fontes, 2011), a Constituição simbólica é aquela em que a **função simbólica** (política e ideológica) se hipertrofia e a **eficácia normativo-jurídica** fica deficiente. O texto existe, mas não se concretiza.
+
+Neves parte da legislação simbólica de Harald Kindermann, que tem três formas: **confirmar valores sociais**, **demonstrar a capacidade de ação do Estado** (legislação-álibi) e **adiar a solução de conflitos** (compromisso dilatório). Ou seja, afirmar valores sociais é justamente uma das funções da Constituição simbólica, e a eficácia é o que ela sacrifica. A alternativa diz o contrário: que ela privilegia a eficácia "em detrimento" dos valores.
+
+Ligação com o item 2: a Constituição simbólica se aproxima da Constituição **nominal** de Loewenstein, que existe juridicamente mas não conforma o processo de poder.
 
 <div class="enunciado">
 
@@ -468,7 +472,11 @@ Errada. A alternativa inverte o conceito de Constituição simbólica. Para Marc
 
 </div>
 
-Errada. O Brasil **não** admite a **dupla revisão** (dupla reforma), que seria alterar primeiro o art. 60 (por exemplo, retirar uma cláusula pétrea ou reduzir o quórum) e depois aprovar a mudança antes proibida. A doutrina (Jorge Miranda, *Manual de direito constitucional*, t. II; no Brasil, a maioria dos autores) vê no próprio procedimento de reforma uma **cláusula pétrea implícita**. Ver M2.
+**Errada.** A **dupla revisão** (ou dupla reforma), expressão de Jorge Miranda (*Manual de direito constitucional*, t. II), é a manobra em dois tempos: primeiro uma emenda altera o próprio regime de reforma, revogando uma cláusula pétrea ou facilitando o procedimento; depois uma segunda emenda aprova a mudança que antes era proibida. O debate ganhou corpo em Portugal com a revisão de 1989, que mexeu nos limites materiais do então art. 290.
+
+No Brasil a doutrina majoritária rejeita a manobra como **fraude à Constituição**. Desde Nelson de Sousa Sampaio (*O poder de reforma constitucional*, 1954), reconhecem-se **limites implícitos** ao poder de reforma: a titularidade do poder constituinte originário, a titularidade do poder reformador e o próprio **procedimento de reforma** do art. 60. Se o art. 60 pudesse ser alterado para afastar seus próprios limites, as cláusulas pétreas seriam inúteis.
+
+O STF nunca admitiu a dupla revisão. Ver M2, cláusulas pétreas implícitas.
 
 <div class="enunciado">
 
@@ -476,7 +484,11 @@ Errada. O Brasil **não** admite a **dupla revisão** (dupla reforma), que seria
 
 </div>
 
-Correta. É o **patriotismo constitucional** (*Verfassungspatriotismus*) de Dolf Sternberger, desenvolvido por Habermas: a identidade coletiva se funda na adesão aos princípios do Estado democrático de direito e aos direitos fundamentais, e não na etnia ou na nação (ver o resumo deste item).
+**Correta.** É o **patriotismo constitucional** (*Verfassungspatriotismus*). A expressão foi cunhada por Dolf Sternberger em 1979, nos 30 anos da Lei Fundamental de Bonn, e desenvolvida por Jürgen Habermas (*A inclusão do outro*, 1996; *Facticidade e validade*, 1992).
+
+A ideia: numa sociedade plural, e no caso alemão marcada pelo nacionalismo do passado, a identidade política coletiva não deve se apoiar na etnia, na língua ou na nação, e sim na adesão de todos aos **princípios universalistas** do Estado democrático de direito e dos direitos fundamentais. É uma identidade **pós-nacional**, que é exatamente o que a alternativa descreve: abandono de ideias nacionalistas e identidade coletiva conciliada com uma perspectiva universalista.
+
+Ligação com o item 33 (Estado Democrático de Direito) e com o resumo deste item 3.
 
 <div class="enunciado">
 
@@ -484,7 +496,9 @@ Correta. É o **patriotismo constitucional** (*Verfassungspatriotismus*) de Dolf
 
 </div>
 
-Errada. A constitucionalização do direito tem origem no pós-guerra europeu, sobretudo na Alemanha (caso Lüth, 1958). A Constituição de 1824 não era "analítica e casuística" nesse sentido; era semirrígida.
+**Errada.** A **constitucionalização do direito** (irradiação dos valores constitucionais por todo o ordenamento, inclusive o direito privado) nasce no constitucionalismo europeu do pós-guerra. O marco é a Lei Fundamental alemã de 1949, com o caso **Lüth** (Tribunal Constitucional Federal, 1958), que afirmou os direitos fundamentais como ordem objetiva de valores; depois vieram Itália (1947), Portugal (1976) e Espanha (1978). É assim que Barroso descreve o fenômeno ("Neoconstitucionalismo e constitucionalização do direito", 2005).
+
+A Constituição de 1824 era liberal e **semirrígida** (art. 178), e o centro do direito privado brasileiro foi, até 1988, o Código Civil, não a Constituição. No Brasil, a constitucionalização do direito é fenômeno posterior à **CF/1988**, que é a Constituição analítica do nosso sistema.
 
 <div class="enunciado">
 
@@ -492,7 +506,9 @@ Errada. A constitucionalização do direito tem origem no pós-guerra europeu, s
 
 </div>
 
-Errada. O marco histórico do neoconstitucionalismo no Brasil é a **CF/1988**, e não a de 1946 (Barroso, 2005).
+**Errada.** Para Barroso (2005), o **marco histórico** do neoconstitucionalismo no Brasil é a **CF/1988** e o processo de redemocratização que ela conduziu. O marco filosófico é o pós-positivismo, e o teórico é a força normativa da Constituição, a expansão da jurisdição constitucional e a nova interpretação constitucional.
+
+A Constituição de 1946 também foi de redemocratização, mas não trouxe a cultura de força normativa e de jurisdição constitucional ampla que caracteriza o neoconstitucionalismo. Além disso, liberdade, propriedade e segurança já estavam garantidas desde a Constituição de 1824 (art. 179), então reconhecê-las não marca nenhuma virada.
 
 <div class="gabarito">
 
@@ -748,7 +764,9 @@ O fragmento de texto apresentado diz respeito ao método interpretativo
 
 </div>
 
-Errada. Na tópica (Viehweg), o centro é o **problema** concreto e a discussão de *topoi*. O trecho não fala de problema nem de argumentação.
+**Errada.** O método tópico-problemático vem de Theodor Viehweg (*Topik und Jurisprudenz*, 1953; trad. bras. *Tópica e jurisprudência*, 1979). Ele parte do **problema concreto**, e não da norma: a Constituição é vista como sistema aberto e fragmentário, e a solução sai da discussão de ***topoi*** (lugares-comuns, pontos de vista aceitos), escolhendo-se o argumento mais convincente.
+
+O trecho da prova não fala de problema, de argumentação nem de *topoi*. Fala de **teoria do Estado** e de Constituição como **realidade integrante**, vocabulário que a tópica não usa. Canotilho critica a tópica pelo casuísmo e pelo risco de reduzir a norma a mais um *topos* entre outros.
 
 <div class="enunciado">
 
@@ -756,7 +774,9 @@ Errada. Na tópica (Viehweg), o centro é o **problema** concreto e a discussão
 
 </div>
 
-Errada. No método de Hesse, o centro é a **pré-compreensão** do intérprete e a concretização a partir do texto.
+**Errada.** O método hermenêutico-concretizador é de Konrad Hesse (*Elementos de direito constitucional da República Federal da Alemanha*, 1967). Interpretar é **concretizar**, isto é, aplicar a norma a um problema, partindo do **texto** (primazia da norma, ao contrário da tópica) e da **pré-compreensão** do intérprete, num círculo hermenêutico inspirado em Gadamer (*Verdade e método*).
+
+As palavras que denunciariam Hesse (pré-compreensão, círculo hermenêutico, concretização a partir do texto) não aparecem. O trecho trata da superação entre norma e fato no plano da teoria do Estado, o que é próprio de Smend.
 
 <div class="enunciado">
 
@@ -764,7 +784,11 @@ Errada. No método de Hesse, o centro é a **pré-compreensão** do intérprete 
 
 </div>
 
-Correta. As palavras-chave são de Rudolf Smend e da sua **teoria da integração**. Para Smend, o Estado não é uma realidade estática, mas um processo contínuo de integração (pessoal, funcional e material). A Constituição é a ordem jurídica desse processo, uma realidade **integrante**, e por isso não se separa norma (dever-ser) de fato (ser). Bonavides atribui o método a Smend exatamente nesses termos.
+**Correta.** O método científico-espiritual (também chamado valorativo, sociológico ou integrativo) é de Rudolf Smend (*Verfassung und Verfassungsrecht*, 1928). As palavras-chave do trecho são as da sua **teoria da integração**.
+
+Para Smend, o Estado não é uma realidade estática, e sim um processo contínuo de integração, que pode ser pessoal (pelos líderes), funcional (pelos procedimentos, como eleições) e material (pelos valores compartilhados). A Constituição é a ordem jurídica desse processo, uma realidade **integrante**, e por isso não se separa norma (dever-ser) de fato (ser).
+
+Daí a interpretação **elástica e flexível**, atenta ao "espírito" da Constituição e ao sistema de valores e de cultura do povo. Bonavides atribui o método a Smend exatamente nesses termos, no mesmo trecho que a prova reproduziu (*Curso de direito constitucional*, p. 178).
 
 <div class="enunciado">
 
@@ -772,7 +796,9 @@ Correta. As palavras-chave são de Rudolf Smend e da sua **teoria da integraçã
 
 </div>
 
-Errada. É justamente o método de Forsthoff, que trata a Constituição como lei e separa norma e fato. O trecho descreve a tentativa de superar essa separação.
+**Errada.** O método jurídico ou hermenêutico clássico é de Ernst Forsthoff (1959). Ele sustenta a **tese da identidade**: a Constituição é uma lei e se interpreta com os elementos tradicionais de Savigny (gramatical, lógico, sistemático e histórico, mais o teleológico), e o texto é limite intransponível.
+
+É justamente o método que **separa norma e fato**. O trecho descreve o movimento contrário, a tentativa de superar o contraste rígido entre os dois.
 
 <div class="enunciado">
 
@@ -780,7 +806,9 @@ Errada. É justamente o método de Forsthoff, que trata a Constituição como le
 
 </div>
 
-Errada, mas é a distratora mais forte, porque Müller também une norma e realidade (o âmbito normativo). Só que Müller faz isso por uma **teoria da norma** (texto ≠ norma; programa e âmbito normativo), não pela teoria do **Estado** como integração. "Estática e dinâmica na teoria do Estado" e "realidade integrante" só cabem em Smend.
+**Errada, mas é a distratora mais forte.** O método normativo-estruturante é de Friedrich Müller (*Juristische Methodik*, 1971; *Strukturierende Rechtslehre*, 1984). Ele também aproxima norma e realidade: **texto não é norma**, e a norma resulta da concretização, com dois componentes, o **programa normativo** (os dados linguísticos do texto) e o **âmbito normativo** (os dados da realidade a que o programa se refere).
+
+A diferença está no caminho. Müller une norma e realidade por meio de uma **teoria da norma**; Smend o faz pela teoria do **Estado** como processo de integração. "Estática e dinâmica na teoria do Estado" e "realidade integrante" só cabem em Smend.
 
 <div class="gabarito">
 
