@@ -35,6 +35,8 @@ CSS = """
 .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
 .fonte{padding:.15rem .45rem}
 .controles{display:inline-flex;align-items:center;gap:.3rem}
+html{transition:font-size .3s ease}
+@media (prefers-reduced-motion:reduce){html{transition:none}}
 .barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -88,9 +90,9 @@ TEMA_JS = ("<script>function temaAtual(){var t=document.documentElement.dataset.
            "function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}"
            "rotuloTema();</script>")
 BOTAO_TEMA = ('<span class="controles">'
-              '<button class="fonte" type="button" onclick="mudarFonte(-10)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button>'
+              '<button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button>'
               '<button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button>'
-              '<button class="fonte" type="button" onclick="mudarFonte(10)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button>'
+              '<button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button>'
               '<button class="tema" type="button" onclick="alternarTema()" aria-label="Alternar modo claro ou escuro">☾ Modo escuro</button>'
               '</span>')
 
