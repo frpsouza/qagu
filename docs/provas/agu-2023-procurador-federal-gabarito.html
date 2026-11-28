@@ -170,7 +170,8 @@
   <style>
   :root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
   :root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
-  @media (prefers-color-scheme:dark){:root:not([data-tema=claro]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
+  :root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84}
+  @media (prefers-color-scheme:dark){:root:not([data-tema=claro]):not([data-tema=sepia]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
   .tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
   .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
   .fonte{padding:.15rem .45rem}
@@ -227,7 +228,7 @@
    body{max-width:900px;margin:auto;padding:1rem}table{display:table}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script>
 </head>
 <body>
-<div class="barra-tema"><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><button class="tema" type="button" onclick="alternarTema()" aria-label="Alternar modo claro ou escuro">☾ Modo escuro</button></span></div><p class="atualizado">Atualizado em 28/11/2026, 13:39:37</p>
+<div class="barra-tema"><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><button class="tema" type="button" onclick="alternarTema()" aria-label="Alternar entre modo claro, sépia e escuro">◐ Modo sépia</button></span></div><p class="atualizado">Atualizado em 28/11/2026, 13:44:55</p>
 <h1
 id="cebraspe--agu--procurador-federal-edital-2022-prova-2023--gabarito-oficial-definitivo">Cebraspe
 – AGU – Procurador Federal (edital 2022; prova 2023) – gabarito oficial
@@ -995,6 +996,6 @@ Aplicação:
 Cargo: PROCURADOR FEDERAL
 0</code></pre>
 </details>
-<script>function temaAtual(){var t=document.documentElement.dataset.tema;return t||(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function rotuloTema(){var b=document.querySelectorAll('.tema');b.forEach(function(x){x.textContent=temaAtual()==='escuro'?'☀ Modo claro':'☾ Modo escuro'})}function alternarTema(){var t=temaAtual()==='escuro'?'claro':'escuro';document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}rotuloTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}rotuloTema();</script>
+<script>var TEMAS=['claro','sepia','escuro'],ROTULO={claro:'☀ Modo claro',sepia:'◐ Modo sépia',escuro:'☾ Modo escuro'};function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function proximoTema(){return TEMAS[(TEMAS.indexOf(temaAtual())+1)%TEMAS.length]}function rotuloTema(){document.querySelectorAll('.tema').forEach(function(x){x.textContent=ROTULO[proximoTema()];x.title='Tema atual: '+ROTULO[temaAtual()].slice(2).toLowerCase()+'. Clique para o '+ROTULO[proximoTema()].slice(2).toLowerCase()})}function alternarTema(){var t=proximoTema();document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}rotuloTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}rotuloTema();</script>
 </body>
 </html>

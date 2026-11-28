@@ -27,10 +27,24 @@ PAGINAS = [
     ("questoes/provas/README.md", "provas.html", "Provas oficiais"),
 ]
 
+
+def modulos() -> list[tuple[str, str, str]]:
+    """Módulos do plano (plano/constitucional-mNN.md): páginas próprias, fora do menu de cima."""
+    res = []
+    for f in sorted((AQUI / "plano").glob("constitucional-m*.md")):
+        tit = f.read_text(encoding="utf-8").split("\n", 1)[0].lstrip("# ").strip()
+        res.append((f"plano/{f.name}", f.stem + ".html", tit))
+    return res
+
+
+# página do menu que fica destacada quando se está num módulo
+MENU_DOS_MODULOS = "direito-constitucional.html"
+
 CSS = """
 :root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
 :root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
-@media (prefers-color-scheme:dark){:root:not([data-tema=claro]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84}
+@media (prefers-color-scheme:dark){:root:not([data-tema=claro]):not([data-tema=sepia]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
 .tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
 .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
 .fonte{padding:.15rem .45rem}
@@ -81,11 +95,14 @@ footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 
 # alternância de tema: lê a escolha salva antes de desenhar a página; o botão troca e salva
 TEMA_HEAD = ("<script>(function(){try{var t=localStorage.getItem('tema');"
              "if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script>")
-TEMA_JS = ("<script>function temaAtual(){var t=document.documentElement.dataset.tema;"
-           "return t||(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}"
-           "function rotuloTema(){var b=document.querySelectorAll('.tema');"
-           "b.forEach(function(x){x.textContent=temaAtual()==='escuro'?'☀ Modo claro':'☾ Modo escuro'})}"
-           "function alternarTema(){var t=temaAtual()==='escuro'?'claro':'escuro';"
+TEMA_JS = ("<script>var TEMAS=['claro','sepia','escuro'],"
+           "ROTULO={claro:'☀ Modo claro',sepia:'◐ Modo sépia',escuro:'☾ Modo escuro'};"
+           "function temaAtual(){var t=document.documentElement.dataset.tema;"
+           "return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}"
+           "function proximoTema(){return TEMAS[(TEMAS.indexOf(temaAtual())+1)%TEMAS.length]}"
+           "function rotuloTema(){document.querySelectorAll('.tema').forEach(function(x){x.textContent=ROTULO[proximoTema()];"
+           "x.title='Tema atual: '+ROTULO[temaAtual()].slice(2).toLowerCase()+'. Clique para o '+ROTULO[proximoTema()].slice(2).toLowerCase()})}"
+           "function alternarTema(){var t=proximoTema();"
            "document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}rotuloTema()}"
            "function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}"
            "rotuloTema();</script>")
@@ -93,7 +110,7 @@ BOTAO_TEMA = ('<span class="controles">'
               '<button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button>'
               '<button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button>'
               '<button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button>'
-              '<button class="tema" type="button" onclick="alternarTema()" aria-label="Alternar modo claro ou escuro">☾ Modo escuro</button>'
+              '<button class="tema" type="button" onclick="alternarTema()" aria-label="Alternar entre modo claro, sépia e escuro">◐ Modo sépia</button>'
               '</span>')
 
 
@@ -115,10 +132,11 @@ def main() -> None:
     carimbo = datetime.now().strftime("Atualizado em %d/%m/%Y, %H:%M:%S")
     atualizado = f'<p class="atualizado">{carimbo}</p>'
     qc = links_qc()
-    md_para_html = {Path(md).name: html for md, html, _ in PAGINAS}
+    todas = PAGINAS + modulos()
+    md_para_html = {Path(md).name: html for md, html, _ in todas}
     sem_link = set()
     lk = leis_popup.Linkador()
-    for md, html, titulo in PAGINAS:
+    for md, html, titulo in todas:
         texto = (AQUI / md).read_text(encoding="utf-8")
 
         texto = lk.texto(texto)
@@ -135,7 +153,8 @@ def main() -> None:
                        lambda m: f"](provas/{m.group(1)}-{m.group(2)}.html{m.group(3) or ''})", texto)
         texto = re.sub(r"\]\((?:\.\./)?(?:[\w-]+/)*([\w-]+\.md)(#[^)]*)?\)",
                        lambda m: f"]({md_para_html.get(m.group(1), m.group(1))}{m.group(2) or ''})", texto)
-        menu = "".join(f'<a href="{h}"{" class=ativo" if h == html else ""}>{t}</a>' for _, h, t in PAGINAS)
+        ativa = MENU_DOS_MODULOS if html.startswith("constitucional-m") else html
+        menu = "".join(f'<a href="{h}"{" class=ativo" if h == ativa else ""}>{t}</a>' for _, h, t in PAGINAS)
         antes = (f'<header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a>{menu}{BOTAO_TEMA}</nav></header>'
                  f'{atualizado}<div class="wrap">')
         depois = (TEMA_JS + '<script src="leis.js"></script>' + leis_popup.JS + '</div><footer>Plano de estudos pessoal. Questões: só código e tema (descrição própria); '

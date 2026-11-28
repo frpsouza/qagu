@@ -1,0 +1,198 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>M9
+– Federação: repartição de competências, União, estados e intervenção –
+AGU</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
+:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84}
+@media (prefers-color-scheme:dark){:root:not([data-tema=claro]):not([data-tema=sepia]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
+.tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+.tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+.fonte{padding:.15rem .45rem}
+.controles{display:inline-flex;align-items:center;gap:.3rem}
+html{transition:font-size .3s ease}
+@media (prefers-reduced-motion:reduce){html{transition:none}}
+.barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
+header.site a.ativo{color:var(--ac);font-weight:600}
+header.site .marca{font-weight:700;margin-right:auto}
+.atualizado{max-width:1180px;margin:.6rem auto 0;padding:0 1.2rem;color:var(--mut);font-size:.85rem}
+.wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
+#TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
+#TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
+#TOC>ul{padding-left:0}
+#TOC a{color:var(--mut);text-decoration:none;display:block;padding:.15rem 0}
+#TOC a:hover{color:var(--ac)}
+main{min-width:0}
+h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 1rem}
+h2{font-size:1.4rem;margin-top:2.6rem;padding-top:.6rem;border-top:2px solid var(--line)}
+h3{font-size:1.15rem;margin-top:2.2rem;color:var(--ac)}
+a{color:var(--ac)}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--ac);background:var(--card);border-radius:0 6px 6px 0}
+blockquote p{margin:.2rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--code)}
+tbody tr:nth-child(even){background:var(--card)}
+code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+.enunciado{color:var(--enun);border-left:3px solid var(--enunbar);padding:.1rem 0 .1rem .9rem;margin:.8rem 0}
+.enunciado p{margin:.4rem 0}
+.gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
+.gabarito a{color:inherit}
+hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
+a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
+a.q::after{content:" ↗";font-size:.75em}
+li strong:first-child{color:var(--fg)}
+footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
+@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+
+a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
+#pop-lei .tit{font-weight:600;color:var(--ac);margin-bottom:.4rem}
+#pop-lei p{margin:.25rem 0}
+#pop-lei p.inc{padding-left:1rem}
+#pop-lei p.ali{padding-left:2rem}
+#pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><button class="tema" type="button" onclick="alternarTema()" aria-label="Alternar entre modo claro, sépia e escuro">◐ Modo sépia</button></span></nav></header><p class="atualizado">Atualizado em 28/11/2026, 13:44:55</p><div class="wrap">
+<nav id="TOC"><ul>
+<li><a
+href="#m9--federação-repartição-de-competências-união-estados-e-intervenção"
+id="toc-m9--federação-repartição-de-competências-união-estados-e-intervenção">M9
+– Federação: repartição de competências, União, estados e
+intervenção</a></li>
+</ul></nav><main><h1
+id="m9--federação-repartição-de-competências-união-estados-e-intervenção">M9
+– Federação: repartição de competências, União, estados e
+intervenção</h1>
+<p>Módulo do <a href="direito-constitucional.html">Plano de estudos –
+Direito Constitucional</a> (Advogado da União). Cronograma, incidência
+da banca e lista de módulos estão no plano.</p>
+<p>Convenções: <strong>CF</strong> = Constituição de 1988;
+<strong>SV</strong> = súmula vinculante; <strong>Súm.</strong> = súmula
+do STF; <strong>Tema</strong> = tese de repercussão geral do STF. Para
+as questões: código do Qconcursos, ano e o tema cobrado em uma linha.
+Cadernos originais e gabaritos oficiais definitivos baixados do Cebraspe
+ficam em <a href="provas.html">questoes/provas</a>; o gabarito citado
+vem deles sempre que a prova está lá.</p>
+<p><strong>Itens:</strong> 31 (Estado federal e repartição de
+competências; direito comparado), 32 (federação brasileira; intervenção
+federal; <strong>Lei 12.562/2011</strong>), 35 (União), 36
+(estado-membro e poder constituinte estadual), 37 (competência e
+autonomia dos estados).</p>
+<p><strong>Legislação:</strong> CF, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="">1º</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">18</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art36" data-k="cf:36" data-u="">36</a>
+(bens da União no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="">art.
+20</a>; competências nos arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="">21</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">24</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art30" data-k="cf:30" data-u="">30</a>;
+intervenção nos arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art34" data-k="cf:34" data-u="">34</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art36" data-k="cf:36" data-u="">36</a>);
+Lei 12.562/2011 (representação interventiva no STF).</p>
+<p><strong>Súmulas e teses:</strong></p>
+<p><strong>SV 2</strong> (loterias; releia com as ADPFs 492 e 493, de
+2020, que permitiram loterias estaduais), <strong>SV 38</strong>
+(horário do comércio: município), <strong>SV 39</strong> (vencimentos
+das polícias do DF: União), <strong>SV 46</strong> (crimes de
+responsabilidade e seu processo: competência legislativa privativa da
+União), <strong>SV 49</strong> (lei municipal que impede estabelecimento
+do mesmo ramo ofende a livre concorrência).</p>
+<p><strong>Súm. 650</strong>: aldeamentos indígenas extintos não são
+bens da União.</p>
+<p>Constituição estadual não pode exigir autorização da Assembleia para
+processar governador por crime comum (ADIs 4.764, 4.797, 4.798 e 5.540,
+de 2017).</p>
+<p>Criação de estados: o plebiscito ouve toda a população dos estados
+envolvidos (ADI 2.650). Municípios:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="§ 4º">art.
+18, § 4º</a>, com a lei complementar federal ainda pendente (ADI 3.682,
+omissão do Congresso).</p>
+<p>Competência concorrente
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+24</a>, §§ 1º a 4º): a superveniência de lei geral federal
+<strong>suspende</strong> a eficácia da lei estadual, não a revoga.
+Processo civil e recursos são competência privativa da União
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="I">art.
+22, I</a>), por isso é inconstitucional lei estadual sobre depósito
+recursal nos juizados.</p>
+<p><strong>Questões:</strong></p>
+<p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/824d990b-e7" target="_blank" rel="noopener">Q2134177</a>
+(2023, questão 11) – faixa de terras: bens da União × do estado, caso
+concreto. <strong>Gabarito: E</strong></p>
+<p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e975dcfa-72" target="_blank" rel="noopener">Q563859</a>
+(2015) – intervenção federal por grave comprometimento da ordem
+pública.</p>
+<p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e97b1430-72" target="_blank" rel="noopener">Q563860</a>
+(2015) – formação de novos estados.</p>
+<p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e980b9ef-72" target="_blank" rel="noopener">Q563861</a>
+(2015) – lei estadual sobre depósito recursal em juizado especial.</p>
+<p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/857e6f05-3e" target="_blank" rel="noopener">Q277716</a>
+(2004) – federalismo de "duplo grau" e municípios.</p>
+<p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/887b14fc-3e" target="_blank" rel="noopener">Q277717</a>
+(2004) – competência concorrente após revogação da norma geral
+federal.</p>
+<p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8b78ae9c-3e" target="_blank" rel="noopener">Q277718</a>
+(2004) – constituição estadual e crimes de responsabilidade do
+governador (SV 46).</p>
+<p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/57eddfea-3f" target="_blank" rel="noopener">Q32859</a>
+(2009) – rios e potenciais de energia: bens da União.</p>
+<p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/742d0230-3f" target="_blank" rel="noopener">Q32876</a>
+(2009) – meia-passagem em transporte municipal fixada por lei
+estadual.</p>
+<p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/75ea636a-3f" target="_blank" rel="noopener">Q32877</a>
+(2009) – "federalização" de lei estadual.</p>
+<p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/77768330-3f" target="_blank" rel="noopener">Q32878</a>
+(2009) – subdivisão × desmembramento de estados.</p>
+<p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/788aa1f2-3f" target="_blank" rel="noopener">Q32879</a>
+(2009) – suspensão da eficácia de lei estadual por norma geral
+superveniente.</p>
+<p><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a6c869f5-dc" target="_blank" rel="noopener">Q248570</a>
+(2012) – leis estaduais em matérias de competência concorrente.</p>
+<hr />
+<p>Anterior: <a href="constitucional-m08.html">M8 – Direitos políticos,
+processo eleitoral e partidos</a></p>
+<p>Próximo: <a href="constitucional-m10.html">M10 – Poderes Legislativo
+e Executivo, processo legislativo e crimes de
+responsabilidade</a></p></main><script>var TEMAS=['claro','sepia','escuro'],ROTULO={claro:'☀ Modo claro',sepia:'◐ Modo sépia',escuro:'☾ Modo escuro'};function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function proximoTema(){return TEMAS[(TEMAS.indexOf(temaAtual())+1)%TEMAS.length]}function rotuloTema(){document.querySelectorAll('.tema').forEach(function(x){x.textContent=ROTULO[proximoTema()];x.title='Tema atual: '+ROTULO[temaAtual()].slice(2).toLowerCase()+'. Clique para o '+ROTULO[proximoTema()].slice(2).toLowerCase()})}function alternarTema(){var t=proximoTema();document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}rotuloTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}rotuloTema();</script><script src="leis.js"></script><div id="pop-lei" role="dialog"></div><script>
+(function(){
+var pop=document.getElementById('pop-lei'),tm=null,atual=null;
+function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function classe(l){return /^[IVXLC]+ ?[-–]/.test(l)?'inc':(/^[a-z]\)/.test(l)?'ali':'')}
+function alvos(ls,u){if(!u)return[];var partes=u.split(/\s*,\s*/),i=0,res=[];
+ partes.forEach(function(p){var re=p==='parágrafo único'?/^Parágrafo único/i:(p[0]==='§'?new RegExp('^§\\s*'+p.replace(/\D/g,'')+'\\s*º?\\b'):(/^[IVXLC]+$/.test(p)?new RegExp('^'+p+' ?[-–]'):new RegExp('^'+p+'\\)')));
+  for(var j=i;j<ls.length;j++){if(re.test(ls[j])){i=j;res=[j];return}}});return res}
+function mostrar(a){var d=(window.LEIS||{})[a.dataset.k];if(!d)return;atual=a;
+ var al=alvos(d.l,a.dataset.u),h='<div class="tit">'+esc(d.n)+'</div>';
+ d.l.forEach(function(l,i){h+='<p class="'+classe(l)+(al.indexOf(i)>=0?' alvo':'')+'">'+esc(l)+'</p>'});
+ h+='<div class="rod">Texto compilado do Planalto, sem trechos revogados. <a href="'+a.href+'" target="_blank" rel="noopener">Abrir no Planalto ↗</a></div>';
+ pop.innerHTML=h;pop.style.display='block';
+ var r=a.getBoundingClientRect(),w=pop.offsetWidth,x=Math.max(8,Math.min(r.left+scrollX,scrollX+document.documentElement.clientWidth-w-8));
+ var y=r.bottom+scrollY+6;if(r.bottom+pop.offsetHeight>innerHeight&&r.top>pop.offsetHeight)y=r.top+scrollY-pop.offsetHeight-6;
+ pop.style.left=x+'px';pop.style.top=y+'px';
+ var t=pop.querySelector('.alvo');pop.scrollTop=t?t.offsetTop-40:0}
+function fechar(){pop.style.display='none';atual=null}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a.lei');
+ if(a){clearTimeout(tm);if(a!==atual)tm=setTimeout(function(){mostrar(a)},180)}
+ else if(e.target.closest&&e.target.closest('#pop-lei')){clearTimeout(tm)}
+ else if(atual){clearTimeout(tm);tm=setTimeout(fechar,300)}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lei');
+ if(a){e.preventDefault();clearTimeout(tm);a===atual&&pop.style.display==='block'?fechar():mostrar(a)}
+ else if(!(e.target.closest&&e.target.closest('#pop-lei')))fechar()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
+})();
+</script></div><footer>Plano de estudos pessoal. Questões: só código e tema (descrição própria); o enunciado e o gabarito comentado ficam no Qconcursos.</footer></body></html>
