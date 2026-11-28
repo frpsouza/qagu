@@ -7,6 +7,7 @@
 
 Uso:  python gerar_site.py            (rodar na pasta do concurso)
 """
+import html as html_mod
 import re
 from datetime import datetime
 import subprocess
@@ -48,6 +49,10 @@ CSS = """
 .tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
 .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
 .fonte{padding:.15rem .45rem}
+.passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
+.passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.passo a:hover{color:var(--ac)}
+.passo .prox{margin-left:auto;text-align:right}
 .temas{display:inline-flex;margin-left:.4rem}
 .temas .tema{border-radius:0;margin-left:-1px;padding:.15rem .5rem}
 .temas .tema:first-child{border-radius:6px 0 0 6px;margin-left:0}
@@ -124,6 +129,44 @@ BOTAO_TEMA = ('<span class="controles">'
 CSS += leis_popup.CSS
 
 
+def _limpo(h: str) -> str:
+    return html_mod.escape(html_mod.unescape(re.sub(r"<[^>]+>", "", h)).replace("\n", " ").strip(), quote=False)
+
+
+def navegacao(pagina: str, ant: tuple[str, str] | None, prox: tuple[str, str] | None) -> str:
+    """No início de cada tópico (h2), links para o tópico anterior e o seguinte.
+
+    Nas bordas, e no topo das páginas de módulo, os links levam ao módulo anterior/seguinte (ant/prox = (href, título)).
+    """
+    def barra(a, p):
+        h = ""
+        if a:
+            h += f'<a class="ant" href="{a[0]}" title="{a[1]}">← {a[1]}</a>'
+        if p:
+            h += f'<a class="prox" href="{p[0]}" title="{p[1]}">{p[1]} →</a>'
+        return f'<nav class="passo">{h}</nav>' if h else ""
+
+    ini = pagina.find("<main>")
+    corpo = pagina[ini:]
+    tops = list(re.finditer(r'<h2\s+id="([^"]+)"[^>]*>(.*?)</h2>', corpo, re.S))
+    alvos = [(f"#{m.group(1)}", _limpo(m.group(2))) for m in tops]
+    pedacos, ult = [], 0
+    if ant or prox:  # topo da página de módulo
+        h1 = corpo.find("</h1>")
+        if h1 >= 0:
+            fim = h1 + len("</h1>")
+            pedacos.append(corpo[:fim] + barra(ant and (ant[0], "Módulo anterior: " + ant[1]),
+                                               prox and (prox[0], "Próximo módulo: " + prox[1])))
+            ult = fim
+    for i, m in enumerate(tops):
+        a = alvos[i - 1] if i > 0 else (ant and (ant[0], "Módulo anterior: " + ant[1]))
+        p = alvos[i + 1] if i + 1 < len(tops) else (prox and (prox[0], "Próximo módulo: " + prox[1]))
+        pedacos.append(corpo[ult:m.end()] + barra(a, p))
+        ult = m.end()
+    pedacos.append(corpo[ult:])
+    return pagina[:ini] + "".join(pedacos)
+
+
 def links_qc() -> dict[str, str]:
     m = {}
     for arq in (AQUI / "questoes").glob("links-*.txt"):
@@ -180,6 +223,12 @@ $if(toc)$<nav id="TOC">$table-of-contents$</nav>$endif$<main>$body$</main>$inclu
                         "-o", str(SAIDA / html)], input=texto.encode("utf-8"), check=True)
         for f in ("_tpl.html", "_antes.html", "_depois.html"):
             (AQUI / f).unlink()
+        mods = [m for m in todas if m[1].startswith("constitucional-m")]
+        k = next((i for i, m in enumerate(mods) if m[1] == html), None)
+        ant = (mods[k - 1][1], mods[k - 1][2]) if k else None
+        prox = (mods[k + 1][1], mods[k + 1][2]) if k is not None and k + 1 < len(mods) else None
+        saida = SAIDA / html
+        saida.write_text(navegacao(saida.read_text(encoding="utf-8"), ant, prox), encoding="utf-8")
         print("gerado:", SAIDA / html)
 
     (SAIDA / "leis.js").write_text(lk.js_dados(), encoding="utf-8")
