@@ -570,7 +570,11 @@ Dica: identifique o verbo deôntico (dever, não dever, poder) antes de classifi
 
 O STF afastou a leitura de "promessa inconsequente" no direito à saúde (RE 271.286 AgR, 2000, Celso de Mello).
 
-**Princípios constitucionais:** fundamentais (arts. 1º a 4º), gerais e setoriais. A distinção teórica entre princípio e regra está no item 8.
+**Princípios constitucionais:** fundamentais (arts. 1º, 2º, 3º e 4º), gerais e setoriais. A distinção teórica entre princípio e regra está no item 8.
+
+**Atenção aos termos do Título I.** A banca troca os rótulos de cada artigo, e o item fica errado só por isso. Os **fundamentos** da República estão no art. 1º: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre-iniciativa e pluralismo político (mnemônico *SoCiDiVaPlu*). A separação dos Poderes, independentes e harmônicos entre si, está no art. 2º. Os **objetivos fundamentais** estão no art. 3º e começam sempre por verbo: construir uma sociedade livre, justa e solidária, garantir o desenvolvimento nacional, erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais, promover o bem de todos sem preconceitos. Os **princípios** que regem o Brasil nas relações internacionais estão no art. 4º: independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repúdio ao terrorismo e ao racismo, cooperação entre os povos para o progresso da humanidade e concessão de asilo político. O parágrafo único do art. 4º acrescenta a integração latino-americana.
+
+**Pegadinhas comuns.** "Dignidade da pessoa humana é objetivo fundamental" está errado, porque ela é fundamento (art. 1º, III). "Erradicar a pobreza é fundamento" também está errado, porque é objetivo (art. 3º, III). "Prevalência dos direitos humanos é fundamento da República" está errado, porque é princípio das relações internacionais (art. 4º, II). Repare ainda que o art. 3º fala em **erradicar** a pobreza e a marginalização, mas só em **reduzir** as desigualdades sociais e regionais.
 
 **Questão comentada**
 
