@@ -12,7 +12,9 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Texto dos dispositivos citados.**
 
-**CF, art. 95, parágrafo único.**
+**Vedações aos juízes (quarentena)**
+
+CF, art. 95, parágrafo único
 
 > Parágrafo único. Aos juízes é vedado:
 >
@@ -26,15 +28,21 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 >
 > V - exercer a advocacia no juízo ou tribunal do qual se afastou, antes de decorridos três anos do afastamento do cargo por aposentadoria ou exoneração.
 
-**CF, art. 103-B.**
+**Conselho Nacional de Justiça**
+
+CF, art. 103-B
 
 > Art. 103-B. O Conselho Nacional de Justiça compõe-se de 15 (quinze) membros com mandato de 2 (dois) anos, admitida 1 (uma) recondução, sendo:
 
-**CF, art. 131.**
+**Advocacia-Geral da União**
+
+CF, art. 131
 
 > Art. 131. A Advocacia-Geral da União é a instituição que, diretamente ou através de órgão vinculado, representa a União, judicial e extrajudicialmente, cabendo-lhe, nos termos da lei complementar que dispuser sobre sua organização e funcionamento, as atividades de consultoria e assessoramento jurídico do Poder Executivo.
 
-**CF, art. 132.**
+**Procuradores dos estados e do DF**
+
+CF, art. 132
 
 > Art. 132. Os Procuradores dos Estados e do Distrito Federal, organizados em carreira, na qual o ingresso dependerá de concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as suas fases, exercerão a representação judicial e a consultoria jurídica das respectivas unidades federadas.
 

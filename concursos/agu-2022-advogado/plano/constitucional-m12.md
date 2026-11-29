@@ -12,7 +12,9 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Texto dos dispositivos citados.**
 
-**CF, art. 40.**
+**Regime previdenciário dos servidores**
+
+CF, art. 40
 
 > Art. 40. O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial.
 

@@ -12,15 +12,21 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Texto dos dispositivos citados.**
 
-**CF, art. 53.**
+**Imunidades parlamentares**
+
+CF, art. 53
 
 > Art. 53. Os Deputados e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos.
 
-**CF, art. 58, § 3º.**
+**Comissões parlamentares de inquérito**
+
+CF, art. 58, § 3º
 
 > § 3º As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos das respectivas Casas, serão criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores.
 
-**CF, art. 84, VI.**
+**Decreto autônomo**
+
+CF, art. 84, VI
 
 > VI - dispor, mediante decreto, sobre:
 >
@@ -28,19 +34,27 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 >
 > b) extinção de funções ou cargos públicos, quando vagos;
 
-**CF, art. 84, parágrafo único.**
+**Delegação de atribuições**
+
+CF, art. 84, parágrafo único
 
 > Parágrafo único. O Presidente da República poderá delegar as atribuições mencionadas nos incisos VI, XII e XXV, primeira parte, aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União, que observarão os limites traçados nas respectivas delegações.
 
-**CF, art. 62.**
+**Medidas provisórias**
+
+CF, art. 62
 
 > Art. 62. Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional.
 
-**CF, art. 85.**
+**Crimes de responsabilidade do Presidente**
+
+CF, art. 85
 
 > Art. 85. São crimes de responsabilidade os atos do Presidente da República que atentem contra a Constituição Federal e, especialmente, contra:
 
-**CF, art. 86.**
+**Processo contra o Presidente**
+
+CF, art. 86
 
 > Art. 86. Admitida a acusação contra o Presidente da República, por dois terços da Câmara dos Deputados, será ele submetido a julgamento perante o Supremo Tribunal Federal, nas infrações penais comuns, ou perante o Senado Federal, nos crimes de responsabilidade.
 

@@ -12,71 +12,105 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Texto dos dispositivos citados.**
 
-**CF, art. 6.**
+**Direitos sociais**
+
+CF, art. 6
 
 > Art. 6º São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Constituição.
 
-**CF, art. 7.**
+**Direitos dos trabalhadores**
+
+CF, art. 7
 
 > Art. 7º São direitos dos trabalhadores urbanos e rurais, além de outros que visem à melhoria de sua condição social:
 
-**CF, art. 8.**
+**Liberdade sindical**
+
+CF, art. 8
 
 > Art. 8º É livre a associação profissional ou sindical, observado o seguinte:
 
-**CF, art. 9.**
+**Direito de greve**
+
+CF, art. 9
 
 > Art. 9º É assegurado o direito de greve, competindo aos trabalhadores decidir sobre a oportunidade de exercê-lo e sobre os interesses que devam por meio dele defender.
 
-**CF, art. 10.**
+**Participação em colegiados**
+
+CF, art. 10
 
 > Art. 10. É assegurada a participação dos trabalhadores e empregadores nos colegiados dos órgãos públicos em que seus interesses profissionais ou previdenciários sejam objeto de discussão e deliberação.
 
-**CF, art. 11.**
+**Representante dos empregados nas empresas**
+
+CF, art. 11
 
 > Art. 11. Nas empresas de mais de duzentos empregados, é assegurada a eleição de um representante destes com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores.
 
-**CF, art. 194.**
+**Seguridade social**
+
+CF, art. 194
 
 > Art. 194. A seguridade social compreende um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social.
 
-**CF, art. 195.**
+**Financiamento da seguridade**
+
+CF, art. 195
 
 > Art. 195. A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes contribuições sociais:
 
-**CF, art. 196.**
+**Direito à saúde**
+
+CF, art. 196
 
 > Art. 196. A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação.
 
-**CF, art. 197.**
+**Saúde: relevância pública**
+
+CF, art. 197
 
 > Art. 197. São de relevância pública as ações e serviços de saúde, cabendo ao Poder Público dispor, nos termos da lei, sobre sua regulamentação, fiscalização e controle, devendo sua execução ser feita diretamente ou através de terceiros e, também, por pessoa física ou jurídica de direito privado.
 
-**CF, art. 198.**
+**Sistema Único de Saúde**
+
+CF, art. 198
 
 > Art. 198. As ações e serviços públicos de saúde integram uma rede regionalizada e hierarquizada e constituem um sistema único, organizado de acordo com as seguintes diretrizes:
 
-**CF, art. 199.**
+**Assistência à saúde pela iniciativa privada**
+
+CF, art. 199
 
 > Art. 199. A assistência à saúde é livre à iniciativa privada.
 
-**CF, art. 200.**
+**Competências do SUS**
+
+CF, art. 200
 
 > Art. 200. Ao sistema único de saúde compete, além de outras atribuições, nos termos da lei:
 
-**Lei 8.080/1990, art. 16.**
+**Competências da União no SUS**
+
+Lei 8.080/1990, art. 16
 
 > Art. 16. À direção nacional do SUS compete:
 
-**Lei 8.080/1990, art. 17.**
+**Competências dos estados no SUS**
+
+Lei 8.080/1990, art. 17
 
 > Art. 17. À direção estadual do Sistema Único de Saúde (SUS) compete:
 
-**Lei 8.080/1990, art. 18.**
+**Competências dos municípios no SUS**
+
+Lei 8.080/1990, art. 18
 
 > Art. 18. À direção municipal do SUS compete:
 
-**CF, art. 239.**
+**PIS/Pasep**
+
+CF, art. 239
 
 > Art. 239. A arrecadação decorrente das contribuições para o Programa de Integração Social, criado pela Lei Complementar nº 7, de 7 de setembro de 1970, e para o Programa de Formação do Patrimônio do Servidor Público, criado pela Lei Complementar nº 8, de 3 de dezembro de 1970, passa, a partir da promulgação desta Constituição, a financiar, nos termos que a lei dispuser, o programa do seguro-desemprego, outras ações da previdência social e o abono de que trata o § 3º deste artigo.
 

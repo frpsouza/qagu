@@ -12,129 +12,191 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Texto dos dispositivos citados.**
 
-**CF, art. 102, I, "a".**
+**Competência originária do STF: ADI e ADC**
+
+CF, art. 102, I, "a"
 
 > I - processar e julgar, originariamente:
 >
 > a) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal;
 
-**CF, art. 102, § 1º.**
+**ADPF**
+
+CF, art. 102, § 1º
 
 > § 1º A argüição de descumprimento de preceito fundamental, decorrente desta Constituição, será apreciada pelo Supremo Tribunal Federal, na forma da lei. (Transformado em § 1º pela Emenda Constitucional nº 3, de 17/03/93)
 
-**CF, art. 103.**
+**Legitimados à ADI e à ADC**
+
+CF, art. 103
 
 > Art. 103. Podem propor a ação direta de inconstitucionalidade e a ação declaratória de constitucionalidade:
 
-**Lei 9.868/1999, art. 2.**
+**Legitimados para a ADI**
+
+Lei 9.868/1999, art. 2
 
 > Art. 2º Podem propor a ação direta de inconstitucionalidade:
 
-**Lei 9.868/1999, art. 5.**
+**Ausência de desistência da ADI**
+
+Lei 9.868/1999, art. 5
 
 > Art. 5º Proposta a ação direta, não se admitirá desistência.
 
-**Lei 9.868/1999, art. 7.**
+**Sem intervenção de terceiros na ADI**
+
+Lei 9.868/1999, art. 7
 
 > Art. 7º Não se admitirá intervenção de terceiros no processo de ação direta de inconstitucionalidade.
 
-**Lei 9.868/1999, art. 7, § 2º.**
+**Amicus curiae**
+
+Lei 9.868/1999, art. 7, § 2º
 
 > § 2º O relator, considerando a relevância da matéria e a representatividade dos postulantes, poderá, por despacho irrecorrível, admitir, observado o prazo fixado no parágrafo anterior, a manifestação de outros órgãos ou entidades.
 
-**Lei 9.868/1999, art. 10.**
+**Medida cautelar na ADI**
+
+Lei 9.868/1999, art. 10
 
 > Art. 10. Salvo no período de recesso, a medida cautelar na ação direta será concedida por decisão da maioria absoluta dos membros do Tribunal, observado o disposto no art. 22, após a audiência dos órgãos ou autoridades dos quais emanou a lei ou ato normativo impugnado, que deverão pronunciar-se no prazo de cinco dias.
 
-**Lei 9.868/1999, art. 11.**
+**Publicação da medida cautelar**
+
+Lei 9.868/1999, art. 11
 
 > Art. 11. Concedida a medida cautelar, o Supremo Tribunal Federal fará publicar em seção especial do Diário Oficial da União e do Diário da Justiça da União a parte dispositiva da decisão, no prazo de dez dias, devendo solicitar as informações à autoridade da qual tiver emanado o ato, observando-se, no que couber, o procedimento estabelecido na Seção I deste Capítulo.
 
-**Lei 9.868/1999, art. 12.**
+**Rito da medida cautelar**
+
+Lei 9.868/1999, art. 12
 
 > Art. 12. Havendo pedido de medida cautelar, o relator, em face da relevância da matéria e de seu especial significado para a ordem social e a segurança jurídica, poderá, após a prestação das informações, no prazo de dez dias, e a manifestação do Advogado-Geral da União e do Procurador-Geral da República, sucessivamente, no prazo de cinco dias, submeter o processo diretamente ao Tribunal, que terá a faculdade de julgar definitivamente a ação.
 
-**Lei 9.868/1999, art. 13.**
+**Legitimados para a ADC**
+
+Lei 9.868/1999, art. 13
 
 > Art. 13. Podem propor a ação declaratória de constitucionalidade de lei ou ato normativo federal:
 
-**Lei 9.868/1999, art. 21.**
+**Medida cautelar na ADC**
+
+Lei 9.868/1999, art. 21
 
 > Art. 21. O Supremo Tribunal Federal, por decisão da maioria absoluta de seus membros, poderá deferir pedido de medida cautelar na ação declaratória de constitucionalidade, consistente na determinação de que os juízes e os Tribunais suspendam o julgamento dos processos que envolvam a aplicação da lei ou do ato normativo objeto da ação até seu julgamento definitivo.
 
-**Lei 9.868/1999, art. 22.**
+**Quórum de julgamento**
+
+Lei 9.868/1999, art. 22
 
 > Art. 22. A decisão sobre a constitucionalidade ou a inconstitucionalidade da lei ou do ato normativo somente será tomada se presentes na sessão pelo menos oito Ministros.
 
-**Lei 9.868/1999, art. 23.**
+**Proclamação do resultado**
+
+Lei 9.868/1999, art. 23
 
 > Art. 23. Efetuado o julgamento, proclamar-se-á a constitucionalidade ou a inconstitucionalidade da disposição ou da norma impugnada se num ou noutro sentido se tiverem manifestado pelo menos seis Ministros, quer se trate de ação direta de inconstitucionalidade ou de ação declaratória de constitucionalidade.
 
-**Lei 9.868/1999, art. 26.**
+**Irrecorribilidade**
+
+Lei 9.868/1999, art. 26
 
 > Art. 26. A decisão que declara a constitucionalidade ou a inconstitucionalidade da lei ou do ato normativo em ação direta ou em ação declaratória é irrecorrível, ressalvada a interposição de embargos declaratórios, não podendo, igualmente, ser objeto de ação rescisória.
 
-**Lei 9.868/1999, art. 27.**
+**Modulação de efeitos**
+
+Lei 9.868/1999, art. 27
 
 > Art. 27. Ao declarar a inconstitucionalidade de lei ou ato normativo, e tendo em vista razões de segurança jurídica ou de excepcional interesse social, poderá o Supremo Tribunal Federal, por maioria de dois terços de seus membros, restringir os efeitos daquela declaração ou decidir que ela só tenha eficácia a partir de seu trânsito em julgado ou de outro momento que venha a ser fixado.
 
-**Lei 9.868/1999, art. 12-A.**
+**Legitimados para a ADO**
+
+Lei 9.868/1999, art. 12-A
 
 > Art. 12-A. Podem propor a ação direta de inconstitucionalidade por omissão os legitimados à propositura da ação direta de inconstitucionalidade e da ação declaratória de constitucionalidade..
 
-**Lei 9.868/1999, art. 12-B.**
+**Petição inicial da ADO**
+
+Lei 9.868/1999, art. 12-B
 
 > Art. 12-B. A petição indicará:.
 
-**Lei 9.868/1999, art. 12-C.**
+**Indeferimento liminar da ADO**
+
+Lei 9.868/1999, art. 12-C
 
 > Art. 12-C. A petição inicial inepta, não fundamentada, e a manifestamente improcedente serão liminarmente indeferidas pelo relator..
 
-**Lei 9.868/1999, art. 12-D.**
+**Ausência de desistência da ADO**
+
+Lei 9.868/1999, art. 12-D
 
 > Art. 12-D. Proposta a ação direta de inconstitucionalidade por omissão, não se admitirá desistência..
 
-**Lei 9.868/1999, art. 12-E.**
+**Aplicação subsidiária à ADO**
+
+Lei 9.868/1999, art. 12-E
 
 > Art. 12-E. Aplicam-se ao procedimento da ação direta de inconstitucionalidade por omissão, no que couber, as disposições constantes da Seção I do Capítulo II desta Lei..
 
-**Lei 9.868/1999, art. 12-F.**
+**Medida cautelar na ADO**
+
+Lei 9.868/1999, art. 12-F
 
 > Art. 12-F. Em caso de excepcional urgência e relevância da matéria, o Tribunal, por decisão da maioria absoluta de seus membros, observado o disposto no art. 22, poderá conceder medida cautelar, após a audiência dos órgãos ou autoridades responsáveis pela omissão inconstitucional, que deverão pronunciar-se no prazo de 5 (cinco) dias..
 
-**Lei 9.868/1999, art. 12-G.**
+**Publicação da medida cautelar na ADO**
+
+Lei 9.868/1999, art. 12-G
 
 > Art.12-G. Concedida a medida cautelar, o Supremo Tribunal Federal fará publicar, em seção especial do Diário Oficial da União e do Diário da Justiça da União, a parte dispositiva da decisão no prazo de 10 (dez) dias, devendo solicitar as informações à autoridade ou ao órgão responsável pela omissão inconstitucional, observando-se, no que couber, o procedimento estabelecido na Seção I do Capítulo II desta Lei..
 
-**Lei 9.868/1999, art. 12-H.**
+**Efeitos da declaração de omissão**
+
+Lei 9.868/1999, art. 12-H
 
 > Art. 12-H. Declarada a inconstitucionalidade por omissão, com observância do disposto no art. 22, será dada ciência ao Poder competente para a adoção das providências necessárias..
 
-**Lei 9.868/1999, art. 14, III.**
+**Controvérsia judicial relevante na ADC**
+
+Lei 9.868/1999, art. 14, III
 
 > III - a existência de controvérsia judicial relevante sobre a aplicação da disposição objeto da ação declaratória.
 
-**Lei 9.868/1999, art. 28, parágrafo único.**
+**Efeito vinculante e interpretação conforme**
+
+Lei 9.868/1999, art. 28, parágrafo único
 
 > Parágrafo único. A declaração de constitucionalidade ou de inconstitucionalidade, inclusive a interpretação conforme a Constituição e a declaração parcial de inconstitucionalidade sem redução de texto, têm eficácia contra todos e efeito vinculante em relação aos órgãos do Poder Judiciário e à Administração Pública federal, estadual e municipal.
 
-**Lei 9.882/1999, art. 1.**
+**Objeto e cabimento da ADPF**
+
+Lei 9.882/1999, art. 1
 
 > Art. 1º A argüição prevista no § 1º do art. 102 da Constituição Federal será proposta perante o Supremo Tribunal Federal, e terá por objeto evitar ou reparar lesão a preceito fundamental, resultante de ato do Poder Público.
 
-**Lei 9.882/1999, art. 4, § 1º.**
+**Subsidiariedade da ADPF**
+
+Lei 9.882/1999, art. 4, § 1º
 
 > § 1º Não será admitida argüição de descumprimento de preceito fundamental quando houver qualquer outro meio eficaz de sanar a lesividade.
 
-**Lei 9.882/1999, art. 5.**
+**Medida cautelar na ADPF**
+
+Lei 9.882/1999, art. 5
 
 > Art. 5º O Supremo Tribunal Federal, por decisão da maioria absoluta de seus membros, poderá deferir pedido de medida liminar na argüição de descumprimento de preceito fundamental.
 
-**Lei 9.882/1999, art. 10.**
+**Comunicação da decisão**
+
+Lei 9.882/1999, art. 10
 
 > Art. 10. Julgada a ação, far-se-á comunicação às autoridades ou órgãos responsáveis pela prática dos atos questionados, fixando-se as condições e o modo de interpretação e aplicação do preceito fundamental.
 
-**Lei 9.882/1999, art. 11.**
+**Efeitos da decisão na ADPF**
+
+Lei 9.882/1999, art. 11
 
 > Art. 11. Ao declarar a inconstitucionalidade de lei ou ato normativo, no processo de argüição de descumprimento de preceito fundamental, e tendo em vista razões de segurança jurídica ou de excepcional interesse social, poderá o Supremo Tribunal Federal, por maioria de dois terços de seus membros, restringir os efeitos daquela declaração ou decidir que ela só tenha eficácia a partir de seu trânsito em julgado ou de outro momento que venha a ser fixado.
 

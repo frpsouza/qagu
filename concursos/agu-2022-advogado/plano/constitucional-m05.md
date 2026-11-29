@@ -12,43 +12,63 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Texto dos dispositivos citados.**
 
-**CF, art. 5, § 1º.**
+**Aplicação imediata dos direitos fundamentais**
+
+CF, art. 5, § 1º
 
 > § 1º As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.
 
-**CF, art. 5, § 2º.**
+**Cláusula de abertura**
+
+CF, art. 5, § 2º
 
 > § 2º Os direitos e garantias expressos nesta Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte.
 
-**CF, art. 5, § 3º.**
+**Tratados de direitos humanos com força de emenda**
+
+CF, art. 5, § 3º
 
 > § 3º Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais.
 
-**CF, art. 5, § 4º.**
+**Tribunal Penal Internacional**
+
+CF, art. 5, § 4º
 
 > § 4º O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão.
 
-**CF, art. 182.**
+**Política de desenvolvimento urbano**
+
+CF, art. 182
 
 > Art. 182. A política de desenvolvimento urbano, executada pelo Poder Público municipal, conforme diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem- estar de seus habitantes.
 
-**CF, art. 183.**
+**Usucapião de imóvel urbano**
+
+CF, art. 183
 
 > Art. 183. Aquele que possuir como sua área urbana de até duzentos e cinqüenta metros quadrados, por cinco anos, ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirir-lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano ou rural.
 
-**CF, art. 184.**
+**Desapropriação para reforma agrária**
+
+CF, art. 184
 
 > Art. 184. Compete à União desapropriar por interesse social, para fins de reforma agrária, o imóvel rural que não esteja cumprindo sua função social, mediante prévia e justa indenização em títulos da dívida agrária, com cláusula de preservação do valor real, resgatáveis no prazo de até vinte anos, a partir do segundo ano de sua emissão, e cuja utilização será definida em lei.
 
-**CF, art. 185.**
+**Propriedade produtiva**
+
+CF, art. 185
 
 > Art. 185. São insuscetíveis de desapropriação para fins de reforma agrária:
 
-**CF, art. 186.**
+**Função social da propriedade rural**
+
+CF, art. 186
 
 > Art. 186. A função social é cumprida quando a propriedade rural atende, simultaneamente, segundo critérios e graus de exigência estabelecidos em lei, aos seguintes requisitos:
 
-**CF, art. 243.**
+**Expropriação de glebas com plantações ilegais**
+
+CF, art. 243
 
 > Art. 243. As propriedades rurais e urbanas de qualquer região do País onde forem localizadas culturas ilegais de plantas psicotrópicas ou a exploração de trabalho escravo na forma da lei serão expropriadas e destinadas à reforma agrária e a programas de habitação popular, sem qualquer indenização ao proprietário e sem prejuízo de outras sanções previstas em lei, observado, no que couber, o disposto no art. 5º.
 

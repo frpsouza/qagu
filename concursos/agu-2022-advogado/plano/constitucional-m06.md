@@ -12,15 +12,21 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Texto dos dispositivos citados.**
 
-**CF, art. 5, LXVIII.**
+**Habeas corpus**
+
+CF, art. 5, LXVIII
 
 > LXVIII - conceder-se-á "habeas-corpus" sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder;
 
-**CF, art. 5, LXIX.**
+**Mandado de segurança**
+
+CF, art. 5, LXIX
 
 > LXIX - conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por "habeas-corpus" ou "habeas-data", quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público;
 
-**CF, art. 5, LXX.**
+**Mandado de segurança coletivo**
+
+CF, art. 5, LXX
 
 > LXX - o mandado de segurança coletivo pode ser impetrado por:
 >
@@ -28,11 +34,15 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 >
 > b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados;
 
-**CF, art. 5, LXXI.**
+**Mandado de injunção**
+
+CF, art. 5, LXXI
 
 > LXXI - conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania;
 
-**CF, art. 5, LXXII.**
+**Habeas data**
+
+CF, art. 5, LXXII
 
 > LXXII - conceder-se-á "habeas-data":
 >
@@ -40,15 +50,21 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 >
 > b) para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo;
 
-**CF, art. 5, LXXIII.**
+**Ação popular**
+
+CF, art. 5, LXXIII
 
 > LXXIII - qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência;
 
-**CF, art. 129, III.**
+**Ação civil pública (Ministério Público)**
+
+CF, art. 129, III
 
 > III - promover o inquérito civil e a ação civil pública, para a proteção do patrimônio público e social, do meio ambiente e de outros interesses difusos e coletivos;
 
-**Lei 4.717/1965, art. 6, § 3º.**
+**Ação popular: pessoa jurídica pode contestar**
+
+Lei 4.717/1965, art. 6, § 3º
 
 > § 3º A pessoas jurídica de direito público ou de direito privado, cujo ato seja objeto de impugnação, poderá abster-se de contestar o pedido, ou poderá atuar ao lado do autor, desde que isso se afigure útil ao interesse público, a juízo do respectivo representante legal ou dirigente.
 
