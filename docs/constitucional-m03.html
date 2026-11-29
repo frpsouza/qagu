@@ -3,13 +3,14 @@
 – Controle de constitucionalidade: sistemas, controle difuso e papel do
 AGU – AGU</title>
 <style>
-:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
-:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
-:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84}
+:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578;--nota:#6e7787}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
 @media (prefers-color-scheme:dark){:root:not([data-tema=claro]):not([data-tema=sepia]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
 .tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
 .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
 .fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
 .passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
 .passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .passo a:hover{color:var(--ac)}
@@ -68,7 +69,7 @@ a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei p.inc{padding-left:1rem}
 #pop-lei p.ali{padding-left:2rem}
 #pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
-#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 28/11/2026, 16:10:36</p><div class="wrap">
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 29/11/2026, 12:59:42</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a
 href="#m3--controle-de-constitucionalidade-sistemas-controle-difuso-e-papel-do-agu"
@@ -79,10 +80,10 @@ AGU</a></li>
 id="m3--controle-de-constitucionalidade-sistemas-controle-difuso-e-papel-do-agu">M3
 – Controle de constitucionalidade: sistemas, controle difuso e papel do
 AGU</h1><nav class="passo"><a class="ant" href="constitucional-m02.html" title="Módulo anterior: M2 – Poder constituinte e reforma">← Módulo anterior: M2 – Poder constituinte e reforma</a><a class="prox" href="constitucional-m04.html" title="Próximo módulo: M4 – Controle concentrado: ADI, ADO, ADC, ADPF">Próximo módulo: M4 – Controle concentrado: ADI, ADO, ADC, ADPF →</a></nav>
-<p>Módulo do <a href="direito-constitucional.html">Plano de estudos –
+<p class="nota">Módulo do <a href="direito-constitucional.html">Plano de estudos –
 Direito Constitucional</a> (Advogado da União). Cronograma, incidência
 da banca e lista de módulos estão no plano.</p>
-<p>Convenções: <strong>CF</strong> = Constituição de 1988;
+<p class="nota">Convenções: <strong>CF</strong> = Constituição de 1988;
 <strong>SV</strong> = súmula vinculante; <strong>Súm.</strong> = súmula
 do STF; <strong>Tema</strong> = tese de repercussão geral do STF. Para
 as questões: código do Qconcursos, ano e o tema cobrado em uma linha.
@@ -100,6 +101,212 @@ brasileiro e evolução histórica), 12 (papel do AGU no controle), 25
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art948" data-k="cpc:948" data-u="">948</a>–<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art950" data-k="cpc:950" data-u="">950</a>
 (incidente de arguição), 525, §§ 12–15, e 535, §§ 5º–8º (título fundado
 em lei declarada inconstitucional), 1.035–1.041.</p>
+<p><strong>Texto dos dispositivos citados.</strong></p>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art97" data-k="cf:97" data-u="">art.
+97</a>.</strong></p>
+<blockquote>
+<p>Art. 97. Somente pelo voto da maioria absoluta de seus membros ou dos
+membros do respectivo órgão especial poderão os tribunais declarar a
+inconstitucionalidade de lei ou ato normativo do Poder Público.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="I, a">art.
+102, I, "a"</a>.</strong></p>
+<blockquote>
+<p>I - processar e julgar, originariamente:</p>
+<p>a) a ação direta de inconstitucionalidade de lei ou ato normativo
+federal ou estadual e a ação declaratória de constitucionalidade de lei
+ou ato normativo federal;</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="III">art.
+102, III</a>.</strong></p>
+<blockquote>
+<p>III - julgar, mediante recurso extraordinário, as causas decididas em
+única ou última instância, quando a decisão recorrida:</p>
+<p>a) contrariar dispositivo desta Constituição;</p>
+<p>b) declarar a inconstitucionalidade de tratado ou lei federal;</p>
+<p>c) julgar válida lei ou ato de governo local contestado em face desta
+Constituição.</p>
+<p>d) julgar válida lei local contestada em face de lei federal.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="§ 2º">art.
+102, § 2º</a>.</strong></p>
+<blockquote>
+<p>§ 2º As decisões definitivas de mérito, proferidas pelo Supremo
+Tribunal Federal, nas ações diretas de inconstitucionalidade e nas ações
+declaratórias de constitucionalidade produzirão eficácia contra todos e
+efeito vinculante, relativamente aos demais órgãos do Poder Judiciário e
+à administração pública direta e indireta, nas esferas federal, estadual
+e municipal.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="§ 3º">art.
+102, § 3º</a>.</strong></p>
+<blockquote>
+<p>§ 3º No recurso extraordinário o recorrente deverá demonstrar a
+repercussão geral das questões constitucionais discutidas no caso, nos
+termos da lei, a fim de que o Tribunal examine a admissão do recurso,
+somente podendo recusá-lo pela manifestação de dois terços de seus
+membros.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art103" data-k="cf:103" data-u="§ 3º">art.
+103, § 3º</a>.</strong></p>
+<blockquote>
+<p>§ 3º Quando o Supremo Tribunal Federal apreciar a
+inconstitucionalidade, em tese, de norma legal ou ato normativo, citará,
+previamente, o Advogado-Geral da União, que defenderá o ato ou texto
+impugnado.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art52" data-k="cf:52" data-u="X">art.
+52, X</a>.</strong></p>
+<blockquote>
+<p>X - suspender a execução, no todo ou em parte, de lei declarada
+inconstitucional por decisão definitiva do Supremo Tribunal Federal;</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art125" data-k="cf:125" data-u="§ 2º">art.
+125, § 2º</a>.</strong></p>
+<blockquote>
+<p>§ 2º Cabe aos Estados a instituição de representação de
+inconstitucionalidade de leis ou atos normativos estaduais ou municipais
+em face da Constituição Estadual, vedada a atribuição da legitimação
+para agir a um único órgão.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art948" data-k="cpc:948" data-u="">CPC,
+art. 948</a>.</strong></p>
+<blockquote>
+<p>Art. 948. Arguida, em controle difuso, a inconstitucionalidade de lei
+ou de ato normativo do poder público, o relator, após ouvir o Ministério
+Público e as partes, submeterá a questão à turma ou à câmara à qual
+competir o conhecimento do processo.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art949" data-k="cpc:949" data-u="">CPC,
+art. 949</a>.</strong></p>
+<blockquote>
+<p>Art. 949. Se a arguição for:</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art950" data-k="cpc:950" data-u="">CPC,
+art. 950</a>.</strong></p>
+<blockquote>
+<p>Art. 950. Remetida cópia do acórdão a todos os juízes, o presidente
+do tribunal designará a sessão de julgamento.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art525" data-k="cpc:525" data-u="§ 12">CPC,
+art. 525, § 12</a>.</strong></p>
+<blockquote>
+<p>§ 12. Para efeito do disposto no inciso III do § 1º deste artigo,
+considera-se também inexigível a obrigação reconhecida em título
+executivo judicial fundado em lei ou ato normativo considerado
+inconstitucional pelo Supremo Tribunal Federal, ou fundado em aplicação
+ou interpretação da lei ou do ato normativo tido pelo Supremo Tribunal
+Federal como incompatível com a Constituição Federal, em controle de
+constitucionalidade concentrado ou difuso.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art525" data-k="cpc:525" data-u="§ 13">CPC,
+art. 525, § 13</a>.</strong></p>
+<blockquote>
+<p>§ 13. No caso do § 12, os efeitos da decisão do Supremo Tribunal
+Federal poderão ser modulados no tempo, em atenção à segurança
+jurídica.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art525" data-k="cpc:525" data-u="§ 14">CPC,
+art. 525, § 14</a>.</strong></p>
+<blockquote>
+<p>§ 14. A decisão do Supremo Tribunal Federal referida no § 12 deve ser
+anterior ao trânsito em julgado da decisão exequenda.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art525" data-k="cpc:525" data-u="§ 15">CPC,
+art. 525, § 15</a>.</strong></p>
+<blockquote>
+<p>§ 15. Se a decisão referida no § 12 for proferida após o trânsito em
+julgado da decisão exequenda, caberá ação rescisória, cujo prazo será
+contado do trânsito em julgado da decisão proferida pelo Supremo
+Tribunal Federal.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art535" data-k="cpc:535" data-u="§ 5º">CPC,
+art. 535, § 5º</a>.</strong></p>
+<blockquote>
+<p>§ 5º Para efeito do disposto no inciso III do caput deste artigo,
+considera-se também inexigível a obrigação reconhecida em título
+executivo judicial fundado em lei ou ato normativo considerado
+inconstitucional pelo Supremo Tribunal Federal, ou fundado em aplicação
+ou interpretação da lei ou do ato normativo tido pelo Supremo Tribunal
+Federal como incompatível com a Constituição Federal, em controle de
+constitucionalidade concentrado ou difuso.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art535" data-k="cpc:535" data-u="§ 6º">CPC,
+art. 535, § 6º</a>.</strong></p>
+<blockquote>
+<p>§ 6º No caso do § 5º, os efeitos da decisão do Supremo Tribunal
+Federal poderão ser modulados no tempo, de modo a favorecer a segurança
+jurídica.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art535" data-k="cpc:535" data-u="§ 7º">CPC,
+art. 535, § 7º</a>.</strong></p>
+<blockquote>
+<p>§ 7º A decisão do Supremo Tribunal Federal referida no § 5º deve ter
+sido proferida antes do trânsito em julgado da decisão exequenda.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art535" data-k="cpc:535" data-u="§ 8º">CPC,
+art. 535, § 8º</a>.</strong></p>
+<blockquote>
+<p>§ 8º Se a decisão referida no § 5º for proferida após o trânsito em
+julgado da decisão exequenda, caberá ação rescisória, cujo prazo será
+contado do trânsito em julgado da decisão proferida pelo Supremo
+Tribunal Federal.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art1035" data-k="cpc:1035" data-u="">CPC,
+art. 1035</a>.</strong></p>
+<blockquote>
+<p>Art. 1.035. O Supremo Tribunal Federal, em decisão irrecorrível, não
+conhecerá do recurso extraordinário quando a questão constitucional nele
+versada não tiver repercussão geral, nos termos deste artigo.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art1036" data-k="cpc:1036" data-u="">CPC,
+art. 1036</a>.</strong></p>
+<blockquote>
+<p>Art. 1.036. Sempre que houver multiplicidade de recursos
+extraordinários ou especiais com fundamento em idêntica questão de
+direito, haverá afetação para julgamento de acordo com as disposições
+desta Subseção, observado o disposto no Regimento Interno do Supremo
+Tribunal Federal e no do Superior Tribunal de Justiça.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art1037" data-k="cpc:1037" data-u="">CPC,
+art. 1037</a>.</strong></p>
+<blockquote>
+<p>Art. 1.037. Selecionados os recursos, o relator, no tribunal
+superior, constatando a presença do pressuposto do caput do art. 1.036,
+proferirá decisão de afetação, na qual:</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art1038" data-k="cpc:1038" data-u="">CPC,
+art. 1038</a>.</strong></p>
+<blockquote>
+<p>Art. 1.038. O relator poderá:</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art1039" data-k="cpc:1039" data-u="">CPC,
+art. 1039</a>.</strong></p>
+<blockquote>
+<p>Art. 1.039. Decididos os recursos afetados, os órgãos colegiados
+declararão prejudicados os demais recursos versando sobre idêntica
+controvérsia ou os decidirão aplicando a tese firmada.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art1040" data-k="cpc:1040" data-u="">CPC,
+art. 1040</a>.</strong></p>
+<blockquote>
+<p>Art. 1.040. Publicado o acórdão paradigma:</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art1041" data-k="cpc:1041" data-u="">CPC,
+art. 1041</a>.</strong></p>
+<blockquote>
+<p>Art. 1.041. Mantido o acórdão divergente pelo tribunal de origem, o
+recurso especial ou extraordinário será remetido ao respectivo tribunal
+superior, na forma do art. 1.036, § 1º.</p>
+</blockquote>
 <p><strong>Súmulas e teses:</strong></p>
 <p><strong>SV 10</strong> – viola a reserva de plenário a decisão de
 órgão fracionário que afasta a incidência da lei sem declarar a

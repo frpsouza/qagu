@@ -10,6 +10,35 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, arts. 92 a 126 (EC 45/2004; CNJ no art. 103-B; quarentena no art. 95, parágrafo único, V; competências nos arts. 102, 105, 109 e 114), 127 a 130-A (MP) e **131–132** (Advocacia Pública); **LC 73/1993** (Lei Orgânica da AGU; ver também Legislação da AGU).
 
+**Texto dos dispositivos citados.**
+
+**CF, art. 95, parágrafo único.**
+
+> Parágrafo único. Aos juízes é vedado:
+>
+> I - exercer, ainda que em disponibilidade, outro cargo ou função, salvo uma de magistério;
+>
+> II - receber, a qualquer título ou pretexto, custas ou participação em processo;
+>
+> III - dedicar-se à atividade político-partidária.
+>
+> IV - receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei;
+>
+> V - exercer a advocacia no juízo ou tribunal do qual se afastou, antes de decorridos três anos do afastamento do cargo por aposentadoria ou exoneração.
+
+**CF, art. 103-B.**
+
+> Art. 103-B. O Conselho Nacional de Justiça compõe-se de 15 (quinze) membros com mandato de 2 (dois) anos, admitida 1 (uma) recondução, sendo:
+
+**CF, art. 131.**
+
+> Art. 131. A Advocacia-Geral da União é a instituição que, diretamente ou através de órgão vinculado, representa a União, judicial e extrajudicialmente, cabendo-lhe, nos termos da lei complementar que dispuser sobre sua organização e funcionamento, as atividades de consultoria e assessoramento jurídico do Poder Executivo.
+
+**CF, art. 132.**
+
+> Art. 132. Os Procuradores dos Estados e do Distrito Federal, organizados em carreira, na qual o ingresso dependerá de concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as suas fases, exercerão a representação judicial e a consultoria jurídica das respectivas unidades federadas.
+
+
 **Súmulas e teses:**
 
 ADI 3.367: o CNJ é constitucional e não tem competência sobre o STF.

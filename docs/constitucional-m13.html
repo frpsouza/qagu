@@ -3,13 +3,14 @@
 – Tributação, ordem econômica e financeira, meio ambiente e indígenas –
 AGU</title>
 <style>
-:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
-:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
-:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84}
+:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578;--nota:#6e7787}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
 @media (prefers-color-scheme:dark){:root:not([data-tema=claro]):not([data-tema=sepia]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
 .tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
 .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
 .fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
 .passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
 .passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .passo a:hover{color:var(--ac)}
@@ -68,7 +69,7 @@ a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei p.inc{padding-left:1rem}
 #pop-lei p.ali{padding-left:2rem}
 #pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
-#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 28/11/2026, 16:10:36</p><div class="wrap">
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 29/11/2026, 12:59:42</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a
 href="#m13--tributação-ordem-econômica-e-financeira-meio-ambiente-e-indígenas"
@@ -79,10 +80,10 @@ indígenas</a></li>
 id="m13--tributação-ordem-econômica-e-financeira-meio-ambiente-e-indígenas">M13
 – Tributação, ordem econômica e financeira, meio ambiente e
 indígenas</h1><nav class="passo"><a class="ant" href="constitucional-m12.html" title="Módulo anterior: M12 – Administração pública e servidores na Constituição">← Módulo anterior: M12 – Administração pública e servidores na Constituição</a></nav>
-<p>Módulo do <a href="direito-constitucional.html">Plano de estudos –
+<p class="nota">Módulo do <a href="direito-constitucional.html">Plano de estudos –
 Direito Constitucional</a> (Advogado da União). Cronograma, incidência
 da banca e lista de módulos estão no plano.</p>
-<p>Convenções: <strong>CF</strong> = Constituição de 1988;
+<p class="nota">Convenções: <strong>CF</strong> = Constituição de 1988;
 <strong>SV</strong> = súmula vinculante; <strong>Súm.</strong> = súmula
 do STF; <strong>Tema</strong> = tese de repercussão geral do STF. Para
 as questões: código do Qconcursos, ano e o tema cobrado em uma linha.
@@ -116,6 +117,109 @@ a
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art101" data-k="adct:101" data-u="">101</a>
 a
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art107a" data-k="adct:107-A" data-u="">107-A</a>.</p>
+<p><strong>Texto dos dispositivos citados.</strong></p>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art100" data-k="cf:100" data-u="">art.
+100</a>.</strong></p>
+<blockquote>
+<p>Art. 100. Os pagamentos devidos pelas Fazendas Públicas Federal,
+Estaduais, Distrital e Municipais, em virtude de sentença judiciária,
+far-se-ão exclusivamente na ordem cronológica de apresentação dos
+precatórios e à conta dos créditos respectivos, proibida a designação de
+casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais
+abertos para este fim..</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art150" data-k="cf:150" data-u="">art.
+150</a>.</strong></p>
+<blockquote>
+<p>Art. 150. Sem prejuízo de outras garantias asseguradas ao
+contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos
+Municípios:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art151" data-k="cf:151" data-u="">art.
+151</a>.</strong></p>
+<blockquote>
+<p>Art. 151. É vedado à União:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art152" data-k="cf:152" data-u="">art.
+152</a>.</strong></p>
+<blockquote>
+<p>Art. 152. É vedado aos Estados, ao Distrito Federal e aos Municípios
+estabelecer diferença tributária entre bens e serviços, de qualquer
+natureza, em razão de sua procedência ou destino.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art176" data-k="cf:176" data-u="">art.
+176</a>.</strong></p>
+<blockquote>
+<p>Art. 176. As jazidas, em lavra ou não, e demais recursos minerais e
+os potenciais de energia hidráulica constituem propriedade distinta da
+do solo, para efeito de exploração ou aproveitamento, e pertencem à
+União, garantida ao concessionário a propriedade do produto da
+lavra.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art177" data-k="cf:177" data-u="">art.
+177</a>.</strong></p>
+<blockquote>
+<p>Art. 177. Constituem monopólio da União:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art184" data-k="cf:184" data-u="">art.
+184</a>.</strong></p>
+<blockquote>
+<p>Art. 184. Compete à União desapropriar por interesse social, para
+fins de reforma agrária, o imóvel rural que não esteja cumprindo sua
+função social, mediante prévia e justa indenização em títulos da dívida
+agrária, com cláusula de preservação do valor real, resgatáveis no prazo
+de até vinte anos, a partir do segundo ano de sua emissão, e cuja
+utilização será definida em lei.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art185" data-k="cf:185" data-u="">art.
+185</a>.</strong></p>
+<blockquote>
+<p>Art. 185. São insuscetíveis de desapropriação para fins de reforma
+agrária:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art186" data-k="cf:186" data-u="">art.
+186</a>.</strong></p>
+<blockquote>
+<p>Art. 186. A função social é cumprida quando a propriedade rural
+atende, simultaneamente, segundo critérios e graus de exigência
+estabelecidos em lei, aos seguintes requisitos:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art225" data-k="cf:225" data-u="">art.
+225</a>.</strong></p>
+<blockquote>
+<p>Art. 225. Todos têm direito ao meio ambiente ecologicamente
+equilibrado, bem de uso comum do povo e essencial à sadia qualidade de
+vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo
+e preservá- lo para as presentes e futuras gerações.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art231" data-k="cf:231" data-u="">art.
+231</a>.</strong></p>
+<blockquote>
+<p>Art. 231. São reconhecidos aos índios sua organização social,
+costumes, línguas, crenças e tradições, e os direitos originários sobre
+as terras que tradicionalmente ocupam, competindo à União demarcá-las,
+proteger e fazer respeitar todos os seus bens. Regulamento</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art232" data-k="cf:232" data-u="">art.
+232</a>.</strong></p>
+<blockquote>
+<p>Art. 232. Os índios, suas comunidades e organizações são partes
+legítimas para ingressar em juízo em defesa de seus direitos e
+interesses, intervindo o Ministério Público em todos os atos do
+processo.</p>
+</blockquote>
 <p><strong>Súmulas e teses:</strong></p>
 <p>Tributário: <strong>SV 8, 19, 21, 28, 29, 31, 41, 48, 50, 52, 57 e
 58</strong>; <strong>Tema 402</strong> (RE 601.392, imunidade recíproca

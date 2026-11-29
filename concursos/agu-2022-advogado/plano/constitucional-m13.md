@@ -10,6 +10,57 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, arts. 145 a 162 (limitações nos arts. 150 a 152; **EC 132/2023**, reforma tributária com IBS, CBS e Imposto Seletivo, regulamentada pela LC 214/2025); 163 a 169 (finanças; precatórios no art. 100); 170 a 192 (minas e potenciais hidráulicos no art. 176; monopólios no art. 177; reforma agrária nos arts. 184 a 186); 225; 231–232; ADCT, arts. 101 a 107-A.
 
+**Texto dos dispositivos citados.**
+
+**CF, art. 100.**
+
+> Art. 100. Os pagamentos devidos pelas Fazendas Públicas Federal, Estaduais, Distrital e Municipais, em virtude de sentença judiciária, far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos créditos respectivos, proibida a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para este fim..
+
+**CF, art. 150.**
+
+> Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+
+**CF, art. 151.**
+
+> Art. 151. É vedado à União:
+
+**CF, art. 152.**
+
+> Art. 152. É vedado aos Estados, ao Distrito Federal e aos Municípios estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino.
+
+**CF, art. 176.**
+
+> Art. 176. As jazidas, em lavra ou não, e demais recursos minerais e os potenciais de energia hidráulica constituem propriedade distinta da do solo, para efeito de exploração ou aproveitamento, e pertencem à União, garantida ao concessionário a propriedade do produto da lavra.
+
+**CF, art. 177.**
+
+> Art. 177. Constituem monopólio da União:
+
+**CF, art. 184.**
+
+> Art. 184. Compete à União desapropriar por interesse social, para fins de reforma agrária, o imóvel rural que não esteja cumprindo sua função social, mediante prévia e justa indenização em títulos da dívida agrária, com cláusula de preservação do valor real, resgatáveis no prazo de até vinte anos, a partir do segundo ano de sua emissão, e cuja utilização será definida em lei.
+
+**CF, art. 185.**
+
+> Art. 185. São insuscetíveis de desapropriação para fins de reforma agrária:
+
+**CF, art. 186.**
+
+> Art. 186. A função social é cumprida quando a propriedade rural atende, simultaneamente, segundo critérios e graus de exigência estabelecidos em lei, aos seguintes requisitos:
+
+**CF, art. 225.**
+
+> Art. 225. Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá- lo para as presentes e futuras gerações.
+
+**CF, art. 231.**
+
+> Art. 231. São reconhecidos aos índios sua organização social, costumes, línguas, crenças e tradições, e os direitos originários sobre as terras que tradicionalmente ocupam, competindo à União demarcá-las, proteger e fazer respeitar todos os seus bens. Regulamento
+
+**CF, art. 232.**
+
+> Art. 232. Os índios, suas comunidades e organizações são partes legítimas para ingressar em juízo em defesa de seus direitos e interesses, intervindo o Ministério Público em todos os atos do processo.
+
+
 **Súmulas e teses:**
 
 Tributário: **SV 8, 19, 21, 28, 29, 31, 41, 48, 50, 52, 57 e 58**; **Tema 402** (RE 601.392, imunidade recíproca dos Correios). MP pode instituir ou majorar imposto, com a eficácia do art. 62, § 2º.

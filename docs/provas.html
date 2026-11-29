@@ -2,13 +2,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Provas
 oficiais – AGU</title>
 <style>
-:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
-:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
-:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84}
+:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578;--nota:#6e7787}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
 @media (prefers-color-scheme:dark){:root:not([data-tema=claro]):not([data-tema=sepia]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
 .tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
 .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
 .fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
 .passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
 .passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .passo a:hover{color:var(--ac)}
@@ -67,7 +68,7 @@ a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei p.inc{padding-left:1rem}
 #pop-lei p.ali{padding-left:2rem}
 #pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
-#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html" class=ativo>Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 28/11/2026, 16:10:36</p><div class="wrap">
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html" class=ativo>Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 29/11/2026, 12:59:42</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#provas-oficiais-e-gabaritos-definitivos"
 id="toc-provas-oficiais-e-gabaritos-definitivos">Provas oficiais e

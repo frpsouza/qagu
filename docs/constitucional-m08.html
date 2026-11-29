@@ -2,13 +2,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>M8
 – Direitos políticos, processo eleitoral e partidos – AGU</title>
 <style>
-:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
-:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
-:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84}
+:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578;--nota:#6e7787}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
 @media (prefers-color-scheme:dark){:root:not([data-tema=claro]):not([data-tema=sepia]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
 .tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
 .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
 .fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
 .passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
 .passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .passo a:hover{color:var(--ac)}
@@ -67,7 +68,7 @@ a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei p.inc{padding-left:1rem}
 #pop-lei p.ali{padding-left:2rem}
 #pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
-#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 28/11/2026, 16:10:36</p><div class="wrap">
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 29/11/2026, 12:59:42</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#m8--direitos-políticos-processo-eleitoral-e-partidos"
 id="toc-m8--direitos-políticos-processo-eleitoral-e-partidos">M8 –
@@ -75,10 +76,10 @@ Direitos políticos, processo eleitoral e partidos</a></li>
 </ul></nav><main><h1
 id="m8--direitos-políticos-processo-eleitoral-e-partidos">M8 – Direitos
 políticos, processo eleitoral e partidos</h1><nav class="passo"><a class="ant" href="constitucional-m07.html" title="Módulo anterior: M7 – Direitos sociais, saúde, SUS e princípios do trabalho">← Módulo anterior: M7 – Direitos sociais, saúde, SUS e princípios do trabalho</a><a class="prox" href="constitucional-m09.html" title="Próximo módulo: M9 – Federação: repartição de competências, União, estados e intervenção">Próximo módulo: M9 – Federação: repartição de competências, União, estados e intervenção →</a></nav>
-<p>Módulo do <a href="direito-constitucional.html">Plano de estudos –
+<p class="nota">Módulo do <a href="direito-constitucional.html">Plano de estudos –
 Direito Constitucional</a> (Advogado da União). Cronograma, incidência
 da banca e lista de módulos estão no plano.</p>
-<p>Convenções: <strong>CF</strong> = Constituição de 1988;
+<p class="nota">Convenções: <strong>CF</strong> = Constituição de 1988;
 <strong>SV</strong> = súmula vinculante; <strong>Súm.</strong> = súmula
 do STF; <strong>Tema</strong> = tese de repercussão geral do STF. Para
 as questões: código do Qconcursos, ano e o tema cobrado em uma linha.
@@ -100,6 +101,87 @@ a
 a
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9504.htm#art78" data-k="l9504:78" data-u="">78</a>
 (condutas vedadas); Lei 14.208/2021 (federações partidárias).</p>
+<p><strong>Texto dos dispositivos citados.</strong></p>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="">art.
+14</a>.</strong></p>
+<blockquote>
+<p>Art. 14. A soberania popular será exercida pelo sufrágio universal e
+pelo voto direto e secreto, com valor igual para todos, e, nos termos da
+lei, mediante:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art15" data-k="cf:15" data-u="">art.
+15</a>.</strong></p>
+<blockquote>
+<p>Art. 15. É vedada a cassação de direitos políticos, cuja perda ou
+suspensão só se dará nos casos de:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art16" data-k="cf:16" data-u="">art.
+16</a>.</strong></p>
+<blockquote>
+<p>Art. 16. A lei que alterar o processo eleitoral entrará em vigor na
+data de sua publicação, não se aplicando à eleição que ocorra até um ano
+da data de sua vigência.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art17" data-k="cf:17" data-u="">art.
+17</a>.</strong></p>
+<blockquote>
+<p>Art. 17. É livre a criação, fusão, incorporação e extinção de
+partidos políticos, resguardados a soberania nacional, o regime
+democrático, o pluripartidarismo, os direitos fundamentais da pessoa
+humana e observados os seguintes preceitos: Regulamento</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9504.htm#art73" data-k="l9504:73" data-u="">Lei
+9.504/1997, art. 73</a>.</strong></p>
+<blockquote>
+<p>Art. 73. São proibidas aos agentes públicos, servidores ou não, as
+seguintes condutas tendentes a afetar a igualdade de oportunidades entre
+candidatos nos pleitos eleitorais:</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9504.htm#art74" data-k="l9504:74" data-u="">Lei
+9.504/1997, art. 74</a>.</strong></p>
+<blockquote>
+<p>Art. 74. Configura abuso de autoridade, para os fins do disposto no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp64.htm#art22" data-k="lc64:22" data-u="">art.
+22</a> da Lei Complementar nº 64, de 18 de maio de 1990, a infringência
+do disposto no § 1º do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="">art.
+37</a> da Constituição Federal, ficando o responsável, se candidato,
+sujeito ao cancelamento do registro ou do diploma.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9504.htm#art75" data-k="l9504:75" data-u="">Lei
+9.504/1997, art. 75</a>.</strong></p>
+<blockquote>
+<p>Art. 75. Nos três meses que antecederem as eleições, na realização de
+inaugurações é vedada a contratação de shows artísticos pagos com
+recursos públicos.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9504.htm#art76" data-k="l9504:76" data-u="">Lei
+9.504/1997, art. 76</a>.</strong></p>
+<blockquote>
+<p>Art. 76. O ressarcimento das despesas com o uso de transporte oficial
+pelo Presidente da República e sua comitiva em campanha eleitoral será
+de responsabilidade do partido político ou coligação a que esteja
+vinculado.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9504.htm#art77" data-k="l9504:77" data-u="">Lei
+9.504/1997, art. 77</a>.</strong></p>
+<blockquote>
+<p>Art. 77. É proibido a qualquer candidato comparecer, nos 3 (três)
+meses que precedem o pleito, a inaugurações de obras públicas.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9504.htm#art78" data-k="l9504:78" data-u="">Lei
+9.504/1997, art. 78</a>.</strong></p>
+<blockquote>
+<p>Art. 78. A aplicação das sanções cominadas no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art73" data-k="cf:73" data-u="">art.
+73</a>, §§ 4º e 5º, dar-se-á sem prejuízo de outras de caráter
+constitucional, administrativo ou disciplinar fixadas pelas demais leis
+vigentes.</p>
+</blockquote>
 <p><strong>Jurisprudência:</strong> ADCs 29 e 30 e ADI 4.578 (Ficha
 Limpa é constitucional e alcança fatos anteriores); ADI 5.081 (perda do
 mandato por infidelidade não se aplica a cargos majoritários); ADI 4.650

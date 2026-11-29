@@ -10,6 +10,49 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, art. 5º, LXVIII a LXXIII, e art. 129, III; **Lei 12.016/2009** (MS), **Lei 13.300/2016** (MI), **Lei 9.507/1997** (HD), **Lei 4.717/1965** (ação popular, art. 6º, § 3º: a pessoa jurídica pode deixar de contestar e atuar ao lado do autor), **Lei 7.347/1985** (ACP).
 
+**Texto dos dispositivos citados.**
+
+**CF, art. 5, LXVIII.**
+
+> LXVIII - conceder-se-á "habeas-corpus" sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder;
+
+**CF, art. 5, LXIX.**
+
+> LXIX - conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por "habeas-corpus" ou "habeas-data", quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público;
+
+**CF, art. 5, LXX.**
+
+> LXX - o mandado de segurança coletivo pode ser impetrado por:
+>
+> a) partido político com representação no Congresso Nacional;
+>
+> b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados;
+
+**CF, art. 5, LXXI.**
+
+> LXXI - conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania;
+
+**CF, art. 5, LXXII.**
+
+> LXXII - conceder-se-á "habeas-data":
+>
+> a) para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público;
+>
+> b) para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo;
+
+**CF, art. 5, LXXIII.**
+
+> LXXIII - qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência;
+
+**CF, art. 129, III.**
+
+> III - promover o inquérito civil e a ação civil pública, para a proteção do patrimônio público e social, do meio ambiente e de outros interesses difusos e coletivos;
+
+**Lei 4.717/1965, art. 6, § 3º.**
+
+> § 3º A pessoas jurídica de direito público ou de direito privado, cujo ato seja objeto de impugnação, poderá abster-se de contestar o pedido, ou poderá atuar ao lado do autor, desde que isso se afigure útil ao interesse público, a juízo do respectivo representante legal ou dirigente.
+
+
 **Súmulas e teses:**
 
 HC: **Súm. 691** (contra decisão de relator que indefere liminar em tribunal superior), **693** (pena de multa), **694** (exclusão de militar, perda de patente ou de função), **695** (pena já extinta). HC coletivo: HC 143.641 (gestantes e mães presas).

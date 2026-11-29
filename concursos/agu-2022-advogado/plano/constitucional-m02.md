@@ -10,6 +10,49 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, art. 60 (iniciativa; limites circunstanciais no § 1º; quórum de 3/5 em dois turnos no § 2º; cláusulas pétreas no § 4º; irrepetibilidade na mesma sessão legislativa no § 5º); art. 25 e ADCT, art. 11 (poder decorrente); ADCT, art. 3º (revisão).
 
+**Texto dos dispositivos citados.**
+
+**CF, art. 60.**
+
+> Art. 60. A Constituição poderá ser emendada mediante proposta:
+
+**CF, art. 60, § 1º.**
+
+> § 1º A Constituição não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio.
+
+**CF, art. 60, § 2º.**
+
+> § 2º A proposta será discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros.
+
+**CF, art. 60, § 4º.**
+
+> § 4º Não será objeto de deliberação a proposta de emenda tendente a abolir:
+>
+> I - a forma federativa de Estado;
+>
+> II - o voto direto, secreto, universal e periódico;
+>
+> III - a separação dos Poderes;
+>
+> IV - os direitos e garantias individuais.
+
+**CF, art. 60, § 5º.**
+
+> § 5º A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa.
+
+**CF, art. 25.**
+
+> Art. 25. Os Estados organizam-se e regem-se pelas Constituições e leis que adotarem, observados os princípios desta Constituição.
+
+**ADCT, art. 11.**
+
+> Art. 11. Cada Assembléia Legislativa, com poderes constituintes, elaborará a Constituição do Estado, no prazo de um ano, contado da promulgação da Constituição Federal, obedecidos os princípios desta.
+
+**ADCT, art. 3.**
+
+> Art. 3º. A revisão constitucional será realizada após cinco anos, contados da promulgação da Constituição, pelo voto da maioria absoluta dos membros do Congresso Nacional, em sessão unicameral.
+
+
 **Jurisprudência:**
 
 ADI 939 (IPMF): uma emenda constitucional pode ser declarada inconstitucional, e a anterioridade tributária é cláusula pétrea (garantia individual fora do art. 5º).

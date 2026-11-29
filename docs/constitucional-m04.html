@@ -2,13 +2,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>M4
 – Controle concentrado: ADI, ADO, ADC, ADPF – AGU</title>
 <style>
-:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
-:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
-:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84}
+:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578;--nota:#6e7787}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
 @media (prefers-color-scheme:dark){:root:not([data-tema=claro]):not([data-tema=sepia]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
 .tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
 .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
 .fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
 .passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
 .passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .passo a:hover{color:var(--ac)}
@@ -67,17 +68,17 @@ a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei p.inc{padding-left:1rem}
 #pop-lei p.ali{padding-left:2rem}
 #pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
-#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 28/11/2026, 16:10:36</p><div class="wrap">
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 29/11/2026, 12:59:42</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#m4--controle-concentrado-adi-ado-adc-adpf"
 id="toc-m4--controle-concentrado-adi-ado-adc-adpf">M4 – Controle
 concentrado: ADI, ADO, ADC, ADPF</a></li>
 </ul></nav><main><h1 id="m4--controle-concentrado-adi-ado-adc-adpf">M4 –
 Controle concentrado: ADI, ADO, ADC, ADPF</h1><nav class="passo"><a class="ant" href="constitucional-m03.html" title="Módulo anterior: M3 – Controle de constitucionalidade: sistemas, controle difuso e papel do AGU">← Módulo anterior: M3 – Controle de constitucionalidade: sistemas, controle difuso e papel do AGU</a><a class="prox" href="constitucional-m05.html" title="Próximo módulo: M5 – Teoria dos direitos fundamentais e direitos individuais">Próximo módulo: M5 – Teoria dos direitos fundamentais e direitos individuais →</a></nav>
-<p>Módulo do <a href="direito-constitucional.html">Plano de estudos –
+<p class="nota">Módulo do <a href="direito-constitucional.html">Plano de estudos –
 Direito Constitucional</a> (Advogado da União). Cronograma, incidência
 da banca e lista de módulos estão no plano.</p>
-<p>Convenções: <strong>CF</strong> = Constituição de 1988;
+<p class="nota">Convenções: <strong>CF</strong> = Constituição de 1988;
 <strong>SV</strong> = súmula vinculante; <strong>Súm.</strong> = súmula
 do STF; <strong>Tema</strong> = tese de repercussão geral do STF. Para
 as questões: código do Qconcursos, ano e o tema cobrado em uma linha.
@@ -104,6 +105,260 @@ redução de texto); <strong>Lei 9.882/1999</strong> (ADPF): arts.
 (autônoma e incidental; direito municipal e pré-constitucional), 4º, §
 1º (subsidiariedade), 5º, 10 e 11. Histórico: a ADC surgiu com a EC
 3/1993, e a EC 45/2004 unificou os legitimados de ADI e ADC.</p>
+<p><strong>Texto dos dispositivos citados.</strong></p>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="I, a">art.
+102, I, "a"</a>.</strong></p>
+<blockquote>
+<p>I - processar e julgar, originariamente:</p>
+<p>a) a ação direta de inconstitucionalidade de lei ou ato normativo
+federal ou estadual e a ação declaratória de constitucionalidade de lei
+ou ato normativo federal;</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="§ 1º">art.
+102, § 1º</a>.</strong></p>
+<blockquote>
+<p>§ 1º A argüição de descumprimento de preceito fundamental, decorrente
+desta Constituição, será apreciada pelo Supremo Tribunal Federal, na
+forma da lei. (Transformado em § 1º pela Emenda Constitucional nº 3, de
+17/03/93)</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art103" data-k="cf:103" data-u="">art.
+103</a>.</strong></p>
+<blockquote>
+<p>Art. 103. Podem propor a ação direta de inconstitucionalidade e a
+ação declaratória de constitucionalidade:</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art2" data-k="l9868:2" data-u="">Lei
+9.868/1999, art. 2</a>.</strong></p>
+<blockquote>
+<p>Art. 2º Podem propor a ação direta de inconstitucionalidade:</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art5" data-k="l9868:5" data-u="">Lei
+9.868/1999, art. 5</a>.</strong></p>
+<blockquote>
+<p>Art. 5º Proposta a ação direta, não se admitirá desistência.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art7" data-k="l9868:7" data-u="">Lei
+9.868/1999, art. 7</a>.</strong></p>
+<blockquote>
+<p>Art. 7º Não se admitirá intervenção de terceiros no processo de ação
+direta de inconstitucionalidade.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art7" data-k="l9868:7" data-u="§ 2º">Lei
+9.868/1999, art. 7, § 2º</a>.</strong></p>
+<blockquote>
+<p>§ 2º O relator, considerando a relevância da matéria e a
+representatividade dos postulantes, poderá, por despacho irrecorrível,
+admitir, observado o prazo fixado no parágrafo anterior, a manifestação
+de outros órgãos ou entidades.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art10" data-k="l9868:10" data-u="">Lei
+9.868/1999, art. 10</a>.</strong></p>
+<blockquote>
+<p>Art. 10. Salvo no período de recesso, a medida cautelar na ação
+direta será concedida por decisão da maioria absoluta dos membros do
+Tribunal, observado o disposto no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="">art.
+22</a>, após a audiência dos órgãos ou autoridades dos quais emanou a
+lei ou ato normativo impugnado, que deverão pronunciar-se no prazo de
+cinco dias.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art11" data-k="l9868:11" data-u="">Lei
+9.868/1999, art. 11</a>.</strong></p>
+<blockquote>
+<p>Art. 11. Concedida a medida cautelar, o Supremo Tribunal Federal fará
+publicar em seção especial do Diário Oficial da União e do Diário da
+Justiça da União a parte dispositiva da decisão, no prazo de dez dias,
+devendo solicitar as informações à autoridade da qual tiver emanado o
+ato, observando-se, no que couber, o procedimento estabelecido na Seção
+I deste Capítulo.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art12" data-k="l9868:12" data-u="">Lei
+9.868/1999, art. 12</a>.</strong></p>
+<blockquote>
+<p>Art. 12. Havendo pedido de medida cautelar, o relator, em face da
+relevância da matéria e de seu especial significado para a ordem social
+e a segurança jurídica, poderá, após a prestação das informações, no
+prazo de dez dias, e a manifestação do Advogado-Geral da União e do
+Procurador-Geral da República, sucessivamente, no prazo de cinco dias,
+submeter o processo diretamente ao Tribunal, que terá a faculdade de
+julgar definitivamente a ação.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art13" data-k="l9868:13" data-u="">Lei
+9.868/1999, art. 13</a>.</strong></p>
+<blockquote>
+<p>Art. 13. Podem propor a ação declaratória de constitucionalidade de
+lei ou ato normativo federal:</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art21" data-k="l9868:21" data-u="">Lei
+9.868/1999, art. 21</a>.</strong></p>
+<blockquote>
+<p>Art. 21. O Supremo Tribunal Federal, por decisão da maioria absoluta
+de seus membros, poderá deferir pedido de medida cautelar na ação
+declaratória de constitucionalidade, consistente na determinação de que
+os juízes e os Tribunais suspendam o julgamento dos processos que
+envolvam a aplicação da lei ou do ato normativo objeto da ação até seu
+julgamento definitivo.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art22" data-k="l9868:22" data-u="">Lei
+9.868/1999, art. 22</a>.</strong></p>
+<blockquote>
+<p>Art. 22. A decisão sobre a constitucionalidade ou a
+inconstitucionalidade da lei ou do ato normativo somente será tomada se
+presentes na sessão pelo menos oito Ministros.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art23" data-k="l9868:23" data-u="">Lei
+9.868/1999, art. 23</a>.</strong></p>
+<blockquote>
+<p>Art. 23. Efetuado o julgamento, proclamar-se-á a constitucionalidade
+ou a inconstitucionalidade da disposição ou da norma impugnada se num ou
+noutro sentido se tiverem manifestado pelo menos seis Ministros, quer se
+trate de ação direta de inconstitucionalidade ou de ação declaratória de
+constitucionalidade.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art26" data-k="l9868:26" data-u="">Lei
+9.868/1999, art. 26</a>.</strong></p>
+<blockquote>
+<p>Art. 26. A decisão que declara a constitucionalidade ou a
+inconstitucionalidade da lei ou do ato normativo em ação direta ou em
+ação declaratória é irrecorrível, ressalvada a interposição de embargos
+declaratórios, não podendo, igualmente, ser objeto de ação
+rescisória.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art27" data-k="l9868:27" data-u="">Lei
+9.868/1999, art. 27</a>.</strong></p>
+<blockquote>
+<p>Art. 27. Ao declarar a inconstitucionalidade de lei ou ato normativo,
+e tendo em vista razões de segurança jurídica ou de excepcional
+interesse social, poderá o Supremo Tribunal Federal, por maioria de dois
+terços de seus membros, restringir os efeitos daquela declaração ou
+decidir que ela só tenha eficácia a partir de seu trânsito em julgado ou
+de outro momento que venha a ser fixado.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art12a" data-k="l9868:12-A" data-u="">Lei
+9.868/1999, art. 12-A</a>.</strong></p>
+<blockquote>
+<p>Art. 12-A. Podem propor a ação direta de inconstitucionalidade por
+omissão os legitimados à propositura da ação direta de
+inconstitucionalidade e da ação declaratória de
+constitucionalidade..</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art12b" data-k="l9868:12-B" data-u="">Lei
+9.868/1999, art. 12-B</a>.</strong></p>
+<blockquote>
+<p>Art. 12-B. A petição indicará:.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art12c" data-k="l9868:12-C" data-u="">Lei
+9.868/1999, art. 12-C</a>.</strong></p>
+<blockquote>
+<p>Art. 12-C. A petição inicial inepta, não fundamentada, e a
+manifestamente improcedente serão liminarmente indeferidas pelo
+relator..</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art12d" data-k="l9868:12-D" data-u="">Lei
+9.868/1999, art. 12-D</a>.</strong></p>
+<blockquote>
+<p>Art. 12-D. Proposta a ação direta de inconstitucionalidade por
+omissão, não se admitirá desistência..</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art12e" data-k="l9868:12-E" data-u="">Lei
+9.868/1999, art. 12-E</a>.</strong></p>
+<blockquote>
+<p>Art. 12-E. Aplicam-se ao procedimento da ação direta de
+inconstitucionalidade por omissão, no que couber, as disposições
+constantes da Seção I do Capítulo II desta Lei..</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art12f" data-k="l9868:12-F" data-u="">Lei
+9.868/1999, art. 12-F</a>.</strong></p>
+<blockquote>
+<p>Art. 12-F. Em caso de excepcional urgência e relevância da matéria, o
+Tribunal, por decisão da maioria absoluta de seus membros, observado o
+disposto no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="">art.
+22</a>, poderá conceder medida cautelar, após a audiência dos órgãos ou
+autoridades responsáveis pela omissão inconstitucional, que deverão
+pronunciar-se no prazo de 5 (cinco) dias..</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art12g" data-k="l9868:12-G" data-u="">Lei
+9.868/1999, art. 12-G</a>.</strong></p>
+<blockquote>
+<p>Art.12-G. Concedida a medida cautelar, o Supremo Tribunal Federal
+fará publicar, em seção especial do Diário Oficial da União e do Diário
+da Justiça da União, a parte dispositiva da decisão no prazo de 10 (dez)
+dias, devendo solicitar as informações à autoridade ou ao órgão
+responsável pela omissão inconstitucional, observando-se, no que couber,
+o procedimento estabelecido na Seção I do Capítulo II desta Lei..</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art12h" data-k="l9868:12-H" data-u="">Lei
+9.868/1999, art. 12-H</a>.</strong></p>
+<blockquote>
+<p>Art. 12-H. Declarada a inconstitucionalidade por omissão, com
+observância do disposto no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="">art.
+22</a>, será dada ciência ao Poder competente para a adoção das
+providências necessárias..</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art14" data-k="l9868:14" data-u="III">Lei
+9.868/1999, art. 14, III</a>.</strong></p>
+<blockquote>
+<p>III - a existência de controvérsia judicial relevante sobre a
+aplicação da disposição objeto da ação declaratória.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9868.htm#art28" data-k="l9868:28" data-u="parágrafo único">Lei
+9.868/1999, art. 28, parágrafo único</a>.</strong></p>
+<blockquote>
+<p>Parágrafo único. A declaração de constitucionalidade ou de
+inconstitucionalidade, inclusive a interpretação conforme a Constituição
+e a declaração parcial de inconstitucionalidade sem redução de texto,
+têm eficácia contra todos e efeito vinculante em relação aos órgãos do
+Poder Judiciário e à Administração Pública federal, estadual e
+municipal.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9882.htm#art1" data-k="l9882:1" data-u="">Lei
+9.882/1999, art. 1</a>.</strong></p>
+<blockquote>
+<p>Art. 1º A argüição prevista no § 1º do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="">art.
+102</a> da Constituição Federal será proposta perante o Supremo Tribunal
+Federal, e terá por objeto evitar ou reparar lesão a preceito
+fundamental, resultante de ato do Poder Público.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9882.htm#art4" data-k="l9882:4" data-u="§ 1º">Lei
+9.882/1999, art. 4, § 1º</a>.</strong></p>
+<blockquote>
+<p>§ 1º Não será admitida argüição de descumprimento de preceito
+fundamental quando houver qualquer outro meio eficaz de sanar a
+lesividade.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9882.htm#art5" data-k="l9882:5" data-u="">Lei
+9.882/1999, art. 5</a>.</strong></p>
+<blockquote>
+<p>Art. 5º O Supremo Tribunal Federal, por decisão da maioria absoluta
+de seus membros, poderá deferir pedido de medida liminar na argüição de
+descumprimento de preceito fundamental.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9882.htm#art10" data-k="l9882:10" data-u="">Lei
+9.882/1999, art. 10</a>.</strong></p>
+<blockquote>
+<p>Art. 10. Julgada a ação, far-se-á comunicação às autoridades ou
+órgãos responsáveis pela prática dos atos questionados, fixando-se as
+condições e o modo de interpretação e aplicação do preceito
+fundamental.</p>
+</blockquote>
+<p><strong><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9882.htm#art11" data-k="l9882:11" data-u="">Lei
+9.882/1999, art. 11</a>.</strong></p>
+<blockquote>
+<p>Art. 11. Ao declarar a inconstitucionalidade de lei ou ato normativo,
+no processo de argüição de descumprimento de preceito fundamental, e
+tendo em vista razões de segurança jurídica ou de excepcional interesse
+social, poderá o Supremo Tribunal Federal, por maioria de dois terços de
+seus membros, restringir os efeitos daquela declaração ou decidir que
+ela só tenha eficácia a partir de seu trânsito em julgado ou de outro
+momento que venha a ser fixado.</p>
+</blockquote>
 <p><strong>Súmulas e teses:</strong></p>
 <p><strong>Súm. 642</strong> – não cabe ADI contra lei distrital editada
 no exercício de competência municipal.</p>

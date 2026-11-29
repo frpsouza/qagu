@@ -10,6 +10,123 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, arts. 97 (reserva de plenário), 102, I, "a", e III, 102, § 2º, 102, § 3º (repercussão geral), 103, § 3º (AGU como curador da norma), 52, X, e 125, § 2º (controle estadual); CPC, arts. 948–950 (incidente de arguição), 525, §§ 12–15, e 535, §§ 5º–8º (título fundado em lei declarada inconstitucional), 1.035–1.041.
 
+**Texto dos dispositivos citados.**
+
+**CF, art. 97.**
+
+> Art. 97. Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público.
+
+**CF, art. 102, I, "a".**
+
+> I - processar e julgar, originariamente:
+>
+> a) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal;
+
+**CF, art. 102, III.**
+
+> III - julgar, mediante recurso extraordinário, as causas decididas em única ou última instância, quando a decisão recorrida:
+>
+> a) contrariar dispositivo desta Constituição;
+>
+> b) declarar a inconstitucionalidade de tratado ou lei federal;
+>
+> c) julgar válida lei ou ato de governo local contestado em face desta Constituição.
+>
+> d) julgar válida lei local contestada em face de lei federal.
+
+**CF, art. 102, § 2º.**
+
+> § 2º As decisões definitivas de mérito, proferidas pelo Supremo Tribunal Federal, nas ações diretas de inconstitucionalidade e nas ações declaratórias de constitucionalidade produzirão eficácia contra todos e efeito vinculante, relativamente aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal.
+
+**CF, art. 102, § 3º.**
+
+> § 3º No recurso extraordinário o recorrente deverá demonstrar a repercussão geral das questões constitucionais discutidas no caso, nos termos da lei, a fim de que o Tribunal examine a admissão do recurso, somente podendo recusá-lo pela manifestação de dois terços de seus membros.
+
+**CF, art. 103, § 3º.**
+
+> § 3º Quando o Supremo Tribunal Federal apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo, citará, previamente, o Advogado-Geral da União, que defenderá o ato ou texto impugnado.
+
+**CF, art. 52, X.**
+
+> X - suspender a execução, no todo ou em parte, de lei declarada inconstitucional por decisão definitiva do Supremo Tribunal Federal;
+
+**CF, art. 125, § 2º.**
+
+> § 2º Cabe aos Estados a instituição de representação de inconstitucionalidade de leis ou atos normativos estaduais ou municipais em face da Constituição Estadual, vedada a atribuição da legitimação para agir a um único órgão.
+
+**CPC, art. 948.**
+
+> Art. 948. Arguida, em controle difuso, a inconstitucionalidade de lei ou de ato normativo do poder público, o relator, após ouvir o Ministério Público e as partes, submeterá a questão à turma ou à câmara à qual competir o conhecimento do processo.
+
+**CPC, art. 949.**
+
+> Art. 949. Se a arguição for:
+
+**CPC, art. 950.**
+
+> Art. 950. Remetida cópia do acórdão a todos os juízes, o presidente do tribunal designará a sessão de julgamento.
+
+**CPC, art. 525, § 12.**
+
+> § 12. Para efeito do disposto no inciso III do § 1º deste artigo, considera-se também inexigível a obrigação reconhecida em título executivo judicial fundado em lei ou ato normativo considerado inconstitucional pelo Supremo Tribunal Federal, ou fundado em aplicação ou interpretação da lei ou do ato normativo tido pelo Supremo Tribunal Federal como incompatível com a Constituição Federal, em controle de constitucionalidade concentrado ou difuso.
+
+**CPC, art. 525, § 13.**
+
+> § 13. No caso do § 12, os efeitos da decisão do Supremo Tribunal Federal poderão ser modulados no tempo, em atenção à segurança jurídica.
+
+**CPC, art. 525, § 14.**
+
+> § 14. A decisão do Supremo Tribunal Federal referida no § 12 deve ser anterior ao trânsito em julgado da decisão exequenda.
+
+**CPC, art. 525, § 15.**
+
+> § 15. Se a decisão referida no § 12 for proferida após o trânsito em julgado da decisão exequenda, caberá ação rescisória, cujo prazo será contado do trânsito em julgado da decisão proferida pelo Supremo Tribunal Federal.
+
+**CPC, art. 535, § 5º.**
+
+> § 5º Para efeito do disposto no inciso III do caput deste artigo, considera-se também inexigível a obrigação reconhecida em título executivo judicial fundado em lei ou ato normativo considerado inconstitucional pelo Supremo Tribunal Federal, ou fundado em aplicação ou interpretação da lei ou do ato normativo tido pelo Supremo Tribunal Federal como incompatível com a Constituição Federal, em controle de constitucionalidade concentrado ou difuso.
+
+**CPC, art. 535, § 6º.**
+
+> § 6º No caso do § 5º, os efeitos da decisão do Supremo Tribunal Federal poderão ser modulados no tempo, de modo a favorecer a segurança jurídica.
+
+**CPC, art. 535, § 7º.**
+
+> § 7º A decisão do Supremo Tribunal Federal referida no § 5º deve ter sido proferida antes do trânsito em julgado da decisão exequenda.
+
+**CPC, art. 535, § 8º.**
+
+> § 8º Se a decisão referida no § 5º for proferida após o trânsito em julgado da decisão exequenda, caberá ação rescisória, cujo prazo será contado do trânsito em julgado da decisão proferida pelo Supremo Tribunal Federal.
+
+**CPC, art. 1035.**
+
+> Art. 1.035. O Supremo Tribunal Federal, em decisão irrecorrível, não conhecerá do recurso extraordinário quando a questão constitucional nele versada não tiver repercussão geral, nos termos deste artigo.
+
+**CPC, art. 1036.**
+
+> Art. 1.036. Sempre que houver multiplicidade de recursos extraordinários ou especiais com fundamento em idêntica questão de direito, haverá afetação para julgamento de acordo com as disposições desta Subseção, observado o disposto no Regimento Interno do Supremo Tribunal Federal e no do Superior Tribunal de Justiça.
+
+**CPC, art. 1037.**
+
+> Art. 1.037. Selecionados os recursos, o relator, no tribunal superior, constatando a presença do pressuposto do caput do art. 1.036, proferirá decisão de afetação, na qual:
+
+**CPC, art. 1038.**
+
+> Art. 1.038. O relator poderá:
+
+**CPC, art. 1039.**
+
+> Art. 1.039. Decididos os recursos afetados, os órgãos colegiados declararão prejudicados os demais recursos versando sobre idêntica controvérsia ou os decidirão aplicando a tese firmada.
+
+**CPC, art. 1040.**
+
+> Art. 1.040. Publicado o acórdão paradigma:
+
+**CPC, art. 1041.**
+
+> Art. 1.041. Mantido o acórdão divergente pelo tribunal de origem, o recurso especial ou extraordinário será remetido ao respectivo tribunal superior, na forma do art. 1.036, § 1º.
+
+
 **Súmulas e teses:**
 
 **SV 10** – viola a reserva de plenário a decisão de órgão fracionário que afasta a incidência da lei sem declarar a inconstitucionalidade.

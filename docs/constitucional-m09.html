@@ -3,13 +3,14 @@
 – Federação: repartição de competências, União, estados e intervenção –
 AGU</title>
 <style>
-:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
-:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
-:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84}
+:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578;--nota:#6e7787}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
 @media (prefers-color-scheme:dark){:root:not([data-tema=claro]):not([data-tema=sepia]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
 .tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
 .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
 .fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
 .passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
 .passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .passo a:hover{color:var(--ac)}
@@ -68,7 +69,7 @@ a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei p.inc{padding-left:1rem}
 #pop-lei p.ali{padding-left:2rem}
 #pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
-#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 28/11/2026, 16:10:36</p><div class="wrap">
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 29/11/2026, 12:59:42</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a
 href="#m9--federação-repartição-de-competências-união-estados-e-intervenção"
@@ -79,10 +80,10 @@ intervenção</a></li>
 id="m9--federação-repartição-de-competências-união-estados-e-intervenção">M9
 – Federação: repartição de competências, União, estados e
 intervenção</h1><nav class="passo"><a class="ant" href="constitucional-m08.html" title="Módulo anterior: M8 – Direitos políticos, processo eleitoral e partidos">← Módulo anterior: M8 – Direitos políticos, processo eleitoral e partidos</a><a class="prox" href="constitucional-m10.html" title="Próximo módulo: M10 – Poderes Legislativo e Executivo, processo legislativo e crimes de responsabilidade">Próximo módulo: M10 – Poderes Legislativo e Executivo, processo legislativo e crimes de responsabilidade →</a></nav>
-<p>Módulo do <a href="direito-constitucional.html">Plano de estudos –
+<p class="nota">Módulo do <a href="direito-constitucional.html">Plano de estudos –
 Direito Constitucional</a> (Advogado da União). Cronograma, incidência
 da banca e lista de módulos estão no plano.</p>
-<p>Convenções: <strong>CF</strong> = Constituição de 1988;
+<p class="nota">Convenções: <strong>CF</strong> = Constituição de 1988;
 <strong>SV</strong> = súmula vinculante; <strong>Súm.</strong> = súmula
 do STF; <strong>Tema</strong> = tese de repercussão geral do STF. Para
 as questões: código do Qconcursos, ano e o tema cobrado em uma linha.
@@ -113,6 +114,159 @@ intervenção nos arts.
 a
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art36" data-k="cf:36" data-u="">36</a>);
 Lei 12.562/2011 (representação interventiva no STF).</p>
+<p><strong>Texto dos dispositivos citados.</strong></p>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="">art.
+1</a>.</strong></p>
+<blockquote>
+<p>Art. 1º A República Federativa do Brasil, formada pela união
+indissolúvel dos Estados e Municípios e do Distrito Federal,
+constitui-se em Estado Democrático de Direito e tem como
+fundamentos:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">art.
+18</a>.</strong></p>
+<blockquote>
+<p>Art. 18. A organização político-administrativa da República
+Federativa do Brasil compreende a União, os Estados, o Distrito Federal
+e os Municípios, todos autônomos, nos termos desta Constituição.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art19" data-k="cf:19" data-u="">art.
+19</a>.</strong></p>
+<blockquote>
+<p>Art. 19. É vedado à União, aos Estados, ao Distrito Federal e aos
+Municípios:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="">art.
+20</a>.</strong></p>
+<blockquote>
+<p>Art. 20. São bens da União:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="">art.
+21</a>.</strong></p>
+<blockquote>
+<p>Art. 21. Compete à União:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="">art.
+22</a>.</strong></p>
+<blockquote>
+<p>Art. 22. Compete privativamente à União legislar sobre:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="">art.
+23</a>.</strong></p>
+<blockquote>
+<p>Art. 23. É competência comum da União, dos Estados, do Distrito
+Federal e dos Municípios:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+24</a>.</strong></p>
+<blockquote>
+<p>Art. 24. Compete à União, aos Estados e ao Distrito Federal legislar
+concorrentemente sobre:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art25" data-k="cf:25" data-u="">art.
+25</a>.</strong></p>
+<blockquote>
+<p>Art. 25. Os Estados organizam-se e regem-se pelas Constituições e
+leis que adotarem, observados os princípios desta Constituição.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art26" data-k="cf:26" data-u="">art.
+26</a>.</strong></p>
+<blockquote>
+<p>Art. 26. Incluem-se entre os bens dos Estados:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art27" data-k="cf:27" data-u="">art.
+27</a>.</strong></p>
+<blockquote>
+<p>Art. 27. O número de Deputados à Assembléia Legislativa corresponderá
+ao triplo da representação do Estado na Câmara dos Deputados e, atingido
+o número de trinta e seis, será acrescido de tantos quantos forem os
+Deputados Federais acima de doze.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art28" data-k="cf:28" data-u="">art.
+28</a>.</strong></p>
+<blockquote>
+<p>Art. 28. A eleição do Governador e do Vice-Governador de Estado, para
+mandato de 4 (quatro) anos, realizar-se-á no primeiro domingo de
+outubro, em primeiro turno, e no último domingo de outubro, em segundo
+turno, se houver, do ano anterior ao do término do mandato de seus
+antecessores, e a posse ocorrerá em 6 de janeiro do ano subsequente,
+observado, quanto ao mais, o disposto no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art77" data-k="cf:77" data-u="">art.
+77</a> desta Constituição.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art29" data-k="cf:29" data-u="">art.
+29</a>.</strong></p>
+<blockquote>
+<p>Art. 29. O Município reger-se-á por lei orgânica, votada em dois
+turnos, com o interstício mínimo de dez dias, e aprovada por dois terços
+dos membros da Câmara Municipal, que a promulgará, atendidos os
+princípios estabelecidos nesta Constituição, na Constituição do
+respectivo Estado e os seguintes preceitos:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art30" data-k="cf:30" data-u="">art.
+30</a>.</strong></p>
+<blockquote>
+<p>Art. 30. Compete aos Municípios:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art31" data-k="cf:31" data-u="">art.
+31</a>.</strong></p>
+<blockquote>
+<p>Art. 31. A fiscalização do Município será exercida pelo Poder
+Legislativo Municipal, mediante controle externo, e pelos sistemas de
+controle interno do Poder Executivo Municipal, na forma da lei.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art32" data-k="cf:32" data-u="">art.
+32</a>.</strong></p>
+<blockquote>
+<p>Art. 32. O Distrito Federal, vedada sua divisão em Municípios, reger-
+se-á por lei orgânica, votada em dois turnos com interstício mínimo de
+dez dias, e aprovada por dois terços da Câmara Legislativa, que a
+promulgará, atendidos os princípios estabelecidos nesta
+Constituição.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art33" data-k="cf:33" data-u="">art.
+33</a>.</strong></p>
+<blockquote>
+<p>Art. 33. A lei disporá sobre a organização administrativa e
+judiciária dos Territórios.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art34" data-k="cf:34" data-u="">art.
+34</a>.</strong></p>
+<blockquote>
+<p>Art. 34. A União não intervirá nos Estados nem no Distrito Federal,
+exceto para:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art35" data-k="cf:35" data-u="">art.
+35</a>.</strong></p>
+<blockquote>
+<p>Art. 35. O Estado não intervirá em seus Municípios, nem a União nos
+Municípios localizados em Território Federal, exceto quando:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art36" data-k="cf:36" data-u="">art.
+36</a>.</strong></p>
+<blockquote>
+<p>Art. 36. A decretação da intervenção dependerá:</p>
+</blockquote>
 <p><strong>Súmulas e teses:</strong></p>
 <p><strong>SV 2</strong> (loterias; releia com as ADPFs 492 e 493, de
 2020, que permitiram loterias estaduais), <strong>SV 38</strong>

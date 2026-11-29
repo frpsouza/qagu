@@ -10,6 +10,89 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, arts. 1º e 18 a 36 (bens da União no art. 20; competências nos arts. 21 a 24 e 30; intervenção nos arts. 34 a 36); Lei 12.562/2011 (representação interventiva no STF).
 
+**Texto dos dispositivos citados.**
+
+**CF, art. 1.**
+
+> Art. 1º A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como fundamentos:
+
+**CF, art. 18.**
+
+> Art. 18. A organização político-administrativa da República Federativa do Brasil compreende a União, os Estados, o Distrito Federal e os Municípios, todos autônomos, nos termos desta Constituição.
+
+**CF, art. 19.**
+
+> Art. 19. É vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+
+**CF, art. 20.**
+
+> Art. 20. São bens da União:
+
+**CF, art. 21.**
+
+> Art. 21. Compete à União:
+
+**CF, art. 22.**
+
+> Art. 22. Compete privativamente à União legislar sobre:
+
+**CF, art. 23.**
+
+> Art. 23. É competência comum da União, dos Estados, do Distrito Federal e dos Municípios:
+
+**CF, art. 24.**
+
+> Art. 24. Compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre:
+
+**CF, art. 25.**
+
+> Art. 25. Os Estados organizam-se e regem-se pelas Constituições e leis que adotarem, observados os princípios desta Constituição.
+
+**CF, art. 26.**
+
+> Art. 26. Incluem-se entre os bens dos Estados:
+
+**CF, art. 27.**
+
+> Art. 27. O número de Deputados à Assembléia Legislativa corresponderá ao triplo da representação do Estado na Câmara dos Deputados e, atingido o número de trinta e seis, será acrescido de tantos quantos forem os Deputados Federais acima de doze.
+
+**CF, art. 28.**
+
+> Art. 28. A eleição do Governador e do Vice-Governador de Estado, para mandato de 4 (quatro) anos, realizar-se-á no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato de seus antecessores, e a posse ocorrerá em 6 de janeiro do ano subsequente, observado, quanto ao mais, o disposto no art. 77 desta Constituição.
+
+**CF, art. 29.**
+
+> Art. 29. O Município reger-se-á por lei orgânica, votada em dois turnos, com o interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará, atendidos os princípios estabelecidos nesta Constituição, na Constituição do respectivo Estado e os seguintes preceitos:
+
+**CF, art. 30.**
+
+> Art. 30. Compete aos Municípios:
+
+**CF, art. 31.**
+
+> Art. 31. A fiscalização do Município será exercida pelo Poder Legislativo Municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo Municipal, na forma da lei.
+
+**CF, art. 32.**
+
+> Art. 32. O Distrito Federal, vedada sua divisão em Municípios, reger- se-á por lei orgânica, votada em dois turnos com interstício mínimo de dez dias, e aprovada por dois terços da Câmara Legislativa, que a promulgará, atendidos os princípios estabelecidos nesta Constituição.
+
+**CF, art. 33.**
+
+> Art. 33. A lei disporá sobre a organização administrativa e judiciária dos Territórios.
+
+**CF, art. 34.**
+
+> Art. 34. A União não intervirá nos Estados nem no Distrito Federal, exceto para:
+
+**CF, art. 35.**
+
+> Art. 35. O Estado não intervirá em seus Municípios, nem a União nos Municípios localizados em Território Federal, exceto quando:
+
+**CF, art. 36.**
+
+> Art. 36. A decretação da intervenção dependerá:
+
+
 **Súmulas e teses:**
 
 **SV 2** (loterias; releia com as ADPFs 492 e 493, de 2020, que permitiram loterias estaduais), **SV 38** (horário do comércio: município), **SV 39** (vencimentos das polícias do DF: União), **SV 46** (crimes de responsabilidade e seu processo: competência legislativa privativa da União), **SV 49** (lei municipal que impede estabelecimento do mesmo ramo ofende a livre concorrência).

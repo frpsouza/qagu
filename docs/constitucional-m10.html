@@ -3,13 +3,14 @@
 – Poderes Legislativo e Executivo, processo legislativo e crimes de
 responsabilidade – AGU</title>
 <style>
-:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
-:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
-:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84}
+:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578;--nota:#6e7787}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
 @media (prefers-color-scheme:dark){:root:not([data-tema=claro]):not([data-tema=sepia]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
 .tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
 .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
 .fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
 .passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
 .passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .passo a:hover{color:var(--ac)}
@@ -68,7 +69,7 @@ a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei p.inc{padding-left:1rem}
 #pop-lei p.ali{padding-left:2rem}
 #pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
-#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 28/11/2026, 16:10:36</p><div class="wrap">
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 29/11/2026, 12:59:42</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a
 href="#m10--poderes-legislativo-e-executivo-processo-legislativo-e-crimes-de-responsabilidade"
@@ -79,10 +80,10 @@ responsabilidade</a></li>
 id="m10--poderes-legislativo-e-executivo-processo-legislativo-e-crimes-de-responsabilidade">M10
 – Poderes Legislativo e Executivo, processo legislativo e crimes de
 responsabilidade</h1><nav class="passo"><a class="ant" href="constitucional-m09.html" title="Módulo anterior: M9 – Federação: repartição de competências, União, estados e intervenção">← Módulo anterior: M9 – Federação: repartição de competências, União, estados e intervenção</a><a class="prox" href="constitucional-m11.html" title="Próximo módulo: M11 – Poder Judiciário, Ministério Público, Advocacia Pública e PGFN">Próximo módulo: M11 – Poder Judiciário, Ministério Público, Advocacia Pública e PGFN →</a></nav>
-<p>Módulo do <a href="direito-constitucional.html">Plano de estudos –
+<p class="nota">Módulo do <a href="direito-constitucional.html">Plano de estudos –
 Direito Constitucional</a> (Advogado da União). Cronograma, incidência
 da banca e lista de módulos estão no plano.</p>
-<p>Convenções: <strong>CF</strong> = Constituição de 1988;
+<p class="nota">Convenções: <strong>CF</strong> = Constituição de 1988;
 <strong>SV</strong> = súmula vinculante; <strong>Súm.</strong> = súmula
 do STF; <strong>Tema</strong> = tese de repercussão geral do STF. Para
 as questões: código do Qconcursos, ano e o tema cobrado em uma linha.
@@ -124,6 +125,72 @@ e
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art86" data-k="cf:86" data-u="">86</a>);
 <strong>Lei 1.079/1950</strong>; <strong>Lei 9.709/1998</strong>
 (plebiscito e referendo).</p>
+<p><strong>Texto dos dispositivos citados.</strong></p>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art53" data-k="cf:53" data-u="">art.
+53</a>.</strong></p>
+<blockquote>
+<p>Art. 53. Os Deputados e Senadores são invioláveis, civil e
+penalmente, por quaisquer de suas opiniões, palavras e votos.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art58" data-k="cf:58" data-u="§ 3º">art.
+58, § 3º</a>.</strong></p>
+<blockquote>
+<p>§ 3º As comissões parlamentares de inquérito, que terão poderes de
+investigação próprios das autoridades judiciais, além de outros
+previstos nos regimentos das respectivas Casas, serão criadas pela
+Câmara dos Deputados e pelo Senado Federal, em conjunto ou
+separadamente, mediante requerimento de um terço de seus membros, para a
+apuração de fato determinado e por prazo certo, sendo suas conclusões,
+se for o caso, encaminhadas ao Ministério Público, para que promova a
+responsabilidade civil ou criminal dos infratores.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art84" data-k="cf:84" data-u="VI">art.
+84, VI</a>.</strong></p>
+<blockquote>
+<p>VI - dispor, mediante decreto, sobre:</p>
+<p>a) organização e funcionamento da administração federal, quando não
+implicar aumento de despesa nem criação ou extinção de órgãos
+públicos;</p>
+<p>b) extinção de funções ou cargos públicos, quando vagos;</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art84" data-k="cf:84" data-u="parágrafo único">art.
+84, parágrafo único</a>.</strong></p>
+<blockquote>
+<p>Parágrafo único. O Presidente da República poderá delegar as
+atribuições mencionadas nos incisos VI, XII e XXV, primeira parte, aos
+Ministros de Estado, ao Procurador-Geral da República ou ao
+Advogado-Geral da União, que observarão os limites traçados nas
+respectivas delegações.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art62" data-k="cf:62" data-u="">art.
+62</a>.</strong></p>
+<blockquote>
+<p>Art. 62. Em caso de relevância e urgência, o Presidente da República
+poderá adotar medidas provisórias, com força de lei, devendo submetê-las
+de imediato ao Congresso Nacional.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art85" data-k="cf:85" data-u="">art.
+85</a>.</strong></p>
+<blockquote>
+<p>Art. 85. São crimes de responsabilidade os atos do Presidente da
+República que atentem contra a Constituição Federal e, especialmente,
+contra:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art86" data-k="cf:86" data-u="">art.
+86</a>.</strong></p>
+<blockquote>
+<p>Art. 86. Admitida a acusação contra o Presidente da República, por
+dois terços da Câmara dos Deputados, será ele submetido a julgamento
+perante o Supremo Tribunal Federal, nas infrações penais comuns, ou
+perante o Senado Federal, nos crimes de responsabilidade.</p>
+</blockquote>
 <p><strong>Súmulas e teses:</strong></p>
 <p><strong>SV 54</strong> (reedição de MP antes da EC 32/2001).</p>
 <p>ADI 4.029 (o parecer da comissão mista é obrigatório na tramitação da

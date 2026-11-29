@@ -2,13 +2,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>M5
 – Teoria dos direitos fundamentais e direitos individuais – AGU</title>
 <style>
-:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2}
-:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}
-:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84}
+:root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578;--nota:#6e7787}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
 @media (prefers-color-scheme:dark){:root:not([data-tema=claro]):not([data-tema=sepia]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
 .tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
 .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
 .fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
 .passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
 .passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .passo a:hover{color:var(--ac)}
@@ -67,7 +68,7 @@ a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei p.inc{padding-left:1rem}
 #pop-lei p.ali{padding-left:2rem}
 #pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
-#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 28/11/2026, 16:10:36</p><div class="wrap">
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></nav></header><p class="atualizado">Atualizado em 29/11/2026, 12:59:42</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a
 href="#m5--teoria-dos-direitos-fundamentais-e-direitos-individuais"
@@ -76,10 +77,10 @@ id="toc-m5--teoria-dos-direitos-fundamentais-e-direitos-individuais">M5
 </ul></nav><main><h1
 id="m5--teoria-dos-direitos-fundamentais-e-direitos-individuais">M5 –
 Teoria dos direitos fundamentais e direitos individuais</h1><nav class="passo"><a class="ant" href="constitucional-m04.html" title="Módulo anterior: M4 – Controle concentrado: ADI, ADO, ADC, ADPF">← Módulo anterior: M4 – Controle concentrado: ADI, ADO, ADC, ADPF</a><a class="prox" href="constitucional-m06.html" title="Próximo módulo: M6 – Remédios constitucionais e tutela coletiva">Próximo módulo: M6 – Remédios constitucionais e tutela coletiva →</a></nav>
-<p>Módulo do <a href="direito-constitucional.html">Plano de estudos –
+<p class="nota">Módulo do <a href="direito-constitucional.html">Plano de estudos –
 Direito Constitucional</a> (Advogado da União). Cronograma, incidência
 da banca e lista de módulos estão no plano.</p>
-<p>Convenções: <strong>CF</strong> = Constituição de 1988;
+<p class="nota">Convenções: <strong>CF</strong> = Constituição de 1988;
 <strong>SV</strong> = súmula vinculante; <strong>Súm.</strong> = súmula
 do STF; <strong>Tema</strong> = tese de repercussão geral do STF. Para
 as questões: código do Qconcursos, ano e o tema cobrado em uma linha.
@@ -97,6 +98,97 @@ tratados com status de emenda, TPI), arts.
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art182" data-k="cf:182" data-u="">182</a>–<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art186" data-k="cf:186" data-u="">186</a>
 e
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art243" data-k="cf:243" data-u="">243</a>.</p>
+<p><strong>Texto dos dispositivos citados.</strong></p>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="§ 1º">art.
+5, § 1º</a>.</strong></p>
+<blockquote>
+<p>§ 1º As normas definidoras dos direitos e garantias fundamentais têm
+aplicação imediata.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="§ 2º">art.
+5, § 2º</a>.</strong></p>
+<blockquote>
+<p>§ 2º Os direitos e garantias expressos nesta Constituição não excluem
+outros decorrentes do regime e dos princípios por ela adotados, ou dos
+tratados internacionais em que a República Federativa do Brasil seja
+parte.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="§ 3º">art.
+5, § 3º</a>.</strong></p>
+<blockquote>
+<p>§ 3º Os tratados e convenções internacionais sobre direitos humanos
+que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos,
+por três quintos dos votos dos respectivos membros, serão equivalentes
+às emendas constitucionais.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="§ 4º">art.
+5, § 4º</a>.</strong></p>
+<blockquote>
+<p>§ 4º O Brasil se submete à jurisdição de Tribunal Penal Internacional
+a cuja criação tenha manifestado adesão.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art182" data-k="cf:182" data-u="">art.
+182</a>.</strong></p>
+<blockquote>
+<p>Art. 182. A política de desenvolvimento urbano, executada pelo Poder
+Público municipal, conforme diretrizes gerais fixadas em lei, tem por
+objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e
+garantir o bem- estar de seus habitantes.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art183" data-k="cf:183" data-u="">art.
+183</a>.</strong></p>
+<blockquote>
+<p>Art. 183. Aquele que possuir como sua área urbana de até duzentos e
+cinqüenta metros quadrados, por cinco anos, ininterruptamente e sem
+oposição, utilizando-a para sua moradia ou de sua família,
+adquirir-lhe-á o domínio, desde que não seja proprietário de outro
+imóvel urbano ou rural.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art184" data-k="cf:184" data-u="">art.
+184</a>.</strong></p>
+<blockquote>
+<p>Art. 184. Compete à União desapropriar por interesse social, para
+fins de reforma agrária, o imóvel rural que não esteja cumprindo sua
+função social, mediante prévia e justa indenização em títulos da dívida
+agrária, com cláusula de preservação do valor real, resgatáveis no prazo
+de até vinte anos, a partir do segundo ano de sua emissão, e cuja
+utilização será definida em lei.</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art185" data-k="cf:185" data-u="">art.
+185</a>.</strong></p>
+<blockquote>
+<p>Art. 185. São insuscetíveis de desapropriação para fins de reforma
+agrária:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art186" data-k="cf:186" data-u="">art.
+186</a>.</strong></p>
+<blockquote>
+<p>Art. 186. A função social é cumprida quando a propriedade rural
+atende, simultaneamente, segundo critérios e graus de exigência
+estabelecidos em lei, aos seguintes requisitos:</p>
+</blockquote>
+<p><strong>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art243" data-k="cf:243" data-u="">art.
+243</a>.</strong></p>
+<blockquote>
+<p>Art. 243. As propriedades rurais e urbanas de qualquer região do País
+onde forem localizadas culturas ilegais de plantas psicotrópicas ou a
+exploração de trabalho escravo na forma da lei serão expropriadas e
+destinadas à reforma agrária e a programas de habitação popular, sem
+qualquer indenização ao proprietário e sem prejuízo de outras sanções
+previstas em lei, observado, no que couber, o disposto no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+5º</a>.</p>
+</blockquote>
 <p><strong>Súmulas e teses:</strong></p>
 <p><strong>SV 25</strong> e RE 466.343: é ilícita a prisão do
 depositário infiel; tratados de direitos humanos não aprovados pelo rito

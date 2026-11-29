@@ -10,6 +10,13 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, arts. 37 a 41 (regime de previdência dos servidores no art. 40, após a EC 103/2019).
 
+**Texto dos dispositivos citados.**
+
+**CF, art. 40.**
+
+> Art. 40. O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial.
+
+
 **Súmulas e teses:**
 
 **SV 13** (nepotismo; não se aplica a cargos políticos, salvo fraude), **SV 37** (o Judiciário não aumenta vencimentos com base na isonomia), **SV 42** (vedada a vinculação a índices federais), **SV 43** (provimento derivado sem concurso é inconstitucional), **SV 44** (psicotécnico), **SV 55** (auxílio-alimentação não vai para inativos); **Súm. 683 e 684** (limite de idade em concurso; veto imotivado de candidato).
