@@ -20,6 +20,8 @@ CF, art. 97
 
 CF, art. 102, I, "a"
 
+> Art. 102. Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe:
+>
 > I - processar e julgar, originariamente:
 >
 > a) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal;
@@ -28,6 +30,8 @@ CF, art. 102, I, "a"
 
 CF, art. 102, III
 
+> Art. 102. Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe:
+>
 > III - julgar, mediante recurso extraordinário, as causas decididas em única ou última instância, quando a decisão recorrida:
 >
 > a) contrariar dispositivo desta Constituição;
@@ -60,6 +64,8 @@ CF, art. 103, § 3º
 
 CF, art. 52, X
 
+> Art. 52. Compete privativamente ao Senado Federal:
+>
 > X - suspender a execução, no todo ou em parte, de lei declarada inconstitucional por decisão definitiva do Supremo Tribunal Federal;
 
 **Representação de inconstitucionalidade estadual**

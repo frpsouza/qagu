@@ -14,6 +14,8 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 CF, art. 102, I, "a"
 
+> Art. 102. Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe:
+>
 > I - processar e julgar, originariamente:
 >
 > a) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal;
@@ -160,6 +162,8 @@ Lei 9.868/1999, art. 12-H
 
 Lei 9.868/1999, art. 14, III
 
+> Art. 14. A petição inicial indicará:
+>
 > III - a existência de controvérsia judicial relevante sobre a aplicação da disposição objeto da ação declaratória.
 
 **Efeito vinculante e interpretação conforme**

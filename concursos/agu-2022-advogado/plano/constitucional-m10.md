@@ -26,6 +26,8 @@ CF, art. 58, § 3º
 
 CF, art. 84, VI
 
+> Art. 84. Compete privativamente ao Presidente da República:
+>
 > VI - dispor, mediante decreto, sobre:
 >
 > a) organização e funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos;
