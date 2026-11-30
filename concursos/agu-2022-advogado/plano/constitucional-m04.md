@@ -31,12 +31,48 @@ CF, art. 102, § 1º
 CF, art. 103
 
 > Art. 103. Podem propor a ação direta de inconstitucionalidade e a ação declaratória de constitucionalidade:
+>
+> I - o Presidente da República;
+>
+> II - a Mesa do Senado Federal;
+>
+> III - a Mesa da Câmara dos Deputados;
+>
+> IV - a Mesa de Assembléia Legislativa ou da Câmara Legislativa do Distrito Federal;
+>
+> V - o Governador de Estado ou do Distrito Federal;
+>
+> VI - o Procurador-Geral da República;
+>
+> VII - o Conselho Federal da Ordem dos Advogados do Brasil;
+>
+> VIII - partido político com representação no Congresso Nacional;
+>
+> IX - confederação sindical ou entidade de classe de âmbito nacional.
 
 **Legitimados para a ADI**
 
 Lei 9.868/1999, art. 2
 
 > Art. 2º Podem propor a ação direta de inconstitucionalidade:
+>
+> I - o Presidente da República;
+>
+> II - a Mesa do Senado Federal;
+>
+> III - a Mesa da Câmara dos Deputados;
+>
+> IV - a Mesa de Assembléia Legislativa ou a Mesa da Câmara Legislativa do Distrito Federal;
+>
+> V - o Governador de Estado ou o Governador do Distrito Federal;
+>
+> VI - o Procurador-Geral da República;
+>
+> VII - o Conselho Federal da Ordem dos Advogados do Brasil;
+>
+> VIII - partido político com representação no Congresso Nacional;
+>
+> IX - confederação sindical ou entidade de classe de âmbito nacional.
 
 **Ausência de desistência da ADI**
 
@@ -79,6 +115,14 @@ Lei 9.868/1999, art. 12
 Lei 9.868/1999, art. 13
 
 > Art. 13. Podem propor a ação declaratória de constitucionalidade de lei ou ato normativo federal:
+>
+> I - o Presidente da República;
+>
+> II - a Mesa da Câmara dos Deputados;
+>
+> III - a Mesa do Senado Federal;
+>
+> IV - o Procurador-Geral da República.
 
 **Medida cautelar na ADC**
 

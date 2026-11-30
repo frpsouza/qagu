@@ -140,21 +140,24 @@ function classe(l){return /^[IVXLC]+ ?[-–]/.test(l)?'inc':(/^[a-z]\)/.test(l)?
 function alvos(ls,u){if(!u)return[];var partes=u.split(/\s*,\s*/),i=0,res=[];
  partes.forEach(function(p){var re=p==='parágrafo único'?/^Parágrafo único/i:(p[0]==='§'?new RegExp('^§\\s*'+p.replace(/\D/g,'')+'\\s*º?\\b'):(/^[IVXLC]+$/.test(p)?new RegExp('^'+p+' ?[-–]'):new RegExp('^'+p+'\\)')));
   for(var j=i;j<ls.length;j++){if(re.test(ls[j])){i=j;res=[j];return}}});return res}
-function mostrar(a){var d=(window.LEIS||{})[a.dataset.k];if(!d)return;atual=a;
+function jur(a){var d=(window.JURIS||{})[a.dataset.j];if(!d)return null;var h='<div class="tit">'+esc(d.t)+'</div>'+(d.s?'<div class="sub">'+esc(d.s)+'</div>':'');d.x.forEach(function(l){h+='<p>'+esc(l)+'</p>'});return h+'<div class="rod">'+esc(d.r)+' <a href="'+d.u+'" target="_blank" rel="noopener">Abrir no STF ↗</a></div>'}
+function mostrar(a){if(a.classList.contains('jur')){var hj=jur(a);if(!hj)return;atual=a;pop.innerHTML=hj;pop.style.display='block';posicionar(a);pop.scrollTop=0;return}
+ var d=(window.LEIS||{})[a.dataset.k];if(!d)return;atual=a;
  var al=alvos(d.l,a.dataset.u),h='<div class="tit">'+esc(d.n)+'</div>';
  d.l.forEach(function(l,i){h+='<p class="'+classe(l)+(al.indexOf(i)>=0?' alvo':'')+'">'+esc(l)+'</p>'});
  h+='<div class="rod">Texto compilado do Planalto, sem trechos revogados. <a href="'+a.href+'" target="_blank" rel="noopener">Abrir no Planalto ↗</a></div>';
- pop.innerHTML=h;pop.style.display='block';
+ pop.innerHTML=h;pop.style.display='block';posicionar(a);
+ var t=pop.querySelector('.alvo');pop.scrollTop=t?t.offsetTop-40:0}
+function posicionar(a){
  var r=a.getBoundingClientRect(),w=pop.offsetWidth,x=Math.max(8,Math.min(r.left+scrollX,scrollX+document.documentElement.clientWidth-w-8));
  var y=r.bottom+scrollY+6;if(r.bottom+pop.offsetHeight>innerHeight&&r.top>pop.offsetHeight)y=r.top+scrollY-pop.offsetHeight-6;
- pop.style.left=x+'px';pop.style.top=y+'px';
- var t=pop.querySelector('.alvo');pop.scrollTop=t?t.offsetTop-40:0}
+ pop.style.left=x+'px';pop.style.top=y+'px'}
 function fechar(){pop.style.display='none';atual=null}
-document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a.lei');
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
  if(a){clearTimeout(tm);if(a!==atual)tm=setTimeout(function(){mostrar(a)},180)}
  else if(e.target.closest&&e.target.closest('#pop-lei')){clearTimeout(tm)}
  else if(atual){clearTimeout(tm);tm=setTimeout(fechar,300)}});
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lei');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
  if(a){e.preventDefault();clearTimeout(tm);a===atual&&pop.style.display==='block'?fechar():mostrar(a)}
  else if(!(e.target.closest&&e.target.closest('#pop-lei')))fechar()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});

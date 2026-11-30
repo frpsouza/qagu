@@ -57,12 +57,24 @@ CF, art. 184
 CF, art. 185
 
 > Art. 185. São insuscetíveis de desapropriação para fins de reforma agrária:
+>
+> I - a pequena e média propriedade rural, assim definida em lei, desde que seu proprietário não possua outra;
+>
+> II - a propriedade produtiva.
 
 **Função social da propriedade rural**
 
 CF, art. 186
 
 > Art. 186. A função social é cumprida quando a propriedade rural atende, simultaneamente, segundo critérios e graus de exigência estabelecidos em lei, aos seguintes requisitos:
+>
+> I - aproveitamento racional e adequado;
+>
+> II - utilização adequada dos recursos naturais disponíveis e preservação do meio ambiente;
+>
+> III - observância das disposições que regulam as relações de trabalho;
+>
+> IV - exploração que favoreça o bem-estar dos proprietários e dos trabalhadores.
 
 **Expropriação de glebas com plantações ilegais**
 

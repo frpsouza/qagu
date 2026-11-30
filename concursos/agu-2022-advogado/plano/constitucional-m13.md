@@ -21,12 +21,46 @@ CF, art. 100
 CF, art. 150
 
 > Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+>
+> I - exigir ou aumentar tributo sem lei que o estabeleça;
+>
+> II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+>
+> III - cobrar tributos:
+>
+> a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
+>
+> b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou;
+>
+> c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b;
+>
+> IV - utilizar tributo com efeito de confisco;
+>
+> V - estabelecer limitações ao tráfego de pessoas ou bens, por meio de tributos interestaduais ou intermunicipais, ressalvada a cobrança de pedágio pela utilização de vias conservadas pelo Poder Público;
+>
+> VI - instituir impostos sobre:
+>
+> a) patrimônio, renda ou serviços, uns dos outros;
+>
+> b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes;
+>
+> c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei;
+>
+> d) livros, jornais, periódicos e o papel destinado a sua impressão.
+>
+> e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os contenham, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser.
 
 **Vedações à União (tributação)**
 
 CF, art. 151
 
 > Art. 151. É vedado à União:
+>
+> I - instituir tributo que não seja uniforme em todo o território nacional ou que implique distinção ou preferência em relação a Estado, ao Distrito Federal ou a Município, em detrimento de outro, admitida a concessão de incentivos fiscais destinados a promover o equilíbrio do desenvolvimento sócio-econômico entre as diferentes regiões do País;
+>
+> II - tributar a renda das obrigações da dívida pública dos Estados, do Distrito Federal e dos Municípios, bem como a remuneração e os proventos dos respectivos agentes públicos, em níveis superiores aos que fixar para suas obrigações e para seus agentes;
+>
+> III - instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios.
 
 **Procedência e destino dos bens**
 
@@ -45,6 +79,16 @@ CF, art. 176
 CF, art. 177
 
 > Art. 177. Constituem monopólio da União:
+>
+> I - a pesquisa e a lavra das jazidas de petróleo e gás natural e outros hidrocarbonetos fluidos;
+>
+> II - a refinação do petróleo nacional ou estrangeiro;
+>
+> III - a importação e exportação dos produtos e derivados básicos resultantes das atividades previstas nos incisos anteriores;
+>
+> IV - o transporte marítimo do petróleo bruto de origem nacional ou de derivados básicos de petróleo produzidos no País, bem assim o transporte, por meio de conduto, de petróleo bruto, seus derivados e gás natural de qualquer origem;
+>
+> V - a pesquisa, a lavra, o enriquecimento, o reprocessamento, a industrialização e o comércio de minérios e minerais nucleares e seus derivados, com exceção dos radioisótopos cuja produção, comercialização e utilização poderão ser autorizadas sob regime de permissão, conforme as alíneas b e c do inciso XXIII do caput do art. 21 desta Constituição Federal.
 
 **Desapropriação para reforma agrária**
 
@@ -57,12 +101,24 @@ CF, art. 184
 CF, art. 185
 
 > Art. 185. São insuscetíveis de desapropriação para fins de reforma agrária:
+>
+> I - a pequena e média propriedade rural, assim definida em lei, desde que seu proprietário não possua outra;
+>
+> II - a propriedade produtiva.
 
 **Função social da propriedade rural**
 
 CF, art. 186
 
 > Art. 186. A função social é cumprida quando a propriedade rural atende, simultaneamente, segundo critérios e graus de exigência estabelecidos em lei, aos seguintes requisitos:
+>
+> I - aproveitamento racional e adequado;
+>
+> II - utilização adequada dos recursos naturais disponíveis e preservação do meio ambiente;
+>
+> III - observância das disposições que regulam as relações de trabalho;
+>
+> IV - exploração que favoreça o bem-estar dos proprietários e dos trabalhadores.
 
 **Meio ambiente**
 

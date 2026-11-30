@@ -13,6 +13,7 @@ from datetime import datetime
 import subprocess
 from pathlib import Path
 
+import juris_popup
 import leis_popup
 import links_cadernos
 
@@ -127,7 +128,7 @@ BOTAO_TEMA = ('<span class="controles">'
               '</span>')
 
 
-CSS += leis_popup.CSS
+CSS += leis_popup.CSS + juris_popup.CSS
 
 
 def _limpo(h: str) -> str:
@@ -187,10 +188,11 @@ def main() -> None:
     md_para_html = {Path(md).name: html for md, html, _ in todas}
     sem_link = set()
     lk = leis_popup.Linkador()
+    jk = juris_popup.Linkador()
     for md, html, titulo in todas:
         texto = (AQUI / md).read_text(encoding="utf-8")
 
-        texto = lk.texto(texto)
+        texto = jk.texto(lk.texto(texto))
 
         def linkar(m: re.Match) -> str:
             cod = m.group(0)
@@ -208,7 +210,7 @@ def main() -> None:
         menu = "".join(f'<a href="{h}"{" class=ativo" if h == ativa else ""}>{t}</a>' for _, h, t in PAGINAS)
         antes = (f'<header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a>{menu}{BOTAO_TEMA}</nav></header>'
                  f'{atualizado}<div class="wrap">')
-        depois = (TEMA_JS + '<script src="leis.js"></script>' + leis_popup.JS + '</div><footer>Plano de estudos pessoal. Questões: só código e tema (descrição própria); '
+        depois = (TEMA_JS + '<script src="leis.js"></script><script src="juris.js"></script>' + leis_popup.JS + '</div><footer>Plano de estudos pessoal. Questões: só código e tema (descrição própria); '
                   'o enunciado e o gabarito comentado ficam no Qconcursos.</footer>')
         tpl = AQUI / "_tpl.html"
         tpl.write_text("""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
@@ -237,6 +239,8 @@ $if(toc)$<nav id="TOC">$table-of-contents$</nav>$endif$<main>$body$</main>$inclu
 
     (SAIDA / "leis.js").write_text(lk.js_dados(), encoding="utf-8")
     print("gerado:", SAIDA / "leis.js", f"({len(lk.usados)} artigos)")
+    (SAIDA / "juris.js").write_text(jk.js_dados(), encoding="utf-8")
+    print("gerado:", SAIDA / "juris.js", f"({len(jk.usados)} precedentes; sem texto: {sorted(jk.faltam)})")
 
     # páginas simples para cada caderno e gabarito baixado
     (SAIDA / "provas").mkdir(exist_ok=True)

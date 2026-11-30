@@ -15,12 +15,28 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 CF, art. 14
 
 > Art. 14. A soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos, e, nos termos da lei, mediante:
+>
+> I - plebiscito;
+>
+> II - referendo;
+>
+> III - iniciativa popular.
 
 **Perda e suspensão de direitos políticos**
 
 CF, art. 15
 
 > Art. 15. É vedada a cassação de direitos políticos, cuja perda ou suspensão só se dará nos casos de:
+>
+> I - cancelamento da naturalização por sentença transitada em julgado;
+>
+> II - incapacidade civil absoluta;
+>
+> III - condenação criminal transitada em julgado, enquanto durarem seus efeitos;
+>
+> IV - recusa de cumprir obrigação a todos imposta ou prestação alternativa, nos termos do art. 5º, VIII;
+>
+> V - improbidade administrativa, nos termos do art. 37, § 4º.
 
 **Anualidade da lei eleitoral**
 
@@ -39,6 +55,38 @@ CF, art. 17
 Lei 9.504/1997, art. 73
 
 > Art. 73. São proibidas aos agentes públicos, servidores ou não, as seguintes condutas tendentes a afetar a igualdade de oportunidades entre candidatos nos pleitos eleitorais:
+>
+> I - ceder ou usar, em benefício de candidato, partido político ou coligação, bens móveis ou imóveis pertencentes à administração direta ou indireta da União, dos Estados, do Distrito Federal, dos Territórios e dos Municípios, ressalvada a realização de convenção partidária;
+>
+> II - usar materiais ou serviços, custeados pelos Governos ou Casas Legislativas, que excedam as prerrogativas consignadas nos regimentos e normas dos órgãos que integram;
+>
+> III - ceder servidor público ou empregado da administração direta ou indireta federal, estadual ou municipal do Poder Executivo, ou usar de seus serviços, para comitês de campanha eleitoral de candidato, partido político ou coligação, durante o horário de expediente normal, salvo se o servidor ou empregado estiver licenciado;
+>
+> IV - fazer ou permitir uso promocional em favor de candidato, partido político ou coligação, de distribuição gratuita de bens e serviços de caráter social custeados ou subvencionados pelo Poder Público;
+>
+> V - nomear, contratar ou de qualquer forma admitir, demitir sem justa causa, suprimir ou readaptar vantagens ou por outros meios dificultar ou impedir o exercício funcional e, ainda, ex officio, remover, transferir ou exonerar servidor público, na circunscrição do pleito, nos três meses que o antecedem e até a posse dos eleitos, sob pena de nulidade de pleno direito, ressalvados:
+>
+> a) a nomeação ou exoneração de cargos em comissão e designação ou dispensa de funções de confiança;
+>
+> b) a nomeação para cargos do Poder Judiciário, do Ministério Público, dos Tribunais ou Conselhos de Contas e dos órgãos da Presidência da República;
+>
+> c) a nomeação dos aprovados em concursos públicos homologados até o início daquele prazo;
+>
+> d) a nomeação ou contratação necessária à instalação ou ao funcionamento inadiável de serviços públicos essenciais, com prévia e expressa autorização do Chefe do Poder Executivo;
+>
+> e) a transferência ou remoção ex officio de militares, policiais civis e de agentes penitenciários;
+>
+> VI - nos três meses que antecedem o pleito:
+>
+> a) realizar transferência voluntária de recursos da União aos Estados e Municípios, e dos Estados aos Municípios, sob pena de nulidade de pleno direito, ressalvados os recursos destinados a cumprir obrigação formal preexistente para execução de obra ou serviço em andamento e com cronograma prefixado, e os destinados a atender situações de emergência e de calamidade pública;
+>
+> b) com exceção da propaganda de produtos e serviços que tenham concorrência no mercado, autorizar publicidade institucional dos atos, programas, obras, serviços e campanhas dos órgãos públicos federais, estaduais ou municipais, ou das respectivas entidades da administração indireta, salvo em caso de grave e urgente necessidade pública, assim reconhecida pela Justiça Eleitoral;
+>
+> c) fazer pronunciamento em cadeia de rádio e televisão, fora do horário eleitoral gratuito, salvo quando, a critério da Justiça Eleitoral, tratar-se de matéria urgente, relevante e característica das funções de governo;
+>
+> VII - empenhar, no primeiro semestre do ano de eleição, despesas com publicidade dos órgãos públicos federais, estaduais ou municipais, ou das respectivas entidades da administração indireta, que excedam a 6 (seis) vezes a média mensal dos valores empenhados e não cancelados nos 3 (três) últimos anos que antecedem o pleito;
+>
+> VIII - fazer, na circunscrição do pleito, revisão geral da remuneração dos servidores públicos que exceda a recomposição da perda de seu poder aquisitivo ao longo do ano da eleição, a partir do início do prazo estabelecido no art. 7º desta Lei e até a posse dos eleitos.
 
 **Abuso de autoridade nas eleições**
 

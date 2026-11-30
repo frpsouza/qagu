@@ -8,7 +8,7 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Itens:** 10 (direito comparado), 11 (sistema brasileiro e evolução histórica), 12 (papel do AGU no controle), 25 (jurisdição constitucional no Brasil e no direito comparado).
 
-**Legislação:** CF, arts. 97 (reserva de plenário), 102, I, "a", e III, 102, § 2º, 102, § 3º (repercussão geral), 103, § 3º (AGU como curador da norma), 52, X, e 125, § 2º (controle estadual); CPC, arts. 948–950 (incidente de arguição), 525, §§ 12–15, e 535, §§ 5º–8º (título fundado em lei declarada inconstitucional), 1.035–1.041.
+**Legislação:** CF, arts. 97 (reserva de plenário), 102, I, "a", e III, 102, § 2º, 102, § 3º (repercussão geral), 103, § 3º (AGU como curador da norma), 52, X, 125, § 2º (controle estadual), e 60, § 4º (controle preventivo de PEC); CPC, arts. 948–950 (incidente de arguição), 525, §§ 12–15, e 535, §§ 5º–8º (título fundado em lei declarada inconstitucional), 1.035–1.041.
 
 **Reserva de plenário**
 
@@ -25,6 +25,26 @@ CF, art. 102, I, "a"
 > I - processar e julgar, originariamente:
 >
 > a) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal;
+
+**Q32866** (2009, item 29, Certo/Errado)
+
+<div class="enunciado">
+
+Acerca do controle de constitucionalidade no Brasil, julgue os itens que se seguem.
+
+**29** A declaração de inconstitucionalidade de uma norma pelo STF acarreta a repristinação da norma anterior que por ela havia sido revogada, efeito que pode ser afastado, total ou parcialmente, por decisão da maioria de 2/3 dos membros desse tribunal, em decorrência de razões de segurança jurídica ou de excepcional interesse social.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** A lei declarada inconstitucional é nula desde a origem. Se nunca valeu, também não revogou validamente a lei anterior, que volta a ser aplicada: é o **efeito repristinatório** da declaração de inconstitucionalidade. Esse efeito pode ser limitado pela **modulação**, que exige maioria de **2/3** dos ministros e razões de **segurança jurídica** ou de **excepcional interesse social** (Lei 9.868/1999, art. 27). Na cautelar, a regra é a mesma: a concessão torna aplicável a legislação anterior, salvo manifestação em contrário (Lei 9.868/1999, art. 11, § 2º).
+
+Pegadinha: não confundir com a **repristinação** da LINDB (art. 2º, § 3º), que só ocorre se a lei nova disser expressamente. Na declaração de inconstitucionalidade, o retorno da norma anterior é automático, salvo modulação. Por isso o STF exige que o autor da ADI impugne também a norma anterior, se ela tiver o mesmo vício (impugnação de todo o complexo normativo).
 
 **Recurso extraordinário**
 
@@ -48,17 +68,131 @@ CF, art. 102, § 2º
 
 > § 2º As decisões definitivas de mérito, proferidas pelo Supremo Tribunal Federal, nas ações diretas de inconstitucionalidade e nas ações declaratórias de constitucionalidade produzirão eficácia contra todos e efeito vinculante, relativamente aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal.
 
+**Q32867** (2009, item 30, Certo/Errado)
+
+<div class="enunciado">
+
+Acerca do controle de constitucionalidade no Brasil, julgue os itens que se seguem.
+
+**30** De acordo com entendimento do STF, a decisão declaratória de inconstitucionalidade de determinada lei ou ato normativo não produzirá efeito vinculante em relação ao Poder Legislativo, sob pena de afronta à relação de equilíbrio entre o tribunal constitucional e o legislador.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** O art. 102, § 2º, vincula os **demais órgãos do Poder Judiciário** e a **administração pública direta e indireta**. O Legislativo, na função de legislar, fica de fora: pode aprovar nova lei com o mesmo conteúdo, e o caminho para atacá-la é nova ADI, não reclamação. O STF justifica a regra para evitar a **fossilização da Constituição** e preservar o diálogo entre os Poderes. Na ADI 5.105 (2015), sobre reação legislativa (*backlash*), o tribunal admitiu que o Congresso supere a decisão: por emenda constitucional, respeitados os limites do art. 60; por lei ordinária, com presunção de inconstitucionalidade e ônus de justificar a mudança.
+
+O próprio STF também não fica vinculado às suas decisões, e pode revê-las.
+
 **Repercussão geral**
 
 CF, art. 102, § 3º
 
 > § 3º No recurso extraordinário o recorrente deverá demonstrar a repercussão geral das questões constitucionais discutidas no caso, nos termos da lei, a fim de que o Tribunal examine a admissão do recurso, somente podendo recusá-lo pela manifestação de dois terços de seus membros.
 
+**Q2134172** (2023, questão 6, múltipla escolha)
+
+<div class="enunciado">
+
+A respeito do controle difuso de constitucionalidade, observada a sistemática da repercussão geral no âmbito do STF, assinale a opção correta.
+
+</div>
+
+Chave da questão: as cinco alternativas combinam três escolhas. (1) A repercussão geral veio do poder constituinte **derivado** (EC 45/2004, que incluiu o § 3º do art. 102). (2) Ela **aproximou** os controles difuso e concentrado (objetivação do recurso extraordinário). (3) Deu **eficácia expansiva** às decisões tomadas em **casos concretos**, o que **esvazia** o papel do Senado (art. 52, X). Só a B acerta as três.
+
+<div class="enunciado">
+
+**A** A repercussão geral, oriunda do poder constituinte originário, promoveu o afastamento entre os controles concentrado e difuso de constitucionalidade, tendo restringido a eficácia expansiva dos pronunciamentos do STF tomados a partir de casos concretos, potencializando o papel do Senado Federal no controle de constitucionalidade.
+
+</div>
+
+**Errada.** Erra nas três escolhas: a origem é derivada (EC 45/2004), houve aproximação, e a eficácia expansiva foi ampliada, não restringida.
+
+<div class="enunciado">
+
+**B** A repercussão geral, oriunda do poder constituinte derivado, promoveu a aproximação entre os controles concentrado e difuso de constitucionalidade, tendo conferido especial eficácia expansiva aos pronunciamentos do STF tomados a partir de casos concretos, esvaziando o papel do Senado Federal no controle de constitucionalidade.
+
+</div>
+
+**Correta.** A EC 45/2004 criou a repercussão geral. O CPC deu força às teses fixadas em RE com repercussão geral: são precedentes obrigatórios (art. 927, III), e o julgamento do paradigma se aplica aos processos sobrestados (arts. 1.039 e 1.040). É a chamada **abstrativização** ou **objetivação** do controle difuso. Nas ADI 3.406 e ADI 3.470 (2017), o STF afirmou a mutação constitucional do art. 52, X: a decisão do plenário em controle difuso já tem efeito vinculante e *erga omnes*, e a resolução do Senado serve só para dar publicidade.
+
+<div class="enunciado">
+
+**C** A repercussão geral, oriunda do poder constituinte derivado, promoveu o afastamento entre os controles concentrado e difuso de constitucionalidade, tendo restringido a eficácia expansiva dos pronunciamentos do STF mediante análise em abstrato, potencializando o papel do Senado Federal no controle de constitucionalidade.
+
+</div>
+
+**Errada.** Acerta a origem derivada, mas erra no resto: houve aproximação, e a eficácia expansiva vem de casos concretos (o RE), não de análise em abstrato. O Senado perdeu espaço.
+
+<div class="enunciado">
+
+**D** A repercussão geral, oriunda do poder constituinte originário, promoveu a aproximação entre os controles concentrado e difuso de constitucionalidade, tendo conferido especial eficácia expansiva aos pronunciamentos do STF tomados a partir de casos concretos, esvaziando o papel do Senado Federal no controle de constitucionalidade.
+
+</div>
+
+**Errada.** É a B com um único erro: a repercussão geral não estava no texto original de 1988; veio com a EC 45/2004 (poder derivado). Pegadinha clássica de troca de uma palavra.
+
+<div class="enunciado">
+
+**E** A repercussão geral, oriunda do poder constituinte originário, promoveu a aproximação entre os controles concentrado e difuso de constitucionalidade, tendo conferido especial eficácia expansiva aos pronunciamentos do STF mediante análise em abstrato, potencializando o papel do Senado Federal no controle de constitucionalidade.
+
+</div>
+
+**Errada.** Origem errada (originário), base errada (análise em abstrato é o controle concentrado, não o RE) e efeito errado sobre o Senado, que foi esvaziado.
+
+<div class="gabarito">
+
+Gabarito: B ([gabarito definitivo](../questoes/provas/agu-2023-advogado/gabarito.md), [caderno](../questoes/provas/agu-2023-advogado/prova.md)).
+
+</div>
+
 **AGU como curador da norma**
 
 CF, art. 103, § 3º
 
 > § 3º Quando o Supremo Tribunal Federal apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo, citará, previamente, o Advogado-Geral da União, que defenderá o ato ou texto impugnado.
+
+**Q32887** (2009, item 50, Certo/Errado)
+
+<div class="enunciado">
+
+No que se refere à atuação da Advocacia-Geral da União, julgue os próximos itens.
+
+**50** Quando o STF apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo, compete ao Advogado-Geral da União exercer a função de curador especial do princípio da presunção de constitucionalidade da norma, razão pela qual não poderá, em hipótese alguma, manifestar-se pela inconstitucionalidade do ato impugnado.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** O erro está em "em hipótese alguma". Pela letra do art. 103, § 3º, o AGU "defenderá o ato ou texto impugnado", mas o STF flexibilizou o dever. Na ADI 1.616 (2001), dispensou a defesa quando a corte já declarou a inconstitucionalidade de norma igual. Na ADI 3.916 (2009), foi além: o AGU tem **autonomia** para se manifestar pela inconstitucionalidade, por exemplo quando a defesa contraria o interesse da União.
+
+Expressões absolutas ("em hipótese alguma", "sempre", "exclusivamente") costumam indicar item errado nas provas do Cebraspe sobre esse tema.
+
+**Q563851** (2015, item 32, Certo/Errado)
+
+<div class="enunciado">
+
+Acerca do controle de constitucionalidade das normas, julgue os itens subsecutivos.
+
+**32** Situação hipotética: O presidente da República ajuizou no STF ação direta de inconstitucionalidade que impugna a constitucionalidade de uma lei estadual com base em precedente dessa corte. A petição inicial dessa ação também foi assinada pelo AGU. Assertiva: Nessa situação, conforme entendimento do STF, o AGU deverá defender a constitucionalidade da lei ao atuar como curador da norma.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gabarito.md), [caderno](../questoes/provas/agu-2015-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Duas razões afastam o dever de defesa. Primeiro, há **precedente do STF** pela inconstitucionalidade de norma igual, o que dispensa a defesa (ADI 1.616). Segundo, o próprio AGU **assinou a inicial** ao lado do presidente: seria contraditório exigir que defendesse a lei que ajudou a impugnar, contra o interesse da União (ADI 3.916). A capacidade postulatória do presidente na ADI é própria (CF, art. 103, I), e a assinatura do AGU não muda isso.
 
 **Suspensão de lei pelo Senado**
 
@@ -68,11 +202,69 @@ CF, art. 52, X
 >
 > X - suspender a execução, no todo ou em parte, de lei declarada inconstitucional por decisão definitiva do Supremo Tribunal Federal;
 
+**Q32872** (2009, item 35, Certo/Errado)
+
+<div class="enunciado">
+
+Com relação ao poder constituinte e ao controle de constitucionalidade de normas, julgue os itens seguintes.
+
+**35** Segundo entendimento do STF, é possível a utilização da técnica da modulação ou limitação temporal dos efeitos de decisão declaratória de inconstitucionalidade no âmbito do controle difuso de constitucionalidade.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** O leading case é o **RE 197.917** (2004, caso Mira Estrela), sobre o número de vereadores: o STF declarou a inconstitucionalidade da lei municipal no controle difuso e deu efeitos só para a legislatura seguinte, aplicando por analogia o art. 27 da Lei 9.868/1999. Hoje a modulação no difuso tem base expressa no CPC, art. 927, § 3º (alteração de jurisprudência dominante ou de casos repetitivos).
+
+Ligação com o art. 52, X: no controle difuso, a eficácia *erga omnes* já não depende do Senado (ADI 3.406 e ADI 3.470, 2017); a modulação reforça essa aproximação entre os dois modelos.
+
 **Representação de inconstitucionalidade estadual**
 
 CF, art. 125, § 2º
 
 > § 2º Cabe aos Estados a instituição de representação de inconstitucionalidade de leis ou atos normativos estaduais ou municipais em face da Constituição Estadual, vedada a atribuição da legitimação para agir a um único órgão.
+
+**Controle preventivo de PEC**
+
+CF, art. 60, § 4º
+
+> § 4º Não será objeto de deliberação a proposta de emenda tendente a abolir:
+>
+> I - a forma federativa de Estado;
+>
+> II - o voto direto, secreto, universal e periódico;
+>
+> III - a separação dos Poderes;
+>
+> IV - os direitos e garantias individuais.
+
+**Q32865** (2009, item 28, Certo/Errado)
+
+<div class="enunciado">
+
+Acerca do controle de constitucionalidade no Brasil, julgue os itens que se seguem.
+
+**28** É admissível o controle de constitucionalidade de emenda constitucional antes mesmo de ela ser votada, no caso de a proposta atentar contra cláusula pétrea, sendo o referido controle feito por meio de mandado de segurança, que deve ser impetrado exclusivamente por parlamentar federal.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** É o **controle preventivo judicial**, único caso de controle prévio pelo Judiciário. Desde o MS 20.257 (1980), o STF reconhece ao parlamentar o **direito líquido e certo** de não participar de deliberação proibida pela Constituição: o § 4º diz que a proposta tendente a abolir cláusula pétrea "não será objeto de deliberação", e por isso o vício já existe na tramitação, antes da votação.
+
+Pontos cobrados:
+
+- Legitimidade só do **parlamentar da Casa** onde a proposta tramita. Partido, cidadão ou terceiro não podem.
+- O controle é **concreto e incidental**: o MS perde o objeto se a emenda for promulgada ou se o parlamentar perder o mandato.
+- No MS 32.033 (2013), o STF limitou o controle preventivo de **projetos de lei** a vícios formais do processo legislativo. Para **PEC**, admite também o vício material, quando a proposta afronta cláusula pétrea.
 
 **Incidente de arguição de inconstitucionalidade**
 
@@ -85,6 +277,10 @@ CPC, art. 948
 CPC, art. 949
 
 > Art. 949. Se a arguição for:
+>
+> I - rejeitada, prosseguirá o julgamento;
+>
+> II - acolhida, a questão será submetida ao plenário do tribunal ou ao seu órgão especial, onde houver.
 
 **Julgamento do incidente**
 
@@ -157,12 +353,24 @@ CPC, art. 1036
 CPC, art. 1037
 
 > Art. 1.037. Selecionados os recursos, o relator, no tribunal superior, constatando a presença do pressuposto do caput do art. 1.036, proferirá decisão de afetação, na qual:
+>
+> I - identificará com precisão a questão a ser submetida a julgamento;
+>
+> II - determinará a suspensão do processamento de todos os processos pendentes, individuais ou coletivos, que versem sobre a questão e tramitem no território nacional;
+>
+> III - poderá requisitar aos presidentes ou aos vice-presidentes dos tribunais de justiça ou dos tribunais regionais federais a remessa de um recurso representativo da controvérsia.
 
 **Poderes do relator no julgamento repetitivo**
 
 CPC, art. 1038
 
 > Art. 1.038. O relator poderá:
+>
+> I - solicitar ou admitir manifestação de pessoas, órgãos ou entidades com interesse na controvérsia, considerando a relevância da matéria e consoante dispuser o regimento interno;
+>
+> II - fixar data para, em audiência pública, ouvir depoimentos de pessoas com experiência e conhecimento na matéria, com a finalidade de instruir o procedimento;
+>
+> III - requisitar informações aos tribunais inferiores a respeito da controvérsia e, cumprida a diligência, intimará o Ministério Público para manifestar-se.
 
 **Destino dos recursos sobrestados**
 
@@ -175,6 +383,14 @@ CPC, art. 1039
 CPC, art. 1040
 
 > Art. 1.040. Publicado o acórdão paradigma:
+>
+> I - o presidente ou o vice-presidente do tribunal de origem negará seguimento aos recursos especiais ou extraordinários sobrestados na origem, se o acórdão recorrido coincidir com a orientação do tribunal superior;
+>
+> II - o órgão que proferiu o acórdão recorrido, na origem, reexaminará o processo de competência originária, a remessa necessária ou o recurso anteriormente julgado, se o acórdão recorrido contrariar a orientação do tribunal superior;
+>
+> III - os processos suspensos em primeiro e segundo graus de jurisdição retomarão o curso para julgamento e aplicação da tese firmada pelo tribunal superior;
+>
+> IV - se os recursos versarem sobre questão relativa a prestação de serviço público objeto de concessão, permissão ou autorização, o resultado do julgamento será comunicado ao órgão, ao ente ou à agência reguladora competente para fiscalização da efetiva aplicação, por parte dos entes sujeitos a regulação, da tese adotada.
 
 **Retratação do acórdão divergente**
 
@@ -201,7 +417,7 @@ O STF não adota a transcendência dos motivos determinantes (reclamação por f
 
 Papel do AGU: ADI 1.616 e ADI 3.916 (2009). O AGU **não está obrigado** a defender a norma impugnada, sobretudo quando já há precedente do STF pela inconstitucionalidade ou quando a defesa contraria interesse da União.
 
-**Questões:**
+**Questões** (enunciado oficial e comentário junto aos dispositivos transcritos acima):
 
 Q2134172 (2023, questão 6) – controle difuso e repercussão geral. **Gabarito: B**
 
