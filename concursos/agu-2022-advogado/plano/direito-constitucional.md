@@ -8,7 +8,7 @@
 
 Base: **133 questões de Direito Constitucional** do Cebraspe para o cargo de Advogado da União, coletadas no Qconcursos sem as anuladas e as desatualizadas: 2023 (14), 2015 (19), 2012 (28), 2009 (30) e 2004 (42). Em 2023 a prova foi de múltipla escolha, e Constitucional ocupou as questões 1 a 15 (a 7 foi anulada). As provas anteriores eram de itens Certo/Errado.
 
-**M1 Teoria da Constituição, hermenêutica, normas, ADCT**
+**[M1 Teoria da Constituição, hermenêutica, normas, ADCT](constitucional-m01.md)**
 
 Itens do edital: 1–8, 33
 
@@ -16,7 +16,7 @@ Questões na base: 13
 
 Questões em 2023: 2
 
-**M2 Poder constituinte, reforma, normas constitucionais inconstitucionais**
+**[M2 Poder constituinte, reforma, normas constitucionais inconstitucionais](constitucional-m02.md)**
 
 Itens do edital: 9, 13
 
@@ -24,7 +24,7 @@ Questões na base: 8
 
 Questões em 2023: 1
 
-**M3 Controle de constitucionalidade: sistema, controle difuso, papel do AGU**
+**[M3 Controle de constitucionalidade: sistema, controle difuso, papel do AGU](constitucional-m03.md)**
 
 Itens do edital: 10–12, 25
 
@@ -32,7 +32,7 @@ Questões na base: 7
 
 Questões em 2023: 1
 
-**M4 Controle concentrado: ADI, ADO, ADC, ADPF**
+**[M4 Controle concentrado: ADI, ADO, ADC, ADPF](constitucional-m04.md)**
 
 Itens do edital: 14–17
 
@@ -40,7 +40,7 @@ Questões na base: 11
 
 Questões em 2023: 3
 
-**M5 Teoria dos direitos fundamentais e direitos individuais**
+**[M5 Teoria dos direitos fundamentais e direitos individuais](constitucional-m05.md)**
 
 Itens do edital: 4, 18, 20–23, 25.
 
@@ -48,7 +48,7 @@ Questões na base: 2
 
 Questões em 2023: 0
 
-**M6 Remédios constitucionais e tutela coletiva**
+**[M6 Remédios constitucionais e tutela coletiva](constitucional-m06.md)**
 
 Itens do edital: 24, 58
 
@@ -56,7 +56,7 @@ Questões na base: 5
 
 Questões em 2023: 1
 
-**M7 Direitos sociais, saúde, SUS, princípios do trabalho**
+**[M7 Direitos sociais, saúde, SUS, princípios do trabalho](constitucional-m07.md)**
 
 Itens do edital: 26–30
 
@@ -64,7 +64,7 @@ Questões na base: 4
 
 Questões em 2023: 0
 
-**M8 Direitos políticos, processo eleitoral, partidos**
+**[M8 Direitos políticos, processo eleitoral, partidos](constitucional-m08.md)**
 
 Itens do edital: 19, 20
 
@@ -72,7 +72,7 @@ Questões na base: 3
 
 Questões em 2023: 1
 
-**M9 Federação: competências, União, estados, intervenção**
+**[M9 Federação: competências, União, estados, intervenção](constitucional-m09.md)**
 
 Itens do edital: 31, 32, 35–37
 
@@ -80,7 +80,7 @@ Questões na base: 13
 
 Questões em 2023: 1
 
-**M10 Poderes Legislativo e Executivo, processo legislativo, crimes de responsabilidade**
+**[M10 Poderes Legislativo e Executivo, processo legislativo, crimes de responsabilidade](constitucional-m10.md)**
 
 Itens do edital: 34, 40–43
 
@@ -88,7 +88,7 @@ Questões na base: 19
 
 Questões em 2023: 2
 
-**M11 Poder Judiciário, STF, STJ, Justiças Federal e do Trabalho, MP, AGU, PGFN**
+**[M11 Poder Judiciário, STF, STJ, Justiças Federal e do Trabalho, MP, AGU, PGFN](constitucional-m11.md)**
 
 Itens do edital: 44–51
 
@@ -96,7 +96,7 @@ Questões na base: 12
 
 Questões em 2023: 1
 
-**M12 Administração pública e servidores na CF**
+**[M12 Administração pública e servidores na CF](constitucional-m12.md)**
 
 Itens do edital: 38, 39
 
@@ -104,7 +104,7 @@ Questões na base: 7
 
 Questões em 2023: 0
 
-**M13 Tributação, ordem econômica e financeira, meio ambiente, indígenas**
+**[M13 Tributação, ordem econômica e financeira, meio ambiente, indígenas](constitucional-m13.md)**
 
 Itens do edital: 52–57
 

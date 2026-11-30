@@ -12,6 +12,9 @@ from pathlib import Path
 
 AQUI = Path(__file__).parent
 ARQ = AQUI / "juris" / "juris.json"
+# resumos em linguagem simples (o que se discutia, o que se decidiu, fundamentos), escritos à mão;
+# ficam fora de juris.json para não se perderem quando baixar_juris.py regrava o arquivo
+RESUMOS = AQUI / "juris" / "resumos.json"
 
 CLASSES = "ADPF|ADI|ADC|ADO|ARE|RE|RMS|MS|MI|HC|HD|Rcl|ACO|AI|Pet|AP|Inq|SS|SL|STA|IF"
 NUMERO = r"\d{1,3}(?:\.\d{3})*(?![\d/º°]|\.\d)"
@@ -57,6 +60,10 @@ def chaves_em(texto: str) -> set[str]:
 class Linkador:
     def __init__(self) -> None:
         self.dados = json.loads(ARQ.read_text(encoding="utf-8")) if ARQ.exists() else {}
+        resumos = json.loads(RESUMOS.read_text(encoding="utf-8")) if RESUMOS.exists() else {}
+        for k, m in resumos.items():
+            if k in self.dados:
+                self.dados[k] = {**self.dados[k], "m": m}
         self.usados: dict[str, dict] = {}
         self.faltam: set[str] = set()
 
@@ -89,4 +96,8 @@ class Linkador:
 CSS = """
 a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei .sub{color:var(--mut);font-size:.8rem;margin:-.25rem 0 .45rem}
+#pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
+#pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+#pop-lei .resumo p{margin:.3rem 0}
+#pop-lei .resumo b{color:var(--fg)}
 """

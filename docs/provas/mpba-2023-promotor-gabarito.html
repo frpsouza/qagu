@@ -168,10 +168,14 @@
     .display.math{display: block; text-align: center; margin: 0.5rem auto;}
   </style>
   <style>
-  :root{--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
-  :root[data-tema=escuro]{--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578;--nota:#6e7787}
+  :root{color-scheme:light;--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+  :root[data-tema=ardosia]{color-scheme:dark;--bg:#1e222a;--fg:#e5e9f0;--mut:#a7b0bf;--ac:#f2b880;--line:#39404c;--card:#252a33;--code:#2d333d;--enun:#93c5e6;--enunbar:#3d5a73;--nota:#7a8494}
+  :root[data-tema=floresta]{color-scheme:dark;--bg:#141a17;--fg:#e1e8e2;--mut:#9fb0a6;--ac:#e6c06a;--line:#2c3832;--card:#1a221e;--code:#222c27;--enun:#8fd0b0;--enunbar:#2f5a47;--nota:#6f8379}
+  :root[data-tema=grafite]{color-scheme:dark;--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578;--nota:#6e7787}
+  :root[data-tema=ameixa]{color-scheme:dark;--bg:#1a1519;--fg:#ece3ea;--mut:#b2a2af;--ac:#f09a8a;--line:#382d36;--card:#221b21;--code:#2b232a;--enun:#c8a8f0;--enunbar:#54406e;--nota:#85768a}
+  :root[data-tema=escuro]{color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}
   :root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
-  @media (prefers-color-scheme:dark){:root:not([data-tema=claro]):not([data-tema=sepia]){--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578}}
+  @media (prefers-color-scheme:dark){:root:not([data-tema]){color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}}
   .tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
   .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
   .fonte{padding:.15rem .45rem}
@@ -180,11 +184,8 @@
   .passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .passo a:hover{color:var(--ac)}
   .passo .prox{margin-left:auto;text-align:right}
-  .temas{display:inline-flex;margin-left:.4rem}
-  .temas .tema{border-radius:0;margin-left:-1px;padding:.15rem .5rem}
-  .temas .tema:first-child{border-radius:6px 0 0 6px;margin-left:0}
-  .temas .tema:last-child{border-radius:0 6px 6px 0}
-  .tema[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:var(--bg);position:relative}
+  .tema{background:var(--card);margin-left:.4rem;padding:.15rem .4rem}
+  .tema option{background:var(--card);color:var(--fg)}
   .controles{display:inline-flex;align-items:center;gap:.3rem}
   html{transition:font-size .3s ease}
   @media (prefers-reduced-motion:reduce){html{transition:none}}
@@ -238,10 +239,14 @@
 
   a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
   #pop-lei .sub{color:var(--mut);font-size:.8rem;margin:-.25rem 0 .45rem}
+  #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
+  #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+  #pop-lei .resumo p{margin:.3rem 0}
+  #pop-lei .resumo b{color:var(--fg)}
    body{max-width:900px;margin:auto;padding:1rem}table{display:table}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script>
 </head>
 <body>
-<div class="barra-tema"><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><span class="temas" role="group" aria-label="Cores da página"><button class="tema" type="button" data-t="claro" onclick="definirTema('claro')" title="Modo claro">☀ Claro</button><button class="tema" type="button" data-t="sepia" onclick="definirTema('sepia')" title="Modo sépia">◐ Sépia</button><button class="tema" type="button" data-t="escuro" onclick="definirTema('escuro')" title="Modo escuro">☾ Escuro</button></span></span></div><p class="atualizado">Atualizado em 30/11/2026, 11:39:56</p>
+<div class="barra-tema"><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="ardosia">Ardósia</option><option value="floresta">Floresta</option><option value="grafite">Grafite</option><option value="ameixa">Ameixa</option><option value="escuro">☾ Escuro</option></select></span></div><p class="atualizado">Atualizado em 30/11/2026, 12:20:50</p>
 <h1
 id="cebraspe--mpba--promotor-de-justiça-substituto-2023--gabarito-oficial-definitivo">Cebraspe
 – MP/BA – Promotor de Justiça Substituto 2023 – gabarito oficial
@@ -1008,6 +1013,6 @@ Aplicação: 16/07/2023
 CARGO: PROMOTOR DE JUSTIÇA SUBSTITUTO
 0</code></pre>
 </details>
-<script>var TEMAS=['claro','sepia','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.t===t?'true':'false')})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script>
+<script>var TEMAS=['claro','sepia','ardosia','floresta','grafite','ameixa','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script>
 </body>
 </html>
