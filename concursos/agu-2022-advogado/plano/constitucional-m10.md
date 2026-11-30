@@ -10,8 +10,6 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, arts. 44 a 75 (imunidades no art. 53; CPI no art. 58, § 3º; competências do CN, Câmara e Senado nos arts. 48 a 52; processo legislativo nos arts. 59 a 69; MP no art. 62, com a EC 32/2001); arts. 76 a 91 (decreto autônomo e delegação no art. 84, VI e parágrafo único; crimes de responsabilidade nos arts. 85 e 86); **Lei 1.079/1950**; **Lei 9.709/1998** (plebiscito e referendo).
 
-**Texto dos dispositivos citados.**
-
 **Imunidades parlamentares**
 
 CF, art. 53

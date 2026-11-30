@@ -10,8 +10,6 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, arts. 97 (reserva de plenário), 102, I, "a", e III, 102, § 2º, 102, § 3º (repercussão geral), 103, § 3º (AGU como curador da norma), 52, X, e 125, § 2º (controle estadual); CPC, arts. 948–950 (incidente de arguição), 525, §§ 12–15, e 535, §§ 5º–8º (título fundado em lei declarada inconstitucional), 1.035–1.041.
 
-**Texto dos dispositivos citados.**
-
 **Reserva de plenário**
 
 CF, art. 97

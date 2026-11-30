@@ -10,8 +10,6 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, arts. 1º e 18 a 36 (bens da União no art. 20; competências nos arts. 21 a 24 e 30; intervenção nos arts. 34 a 36); Lei 12.562/2011 (representação interventiva no STF).
 
-**Texto dos dispositivos citados.**
-
 **Estado democrático de direito e fundamentos**
 
 CF, art. 1

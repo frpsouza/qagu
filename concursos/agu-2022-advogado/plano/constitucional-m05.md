@@ -10,8 +10,6 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, art. 5º (com §§ 1º a 4º: aplicação imediata, cláusula de abertura, tratados com status de emenda, TPI), arts. 182–186 e 243.
 
-**Texto dos dispositivos citados.**
-
 **Aplicação imediata dos direitos fundamentais**
 
 CF, art. 5, § 1º

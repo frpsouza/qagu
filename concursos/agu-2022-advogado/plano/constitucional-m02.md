@@ -10,8 +10,6 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, art. 60 (iniciativa; limites circunstanciais no § 1º; quórum de 3/5 em dois turnos no § 2º; cláusulas pétreas no § 4º; irrepetibilidade na mesma sessão legislativa no § 5º); art. 25 e ADCT, art. 11 (poder decorrente); ADCT, art. 3º (revisão).
 
-**Texto dos dispositivos citados.**
-
 **Iniciativa de emenda**
 
 CF, art. 60

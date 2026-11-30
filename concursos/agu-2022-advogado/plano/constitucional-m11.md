@@ -10,8 +10,6 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, arts. 92 a 126 (EC 45/2004; CNJ no art. 103-B; quarentena no art. 95, parágrafo único, V; competências nos arts. 102, 105, 109 e 114), 127 a 130-A (MP) e **131–132** (Advocacia Pública); **LC 73/1993** (Lei Orgânica da AGU; ver também Legislação da AGU).
 
-**Texto dos dispositivos citados.**
-
 **Vedações aos juízes (quarentena)**
 
 CF, art. 95, parágrafo único

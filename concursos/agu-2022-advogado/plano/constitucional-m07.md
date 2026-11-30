@@ -10,8 +10,6 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, arts. 6º a 11 e 194–200; **Lei 8.080/1990** (arts. 16 a 18: competências da União, dos estados e dos municípios); LC 141/2012 (mínimos em saúde); art. 239 (PIS/PASEP).
 
-**Texto dos dispositivos citados.**
-
 **Direitos sociais**
 
 CF, art. 6

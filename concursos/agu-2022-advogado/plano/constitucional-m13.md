@@ -10,8 +10,6 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, arts. 145 a 162 (limitações nos arts. 150 a 152; **EC 132/2023**, reforma tributária com IBS, CBS e Imposto Seletivo, regulamentada pela LC 214/2025); 163 a 169 (finanças; precatórios no art. 100); 170 a 192 (minas e potenciais hidráulicos no art. 176; monopólios no art. 177; reforma agrária nos arts. 184 a 186); 225; 231–232; ADCT, arts. 101 a 107-A.
 
-**Texto dos dispositivos citados.**
-
 **Precatórios**
 
 CF, art. 100

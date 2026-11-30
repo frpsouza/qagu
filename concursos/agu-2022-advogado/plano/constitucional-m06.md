@@ -10,8 +10,6 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, art. 5º, LXVIII a LXXIII, e art. 129, III; **Lei 12.016/2009** (MS), **Lei 13.300/2016** (MI), **Lei 9.507/1997** (HD), **Lei 4.717/1965** (ação popular, art. 6º, § 3º: a pessoa jurídica pode deixar de contestar e atuar ao lado do autor), **Lei 7.347/1985** (ACP).
 
-**Texto dos dispositivos citados.**
-
 **Habeas corpus**
 
 CF, art. 5, LXVIII

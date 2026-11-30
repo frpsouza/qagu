@@ -10,8 +10,6 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, arts. 37 a 41 (regime de previdência dos servidores no art. 40, após a EC 103/2019).
 
-**Texto dos dispositivos citados.**
-
 **Regime previdenciário dos servidores**
 
 CF, art. 40

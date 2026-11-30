@@ -10,8 +10,6 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, arts. 14 a 17 (EC 97/2017: cláusula de barreira e fim das coligações proporcionais; EC 111/2021); **LC 64/1990** e LC 135/2010 (Ficha Limpa); **Lei 9.096/1995** (partidos); **Lei 9.504/1997**, arts. 73 a 78 (condutas vedadas); Lei 14.208/2021 (federações partidárias).
 
-**Texto dos dispositivos citados.**
-
 **Soberania popular e sufrágio**
 
 CF, art. 14
