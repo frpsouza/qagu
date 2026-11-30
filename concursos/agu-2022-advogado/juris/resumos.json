@@ -1,802 +1,807 @@
 {
- "ADC 41": {
-  "q": "Se a lei federal que reserva 20% das vagas de concursos públicos federais a pessoas negras (Lei 12.990/2014) é compatível com a Constituição.",
-  "d": "A lei é constitucional. A cota vale para todos os órgãos federais, e a administração pode usar, além da autodeclaração, um controle por heteroidentificação, com respeito à dignidade e ao contraditório.",
-  "f": "Igualdade material (corrigir o racismo estrutural), compatibilidade com o concurso e a eficiência (o cotista também precisa ser aprovado) e proporcionalidade da medida."
- },
- "ADC 42": {
-  "q": "A validade de dezenas de dispositivos do novo Código Florestal (Lei 12.651/2012), atacados por reduzirem a proteção ambiental.",
-  "d": "A maior parte do Código foi mantida, inclusive o regime de regularização de quem desmatou antes de 2008. Alguns pontos foram derrubados ou receberam interpretação conforme, como a permissão de intervir em áreas de preservação permanente para gestão de resíduos e para instalações de competições esportivas.",
-  "f": "O dever de proteger o meio ambiente (art. 225) convive com o desenvolvimento e outros valores constitucionais; o Judiciário deve respeitar as escolhas razoáveis do legislador, e a vedação do retrocesso não impede toda reforma."
- },
- "ADI 127": {
-  "q": "A validade de mais de 20 dispositivos da Constituição de Alagoas de 1989, sobre servidores, remuneração, concurso e Ministério Público.",
-  "d": "Procedência parcial: caíram normas que vinculavam remunerações e que dispensavam concurso; ficaram, por exemplo, a readmissão de servidores demitidos (art. 11 do ADCT estadual) e regras de publicidade.",
-  "f": "Separação dos Poderes, vedação de vinculação remuneratória (art. 37, XIII) e exigência de concurso público (art. 37, II). A mudança do parâmetro constitucional durante o processo não prejudica a ação."
- },
- "ADI 1616": {
-  "q": "Se um tribunal (TRT da 6ª Região) podia, por resolução, considerar ineficazes reedições de medida provisória e voltar a aplicar a lei antiga; e se o AGU é obrigado a defender norma que o STF já julgou inconstitucional.",
-  "d": "A resolução do TRT é inconstitucional. E o AGU não está obrigado a defender ato cuja inconstitucionalidade o STF já reconheceu.",
-  "f": "Cabe só ao Congresso disciplinar as relações jurídicas decorrentes de medida provisória que perdeu eficácia (art. 62). O dever de defesa do art. 103, § 3º, deve ser lido com temperamento."
- },
- "ADI 2": {
-  "q": "Se uma lei anterior à Constituição de 1988 e contrária a ela pode ser objeto de ação direta de inconstitucionalidade.",
-  "d": "Não. A ação não foi conhecida, por impossibilidade jurídica do pedido.",
-  "f": "A inconstitucionalidade se mede pela Constituição vigente quando a lei foi feita. A Constituição nova não torna inconstitucional a lei antiga incompatível: revoga-a (não recepção)."
- },
- "ADI 2076": {
-  "q": "Se a Constituição do Acre tinha de reproduzir a expressão \"sob a proteção de Deus\" do preâmbulo da Constituição Federal.",
-  "d": "Não tinha. A ação foi julgada improcedente.",
-  "f": "O preâmbulo não tem força normativa e não é norma de reprodução obrigatória pelos Estados; a invocação a Deus não cria dever jurídico."
- },
- "ADI 2390": {
-  "q": "Se a Receita Federal pode obter dados bancários dos contribuintes diretamente dos bancos, sem ordem judicial (LC 105/2001).",
-  "d": "Pode. As ações foram julgadas improcedentes.",
-  "f": "Não há quebra, e sim transferência do sigilo ao Fisco, que continua obrigado a mantê-lo. A medida serve ao dever de pagar tributos e à isonomia fiscal e exige processo administrativo instaurado, com garantias ao contribuinte."
- },
- "ADI 2418": {
-  "q": "A validade de regras que favorecem a Fazenda Pública: prazo de 30 dias para embargos à execução, prescrição de 5 anos para ações de indenização e inexigibilidade de título judicial baseado em lei declarada inconstitucional pelo STF.",
-  "d": "Todas as regras são constitucionais.",
-  "f": "Os prazos são razoáveis e repetem o Decreto 20.910/32. Na época, a inexigibilidade só alcançava sentenças apoiadas em norma declarada inconstitucional pelo STF antes do trânsito em julgado; em 2026, o Tema 360 passou a admitir também decisão posterior, salvo preclusão."
- },
- "ADI 2618": {
-  "q": "Se cabe ação direta contra um ato regulamentar acusado de ir além da lei que regulamenta.",
-  "d": "Não cabe. A ação não foi admitida e o agravo foi negado.",
-  "f": "Se o regulamento extrapola a lei, o vício é de ilegalidade, não de inconstitucionalidade, e por isso fica fora do controle concentrado."
- },
- "ADI 2650": {
-  "q": "Quem deve ser consultado no plebiscito para desmembrar um Estado: só a população da área que vai se separar ou também a do restante do Estado.",
-  "d": "Toda a população do Estado, tanto da área desmembrada quanto da remanescente. A lei (art. 7º da Lei 9.709/98) foi mantida.",
-  "f": "\"População diretamente interessada\" (art. 18, § 3º) é toda a afetada pela mudança territorial, mesma lógica que a EC 15/96 explicitou para os Municípios."
- },
- "ADI 3367": {
-  "q": "Se a criação do Conselho Nacional de Justiça pela Reforma do Judiciário (EC 45/2004) feriu a separação dos Poderes.",
-  "d": "Não feriu. A ação foi julgada improcedente.",
-  "f": "O CNJ é órgão interno do próprio Judiciário, de controle administrativo, financeiro e disciplinar, sem função jurisdicional; a independência dos juízes fica preservada. O STF não se submete ao CNJ."
- },
- "ADI 3395": {
-  "q": "Se a Justiça do Trabalho passou a julgar as causas entre o Poder Público e seus servidores estatutários depois da EC 45/2004 (\"relação de trabalho\", art. 114, I).",
-  "d": "Não. Interpretação conforme para excluir da Justiça do Trabalho as ações entre o Poder Público e servidores de vínculo estatutário.",
-  "f": "O vínculo estatutário é de natureza administrativa, não trabalhista; essas causas continuam na Justiça comum (federal ou estadual)."
- },
- "ADI 3406": {
-  "q": "A validade da lei do Rio de Janeiro que proíbe o amianto, diante da lei federal que permitia o amianto crisotila (art. 2º da Lei 9.055/95). O texto ao lado é do julgamento de embargos.",
-  "d": "A lei estadual é válida, e o STF declarou de forma incidental a inconstitucionalidade do art. 2º da lei federal, com efeito vinculante e para todos. Os embargos seguintes foram rejeitados.",
-  "f": "Proteção insuficiente da saúde e do meio ambiente e consenso científico sobre o risco do amianto. O julgado marca a aceitação de efeitos gerais da declaração incidental feita pelo Plenário."
- },
- "ADI 3470": {
-  "q": "A validade da lei fluminense que substitui progressivamente o amianto, atacada por invadir competência da União.",
-  "d": "A lei estadual foi mantida e o art. 2º da Lei federal 9.055/95, que permitia o amianto crisotila, foi declarado inconstitucional de forma incidental, com efeito vinculante e para todos.",
-  "f": "Competência concorrente em saúde e meio ambiente (art. 24), proteção insuficiente pela lei federal e tratados internacionais (Convenções 139 e 162 da OIT)."
- },
- "ADI 3682": {
-  "q": "Se o Congresso estava em mora por não editar, mais de 10 anos depois da EC 15/96, a lei complementar que define o período para criar e desmembrar Municípios.",
-  "d": "Sim. A omissão foi declarada e o Congresso recebeu prazo de 18 meses para legislar, como parâmetro, sem sanção.",
-  "f": "A demora irrazoável em deliberar (inertia deliberandi) também configura omissão inconstitucional, mesmo havendo projetos em tramitação."
- },
- "ADI 3916": {
-  "q": "Se o Distrito Federal podia criar, por lei própria, a carreira de atividades penitenciárias, separada da polícia civil.",
-  "d": "Podia criar a carreira: o pedido foi improcedente quanto ao art. 7º, I e III. Foi procedente só quanto ao art. 13 da lei distrital.",
-  "f": "A guarda de presídios não é função de polícia civil (art. 144, § 4º), e o direito penitenciário é de competência legislativa concorrente (art. 24, I)."
- },
- "ADI 4029": {
-  "q": "A validade da lei que criou o Instituto Chico Mendes (ICMBio), resultado de medida provisória votada sem parecer da comissão mista do Congresso.",
-  "d": "É obrigatório o parecer da comissão mista; foram declarados inconstitucionais os dispositivos da Resolução 1/2002-CN que dispensavam esse parecer. Os efeitos foram modulados: a lei do ICMBio e as já aprovadas foram preservadas.",
-  "f": "Art. 62, § 9º, da Constituição e segurança jurídica (art. 27 da Lei 9.868/99). A associação de servidores do Ibama foi aceita como entidade de classe nacional."
- },
- "ADI 4277": {
-  "q": "Se a união estável entre pessoas do mesmo sexo deve ser reconhecida como entidade familiar (art. 1.723 do Código Civil).",
-  "d": "Sim. Interpretação conforme para reconhecer a união homoafetiva com os mesmos efeitos da união estável entre homem e mulher.",
-  "f": "Proibição de discriminação por sexo e orientação sexual, dignidade, liberdade, intimidade e proteção da família em sentido amplo (art. 226)."
- },
- "ADI 4296": {
-  "q": "A validade de vários limites da nova Lei do Mandado de Segurança (Lei 12.016/2009) ao uso dessa ação.",
-  "d": "Procedência parcial: caíram a proibição de liminar em certas matérias (art. 7º, § 2º) e a exigência de ouvir antes o Poder Público para liminar no MS coletivo (art. 22, § 2º). Ficaram o prazo de 120 dias, a ausência de honorários, a caução facultativa e o não cabimento contra atos de gestão comercial.",
-  "f": "A lei não pode criar vedações absolutas ao poder geral de cautela do juiz, inerente à proteção do direito líquido e certo (art. 5º, XXXV e LXIX)."
- },
- "ADI 4439": {
-  "q": "Se o ensino religioso nas escolas públicas pode ter conteúdo confessional (ligado a uma religião específica).",
-  "d": "Pode. A ação foi julgada improcedente, desde que a matrícula seja facultativa e todas as crenças tenham acesso igual.",
-  "f": "O art. 210, § 1º, prevê o ensino religioso de matrícula facultativa; laicidade do Estado e liberdade religiosa se complementam."
- },
- "ADI 4578": {
-  "q": "Se a Lei da Ficha Limpa (LC 135/2010) é constitucional, inclusive ao tornar inelegível quem tem condenação ainda não definitiva e ao alcançar fatos anteriores a ela.",
-  "d": "A lei é constitucional e pode considerar fatos anteriores à sua vigência. Não se aplicou às eleições de 2010 nem aos mandatos já em curso.",
-  "f": "Inelegibilidade não é pena, e sim requisito para concorrer; a presunção de inocência é ligada ao processo penal; moralidade e vida pregressa (art. 14, § 9º)."
- },
- "ADI 4650": {
-  "q": "Se empresas podem doar dinheiro para campanhas eleitorais e partidos.",
-  "d": "Não podem. Foram declaradas inconstitucionais as normas que permitiam doações de pessoas jurídicas.",
-  "f": "Princípio democrático, igualdade política e combate à influência do poder econômico; empresas não são cidadãs e não exercem a soberania popular."
- },
- "ADI 4815": {
-  "q": "Se é necessária a autorização da pessoa retratada (ou da família) para publicar biografia.",
-  "d": "Não é. Interpretação conforme aos arts. 20 e 21 do Código Civil: biografias independem de autorização prévia.",
-  "f": "Liberdade de expressão e proibição de censura. Eventuais abusos se resolvem depois, com indenização ou direito de resposta (art. 5º, V e X)."
- },
- "ADI 4983": {
-  "q": "A validade da lei do Ceará que regulamentou a vaquejada como prática esportiva e cultural.",
-  "d": "A lei é inconstitucional. O STF também afirmou que o AGU deve defender a norma atacada, sem poder se limitar a opinar pela inconstitucionalidade.",
-  "f": "A proteção às manifestações culturais não afasta a vedação de práticas que submetam animais à crueldade (art. 225, § 1º, VII)."
- },
- "ADI 5081": {
-  "q": "Se a perda do mandato por infidelidade partidária, criada pelo TSE, vale também para cargos eleitos pelo sistema majoritário (prefeito, governador, senador, presidente).",
-  "d": "Não vale. A regra só se aplica ao sistema proporcional (deputados e vereadores).",
-  "f": "No sistema majoritário o voto se dá na pessoa do candidato; tirar dele o mandato contrariaria a soberania popular e a vontade do eleitor."
- },
- "ADI 5105": {
-  "q": "A validade da lei (Lei 12.875/2013) que negou tempo de TV e fundo partidário a partidos novos, revertendo uma decisão anterior do STF.",
-  "d": "A lei é inconstitucional. Mantido o direito dos partidos novos ao tempo de propaganda e ao fundo partidário.",
-  "f": "O legislador pode reagir às decisões do STF (diálogo institucional), mas uma lei ordinária que contraria a interpretação da Corte nasce com presunção de inconstitucionalidade e precisa trazer novos fundamentos, o que não houve."
- },
- "ADI 5127": {
-  "q": "Se o Congresso pode incluir, ao converter uma medida provisória em lei, emendas sobre assuntos sem relação com o tema original (o chamado \"contrabando legislativo\").",
-  "d": "Não pode, mas a decisão só valeu daí em diante: as leis já aprovadas desse modo, inclusive a impugnada, foram preservadas.",
-  "f": "Princípio democrático e devido processo legislativo; segurança jurídica para justificar a aplicação apenas para o futuro."
- },
- "ADI 6053": {
-  "q": "Se advogados públicos podem receber honorários de sucumbência além do subsídio.",
-  "d": "Podem, mas a soma de subsídio e honorários tem de respeitar o teto remuneratório.",
-  "f": "O subsídio não impede toda verba adicional (art. 39, § 4º). Os honorários têm natureza remuneratória e, por isso, entram no teto (art. 37, XI)."
- },
- "ADI 6341": {
-  "q": "Se a lei federal de combate à Covid-19 (Lei 13.979/2020) tirava de Estados e Municípios o poder de adotar medidas sanitárias próprias.",
-  "d": "Não tirava. Medida cautelar referendada: a União pode definir serviços essenciais, sem afastar as medidas de Estados, DF e Municípios.",
-  "f": "A competência em saúde é comum a todos os entes (art. 23, II), dentro de um federalismo cooperativo; as medidas devem ser motivadas e baseadas em evidências."
- },
- "ADI 6457": {
-  "q": "Se o art. 142 da Constituição dá às Forças Armadas um \"poder moderador\" para intervir nos conflitos entre os Poderes.",
-  "d": "Não dá. Interpretação conforme: as Forças Armadas não exercem poder moderador e o comando do Presidente não autoriza interferência nos outros Poderes.",
-  "f": "Separação de Poderes e Estado Democrático de Direito. O emprego na garantia da lei e da ordem é subsidiário e depende de pedido de um dos Poderes."
- },
- "ADI 7021": {
-  "q": "Se as federações partidárias criadas pela Lei 14.208/2021 são, na prática, a volta das coligações proporcionais proibidas pela EC 97/2017.",
-  "d": "São válidas. O pedido foi procedente só em parte, para igualar o prazo de registro das federações ao dos partidos (seis meses antes da eleição).",
-  "f": "A federação dura ao menos quatro anos e atua como um só partido, ao contrário da coligação, que era passageira. Tratar a federação de modo diferente no prazo de registro feria a isonomia."
- },
- "ADI 7047": {
-  "q": "A validade da Emenda Constitucional 113/2021, que mudou o regime de pagamento de precatórios.",
-  "d": "Procedência parcial: caíram o encontro de contas obrigatório (art. 100, § 9º) e a preferência de recursos para acordos com deságio de 40% (art. 101, § 5º, do ADCT). Ficaram válidos a Selic como índice único de atualização e o processo de aprovação da emenda.",
-  "f": "Emendas podem ser controladas pelo STF; isonomia entre credores, coisa julgada e pagamento em dinheiro pela ordem cronológica. Normas regimentais do Congresso não servem de parâmetro (questão interna)."
- },
- "ADI 815": {
-  "q": "Se uma norma da própria Constituição originária pode ser declarada inconstitucional diante de outra, mais importante (no caso, a proporcionalidade das bancadas na Câmara, art. 45, §§ 1º e 2º).",
-  "d": "Não. A ação não foi conhecida.",
-  "f": "Não há hierarquia entre normas constitucionais originárias. As cláusulas pétreas limitam o poder de emenda, não o constituinte originário."
- },
- "ADI 875": {
-  "q": "Se os critérios de rateio do Fundo de Participação dos Estados fixados na LC 62/1989 cumpriam a Constituição.",
-  "d": "Não cumpriam. Inconstitucionalidade sem pronúncia de nulidade, com a lei mantida em vigor até 31/12/2012.",
-  "f": "O art. 161, II, exige critérios que promovam o equilíbrio socioeconômico entre os Estados; os índices fixos e provisórios eram omissão parcial. As ações por ação e por omissão são fungíveis."
- },
- "ADI 939": {
-  "q": "Se a Emenda Constitucional 3/1993 podia criar o IPMF (o \"imposto do cheque\") sem respeitar a anterioridade e as imunidades.",
-  "d": "Não podia nesses pontos. Primeira vez que o STF declarou inconstitucional uma emenda à Constituição.",
-  "f": "A anterioridade tributária é garantia individual do contribuinte e a imunidade recíproca protege o pacto federativo, ambas cláusulas pétreas (art. 60, § 4º, I e IV)."
- },
- "ADO 25": {
-  "q": "Se o Congresso estava em mora por não editar a lei complementar que compensaria os Estados pelas perdas com a desoneração das exportações (art. 91 do ADCT, Lei Kandir).",
-  "d": "Sim. Foi fixado prazo de 12 meses; vencido o prazo, o TCU calcularia os valores e as cotas devidas a cada Estado.",
-  "f": "Omissão inconstitucional que afeta o federalismo fiscal e a partilha de recursos."
- },
- "ADO 26": {
-  "q": "Se havia omissão do Congresso em criminalizar a homofobia e a transfobia, como exigem os incisos XLI e XLII do art. 5º.",
-  "d": "Sim. Declarada a mora e, até que venha lei, a homofobia e a transfobia se enquadram nos crimes da Lei do Racismo (Lei 7.716/89).",
-  "f": "Racismo em sentido social: inferiorizar um grupo. Não é analogia contra o réu, e sim interpretação conforme. A liberdade religiosa fica preservada, desde que não incite ódio."
- },
- "ADPF 130": {
-  "q": "Se a Lei de Imprensa de 1967, editada no regime militar, era compatível com a Constituição de 1988.",
-  "d": "Não era. A lei inteira foi declarada não recepcionada.",
-  "f": "Liberdade de imprensa plena, sem censura prévia; abusos se resolvem depois, com direito de resposta e responsabilização civil e penal."
- },
- "ADPF 132": {
-  "q": "Se a união estável entre pessoas do mesmo sexo deve ser reconhecida como entidade familiar (julgada com a ADI 4277).",
-  "d": "Sim. Interpretação conforme ao art. 1.723 do Código Civil, com os mesmos efeitos da união estável entre homem e mulher.",
-  "f": "Igualdade, proibição de discriminação por orientação sexual, dignidade e proteção da família em sentido amplo."
- },
- "ADPF 165": {
-  "q": "Se os planos econômicos de 1986 a 1991 (Bresser, Verão, Collor I e II) são constitucionais e se os poupadores têm direito às diferenças de correção da poupança.",
-  "d": "Os planos são constitucionais, como medidas legítimas de política econômica. O acordo coletivo entre bancos e entidades de poupadores, homologado pelo STF, vale para resolver as ações individuais e coletivas sem que cada interessado precise se manifestar.",
-  "f": "Competência da União sobre moeda e política econômica (arts. 21 e 22), segurança jurídica e aceitação da autocomposição como forma legítima de resolver litígios de massa, inclusive no controle concentrado."
- },
- "ADPF 186": {
-  "q": "Se a Universidade de Brasília podia reservar vagas no vestibular com base em critério étnico-racial (cotas raciais).",
-  "d": "Podia. A ação foi julgada improcedente e as cotas foram consideradas constitucionais.",
-  "f": "Igualdade material: o Estado pode adotar ações afirmativas temporárias para corrigir desigualdades históricas. Também foram aceitas a autodeclaração e a heteroidentificação, com respeito à dignidade."
- },
- "ADPF 187": {
-  "q": "Se manifestações públicas a favor da legalização das drogas (a \"Marcha da Maconha\") podem ser tratadas como apologia de crime (art. 287 do Código Penal).",
-  "d": "Não podem. Interpretação conforme ao art. 287 do Código Penal para excluir essas manifestações do crime.",
-  "f": "Liberdade de expressão e de reunião (art. 5º, IV, IX e XVI): defender a mudança de uma lei não é incitar a prática de crime."
- },
- "ADPF 324": {
-  "q": "Se a Justiça do Trabalho podia proibir a terceirização das atividades-fim das empresas (Súmula 331 do TST).",
-  "d": "Não podia. A terceirização de qualquer atividade, meio ou fim, é lícita, com responsabilidade subsidiária da contratante pelas verbas trabalhistas.",
-  "f": "Livre iniciativa e livre concorrência; a terceirização por si não precariza o trabalho, e os abusos devem ser coibidos caso a caso."
- },
- "ADPF 347": {
-  "q": "Se o sistema prisional brasileiro, com superlotação e violação massiva de direitos dos presos, configura um estado de coisas inconstitucional.",
-  "d": "Sim. União, Estados e DF, com o CNJ, devem elaborar planos submetidos à homologação do STF, voltados à superlotação, à qualidade das vagas e ao controle da entrada e saída de presos.",
-  "f": "Direitos dos presos (art. 5º, XLVII a XLIX) e falhas estruturais que só se resolvem com atuação coordenada de vários órgãos (processo estrutural)."
- },
- "ADPF 378": {
-  "q": "O rito do processo de impeachment da Presidente da República (2015-2016). O texto ao lado é do julgamento dos embargos de declaração.",
-  "d": "Fixado o rito: a Câmara apenas autoriza; cabe ao Senado decidir se instaura o processo. Não cabem candidaturas avulsas para a comissão especial, e a votação para formá-la deve ser aberta. Os embargos foram rejeitados.",
-  "f": "Arts. 51, I, 52, I, e 86 da Constituição e aplicação da Lei 1.079/50 no que foi recepcionada, com o devido processo e o rito seguido no caso Collor."
- },
- "ADPF 449": {
-  "q": "Se a lei de Fortaleza que proibia o transporte individual de passageiros por aplicativos (como os de carona paga) era constitucional.",
-  "d": "Não era. A ADPF foi julgada procedente.",
-  "f": "Livre iniciativa, liberdade profissional, livre concorrência e defesa do consumidor. Barrar a entrada no mercado para proteger um setor é medida desproporcional."
- },
- "ADPF 45": {
-  "q": "Se o Judiciário pode intervir em políticas públicas de saúde quando o governo se omite (no caso, contra veto presidencial na LDO de 2004 sobre recursos mínimos para a saúde).",
-  "d": "A ação perdeu o objeto, porque a lei posterior corrigiu o problema. A decisão, porém, firmou que o Judiciário pode intervir em casos de abuso governamental.",
-  "f": "A reserva do possível não pode ser usada para esvaziar o mínimo existencial; a liberdade do legislador e do administrador nas políticas sociais é relativa."
- },
- "ADPF 760": {
-  "q": "Se a União estava descumprindo, por ação e omissão, o dever de combater o desmatamento na Amazônia (plano PPCDAm).",
-  "d": "Procedência parcial: sem declarar estado de coisas inconstitucional, o STF registrou o \"compromisso significativo\" assumido pelo governo e exigiu metas e ações efetivas de redução do desmatamento.",
-  "f": "Direito ao meio ambiente equilibrado (art. 225), prevenção e precaução. É inconstitucional a postura estatal omissa ou insuficiente na proteção ambiental."
- },
- "ADPF 976": {
-  "q": "As omissões do Poder Público em relação à população em situação de rua.",
-  "d": "Medida cautelar referendada: a Política Nacional para a População em Situação de Rua (Decreto 7.053/2009) vale para todos os entes, que devem fazer diagnóstico e plano de ação. Fixados parâmetros mínimos para zeladorias urbanas e abrigos, como a proibição de recolher à força bens pessoais.",
-  "f": "Dignidade da pessoa humana e objetivo de construir uma sociedade livre, justa e solidária; o quadro de omissões graves aponta para um estado de coisas inconstitucional."
- },
- "AP 937": {
-  "q": "Até onde vai o foro por prerrogativa de função de deputados e senadores no STF.",
-  "d": "O foro vale só para crimes cometidos durante o mandato e relacionados às funções. Encerrada a instrução (intimação para alegações finais), a competência não muda mais.",
-  "f": "Igualdade e princípio republicano: o foro protege a função, não a pessoa, e não deve servir à impunidade. Esse entendimento foi depois ajustado pelo HC 232.627."
- },
- "ARE 1121633": {
-  "q": "Se acordos e convenções coletivas de trabalho podem limitar ou afastar direitos trabalhistas previstos em lei (Tema 1.046).",
-  "d": "Podem, mesmo sem prever vantagens compensatórias, desde que respeitem os direitos absolutamente indisponíveis.",
-  "f": "Valorização da negociação coletiva (art. 7º, XXVI) e adequação setorial negociada, com um núcleo mínimo de direitos que não pode ser negociado."
- },
- "ARE 843989": {
-  "q": "Se as mudanças mais benéficas da nova Lei de Improbidade (Lei 14.230/2021) retroagem para atingir processos e condenações anteriores (Tema 1.199).",
-  "d": "Exige-se dolo para todos os atos de improbidade. A revogação da modalidade culposa não atinge condenações transitadas em julgado, mas vale para processos em curso sem condenação definitiva. O novo regime de prescrição não retroage.",
-  "f": "A retroatividade da lei penal mais benéfica (art. 5º, XL) não se aplica automaticamente ao direito administrativo sancionador; respeito à coisa julgada (art. 5º, XXXVI)."
- },
- "ARE 878911": {
-  "q": "Se uma lei municipal de iniciativa de vereador, que obriga a instalar câmeras em escolas, invade a iniciativa privativa do prefeito.",
-  "d": "Não invade. O recurso foi provido e a lei foi mantida.",
-  "f": "Lei de iniciativa parlamentar que gera despesa é válida se não tratar da estrutura ou das atribuições dos órgãos nem do regime dos servidores (art. 61, § 1º, II)."
- },
- "HC 143641": {
-  "q": "Se cabe habeas corpus coletivo em favor de todas as presas preventivas gestantes, puérperas ou mães de crianças até 12 anos ou de pessoas com deficiência.",
-  "d": "Cabe. Ordem concedida para substituir a prisão preventiva pela domiciliar, salvo crimes com violência ou grave ameaça, crimes contra os próprios filhos ou situações excepcionais fundamentadas.",
-  "f": "Doutrina brasileira do habeas corpus e acesso à justiça de grupos vulneráveis; prioridade absoluta da criança (art. 227), Estatuto da Primeira Infância e Regras de Bangkok."
- },
- "HC 232627": {
-  "q": "Se o foro por prerrogativa de função continua depois que a autoridade deixa o cargo.",
-  "d": "Continua. O foro para crimes cometidos no cargo e em razão dele subsiste após o afastamento, mesmo que a investigação ou a ação comece depois.",
-  "f": "O foro se define pela natureza do crime (funcional), não pelo tempo no cargo. Evita o vaivém de processos entre instâncias e as manobras com renúncias."
- },
- "Inq 4787": {
-  "q": "Embargos da PGR sobre os efeitos práticos da nova regra de que o foro por prerrogativa continua após a saída do cargo para crimes funcionais (HC 232.627).",
-  "d": "Embargos acolhidos para fixar balizas, como para quem ocupou sucessivamente cargos com foros diferentes e para cargos vitalícios. A tese tem aplicação imediata aos processos em curso, ainda que a instrução já tenha terminado.",
-  "f": "Segurança jurídica e coerência com o critério da natureza funcional do crime, adotado no HC 232.627."
- },
- "MI 4733": {
-  "q": "Se a falta de lei que criminalize a homofobia e a transfobia é omissão inconstitucional do Congresso (julgado com a ADO 26).",
-  "d": "Sim. Mandado de injunção procedente: até que venha lei, aplica-se a Lei do Racismo (Lei 7.716/89) às condutas homofóbicas e transfóbicas.",
-  "f": "Igualdade sem discriminação, que abrange orientação sexual e identidade de gênero, e mandado constitucional de criminalização (art. 5º, XLI e XLII)."
- },
- "MS 20257": {
-  "q": "Se um parlamentar pode impetrar mandado de segurança para barrar a votação de proposta de emenda que, segundo ele, tende a abolir a República (prorrogação de mandatos).",
-  "d": "Pode impetrar, mas a segurança foi negada porque a prorrogação de mandatos de dois para quatro anos não abolia a temporariedade dos mandatos.",
-  "f": "Quando a Constituição proíbe a própria deliberação (cláusulas pétreas), o vício já existe no processo legislativo. É o precedente do controle preventivo pelo parlamentar."
- },
- "MS 23262": {
-  "q": "Se a administração pode registrar na ficha do servidor uma falta disciplinar cuja punição já prescreveu (art. 170 da Lei 8.112/90).",
-  "d": "Não pode. Segurança concedida e o art. 170 foi declarado inconstitucional de forma incidental.",
-  "f": "Presunção de inocência (art. 5º, LVII): sem processo concluído, não se pode registrar a falta como mau antecedente. A instauração do processo interrompe a prescrição, que volta a correr após 140 dias."
- },
- "MS 32033": {
-  "q": "Se um parlamentar pode pedir ao STF que barre um projeto de lei por seu conteúdo ser inconstitucional (no caso, o projeto que restringia a criação de partidos).",
-  "d": "Não pode. A segurança foi negada.",
-  "f": "No Brasil não há controle judicial preventivo do conteúdo de projetos de lei. Só se admite MS do parlamentar contra vícios no processo legislativo ou contra PEC tendente a abolir cláusula pétrea."
- },
- "Pet 3388": {
-  "q": "A validade da demarcação contínua da Terra Indígena Raposa Serra do Sol, em Roraima.",
-  "d": "A demarcação foi mantida em área contínua, com 19 condicionantes (salvaguardas) sobre o uso da terra, defesa nacional e atuação do Estado.",
-  "f": "Arts. 231 e 232: as terras tradicionalmente ocupadas pertencem à União, com posse permanente e usufruto exclusivo dos indígenas. O voto adotou o \"marco temporal\" de 5/10/1988, depois rejeitado no RE 1.017.365."
- },
- "RE 1010606": {
-  "q": "Se existe um \"direito ao esquecimento\" capaz de impedir a divulgação de fatos verdadeiros antigos (no caso, o assassinato de Aída Curi em programa de TV).",
-  "d": "Não existe. O direito ao esquecimento é incompatível com a Constituição; abusos são analisados caso a caso.",
-  "f": "Liberdade de expressão e de informação. A proteção da honra, da imagem e da privacidade se faz pelos meios já previstos em lei, não por um poder genérico de apagar fatos pela passagem do tempo."
- },
- "RE 1017365": {
-  "q": "Se a demarcação de terras indígenas depende de os indígenas estarem ocupando a área em 5 de outubro de 1988 (tese do \"marco temporal\").",
-  "d": "Não depende. A tese do marco temporal foi rejeitada, e o direito dos indígenas às terras tradicionais foi reconhecido como originário. Previu-se indenização ao ocupante de boa-fé.",
-  "f": "Art. 231: a demarcação apenas declara um direito anterior ao Estado; a ocupação tradicional se prova por laudo antropológico, e as terras são inalienáveis e os direitos imprescritíveis."
- },
- "RE 1027633": {
-  "q": "Se a vítima de dano causado por agente público pode processar diretamente o agente, em vez do Estado (Tema 940).",
-  "d": "Não pode. A ação deve ser proposta contra o Estado ou a prestadora de serviço público, que depois cobra do agente em regresso se houver dolo ou culpa.",
-  "f": "Teoria da dupla garantia do art. 37, § 6º: protege a vítima (responsabilidade objetiva do Estado) e também o agente, que só responde perante o próprio Estado."
- },
- "RE 1055941": {
-  "q": "Se a UIF (antigo Coaf) e a Receita podem compartilhar dados financeiros com o Ministério Público e a polícia para investigação criminal sem ordem judicial (Tema 990).",
-  "d": "Podem, por comunicações formais, com sigilo preservado e controle judicial posterior.",
-  "f": "Não há quebra de sigilo, e sim transferência entre órgãos que devem mantê-lo; o compartilhamento serve ao combate à lavagem de dinheiro e a crimes graves, em procedimento formal."
- },
- "RE 1101937": {
-  "q": "Se a sentença de ação civil pública pode ter efeitos limitados ao território da competência do juiz que a proferiu (art. 16 da Lei 7.347/85).",
-  "d": "Não pode. O art. 16 da Lei da Ação Civil Pública, nessa redação, foi declarado inconstitucional (Tema 1.075).",
-  "f": "Igualdade, eficiência e efetividade da tutela coletiva: limitar os efeitos pelo território fragmenta a decisão e multiplica ações iguais."
- },
- "RE 1298647": {
-  "q": "Se a administração responde automaticamente pelas dívidas trabalhistas de empresa terceirizada, cabendo a ela provar que fiscalizou o contrato (Tema 1.118).",
-  "d": "Não responde automaticamente. Cabe ao trabalhador provar a negligência. Há negligência se a administração ficou inerte depois de notificada formalmente do descumprimento.",
-  "f": "Constitucionalidade do art. 71, § 1º, da Lei 8.666/93 (ADC 16) e ausência de presunção genérica de culpa do Estado."
- },
- "RE 1366243": {
-  "q": "Quem deve responder (União, Estado ou Município) e qual Justiça julga os pedidos de medicamentos registrados na Anvisa mas não incorporados ao SUS (Tema 1.234).",
-  "d": "Homologados acordos entre os entes: a competência e a responsabilidade variam conforme o custo anual do tratamento (acima de certo valor, a União responde perante a Justiça Federal), com regras de ressarcimento entre os entes.",
-  "f": "Federalismo cooperativo e solução consensual de um conflito complexo, para evitar decisões contraditórias e organizar o custeio do SUS."
- },
- "RE 197917": {
-  "q": "Se o Município de Mira Estrela (SP) podia fixar livremente o número de vereadores, desde que dentro dos limites mínimo e máximo da Constituição.",
-  "d": "Não podia. O número de vereadores tem de ser proporcional à população; a lei municipal foi declarada inconstitucional com efeitos só para o futuro.",
-  "f": "Art. 29, IV (redação original), isonomia e razoabilidade; efeitos prospectivos por segurança jurídica, para não anular a legislatura em curso."
- },
- "RE 201819": {
-  "q": "Se uma associação privada (União Brasileira de Compositores) podia excluir um sócio sem lhe dar direito de defesa.",
-  "d": "Não podia. A exclusão foi anulada e o recurso da associação desprovido.",
-  "f": "Eficácia horizontal dos direitos fundamentais: contraditório e ampla defesa também valem nas relações entre particulares, sobretudo em entidades com papel público relevante."
- },
- "RE 271286": {
-  "q": "Se o Município de Porto Alegre e o Estado devem fornecer gratuitamente medicamentos contra HIV/Aids a paciente sem recursos.",
-  "d": "Devem. O agravo do Município foi negado.",
-  "f": "O direito à saúde é consequência do direito à vida (arts. 5º e 196); norma programática não pode virar promessa vazia diante da omissão estatal."
- },
- "RE 459510": {
-  "q": "Qual Justiça julga o crime de redução a condição análoga à de escravo (art. 149 do Código Penal).",
-  "d": "A Justiça Federal.",
-  "f": "O crime atinge a organização do trabalho e a dignidade humana, não só a liberdade individual, o que atrai a competência do art. 109, VI."
- },
- "RE 466343": {
-  "q": "Se ainda é possível prender o depositário infiel (como o devedor em alienação fiduciária), apesar do Pacto de San José da Costa Rica.",
-  "d": "Não é possível. A prisão civil do depositário infiel é ilícita em qualquer modalidade de depósito (depois, Súmula Vinculante 25).",
-  "f": "Tratados de direitos humanos aprovados sem o rito de emenda têm status supralegal: ficam acima das leis e paralisam a legislação que permitia a prisão."
- },
- "RE 566471": {
-  "q": "Se o Estado deve fornecer, por ordem judicial, medicamento fora das listas do SUS a quem não pode comprá-lo (Tema 6).",
-  "d": "Em regra, não. Excepcionalmente, sim, se o autor provar cumulativamente requisitos como negativa administrativa, ilegalidade ou demora da Conitec, eficácia comprovada por evidências, imprescindibilidade e incapacidade financeira.",
-  "f": "Direito à saúde (art. 196) equilibrado com a organização do SUS, a análise técnica de incorporação e a igualdade no acesso."
- },
- "RE 598099": {
-  "q": "Se o candidato aprovado dentro do número de vagas do edital tem direito à nomeação.",
-  "d": "Tem. A administração escolhe o momento, dentro da validade do concurso, mas é obrigada a nomear, salvo situação excepcional, superveniente, imprevisível e grave, devidamente motivada.",
-  "f": "Boa-fé, segurança jurídica e proteção da confiança: o edital vincula a própria administração."
- },
- "RE 601392": {
-  "q": "Se os Correios têm imunidade tributária recíproca mesmo nas atividades em que concorrem com empresas privadas (como entrega de encomendas).",
-  "d": "Têm. A imunidade recíproca alcança todos os serviços dos Correios.",
-  "f": "Os Correios são empresa pública que presta serviço postal obrigatório da União (art. 21, X); o exercício de atividades em concorrência não afasta a imunidade (art. 150, VI, a)."
- },
- "RE 603616": {
-  "q": "Se a polícia pode entrar numa casa sem mandado, inclusive à noite, em caso de crime permanente (como guardar drogas).",
-  "d": "Pode, desde que haja fundadas razões, justificadas depois, de que há flagrante dentro da casa, sob pena de responsabilidade e nulidade das provas.",
-  "f": "No crime permanente o flagrante se prolonga (art. 5º, XI). O controle judicial posterior protege contra entradas arbitrárias."
- },
- "RE 611503": {
-  "q": "Se a Fazenda pode deixar de pagar uma sentença transitada em julgado baseada em lei que o STF declarou inconstitucional (\"coisa julgada inconstitucional\").",
-  "d": "Os dispositivos do CPC são constitucionais. O julgado exigia que a decisão do STF fosse anterior ao trânsito em julgado da sentença; em 2026, nos embargos do RE 586.068, a tese do Tema 360 passou a admitir também decisão posterior, salvo preclusão.",
-  "f": "Harmonização da coisa julgada com a supremacia da Constituição, com um mecanismo que paralisa sentenças com vício de inconstitucionalidade qualificado."
- },
- "RE 612975": {
-  "q": "Se, para quem acumula licitamente dois cargos ou aposentadorias, o teto remuneratório incide sobre a soma ou sobre cada um isoladamente (Tema 384).",
-  "d": "Sobre cada um, isoladamente (Temas 377 e 384). O texto ao lado é a decisão que reconheceu a repercussão geral; o mérito foi julgado em 2017.",
-  "f": "Se a Constituição permite a acumulação, aplicar o teto à soma esvaziaria o direito e levaria a trabalho sem remuneração."
- },
- "RE 633703": {
-  "q": "Se a Lei da Ficha Limpa (LC 135/2010), publicada em junho de 2010, podia valer já nas eleições daquele ano.",
-  "d": "Não podia. Ela só passou a valer a partir das eleições de 2012.",
-  "f": "Anterioridade eleitoral (art. 16): lei que altera o processo eleitoral só se aplica à eleição que ocorra mais de um ano depois de sua vigência; é garantia do devido processo eleitoral."
- },
- "RE 635336": {
-  "q": "Se a expropriação de terras com plantio ilegal de psicotrópicos (art. 243) atinge o proprietário que não teve culpa.",
-  "d": "Não atinge, se o proprietário provar que não teve culpa, nem mesmo por falta de vigilância ou na escolha de quem usava a terra.",
-  "f": "A expropriação é sanção, por isso exige culpa; a responsabilidade é subjetiva, com ônus da prova invertido contra o proprietário."
- },
- "RE 650898": {
-  "q": "Se o Tribunal de Justiça pode julgar lei municipal tendo como parâmetro a Constituição Federal, e se prefeitos e secretários pagos por subsídio podem receber 13º, terço de férias e verba de representação (Tema 484).",
-  "d": "O TJ pode usar normas da Constituição Federal de reprodução obrigatória. O 13º e o terço de férias são compatíveis com o subsídio; a verba de representação não é.",
-  "f": "O subsídio é parcela única e afasta outras verbas mensais (art. 39, § 4º), mas não direitos anuais pagos a todos os trabalhadores. A verba de representação era remuneratória, embora a lei a chamasse de indenizatória."
- },
- "RE 654833": {
-  "q": "Se prescreve a ação para reparar dano ambiental (Tema 999).",
-  "d": "Não prescreve. A pretensão de reparação civil do dano ambiental é imprescritível.",
-  "f": "O meio ambiente é bem de toda a coletividade e das gerações futuras (art. 225); a proteção constitucional prevalece sobre a segurança jurídica de quem causou o dano."
- },
- "RE 657718": {
-  "q": "Se o Estado pode ser obrigado pela Justiça a fornecer medicamento sem registro na Anvisa (Tema 500).",
-  "d": "Em regra, não; medicamento experimental, nunca. Excepcionalmente, sim, se houver demora irrazoável da Anvisa, pedido de registro feito, registro em agências estrangeiras renomadas e falta de substituto registrado. Essas ações devem ser propostas contra a União.",
-  "f": "O registro na Anvisa protege a saúde pública ao atestar eficácia, segurança e qualidade, e permite controlar os preços."
- },
- "RE 663696": {
-  "q": "Qual é o teto remuneratório dos procuradores municipais: o subsídio do prefeito ou o dos desembargadores do TJ (Tema 510).",
-  "d": "O dos desembargadores do Tribunal de Justiça (90,25% do subsídio dos ministros do STF).",
-  "f": "Os procuradores municipais integram a advocacia pública, função essencial à Justiça; o art. 37, XI, fala em \"Procuradores\" sem distinguir os municipais."
- },
- "RE 673707": {
-  "q": "Se o contribuinte pode usar habeas data para obter da Receita os dados sobre seus próprios pagamentos de tributos (sistema Sincor) (Tema 582).",
-  "d": "Pode. O habeas data é a via adequada para isso.",
-  "f": "Esses registros têm caráter público para efeito da Lei 9.507/97, e o contribuinte tem direito de conhecer as informações sobre si mesmo (art. 5º, LXXII)."
- },
- "RE 684612": {
-  "q": "Até onde o Judiciário pode determinar ao Estado concurso, contratação de pessoal e obras para garantir o direito à saúde (no caso, um hospital municipal no Rio) (Tema 698).",
-  "d": "Pode intervir quando houver ausência ou deficiência grave do serviço, mas deve, em regra, apontar as finalidades a alcançar e mandar a administração apresentar um plano, em vez de fixar as medidas concretas.",
-  "f": "Direito à saúde (art. 196) conciliado com a separação dos Poderes e a capacidade técnica da administração."
- },
- "RE 693456": {
-  "q": "Se o servidor público em greve pode ter descontados os dias parados (Tema 531).",
-  "d": "Pode, mesmo que a greve não seja abusiva. Não há desconto se a greve foi causada por conduta ilícita do Poder Público (como atraso de salários) ou se houver acordo de compensação.",
-  "f": "A greve suspende o vínculo de trabalho: sem trabalho, não há pagamento. O STF também fixou que não se admite desistência da ação depois de reconhecida a repercussão geral."
- },
- "RE 730462": {
-  "q": "Se a decisão do STF que declara uma lei inconstitucional desfaz automaticamente as sentenças anteriores que aplicaram essa lei (Tema 733).",
-  "d": "Não desfaz. As sentenças anteriores só podem ser modificadas por recurso ou por ação rescisória, dentro do prazo.",
-  "f": "Distinção entre eficácia normativa (retira a norma do sistema) e eficácia executiva (efeito vinculante), que só alcança atos posteriores à publicação da decisão do STF."
- },
- "RE 760931": {
-  "q": "Se a administração responde automaticamente pelas dívidas trabalhistas da empresa terceirizada que contratou (Tema 246).",
-  "d": "Não responde automaticamente: o inadimplemento da empresa não transfere à administração a responsabilidade pelo pagamento, em caráter solidário ou subsidiário.",
-  "f": "Constitucionalidade do art. 71, § 1º, da Lei 8.666/93 (ADC 16). A responsabilidade só surge com prova concreta de falha na fiscalização (detalhado no RE 1.298.647)."
- },
- "RE 837311": {
-  "q": "Se o candidato aprovado fora do número de vagas tem direito à nomeação quando surgem novas vagas ou é aberto novo concurso durante a validade do anterior (Tema 784).",
-  "d": "Em regra, não: tem só expectativa. Passa a ter direito se houver preterição arbitrária e imotivada, demonstrada de forma inequívoca, como nomeação fora da ordem ou contratação precária para as mesmas vagas.",
-  "f": "Discricionariedade da administração para prover cargos, limitada pela boa-fé, moralidade, impessoalidade e proteção da confiança."
- },
- "RE 855178": {
-  "q": "Se União, Estados e Municípios respondem solidariamente pelos tratamentos de saúde pedidos na Justiça (Tema 793). O texto ao lado é dos embargos de declaração.",
-  "d": "Respondem solidariamente: o autor pode processar qualquer um deles. Cabe ao juiz direcionar o cumprimento conforme a divisão de competências do SUS e determinar o ressarcimento; ações de medicamento sem registro na Anvisa vão contra a União.",
-  "f": "Competência comum em saúde (art. 23, II), com descentralização e hierarquização do SUS (art. 198). O tema foi depois reorganizado pelos acordos do Tema 1.234."
- },
- "RE 949297": {
-  "q": "Se uma decisão definitiva que livrou uma empresa de pagar CSLL deixa de valer quando o STF, depois, declara o tributo constitucional em controle concentrado (Tema 881).",
-  "d": "Deixa de valer, automaticamente, a partir da decisão do STF, respeitadas a anterioridade anual ou nonagesimal, conforme o tributo. Os efeitos não foram modulados.",
-  "f": "Nas relações tributárias continuadas, a coisa julgada vale enquanto a situação jurídica não muda; a decisão do STF muda o quadro e preserva a igualdade entre contribuintes e a livre concorrência."
- },
- "RE 955227": {
-  "q": "A mesma questão do Tema 881, mas quando a decisão superveniente do STF sobre o tributo é tomada em recurso extraordinário com repercussão geral (Tema 885).",
-  "d": "A coisa julgada tributária também deixa de produzir efeitos automaticamente a partir dessa decisão do STF, respeitadas as anterioridades.",
-  "f": "Decisões em repercussão geral têm força vinculante equivalente às do controle concentrado; isonomia tributária e livre concorrência."
- },
- "RE 958252": {
-  "q": "Se é lícita a terceirização de qualquer atividade da empresa, inclusive a atividade-fim (Tema 725).",
-  "d": "É lícita a terceirização ou qualquer outra forma de divisão do trabalho entre empresas, independentemente do objeto social, mantida a responsabilidade subsidiária da contratante.",
-  "f": "Livre iniciativa e liberdade de organização empresarial (arts. 1º, IV, e 170); a distinção entre atividade-meio e atividade-fim é imprecisa, e a restrição criada pela Súmula 331 do TST não tinha base legal."
- },
- "Rcl 4335": {
-  "q": "Se a declaração de inconstitucionalidade feita pelo STF num caso concreto (HC 82.959, que derrubou a vedação de progressão de regime nos crimes hediondos) vincula os demais juízes.",
-  "d": "A reclamação foi julgada procedente, sobretudo porque, no curso do processo, foi editada a Súmula Vinculante 26 sobre o tema.",
-  "f": "O debate sobre a \"abstrativização\" do controle difuso (mutação do art. 52, X) ficou sem maioria nesse caso; a tese ganhou força depois, nas ADIs do amianto (ADI 3.406 e 3.470)."
- },
- "SV 10": {
-  "q": "Se um órgão fracionário de tribunal (turma ou câmara) pode deixar de aplicar uma lei, por entendê-la inconstitucional, sem dizer isso expressamente.",
-  "d": "Não pode. Afastar a lei, no todo ou em parte, equivale a declará-la inconstitucional e exige decisão do plenário ou do órgão especial.",
-  "f": "Cláusula de reserva de plenário (art. 97): só a maioria absoluta do tribunal pode declarar a inconstitucionalidade de lei."
- },
- "SV 11": {
-  "q": "Quando o uso de algemas é permitido.",
-  "d": "Só em caso de resistência, fundado receio de fuga ou perigo à integridade física, justificado por escrito. Do contrário, há responsabilidade do agente e nulidade da prisão ou do ato.",
-  "f": "Dignidade da pessoa humana e presunção de inocência: a algema não pode ser usada como exposição ou humilhação do preso."
- },
- "SV 13": {
-  "q": "Se é permitido nomear parentes de autoridades para cargos em comissão ou funções de confiança (nepotismo).",
-  "d": "Não é. A nomeação de cônjuge, companheiro ou parente até o 3º grau da autoridade nomeante ou de servidor em cargo de direção da mesma pessoa jurídica viola a Constituição, inclusive por nomeações cruzadas.",
-  "f": "Moralidade e impessoalidade (art. 37, caput), aplicáveis diretamente, sem depender de lei. O STF, em regra, exclui da súmula os cargos de natureza política, como secretários e ministros."
- },
- "SV 14": {
-  "q": "Se o advogado do investigado pode ver os autos do inquérito.",
-  "d": "Pode ver as provas já documentadas no procedimento que digam respeito ao direito de defesa. Diligências em andamento podem ficar em sigilo até serem concluídas.",
-  "f": "Ampla defesa e direito à assistência de advogado (art. 5º, LV e LXIII) e prerrogativa do Estatuto da Advocacia."
- },
- "SV 2": {
-  "q": "Se Estados e DF podem legislar sobre consórcios, sorteios, bingos e loterias.",
-  "d": "Não podem. Lei estadual ou distrital sobre esses temas é inconstitucional.",
-  "f": "Competência privativa da União para legislar sobre sistemas de consórcios e sorteios (art. 22, XX). Depois, nas ADPFs 492 e 493, o STF reconheceu que os Estados podem explorar loterias, sem legislar sobre elas."
- },
- "SV 22": {
-  "q": "Qual Justiça julga a ação de indenização por acidente de trabalho movida pelo empregado contra o empregador.",
-  "d": "A Justiça do Trabalho, inclusive nos processos que ainda não tinham sentença quando entrou em vigor a EC 45/2004.",
-  "f": "A EC 45/2004 ampliou a competência trabalhista para as ações de indenização por dano moral ou patrimonial decorrentes da relação de trabalho (art. 114, VI)."
- },
- "SV 23": {
-  "q": "Qual Justiça julga a ação possessória (como a reintegração de posse) movida por causa de greve de trabalhadores da iniciativa privada.",
-  "d": "A Justiça do Trabalho.",
-  "f": "Ações que envolvem o exercício do direito de greve são de competência da Justiça do Trabalho (art. 114, II)."
- },
- "SV 25": {
-  "q": "Se ainda cabe prisão civil do depositário infiel.",
-  "d": "Não cabe, em nenhuma modalidade de depósito. Só resta a prisão civil do devedor de alimentos.",
-  "f": "Status supralegal do Pacto de San José da Costa Rica, que só admite prisão por dívida de alimentos (RE 466.343)."
- },
- "SV 36": {
-  "q": "Qual Justiça julga o civil acusado de falsificar ou usar documentos náuticos expedidos pela Marinha (CIR ou CHA).",
-  "d": "A Justiça Federal comum, não a Justiça Militar.",
-  "f": "O crime atinge serviço de interesse da União (art. 109, IV) e não tem natureza militar; civil só se sujeita à Justiça Militar em casos excepcionais."
- },
- "SV 37": {
-  "q": "Se o juiz pode aumentar o salário de servidores para igualá-lo ao de outra categoria, com base na isonomia.",
-  "d": "Não pode.",
-  "f": "Separação dos Poderes e reserva de lei para fixar remuneração (art. 37, X): o Judiciário não tem função legislativa."
- },
- "SV 38": {
-  "q": "Quem fixa o horário de funcionamento do comércio.",
-  "d": "O Município.",
-  "f": "Assunto de interesse local (art. 30, I). Já o horário dos bancos é matéria federal (Súmula 19 do STJ)."
- },
- "SV 39": {
-  "q": "Quem legisla sobre a remuneração das polícias civil e militar e dos bombeiros do Distrito Federal.",
-  "d": "Privativamente a União.",
-  "f": "A União organiza e mantém essas corporações do DF (art. 21, XIV) por meio do Fundo Constitucional do DF."
- },
- "SV 4": {
-  "q": "Se o salário mínimo pode servir de base de cálculo para vantagens de servidores ou empregados (como o adicional de insalubridade).",
-  "d": "Não pode, salvo nos casos previstos na Constituição, e o juiz não pode substituí-lo por outro índice.",
-  "f": "Proibição de vincular o salário mínimo para qualquer fim (art. 7º, IV), para não transformá-lo em indexador da economia."
- },
- "SV 42": {
-  "q": "Se o reajuste dos servidores estaduais ou municipais pode ser vinculado a índices federais de correção monetária.",
-  "d": "Não pode. Essa vinculação é inconstitucional.",
-  "f": "Autonomia dos entes federativos e proibição de vinculação remuneratória (arts. 25, 30 e 37, XIII)."
- },
- "SV 43": {
-  "q": "Se o servidor pode passar para cargo de outra carreira sem novo concurso (ascensão, transposição, aproveitamento).",
-  "d": "Não pode. Toda forma de provimento derivado em cargo fora da carreira original é inconstitucional.",
-  "f": "Exigência de concurso público para cada cargo (art. 37, II)."
- },
- "SV 44": {
-  "q": "Se o edital pode exigir exame psicotécnico sem previsão em lei.",
-  "d": "Não pode. Só a lei pode exigir o psicotécnico.",
-  "f": "Os requisitos de acesso a cargos públicos dependem de lei (art. 37, I). O exame também precisa ter critérios objetivos e permitir recurso."
- },
- "SV 46": {
-  "q": "Quem pode definir os crimes de responsabilidade e o processo de julgamento, inclusive de governadores e prefeitos.",
-  "d": "Só a União, privativamente.",
-  "f": "Crimes de responsabilidade e seu processo são matéria penal e processual (art. 22, I); Constituições estaduais e leis locais não podem tratar do tema."
- },
- "SV 49": {
-  "q": "Se uma lei municipal pode proibir a instalação de estabelecimentos do mesmo ramo numa mesma área (por exemplo, farmácias próximas).",
-  "d": "Não pode.",
-  "f": "Livre concorrência e livre iniciativa (art. 170, IV)."
- },
- "SV 53": {
-  "q": "Até onde vai a competência da Justiça do Trabalho para executar de ofício as contribuições previdenciárias.",
-  "d": "Alcança só as contribuições sobre os valores das sentenças condenatórias e dos acordos que ela homologar, não as de todo o vínculo reconhecido.",
-  "f": "Art. 114, VIII: a execução de ofício pressupõe um título executivo com valor determinado."
- },
- "SV 54": {
-  "q": "Se as medidas provisórias podiam ser reeditadas antes da EC 32/2001.",
-  "d": "Podiam, se reeditadas dentro do prazo de 30 dias, com efeitos de lei mantidos desde a primeira edição.",
-  "f": "Redação original do art. 62, que não proibia a reedição. A EC 32/2001 vedou a reedição na mesma sessão legislativa."
- },
- "SV 55": {
-  "q": "Se os servidores aposentados têm direito ao auxílio-alimentação.",
-  "d": "Não têm.",
-  "f": "O auxílio-alimentação é verba indenizatória ligada ao exercício efetivo do cargo; não se incorpora aos proventos."
- },
- "SV 8": {
-  "q": "Se lei ordinária pode fixar prazo de 10 anos de prescrição e decadência para contribuições previdenciárias (arts. 45 e 46 da Lei 8.212/91).",
-  "d": "Não pode. Esses dispositivos são inconstitucionais e valem os prazos de 5 anos do Código Tributário Nacional.",
-  "f": "Prescrição e decadência tributárias são reservadas à lei complementar (art. 146, III, b)."
- },
- "Súm 266": {
-  "q": "Se cabe mandado de segurança contra uma lei genérica, que ainda não foi aplicada a ninguém.",
-  "d": "Não cabe.",
-  "f": "Lei em tese não fere direito concreto; o caminho para atacá-la é o controle abstrato. O MS cabe contra lei de efeitos concretos."
- },
- "Súm 365": {
-  "q": "Se empresas e outras pessoas jurídicas podem propor ação popular.",
-  "d": "Não podem.",
-  "f": "A ação popular é direito do cidadão no gozo dos direitos políticos (art. 5º, LXXIII), comprovado pelo título de eleitor."
- },
- "Súm 5": {
-  "q": "Se a sanção do chefe do Executivo corrige um projeto de lei que deveria ter sido proposto por ele (vício de iniciativa).",
-  "d": "A súmula dizia que sim, mas está superada: hoje o STF entende que a sanção não corrige o vício de iniciativa.",
-  "f": "As regras de iniciativa reservada protegem a separação dos Poderes e não podem ser renunciadas pela sanção (ADI 2.867 e outras)."
- },
- "Súm 642": {
-  "q": "Se cabe ADI no STF contra lei distrital editada no exercício de competência municipal (como IPTU ou ISS).",
-  "d": "Não cabe.",
-  "f": "Lei municipal não pode ser objeto de ADI no STF; a lei do DF de natureza municipal segue o mesmo regime (art. 32, § 1º). Pode ser atacada por ADPF ou perante o TJDFT."
- },
- "Súm 650": {
-  "q": "Se as terras de antigos aldeamentos indígenas já extintos continuam sendo bens da União.",
-  "d": "Não continuam. As terras de aldeamentos extintos, ainda que ocupadas por indígenas no passado remoto, não são bens da União pelo art. 20, I e XI.",
-  "f": "São da União as terras tradicionalmente ocupadas pelos indígenas, o que pressupõe ocupação atual, não a de um passado distante."
- },
- "Súm 654": {
-  "q": "Se o próprio ente que editou uma lei pode invocar o direito adquirido, o ato jurídico perfeito ou a coisa julgada contra ela.",
-  "d": "Não pode. A garantia da irretroatividade não serve à entidade estatal que editou a lei.",
-  "f": "O art. 5º, XXXVI, protege as pessoas contra o Estado; quem fez a lei retroativa em benefício de terceiros não pode alegar a garantia contra si."
- },
- "Súm 683": {
-  "q": "Se o concurso público pode fixar limite de idade para inscrição.",
-  "d": "Só quando a natureza das atribuições do cargo justificar (por exemplo, carreiras policiais), e com previsão em lei.",
-  "f": "Proibição de discriminar por idade na admissão (art. 7º, XXX, aplicado aos servidores pelo art. 39, § 3º), ressalvada a exigência razoável ligada ao cargo."
- },
- "Súm 691": {
-  "q": "Se cabe habeas corpus no STF contra decisão de relator de tribunal superior que negou liminar em outro habeas corpus.",
-  "d": "Em regra, não cabe. O STF afasta a súmula em casos de flagrante ilegalidade ou decisão teratológica.",
-  "f": "Evita supressão de instância: o tribunal superior ainda não julgou o mérito do pedido."
- },
- "Súm 702": {
-  "q": "Qual tribunal julga o prefeito acusado de crime.",
-  "d": "O Tribunal de Justiça, nos crimes da Justiça estadual. Nos crimes federais, o TRF; nos eleitorais, o TRE.",
-  "f": "O foro do art. 29, X, é de tribunal de segundo grau, mas a Justiça competente depende da natureza do crime."
- },
- "Tema 1031": {
-  "q": "Se a demarcação de terras indígenas depende de ocupação em 5 de outubro de 1988 (\"marco temporal\") ou de conflito persistente naquela data.",
-  "d": "Não depende. A demarcação apenas declara um direito originário. Há indenização das benfeitorias de boa-fé e, em certos casos, da terra nua ao particular com título de boa-fé.",
-  "f": "Art. 231: a posse indígena é distinta da posse civil e abrange as terras necessárias à reprodução física e cultural da comunidade."
- },
- "Tema 1046": {
-  "q": "Se acordos e convenções coletivas podem limitar ou afastar direitos trabalhistas não garantidos pela Constituição.",
-  "d": "Podem, mesmo sem vantagem compensatória expressa, desde que respeitem os direitos absolutamente indisponíveis.",
-  "f": "Reconhecimento das convenções e acordos coletivos (art. 7º, XXVI) e adequação setorial negociada."
- },
- "Tema 1075": {
-  "q": "Se a sentença de ação civil pública pode ficar limitada ao território do juiz que a proferiu (art. 16 da Lei 7.347/85, na redação da Lei 9.494/97).",
-  "d": "Não pode: essa redação é inconstitucional e volta a valer a original. Ações de alcance nacional ou regional seguem o art. 93, II, do CDC, com prevenção do primeiro juízo.",
-  "f": "Igualdade, eficiência e efetividade da tutela coletiva, evitando decisões fragmentadas e ações repetidas."
- },
- "Tema 1118": {
-  "q": "Quem deve provar a falha na fiscalização para que a administração responda pelas dívidas trabalhistas da terceirizada.",
-  "d": "O trabalhador. Há negligência se a administração ficar inerte após notificação formal do descumprimento; ela também responde pela segurança e saúde do trabalho em suas dependências.",
-  "f": "O art. 71, § 1º, da Lei 8.666/93 impede a responsabilidade automática (Tema 246); não há presunção de culpa do Poder Público."
- },
- "Tema 1199": {
-  "q": "Se as mudanças da Lei 14.230/2021 na Lei de Improbidade (fim da modalidade culposa e novos prazos de prescrição) alcançam fatos e processos anteriores.",
-  "d": "Exige-se dolo em todos os tipos. O fim da modalidade culposa não atinge condenações transitadas em julgado, mas vale nos processos sem condenação definitiva. Os novos prazos de prescrição só valem a partir da publicação da lei.",
-  "f": "Coisa julgada (art. 5º, XXXVI); a retroatividade da lei penal benéfica não se transpõe automaticamente para a improbidade."
- },
- "Tema 1234": {
-  "q": "Qual Justiça julga e qual ente responde nos pedidos de medicamentos registrados na Anvisa mas não incorporados ao SUS.",
-  "d": "Se o tratamento anual custar 210 salários mínimos ou mais, a ação corre na Justiça Federal contra a União; abaixo disso, na Justiça estadual. Há regras de custeio e ressarcimento entre os entes, fruto de acordo homologado.",
-  "f": "Federalismo cooperativo, organização do SUS e solução consensual construída numa comissão especial no STF."
- },
- "Tema 161": {
-  "q": "Se o candidato aprovado dentro das vagas do edital tem direito à nomeação.",
-  "d": "Tem direito subjetivo à nomeação, no prazo de validade do concurso.",
-  "f": "Boa-fé, segurança jurídica e proteção da confiança: o edital vincula a administração, salvo situação excepcional, superveniente e grave, motivada."
- },
- "Tema 246": {
-  "q": "Se a administração responde automaticamente pelas dívidas trabalhistas da terceirizada.",
-  "d": "Não. O inadimplemento da contratada não transfere automaticamente ao Poder Público a responsabilidade, nem solidária nem subsidiária.",
-  "f": "Constitucionalidade do art. 71, § 1º, da Lei 8.666/93 (ADC 16); a responsabilidade depende de culpa comprovada na fiscalização."
- },
- "Tema 280": {
-  "q": "Se a polícia pode entrar numa casa sem mandado judicial.",
-  "d": "Só com fundadas razões, justificadas depois, de que há flagrante dentro da casa, mesmo à noite. Do contrário, há responsabilidade do agente e nulidade das provas.",
-  "f": "Inviolabilidade do domicílio (art. 5º, XI) com controle judicial posterior para evitar entradas arbitrárias."
- },
- "Tema 360": {
-  "q": "Se a Fazenda pode deixar de cumprir sentença transitada em julgado que contrarie decisão do STF sobre a constitucionalidade de uma norma.",
-  "d": "Pode alegar a inexigibilidade do título na impugnação ao cumprimento de sentença, seja a decisão do STF anterior ou posterior ao trânsito em julgado, salvo preclusão (tese ajustada em 2026, nos embargos do RE 586.068).",
-  "f": "Os dispositivos do CPC harmonizam a coisa julgada com a supremacia da Constituição, paralisando sentenças com vício de inconstitucionalidade qualificado."
- },
- "Tema 384": {
-  "q": "Se, para quem acumula licitamente dois cargos, o teto remuneratório incide sobre a soma das remunerações ou sobre cada uma.",
-  "d": "Sobre cada vínculo, isoladamente.",
-  "f": "Aplicar o teto à soma esvaziaria a acumulação que a própria Constituição autoriza e levaria a trabalho sem remuneração."
- },
- "Tema 399": {
-  "q": "Se a expropriação de terras com cultivo ilegal de psicotrópicos atinge o proprietário sem culpa.",
-  "d": "Não atinge, se o proprietário provar que não teve culpa, nem mesmo por falta de vigilância ou na escolha de terceiros.",
-  "f": "A expropriação do art. 243 é sanção: a responsabilidade é subjetiva, com ônus da prova invertido."
- },
- "Tema 402": {
-  "q": "Se incide ICMS sobre o transporte de encomendas feito pelos Correios.",
-  "d": "Não incide.",
-  "f": "Imunidade tributária recíproca (art. 150, VI, a): os Correios prestam serviço público postal da União, e as atividades em concorrência ajudam a custeá-lo."
- },
- "Tema 484": {
-  "q": "Se o TJ pode controlar lei municipal com base na Constituição Federal, e se agentes pagos por subsídio podem receber 13º e terço de férias.",
-  "d": "Sim para ambos: o TJ pode usar normas da Constituição Federal de reprodução obrigatória, e o subsídio é compatível com 13º e terço de férias.",
-  "f": "O subsídio exclui outras parcelas mensais (art. 39, § 4º), não direitos anuais garantidos a todos os trabalhadores."
- },
- "Tema 500": {
-  "q": "Se o Estado deve fornecer, por ordem judicial, medicamento sem registro na Anvisa.",
-  "d": "Medicamento experimental, nunca. Sem registro, só excepcionalmente: demora irrazoável da Anvisa, pedido de registro feito (salvo doenças raras), registro em agência estrangeira renomada e falta de substituto. A ação deve ser contra a União.",
-  "f": "O registro sanitário protege a saúde pública e o controle de preços."
- },
- "Tema 510": {
-  "q": "Qual é o teto remuneratório dos procuradores municipais.",
-  "d": "90,25% do subsídio dos ministros do STF, como os desembargadores, e não o subsídio do prefeito.",
-  "f": "Os procuradores municipais integram a advocacia pública, função essencial à Justiça; o art. 37, XI, não distingue os municipais."
- },
- "Tema 531": {
-  "q": "Se a administração deve descontar os dias de greve dos servidores.",
-  "d": "Deve, permitida a compensação por acordo. Não há desconto se a greve foi provocada por conduta ilícita do Poder Público.",
-  "f": "A greve suspende o vínculo funcional: sem trabalho, não há remuneração."
- },
- "Tema 533": {
-  "q": "Se o provedor de internet tem de fiscalizar e retirar conteúdo ofensivo publicado por usuários sem ordem judicial (julgado com o Tema 987).",
-  "d": "O art. 19 do Marco Civil é parcialmente inconstitucional: em regra, o provedor responde se não remover conteúdo ilícito após notificação; para crimes contra a honra continua sendo necessária ordem judicial; há dever de cuidado para conteúdos graves, como terrorismo e abuso infantil.",
-  "f": "O modelo antigo protegia de forma insuficiente direitos fundamentais e a democracia (omissão parcial); a nova leitura vale até que o Congresso legisle."
- },
- "Tema 582": {
-  "q": "Se o contribuinte pode usar habeas data para obter seus dados de pagamento de tributos nos sistemas da Receita.",
-  "d": "Pode. O habeas data é a via adequada.",
-  "f": "Os sistemas de apoio à arrecadação são bancos de dados de caráter público, e o contribuinte tem direito a conhecer as informações sobre si (art. 5º, LXXII)."
- },
- "Tema 6": {
-  "q": "Se o Estado deve fornecer, por ordem judicial, medicamento fora das listas do SUS.",
-  "d": "Em regra, não. Excepcionalmente, sim, se o autor provar ao mesmo tempo: negativa administrativa, ilegalidade ou demora da Conitec, falta de substituto no SUS, eficácia e segurança por evidência científica de alto nível, imprescindibilidade e incapacidade financeira.",
-  "f": "Direito à saúde (art. 196) equilibrado com a política pública do SUS, a avaliação técnica de incorporação e a igualdade de acesso."
- },
- "Tema 698": {
-  "q": "Até onde o Judiciário pode mandar o Estado fazer concurso, contratar pessoal e executar obras para garantir a saúde.",
-  "d": "Pode intervir em caso de ausência ou deficiência grave do serviço. Em regra, deve fixar as finalidades e exigir um plano da administração, que pode usar concurso, remanejamento ou parcerias com OS e OSCIP.",
-  "f": "Direitos fundamentais sociais conciliados com a separação dos Poderes e a capacidade técnica da administração."
- },
- "Tema 725": {
-  "q": "Se a empresa pode terceirizar sua atividade-fim.",
-  "d": "Pode. É lícita qualquer forma de divisão do trabalho entre empresas, mantida a responsabilidade subsidiária da contratante.",
-  "f": "Livre iniciativa e livre concorrência (arts. 1º, IV, e 170); a distinção entre atividade-meio e atividade-fim não tem base constitucional."
- },
- "Tema 733": {
-  "q": "Se a decisão do STF sobre a constitucionalidade de uma lei desfaz automaticamente sentenças anteriores em sentido contrário.",
-  "d": "Não desfaz. É preciso recurso próprio ou ação rescisória, dentro do prazo.",
-  "f": "O efeito vinculante só atinge atos posteriores à decisão do STF; a coisa julgada anterior é preservada até ser rescindida."
- },
- "Tema 784": {
-  "q": "Se o aprovado fora das vagas tem direito à nomeação quando surgem novas vagas ou abre novo concurso durante a validade do anterior.",
-  "d": "Em regra, não. Há direito quando: aprovado dentro das vagas; houver nomeação fora da ordem; ou houver preterição arbitrária e imotivada demonstrada pelo candidato.",
-  "f": "Discricionariedade administrativa limitada pela boa-fé, impessoalidade e proteção da confiança."
- },
- "Tema 786": {
-  "q": "Se existe direito ao esquecimento na esfera civil.",
-  "d": "Não existe. Abusos na divulgação de fatos verdadeiros são examinados caso a caso.",
-  "f": "Liberdade de expressão e de informação; a honra, a imagem e a privacidade se protegem pelas regras civis e penais já existentes."
- },
- "Tema 793": {
-  "q": "Se União, Estados e Municípios respondem juntos pelas ações de saúde.",
-  "d": "Respondem solidariamente. O juiz direciona o cumprimento conforme as regras do SUS e determina o ressarcimento a quem pagou.",
-  "f": "Competência comum em saúde (art. 23, II), com descentralização e hierarquização do SUS."
- },
- "Tema 881": {
-  "q": "Se a coisa julgada que dispensou um contribuinte de pagar tributo continua valendo depois que o STF declara o tributo constitucional.",
-  "d": "Decisões do STF em ação direta ou repercussão geral interrompem automaticamente os efeitos futuros dessa coisa julgada, respeitadas irretroatividade e anterioridades. Decisões antigas em controle difuso, sem repercussão geral, não têm esse efeito.",
-  "f": "Nas relações tributárias continuadas, a coisa julgada depende da situação jurídica; isonomia entre contribuintes e livre concorrência."
- },
- "Tema 885": {
-  "q": "A mesma questão do Tema 881, pelo ângulo das decisões do STF em controle difuso.",
-  "d": "Mesma tese: decisões em repercussão geral ou ação direta interrompem automaticamente os efeitos futuros da coisa julgada tributária, respeitadas as anterioridades; decisões difusas anteriores à repercussão geral, não.",
-  "f": "Equivalência de força vinculante entre controle concentrado e repercussão geral; isonomia tributária."
- },
- "Tema 917": {
-  "q": "Se vereador pode propor lei que obriga a instalar câmeras de segurança em escolas municipais.",
-  "d": "Pode. A lei não invade a iniciativa privativa do prefeito.",
-  "f": "Criar despesa não basta para haver vício: a iniciativa só é reservada quando a lei trata da estrutura ou das atribuições de órgãos ou do regime dos servidores (art. 61, § 1º, II)."
- },
- "Tema 940": {
-  "q": "Se a vítima pode processar diretamente o agente público que lhe causou dano.",
-  "d": "Não pode. A ação vai contra o Estado ou a prestadora de serviço público, que tem direito de regresso contra o agente em caso de dolo ou culpa.",
-  "f": "Dupla garantia do art. 37, § 6º: protege a vítima e também o agente."
- },
- "Tema 987": {
-  "q": "Se é constitucional exigir ordem judicial prévia para responsabilizar plataformas por conteúdo de terceiros (art. 19 do Marco Civil da Internet).",
-  "d": "É parcialmente inconstitucional. Em regra, a plataforma responde se, notificada, não remover conteúdo ilícito; nos crimes contra a honra segue necessária a ordem judicial; anúncios pagos e conteúdos graves geram responsabilidade sem notificação.",
-  "f": "Proteção insuficiente de direitos fundamentais e da democracia no regime anterior; a solução vale até que venha nova lei."
- },
- "Tema 990": {
-  "q": "Se a UIF e a Receita podem compartilhar dados com o MP e a polícia sem ordem judicial.",
-  "d": "Podem, por comunicações formais, com sigilo e controle judicial posterior.",
-  "f": "Transferência de sigilo entre órgãos que devem preservá-lo, em procedimentos formais, para combater crimes graves."
- },
- "Tema 999": {
-  "q": "Se prescreve a ação de reparação civil por dano ambiental.",
-  "d": "Não prescreve.",
-  "f": "O meio ambiente é bem de todos e das gerações futuras (art. 225), o que justifica a exceção à regra da prescrição."
- }
+"ADC 41": {
+"q": "Se a lei federal que reserva 20% das vagas de concursos públicos federais a pessoas negras (Lei 12.990/2014) é compatível com a Constituição.",
+"d": "A lei é constitucional. A cota vale para todos os órgãos federais, e a administração pode usar, além da autodeclaração, um controle por heteroidentificação, com respeito à dignidade e ao contraditório.",
+"f": "Igualdade material (corrigir o racismo estrutural), compatibilidade com o concurso e a eficiência (o cotista também precisa ser aprovado) e proporcionalidade da medida."
+},
+"ADC 42": {
+"q": "A validade de dezenas de dispositivos do novo Código Florestal (Lei 12.651/2012), atacados por reduzirem a proteção ambiental.",
+"d": "A maior parte do Código foi mantida, inclusive o regime de regularização de quem desmatou antes de 2008. Alguns pontos foram derrubados ou receberam interpretação conforme, como a permissão de intervir em áreas de preservação permanente para gestão de resíduos e para instalações de competições esportivas.",
+"f": "O dever de proteger o meio ambiente (art. 225) convive com o desenvolvimento e outros valores constitucionais; o Judiciário deve respeitar as escolhas razoáveis do legislador, e a vedação do retrocesso não impede toda reforma."
+},
+"ADI 127": {
+"q": "A validade de mais de 20 dispositivos da Constituição de Alagoas de 1989, sobre servidores, remuneração, concurso e Ministério Público.",
+"d": "Procedência parcial: caíram normas que vinculavam remunerações e que dispensavam concurso; ficaram, por exemplo, a readmissão de servidores demitidos (art. 11 do ADCT estadual) e regras de publicidade.",
+"f": "Separação dos Poderes, vedação de vinculação remuneratória (art. 37, XIII) e exigência de concurso público (art. 37, II). A mudança do parâmetro constitucional durante o processo não prejudica a ação."
+},
+"ADI 1616": {
+"q": "Se um tribunal (TRT da 6ª Região) podia, por resolução, considerar ineficazes reedições de medida provisória e voltar a aplicar a lei antiga; e se o AGU é obrigado a defender norma que o STF já julgou inconstitucional.",
+"d": "A resolução do TRT é inconstitucional. E o AGU não está obrigado a defender ato cuja inconstitucionalidade o STF já reconheceu.",
+"f": "Cabe só ao Congresso disciplinar as relações jurídicas decorrentes de medida provisória que perdeu eficácia (art. 62). O dever de defesa do art. 103, § 3º, deve ser lido com temperamento."
+},
+"ADI 2": {
+"q": "Se uma lei anterior à Constituição de 1988 e contrária a ela pode ser objeto de ação direta de inconstitucionalidade.",
+"d": "Não. A ação não foi conhecida, por impossibilidade jurídica do pedido.",
+"f": "A inconstitucionalidade se mede pela Constituição vigente quando a lei foi feita. A Constituição nova não torna inconstitucional a lei antiga incompatível: revoga-a (não recepção)."
+},
+"ADI 2076": {
+"q": "Se a Constituição do Acre tinha de reproduzir a expressão \"sob a proteção de Deus\" do preâmbulo da Constituição Federal.",
+"d": "Não tinha. A ação foi julgada improcedente.",
+"f": "O preâmbulo não tem força normativa e não é norma de reprodução obrigatória pelos Estados; a invocação a Deus não cria dever jurídico."
+},
+"ADI 2390": {
+"q": "Se a Receita Federal pode obter dados bancários dos contribuintes diretamente dos bancos, sem ordem judicial (LC 105/2001).",
+"d": "Pode. As ações foram julgadas improcedentes.",
+"f": "Não há quebra, e sim transferência do sigilo ao Fisco, que continua obrigado a mantê-lo. A medida serve ao dever de pagar tributos e à isonomia fiscal e exige processo administrativo instaurado, com garantias ao contribuinte."
+},
+"ADI 2418": {
+"q": "A validade de regras que favorecem a Fazenda Pública: prazo de 30 dias para embargos à execução, prescrição de 5 anos para ações de indenização e inexigibilidade de título judicial baseado em lei declarada inconstitucional pelo STF.",
+"d": "Todas as regras são constitucionais.",
+"f": "Os prazos são razoáveis e repetem o Decreto 20.910/32. Na época, a inexigibilidade só alcançava sentenças apoiadas em norma declarada inconstitucional pelo STF antes do trânsito em julgado; em 2026, o Tema 360 passou a admitir também decisão posterior, salvo preclusão."
+},
+"ADI 2618": {
+"q": "Se cabe ação direta contra um ato regulamentar acusado de ir além da lei que regulamenta.",
+"d": "Não cabe. A ação não foi admitida e o agravo foi negado.",
+"f": "Se o regulamento extrapola a lei, o vício é de ilegalidade, não de inconstitucionalidade, e por isso fica fora do controle concentrado."
+},
+"ADI 2650": {
+"q": "Quem deve ser consultado no plebiscito para desmembrar um Estado: só a população da área que vai se separar ou também a do restante do Estado.",
+"d": "Toda a população do Estado, tanto da área desmembrada quanto da remanescente. A lei (art. 7º da Lei 9.709/98) foi mantida.",
+"f": "\"População diretamente interessada\" (art. 18, § 3º) é toda a afetada pela mudança territorial, mesma lógica que a EC 15/96 explicitou para os Municípios."
+},
+"ADI 3367": {
+"q": "Se a criação do Conselho Nacional de Justiça pela Reforma do Judiciário (EC 45/2004) feriu a separação dos Poderes.",
+"d": "Não feriu. A ação foi julgada improcedente.",
+"f": "O CNJ é órgão interno do próprio Judiciário, de controle administrativo, financeiro e disciplinar, sem função jurisdicional; a independência dos juízes fica preservada. O STF não se submete ao CNJ."
+},
+"ADI 3395": {
+"q": "Se a Justiça do Trabalho passou a julgar as causas entre o Poder Público e seus servidores estatutários depois da EC 45/2004 (\"relação de trabalho\", art. 114, I).",
+"d": "Não. Interpretação conforme para excluir da Justiça do Trabalho as ações entre o Poder Público e servidores de vínculo estatutário.",
+"f": "O vínculo estatutário é de natureza administrativa, não trabalhista; essas causas continuam na Justiça comum (federal ou estadual)."
+},
+"ADI 3406": {
+"q": "A validade da lei do Rio de Janeiro que proíbe o amianto, diante da lei federal que permitia o amianto crisotila (art. 2º da Lei 9.055/95). O texto ao lado é do julgamento de embargos.",
+"d": "A lei estadual é válida, e o STF declarou de forma incidental a inconstitucionalidade do art. 2º da lei federal, com efeito vinculante e para todos. Os embargos seguintes foram rejeitados.",
+"f": "Proteção insuficiente da saúde e do meio ambiente e consenso científico sobre o risco do amianto. O julgado marca a aceitação de efeitos gerais da declaração incidental feita pelo Plenário."
+},
+"ADI 3470": {
+"q": "A validade da lei fluminense que substitui progressivamente o amianto, atacada por invadir competência da União.",
+"d": "A lei estadual foi mantida e o art. 2º da Lei federal 9.055/95, que permitia o amianto crisotila, foi declarado inconstitucional de forma incidental, com efeito vinculante e para todos.",
+"f": "Competência concorrente em saúde e meio ambiente (art. 24), proteção insuficiente pela lei federal e tratados internacionais (Convenções 139 e 162 da OIT)."
+},
+"ADI 3682": {
+"q": "Se o Congresso estava em mora por não editar, mais de 10 anos depois da EC 15/96, a lei complementar que define o período para criar e desmembrar Municípios.",
+"d": "Sim. A omissão foi declarada e o Congresso recebeu prazo de 18 meses para legislar, como parâmetro, sem sanção.",
+"f": "A demora irrazoável em deliberar (inertia deliberandi) também configura omissão inconstitucional, mesmo havendo projetos em tramitação."
+},
+"ADI 3916": {
+"q": "Se o Distrito Federal podia criar, por lei própria, a carreira de atividades penitenciárias, separada da polícia civil.",
+"d": "Podia criar a carreira: o pedido foi improcedente quanto ao art. 7º, I e III. Foi procedente só quanto ao art. 13 da lei distrital.",
+"f": "A guarda de presídios não é função de polícia civil (art. 144, § 4º), e o direito penitenciário é de competência legislativa concorrente (art. 24, I)."
+},
+"ADI 4029": {
+"q": "A validade da lei que criou o Instituto Chico Mendes (ICMBio), resultado de medida provisória votada sem parecer da comissão mista do Congresso.",
+"d": "É obrigatório o parecer da comissão mista; foram declarados inconstitucionais os dispositivos da Resolução 1/2002-CN que dispensavam esse parecer. Os efeitos foram modulados: a lei do ICMBio e as já aprovadas foram preservadas.",
+"f": "Art. 62, § 9º, da Constituição e segurança jurídica (art. 27 da Lei 9.868/99). A associação de servidores do Ibama foi aceita como entidade de classe nacional."
+},
+"ADI 4277": {
+"q": "Se a união estável entre pessoas do mesmo sexo deve ser reconhecida como entidade familiar (art. 1.723 do Código Civil).",
+"d": "Sim. Interpretação conforme para reconhecer a união homoafetiva com os mesmos efeitos da união estável entre homem e mulher.",
+"f": "Proibição de discriminação por sexo e orientação sexual, dignidade, liberdade, intimidade e proteção da família em sentido amplo (art. 226)."
+},
+"ADI 4296": {
+"q": "A validade de vários limites da nova Lei do Mandado de Segurança (Lei 12.016/2009) ao uso dessa ação.",
+"d": "Procedência parcial: caíram a proibição de liminar em certas matérias (art. 7º, § 2º) e a exigência de ouvir antes o Poder Público para liminar no MS coletivo (art. 22, § 2º). Ficaram o prazo de 120 dias, a ausência de honorários, a caução facultativa e o não cabimento contra atos de gestão comercial.",
+"f": "A lei não pode criar vedações absolutas ao poder geral de cautela do juiz, inerente à proteção do direito líquido e certo (art. 5º, XXXV e LXIX)."
+},
+"ADI 4439": {
+"q": "Se o ensino religioso nas escolas públicas pode ter conteúdo confessional (ligado a uma religião específica).",
+"d": "Pode. A ação foi julgada improcedente, desde que a matrícula seja facultativa e todas as crenças tenham acesso igual.",
+"f": "O art. 210, § 1º, prevê o ensino religioso de matrícula facultativa; laicidade do Estado e liberdade religiosa se complementam."
+},
+"ADI 4578": {
+"q": "Se a Lei da Ficha Limpa (LC 135/2010) é constitucional, inclusive ao tornar inelegível quem tem condenação ainda não definitiva e ao alcançar fatos anteriores a ela.",
+"d": "A lei é constitucional e pode considerar fatos anteriores à sua vigência. Não se aplicou às eleições de 2010 nem aos mandatos já em curso.",
+"f": "Inelegibilidade não é pena, e sim requisito para concorrer; a presunção de inocência é ligada ao processo penal; moralidade e vida pregressa (art. 14, § 9º)."
+},
+"ADI 4650": {
+"q": "Se empresas podem doar dinheiro para campanhas eleitorais e partidos.",
+"d": "Não podem. Foram declaradas inconstitucionais as normas que permitiam doações de pessoas jurídicas.",
+"f": "Princípio democrático, igualdade política e combate à influência do poder econômico; empresas não são cidadãs e não exercem a soberania popular."
+},
+"ADI 4815": {
+"q": "Se é necessária a autorização da pessoa retratada (ou da família) para publicar biografia.",
+"d": "Não é. Interpretação conforme aos arts. 20 e 21 do Código Civil: biografias independem de autorização prévia.",
+"f": "Liberdade de expressão e proibição de censura. Eventuais abusos se resolvem depois, com indenização ou direito de resposta (art. 5º, V e X)."
+},
+"ADI 4983": {
+"q": "A validade da lei do Ceará que regulamentou a vaquejada como prática esportiva e cultural.",
+"d": "A lei é inconstitucional. O STF também afirmou que o AGU deve defender a norma atacada, sem poder se limitar a opinar pela inconstitucionalidade.",
+"f": "A proteção às manifestações culturais não afasta a vedação de práticas que submetam animais à crueldade (art. 225, § 1º, VII)."
+},
+"ADI 5081": {
+"q": "Se a perda do mandato por infidelidade partidária, criada pelo TSE, vale também para cargos eleitos pelo sistema majoritário (prefeito, governador, senador, presidente).",
+"d": "Não vale. A regra só se aplica ao sistema proporcional (deputados e vereadores).",
+"f": "No sistema majoritário o voto se dá na pessoa do candidato; tirar dele o mandato contrariaria a soberania popular e a vontade do eleitor."
+},
+"ADI 5105": {
+"q": "A validade da lei (Lei 12.875/2013) que negou tempo de TV e fundo partidário a partidos novos, revertendo uma decisão anterior do STF.",
+"d": "A lei é inconstitucional. Mantido o direito dos partidos novos ao tempo de propaganda e ao fundo partidário.",
+"f": "O legislador pode reagir às decisões do STF (diálogo institucional), mas uma lei ordinária que contraria a interpretação da Corte nasce com presunção de inconstitucionalidade e precisa trazer novos fundamentos, o que não houve."
+},
+"ADI 5127": {
+"q": "Se o Congresso pode incluir, ao converter uma medida provisória em lei, emendas sobre assuntos sem relação com o tema original (o chamado \"contrabando legislativo\").",
+"d": "Não pode, mas a decisão só valeu daí em diante: as leis já aprovadas desse modo, inclusive a impugnada, foram preservadas.",
+"f": "Princípio democrático e devido processo legislativo; segurança jurídica para justificar a aplicação apenas para o futuro."
+},
+"ADI 6053": {
+"q": "Se advogados públicos podem receber honorários de sucumbência além do subsídio.",
+"d": "Podem, mas a soma de subsídio e honorários tem de respeitar o teto remuneratório.",
+"f": "O subsídio não impede toda verba adicional (art. 39, § 4º). Os honorários têm natureza remuneratória e, por isso, entram no teto (art. 37, XI)."
+},
+"ADI 6341": {
+"q": "Se a lei federal de combate à Covid-19 (Lei 13.979/2020) tirava de Estados e Municípios o poder de adotar medidas sanitárias próprias.",
+"d": "Não tirava. Medida cautelar referendada: a União pode definir serviços essenciais, sem afastar as medidas de Estados, DF e Municípios.",
+"f": "A competência em saúde é comum a todos os entes (art. 23, II), dentro de um federalismo cooperativo; as medidas devem ser motivadas e baseadas em evidências."
+},
+"ADI 6457": {
+"q": "Se o art. 142 da Constituição dá às Forças Armadas um \"poder moderador\" para intervir nos conflitos entre os Poderes.",
+"d": "Não dá. Interpretação conforme: as Forças Armadas não exercem poder moderador e o comando do Presidente não autoriza interferência nos outros Poderes.",
+"f": "Separação de Poderes e Estado Democrático de Direito. O emprego na garantia da lei e da ordem é subsidiário e depende de pedido de um dos Poderes."
+},
+"ADI 7021": {
+"q": "Se as federações partidárias criadas pela Lei 14.208/2021 são, na prática, a volta das coligações proporcionais proibidas pela EC 97/2017.",
+"d": "São válidas. O pedido foi procedente só em parte, para igualar o prazo de registro das federações ao dos partidos (seis meses antes da eleição).",
+"f": "A federação dura ao menos quatro anos e atua como um só partido, ao contrário da coligação, que era passageira. Tratar a federação de modo diferente no prazo de registro feria a isonomia."
+},
+"ADI 7047": {
+"q": "A validade da Emenda Constitucional 113/2021, que mudou o regime de pagamento de precatórios.",
+"d": "Procedência parcial: caíram o encontro de contas obrigatório (art. 100, § 9º) e a preferência de recursos para acordos com deságio de 40% (art. 101, § 5º, do ADCT). Ficaram válidos a Selic como índice único de atualização e o processo de aprovação da emenda.",
+"f": "Emendas podem ser controladas pelo STF; isonomia entre credores, coisa julgada e pagamento em dinheiro pela ordem cronológica. Normas regimentais do Congresso não servem de parâmetro (questão interna)."
+},
+"ADI 7873": {
+"q": "Se a EC 136/2025, que criou o novo regime de precatórios (limites anuais proporcionais à receita corrente líquida, no lugar do prazo de 2029), é constitucional. A ação foi proposta pela OAB.",
+"d": "Ainda não há julgamento publicado. O portal do STF não tem acórdão nem decisão indexados, então consulte o andamento antes da prova.",
+"f": "A tese da OAB, a verificar no processo, é que a emenda atinge cláusulas pétreas (coisa julgada e separação de Poderes) e adia o pagamento de dívidas já reconhecidas pelo Judiciário."
+},
+"ADI 815": {
+"q": "Se uma norma da própria Constituição originária pode ser declarada inconstitucional diante de outra, mais importante (no caso, a proporcionalidade das bancadas na Câmara, art. 45, §§ 1º e 2º).",
+"d": "Não. A ação não foi conhecida.",
+"f": "Não há hierarquia entre normas constitucionais originárias. As cláusulas pétreas limitam o poder de emenda, não o constituinte originário."
+},
+"ADI 875": {
+"q": "Se os critérios de rateio do Fundo de Participação dos Estados fixados na LC 62/1989 cumpriam a Constituição.",
+"d": "Não cumpriam. Inconstitucionalidade sem pronúncia de nulidade, com a lei mantida em vigor até 31/12/2012.",
+"f": "O art. 161, II, exige critérios que promovam o equilíbrio socioeconômico entre os Estados; os índices fixos e provisórios eram omissão parcial. As ações por ação e por omissão são fungíveis."
+},
+"ADI 939": {
+"q": "Se a Emenda Constitucional 3/1993 podia criar o IPMF (o \"imposto do cheque\") sem respeitar a anterioridade e as imunidades.",
+"d": "Não podia nesses pontos. Primeira vez que o STF declarou inconstitucional uma emenda à Constituição.",
+"f": "A anterioridade tributária é garantia individual do contribuinte e a imunidade recíproca protege o pacto federativo, ambas cláusulas pétreas (art. 60, § 4º, I e IV)."
+},
+"ADO 25": {
+"q": "Se o Congresso estava em mora por não editar a lei complementar que compensaria os Estados pelas perdas com a desoneração das exportações (art. 91 do ADCT, Lei Kandir).",
+"d": "Sim. Foi fixado prazo de 12 meses; vencido o prazo, o TCU calcularia os valores e as cotas devidas a cada Estado.",
+"f": "Omissão inconstitucional que afeta o federalismo fiscal e a partilha de recursos."
+},
+"ADO 26": {
+"q": "Se havia omissão do Congresso em criminalizar a homofobia e a transfobia, como exigem os incisos XLI e XLII do art. 5º.",
+"d": "Sim. Declarada a mora e, até que venha lei, a homofobia e a transfobia se enquadram nos crimes da Lei do Racismo (Lei 7.716/89).",
+"f": "Racismo em sentido social: inferiorizar um grupo. Não é analogia contra o réu, e sim interpretação conforme. A liberdade religiosa fica preservada, desde que não incite ódio."
+},
+"ADPF 130": {
+"q": "Se a Lei de Imprensa de 1967, editada no regime militar, era compatível com a Constituição de 1988.",
+"d": "Não era. A lei inteira foi declarada não recepcionada.",
+"f": "Liberdade de imprensa plena, sem censura prévia; abusos se resolvem depois, com direito de resposta e responsabilização civil e penal."
+},
+"ADPF 132": {
+"q": "Se a união estável entre pessoas do mesmo sexo deve ser reconhecida como entidade familiar (julgada com a ADI 4277).",
+"d": "Sim. Interpretação conforme ao art. 1.723 do Código Civil, com os mesmos efeitos da união estável entre homem e mulher.",
+"f": "Igualdade, proibição de discriminação por orientação sexual, dignidade e proteção da família em sentido amplo."
+},
+"ADPF 165": {
+"q": "Se os planos econômicos de 1986 a 1991 (Bresser, Verão, Collor I e II) são constitucionais e se os poupadores têm direito às diferenças de correção da poupança.",
+"d": "Os planos são constitucionais, como medidas legítimas de política econômica. O acordo coletivo entre bancos e entidades de poupadores, homologado pelo STF, vale para resolver as ações individuais e coletivas sem que cada interessado precise se manifestar.",
+"f": "Competência da União sobre moeda e política econômica (arts. 21 e 22), segurança jurídica e aceitação da autocomposição como forma legítima de resolver litígios de massa, inclusive no controle concentrado."
+},
+"ADPF 186": {
+"q": "Se a Universidade de Brasília podia reservar vagas no vestibular com base em critério étnico-racial (cotas raciais).",
+"d": "Podia. A ação foi julgada improcedente e as cotas foram consideradas constitucionais.",
+"f": "Igualdade material: o Estado pode adotar ações afirmativas temporárias para corrigir desigualdades históricas. Também foram aceitas a autodeclaração e a heteroidentificação, com respeito à dignidade."
+},
+"ADPF 187": {
+"q": "Se manifestações públicas a favor da legalização das drogas (a \"Marcha da Maconha\") podem ser tratadas como apologia de crime (art. 287 do Código Penal).",
+"d": "Não podem. Interpretação conforme ao art. 287 do Código Penal para excluir essas manifestações do crime.",
+"f": "Liberdade de expressão e de reunião (art. 5º, IV, IX e XVI): defender a mudança de uma lei não é incitar a prática de crime."
+},
+"ADPF 324": {
+"q": "Se a Justiça do Trabalho podia proibir a terceirização das atividades-fim das empresas (Súmula 331 do TST).",
+"d": "Não podia. A terceirização de qualquer atividade, meio ou fim, é lícita, com responsabilidade subsidiária da contratante pelas verbas trabalhistas.",
+"f": "Livre iniciativa e livre concorrência; a terceirização por si não precariza o trabalho, e os abusos devem ser coibidos caso a caso."
+},
+"ADPF 347": {
+"q": "Se o sistema prisional brasileiro, com superlotação e violação massiva de direitos dos presos, configura um estado de coisas inconstitucional.",
+"d": "Sim. União, Estados e DF, com o CNJ, devem elaborar planos submetidos à homologação do STF, voltados à superlotação, à qualidade das vagas e ao controle da entrada e saída de presos.",
+"f": "Direitos dos presos (art. 5º, XLVII a XLIX) e falhas estruturais que só se resolvem com atuação coordenada de vários órgãos (processo estrutural)."
+},
+"ADPF 378": {
+"q": "O rito do processo de impeachment da Presidente da República (2015-2016). O texto ao lado é do julgamento dos embargos de declaração.",
+"d": "Fixado o rito: a Câmara apenas autoriza; cabe ao Senado decidir se instaura o processo. Não cabem candidaturas avulsas para a comissão especial, e a votação para formá-la deve ser aberta. Os embargos foram rejeitados.",
+"f": "Arts. 51, I, 52, I, e 86 da Constituição e aplicação da Lei 1.079/50 no que foi recepcionada, com o devido processo e o rito seguido no caso Collor."
+},
+"ADPF 449": {
+"q": "Se a lei de Fortaleza que proibia o transporte individual de passageiros por aplicativos (como os de carona paga) era constitucional.",
+"d": "Não era. A ADPF foi julgada procedente.",
+"f": "Livre iniciativa, liberdade profissional, livre concorrência e defesa do consumidor. Barrar a entrada no mercado para proteger um setor é medida desproporcional."
+},
+"ADPF 45": {
+"q": "Se o Judiciário pode intervir em políticas públicas de saúde quando o governo se omite (no caso, contra veto presidencial na LDO de 2004 sobre recursos mínimos para a saúde).",
+"d": "A ação perdeu o objeto, porque a lei posterior corrigiu o problema. A decisão, porém, firmou que o Judiciário pode intervir em casos de abuso governamental.",
+"f": "A reserva do possível não pode ser usada para esvaziar o mínimo existencial; a liberdade do legislador e do administrador nas políticas sociais é relativa."
+},
+"ADPF 760": {
+"q": "Se a União estava descumprindo, por ação e omissão, o dever de combater o desmatamento na Amazônia (plano PPCDAm).",
+"d": "Procedência parcial: sem declarar estado de coisas inconstitucional, o STF registrou o \"compromisso significativo\" assumido pelo governo e exigiu metas e ações efetivas de redução do desmatamento.",
+"f": "Direito ao meio ambiente equilibrado (art. 225), prevenção e precaução. É inconstitucional a postura estatal omissa ou insuficiente na proteção ambiental."
+},
+"ADPF 976": {
+"q": "As omissões do Poder Público em relação à população em situação de rua.",
+"d": "Medida cautelar referendada: a Política Nacional para a População em Situação de Rua (Decreto 7.053/2009) vale para todos os entes, que devem fazer diagnóstico e plano de ação. Fixados parâmetros mínimos para zeladorias urbanas e abrigos, como a proibição de recolher à força bens pessoais.",
+"f": "Dignidade da pessoa humana e objetivo de construir uma sociedade livre, justa e solidária; o quadro de omissões graves aponta para um estado de coisas inconstitucional."
+},
+"AP 937": {
+"q": "Até onde vai o foro por prerrogativa de função de deputados e senadores no STF.",
+"d": "O foro vale só para crimes cometidos durante o mandato e relacionados às funções. Encerrada a instrução (intimação para alegações finais), a competência não muda mais.",
+"f": "Igualdade e princípio republicano: o foro protege a função, não a pessoa, e não deve servir à impunidade. Esse entendimento foi depois ajustado pelo HC 232.627."
+},
+"ARE 1121633": {
+"q": "Se acordos e convenções coletivas de trabalho podem limitar ou afastar direitos trabalhistas previstos em lei (Tema 1.046).",
+"d": "Podem, mesmo sem prever vantagens compensatórias, desde que respeitem os direitos absolutamente indisponíveis.",
+"f": "Valorização da negociação coletiva (art. 7º, XXVI) e adequação setorial negociada, com um núcleo mínimo de direitos que não pode ser negociado."
+},
+"ARE 843989": {
+"q": "Se as mudanças mais benéficas da nova Lei de Improbidade (Lei 14.230/2021) retroagem para atingir processos e condenações anteriores (Tema 1.199).",
+"d": "Exige-se dolo para todos os atos de improbidade. A revogação da modalidade culposa não atinge condenações transitadas em julgado, mas vale para processos em curso sem condenação definitiva. O novo regime de prescrição não retroage.",
+"f": "A retroatividade da lei penal mais benéfica (art. 5º, XL) não se aplica automaticamente ao direito administrativo sancionador; respeito à coisa julgada (art. 5º, XXXVI)."
+},
+"ARE 878911": {
+"q": "Se uma lei municipal de iniciativa de vereador, que obriga a instalar câmeras em escolas, invade a iniciativa privativa do prefeito.",
+"d": "Não invade. O recurso foi provido e a lei foi mantida.",
+"f": "Lei de iniciativa parlamentar que gera despesa é válida se não tratar da estrutura ou das atribuições dos órgãos nem do regime dos servidores (art. 61, § 1º, II)."
+},
+"HC 143641": {
+"q": "Se cabe habeas corpus coletivo em favor de todas as presas preventivas gestantes, puérperas ou mães de crianças até 12 anos ou de pessoas com deficiência.",
+"d": "Cabe. Ordem concedida para substituir a prisão preventiva pela domiciliar, salvo crimes com violência ou grave ameaça, crimes contra os próprios filhos ou situações excepcionais fundamentadas.",
+"f": "Doutrina brasileira do habeas corpus e acesso à justiça de grupos vulneráveis; prioridade absoluta da criança (art. 227), Estatuto da Primeira Infância e Regras de Bangkok."
+},
+"HC 232627": {
+"q": "Se o foro por prerrogativa de função continua depois que a autoridade deixa o cargo.",
+"d": "Continua. O foro para crimes cometidos no cargo e em razão dele subsiste após o afastamento, mesmo que a investigação ou a ação comece depois.",
+"f": "O foro se define pela natureza do crime (funcional), não pelo tempo no cargo. Evita o vaivém de processos entre instâncias e as manobras com renúncias."
+},
+"Inq 4787": {
+"q": "Embargos da PGR sobre os efeitos práticos da nova regra de que o foro por prerrogativa continua após a saída do cargo para crimes funcionais (HC 232.627).",
+"d": "Embargos acolhidos para fixar balizas, como para quem ocupou sucessivamente cargos com foros diferentes e para cargos vitalícios. A tese tem aplicação imediata aos processos em curso, ainda que a instrução já tenha terminado.",
+"f": "Segurança jurídica e coerência com o critério da natureza funcional do crime, adotado no HC 232.627."
+},
+"MI 4733": {
+"q": "Se a falta de lei que criminalize a homofobia e a transfobia é omissão inconstitucional do Congresso (julgado com a ADO 26).",
+"d": "Sim. Mandado de injunção procedente: até que venha lei, aplica-se a Lei do Racismo (Lei 7.716/89) às condutas homofóbicas e transfóbicas.",
+"f": "Igualdade sem discriminação, que abrange orientação sexual e identidade de gênero, e mandado constitucional de criminalização (art. 5º, XLI e XLII)."
+},
+"MS 20257": {
+"q": "Se um parlamentar pode impetrar mandado de segurança para barrar a votação de proposta de emenda que, segundo ele, tende a abolir a República (prorrogação de mandatos).",
+"d": "Pode impetrar, mas a segurança foi negada porque a prorrogação de mandatos de dois para quatro anos não abolia a temporariedade dos mandatos.",
+"f": "Quando a Constituição proíbe a própria deliberação (cláusulas pétreas), o vício já existe no processo legislativo. É o precedente do controle preventivo pelo parlamentar."
+},
+"MS 23262": {
+"q": "Se a administração pode registrar na ficha do servidor uma falta disciplinar cuja punição já prescreveu (art. 170 da Lei 8.112/90).",
+"d": "Não pode. Segurança concedida e o art. 170 foi declarado inconstitucional de forma incidental.",
+"f": "Presunção de inocência (art. 5º, LVII): sem processo concluído, não se pode registrar a falta como mau antecedente. A instauração do processo interrompe a prescrição, que volta a correr após 140 dias."
+},
+"MS 32033": {
+"q": "Se um parlamentar pode pedir ao STF que barre um projeto de lei por seu conteúdo ser inconstitucional (no caso, o projeto que restringia a criação de partidos).",
+"d": "Não pode. A segurança foi negada.",
+"f": "No Brasil não há controle judicial preventivo do conteúdo de projetos de lei. Só se admite MS do parlamentar contra vícios no processo legislativo ou contra PEC tendente a abolir cláusula pétrea."
+},
+"Pet 3388": {
+"q": "A validade da demarcação contínua da Terra Indígena Raposa Serra do Sol, em Roraima.",
+"d": "A demarcação foi mantida em área contínua, com 19 condicionantes (salvaguardas) sobre o uso da terra, defesa nacional e atuação do Estado.",
+"f": "Arts. 231 e 232: as terras tradicionalmente ocupadas pertencem à União, com posse permanente e usufruto exclusivo dos indígenas. O voto adotou o \"marco temporal\" de 5/10/1988, depois rejeitado no RE 1.017.365."
+},
+"RE 1010606": {
+"q": "Se existe um \"direito ao esquecimento\" capaz de impedir a divulgação de fatos verdadeiros antigos (no caso, o assassinato de Aída Curi em programa de TV).",
+"d": "Não existe. O direito ao esquecimento é incompatível com a Constituição; abusos são analisados caso a caso.",
+"f": "Liberdade de expressão e de informação. A proteção da honra, da imagem e da privacidade se faz pelos meios já previstos em lei, não por um poder genérico de apagar fatos pela passagem do tempo."
+},
+"RE 1017365": {
+"q": "Se a demarcação de terras indígenas depende de os indígenas estarem ocupando a área em 5 de outubro de 1988 (tese do \"marco temporal\").",
+"d": "Não depende. A tese do marco temporal foi rejeitada, e o direito dos indígenas às terras tradicionais foi reconhecido como originário. Previu-se indenização ao ocupante de boa-fé.",
+"f": "Art. 231: a demarcação apenas declara um direito anterior ao Estado; a ocupação tradicional se prova por laudo antropológico, e as terras são inalienáveis e os direitos imprescritíveis."
+},
+"RE 1027633": {
+"q": "Se a vítima de dano causado por agente público pode processar diretamente o agente, em vez do Estado (Tema 940).",
+"d": "Não pode. A ação deve ser proposta contra o Estado ou a prestadora de serviço público, que depois cobra do agente em regresso se houver dolo ou culpa.",
+"f": "Teoria da dupla garantia do art. 37, § 6º: protege a vítima (responsabilidade objetiva do Estado) e também o agente, que só responde perante o próprio Estado."
+},
+"RE 1055941": {
+"q": "Se a UIF (antigo Coaf) e a Receita podem compartilhar dados financeiros com o Ministério Público e a polícia para investigação criminal sem ordem judicial (Tema 990).",
+"d": "Podem, por comunicações formais, com sigilo preservado e controle judicial posterior.",
+"f": "Não há quebra de sigilo, e sim transferência entre órgãos que devem mantê-lo; o compartilhamento serve ao combate à lavagem de dinheiro e a crimes graves, em procedimento formal."
+},
+"RE 1101937": {
+"q": "Se a sentença de ação civil pública pode ter efeitos limitados ao território da competência do juiz que a proferiu (art. 16 da Lei 7.347/85).",
+"d": "Não pode. O art. 16 da Lei da Ação Civil Pública, nessa redação, foi declarado inconstitucional (Tema 1.075).",
+"f": "Igualdade, eficiência e efetividade da tutela coletiva: limitar os efeitos pelo território fragmenta a decisão e multiplica ações iguais."
+},
+"RE 1298647": {
+"q": "Se a administração responde automaticamente pelas dívidas trabalhistas de empresa terceirizada, cabendo a ela provar que fiscalizou o contrato (Tema 1.118).",
+"d": "Não responde automaticamente. Cabe ao trabalhador provar a negligência. Há negligência se a administração ficou inerte depois de notificada formalmente do descumprimento.",
+"f": "Constitucionalidade do art. 71, § 1º, da Lei 8.666/93 (ADC 16) e ausência de presunção genérica de culpa do Estado."
+},
+"RE 1366243": {
+"q": "Quem deve responder (União, Estado ou Município) e qual Justiça julga os pedidos de medicamentos registrados na Anvisa mas não incorporados ao SUS (Tema 1.234).",
+"d": "Homologados acordos entre os entes: a competência e a responsabilidade variam conforme o custo anual do tratamento (acima de certo valor, a União responde perante a Justiça Federal), com regras de ressarcimento entre os entes.",
+"f": "Federalismo cooperativo e solução consensual de um conflito complexo, para evitar decisões contraditórias e organizar o custeio do SUS."
+},
+"RE 197917": {
+"q": "Se o Município de Mira Estrela (SP) podia fixar livremente o número de vereadores, desde que dentro dos limites mínimo e máximo da Constituição.",
+"d": "Não podia. O número de vereadores tem de ser proporcional à população; a lei municipal foi declarada inconstitucional com efeitos só para o futuro.",
+"f": "Art. 29, IV (redação original), isonomia e razoabilidade; efeitos prospectivos por segurança jurídica, para não anular a legislatura em curso."
+},
+"RE 201819": {
+"q": "Se uma associação privada (União Brasileira de Compositores) podia excluir um sócio sem lhe dar direito de defesa.",
+"d": "Não podia. A exclusão foi anulada e o recurso da associação desprovido.",
+"f": "Eficácia horizontal dos direitos fundamentais: contraditório e ampla defesa também valem nas relações entre particulares, sobretudo em entidades com papel público relevante."
+},
+"RE 271286": {
+"q": "Se o Município de Porto Alegre e o Estado devem fornecer gratuitamente medicamentos contra HIV/Aids a paciente sem recursos.",
+"d": "Devem. O agravo do Município foi negado.",
+"f": "O direito à saúde é consequência do direito à vida (arts. 5º e 196); norma programática não pode virar promessa vazia diante da omissão estatal."
+},
+"RE 459510": {
+"q": "Qual Justiça julga o crime de redução a condição análoga à de escravo (art. 149 do Código Penal).",
+"d": "A Justiça Federal.",
+"f": "O crime atinge a organização do trabalho e a dignidade humana, não só a liberdade individual, o que atrai a competência do art. 109, VI."
+},
+"RE 466343": {
+"q": "Se ainda é possível prender o depositário infiel (como o devedor em alienação fiduciária), apesar do Pacto de San José da Costa Rica.",
+"d": "Não é possível. A prisão civil do depositário infiel é ilícita em qualquer modalidade de depósito (depois, Súmula Vinculante 25).",
+"f": "Tratados de direitos humanos aprovados sem o rito de emenda têm status supralegal: ficam acima das leis e paralisam a legislação que permitia a prisão."
+},
+"RE 566471": {
+"q": "Se o Estado deve fornecer, por ordem judicial, medicamento fora das listas do SUS a quem não pode comprá-lo (Tema 6).",
+"d": "Em regra, não. Excepcionalmente, sim, se o autor provar cumulativamente requisitos como negativa administrativa, ilegalidade ou demora da Conitec, eficácia comprovada por evidências, imprescindibilidade e incapacidade financeira.",
+"f": "Direito à saúde (art. 196) equilibrado com a organização do SUS, a análise técnica de incorporação e a igualdade no acesso."
+},
+"RE 598099": {
+"q": "Se o candidato aprovado dentro do número de vagas do edital tem direito à nomeação.",
+"d": "Tem. A administração escolhe o momento, dentro da validade do concurso, mas é obrigada a nomear, salvo situação excepcional, superveniente, imprevisível e grave, devidamente motivada.",
+"f": "Boa-fé, segurança jurídica e proteção da confiança: o edital vincula a própria administração."
+},
+"RE 601392": {
+"q": "Se os Correios têm imunidade tributária recíproca mesmo nas atividades em que concorrem com empresas privadas (como entrega de encomendas).",
+"d": "Têm. A imunidade recíproca alcança todos os serviços dos Correios.",
+"f": "Os Correios são empresa pública que presta serviço postal obrigatório da União (art. 21, X); o exercício de atividades em concorrência não afasta a imunidade (art. 150, VI, a)."
+},
+"RE 603616": {
+"q": "Se a polícia pode entrar numa casa sem mandado, inclusive à noite, em caso de crime permanente (como guardar drogas).",
+"d": "Pode, desde que haja fundadas razões, justificadas depois, de que há flagrante dentro da casa, sob pena de responsabilidade e nulidade das provas.",
+"f": "No crime permanente o flagrante se prolonga (art. 5º, XI). O controle judicial posterior protege contra entradas arbitrárias."
+},
+"RE 611503": {
+"q": "Se a Fazenda pode deixar de pagar uma sentença transitada em julgado baseada em lei que o STF declarou inconstitucional (\"coisa julgada inconstitucional\").",
+"d": "Os dispositivos do CPC são constitucionais. O julgado exigia que a decisão do STF fosse anterior ao trânsito em julgado da sentença; em 2026, nos embargos do RE 586.068, a tese do Tema 360 passou a admitir também decisão posterior, salvo preclusão.",
+"f": "Harmonização da coisa julgada com a supremacia da Constituição, com um mecanismo que paralisa sentenças com vício de inconstitucionalidade qualificado."
+},
+"RE 612975": {
+"q": "Se, para quem acumula licitamente dois cargos ou aposentadorias, o teto remuneratório incide sobre a soma ou sobre cada um isoladamente (Tema 384).",
+"d": "Sobre cada um, isoladamente (Temas 377 e 384). O texto ao lado é a decisão que reconheceu a repercussão geral; o mérito foi julgado em 2017.",
+"f": "Se a Constituição permite a acumulação, aplicar o teto à soma esvaziaria o direito e levaria a trabalho sem remuneração."
+},
+"RE 633703": {
+"q": "Se a Lei da Ficha Limpa (LC 135/2010), publicada em junho de 2010, podia valer já nas eleições daquele ano.",
+"d": "Não podia. Ela só passou a valer a partir das eleições de 2012.",
+"f": "Anterioridade eleitoral (art. 16): lei que altera o processo eleitoral só se aplica à eleição que ocorra mais de um ano depois de sua vigência; é garantia do devido processo eleitoral."
+},
+"RE 635336": {
+"q": "Se a expropriação de terras com plantio ilegal de psicotrópicos (art. 243) atinge o proprietário que não teve culpa.",
+"d": "Não atinge, se o proprietário provar que não teve culpa, nem mesmo por falta de vigilância ou na escolha de quem usava a terra.",
+"f": "A expropriação é sanção, por isso exige culpa; a responsabilidade é subjetiva, com ônus da prova invertido contra o proprietário."
+},
+"RE 650898": {
+"q": "Se o Tribunal de Justiça pode julgar lei municipal tendo como parâmetro a Constituição Federal, e se prefeitos e secretários pagos por subsídio podem receber 13º, terço de férias e verba de representação (Tema 484).",
+"d": "O TJ pode usar normas da Constituição Federal de reprodução obrigatória. O 13º e o terço de férias são compatíveis com o subsídio; a verba de representação não é.",
+"f": "O subsídio é parcela única e afasta outras verbas mensais (art. 39, § 4º), mas não direitos anuais pagos a todos os trabalhadores. A verba de representação era remuneratória, embora a lei a chamasse de indenizatória."
+},
+"RE 654833": {
+"q": "Se prescreve a ação para reparar dano ambiental (Tema 999).",
+"d": "Não prescreve. A pretensão de reparação civil do dano ambiental é imprescritível.",
+"f": "O meio ambiente é bem de toda a coletividade e das gerações futuras (art. 225); a proteção constitucional prevalece sobre a segurança jurídica de quem causou o dano."
+},
+"RE 657718": {
+"q": "Se o Estado pode ser obrigado pela Justiça a fornecer medicamento sem registro na Anvisa (Tema 500).",
+"d": "Em regra, não; medicamento experimental, nunca. Excepcionalmente, sim, se houver demora irrazoável da Anvisa, pedido de registro feito, registro em agências estrangeiras renomadas e falta de substituto registrado. Essas ações devem ser propostas contra a União.",
+"f": "O registro na Anvisa protege a saúde pública ao atestar eficácia, segurança e qualidade, e permite controlar os preços."
+},
+"RE 663696": {
+"q": "Qual é o teto remuneratório dos procuradores municipais: o subsídio do prefeito ou o dos desembargadores do TJ (Tema 510).",
+"d": "O dos desembargadores do Tribunal de Justiça (90,25% do subsídio dos ministros do STF).",
+"f": "Os procuradores municipais integram a advocacia pública, função essencial à Justiça; o art. 37, XI, fala em \"Procuradores\" sem distinguir os municipais."
+},
+"RE 673707": {
+"q": "Se o contribuinte pode usar habeas data para obter da Receita os dados sobre seus próprios pagamentos de tributos (sistema Sincor) (Tema 582).",
+"d": "Pode. O habeas data é a via adequada para isso.",
+"f": "Esses registros têm caráter público para efeito da Lei 9.507/97, e o contribuinte tem direito de conhecer as informações sobre si mesmo (art. 5º, LXXII)."
+},
+"RE 684612": {
+"q": "Até onde o Judiciário pode determinar ao Estado concurso, contratação de pessoal e obras para garantir o direito à saúde (no caso, um hospital municipal no Rio) (Tema 698).",
+"d": "Pode intervir quando houver ausência ou deficiência grave do serviço, mas deve, em regra, apontar as finalidades a alcançar e mandar a administração apresentar um plano, em vez de fixar as medidas concretas.",
+"f": "Direito à saúde (art. 196) conciliado com a separação dos Poderes e a capacidade técnica da administração."
+},
+"RE 693456": {
+"q": "Se o servidor público em greve pode ter descontados os dias parados (Tema 531).",
+"d": "Pode, mesmo que a greve não seja abusiva. Não há desconto se a greve foi causada por conduta ilícita do Poder Público (como atraso de salários) ou se houver acordo de compensação.",
+"f": "A greve suspende o vínculo de trabalho: sem trabalho, não há pagamento. O STF também fixou que não se admite desistência da ação depois de reconhecida a repercussão geral."
+},
+"RE 730462": {
+"q": "Se a decisão do STF que declara uma lei inconstitucional desfaz automaticamente as sentenças anteriores que aplicaram essa lei (Tema 733).",
+"d": "Não desfaz. As sentenças anteriores só podem ser modificadas por recurso ou por ação rescisória, dentro do prazo.",
+"f": "Distinção entre eficácia normativa (retira a norma do sistema) e eficácia executiva (efeito vinculante), que só alcança atos posteriores à publicação da decisão do STF."
+},
+"RE 760931": {
+"q": "Se a administração responde automaticamente pelas dívidas trabalhistas da empresa terceirizada que contratou (Tema 246).",
+"d": "Não responde automaticamente: o inadimplemento da empresa não transfere à administração a responsabilidade pelo pagamento, em caráter solidário ou subsidiário.",
+"f": "Constitucionalidade do art. 71, § 1º, da Lei 8.666/93 (ADC 16). A responsabilidade só surge com prova concreta de falha na fiscalização (detalhado no RE 1.298.647)."
+},
+"RE 837311": {
+"q": "Se o candidato aprovado fora do número de vagas tem direito à nomeação quando surgem novas vagas ou é aberto novo concurso durante a validade do anterior (Tema 784).",
+"d": "Em regra, não: tem só expectativa. Passa a ter direito se houver preterição arbitrária e imotivada, demonstrada de forma inequívoca, como nomeação fora da ordem ou contratação precária para as mesmas vagas.",
+"f": "Discricionariedade da administração para prover cargos, limitada pela boa-fé, moralidade, impessoalidade e proteção da confiança."
+},
+"RE 855178": {
+"q": "Se União, Estados e Municípios respondem solidariamente pelos tratamentos de saúde pedidos na Justiça (Tema 793). O texto ao lado é dos embargos de declaração.",
+"d": "Respondem solidariamente: o autor pode processar qualquer um deles. Cabe ao juiz direcionar o cumprimento conforme a divisão de competências do SUS e determinar o ressarcimento; ações de medicamento sem registro na Anvisa vão contra a União.",
+"f": "Competência comum em saúde (art. 23, II), com descentralização e hierarquização do SUS (art. 198). O tema foi depois reorganizado pelos acordos do Tema 1.234."
+},
+"RE 949297": {
+"q": "Se uma decisão definitiva que livrou uma empresa de pagar CSLL deixa de valer quando o STF, depois, declara o tributo constitucional em controle concentrado (Tema 881).",
+"d": "Deixa de valer, automaticamente, a partir da decisão do STF, respeitadas a anterioridade anual ou nonagesimal, conforme o tributo. Os efeitos não foram modulados.",
+"f": "Nas relações tributárias continuadas, a coisa julgada vale enquanto a situação jurídica não muda; a decisão do STF muda o quadro e preserva a igualdade entre contribuintes e a livre concorrência."
+},
+"RE 955227": {
+"q": "A mesma questão do Tema 881, mas quando a decisão superveniente do STF sobre o tributo é tomada em recurso extraordinário com repercussão geral (Tema 885).",
+"d": "A coisa julgada tributária também deixa de produzir efeitos automaticamente a partir dessa decisão do STF, respeitadas as anterioridades.",
+"f": "Decisões em repercussão geral têm força vinculante equivalente às do controle concentrado; isonomia tributária e livre concorrência."
+},
+"RE 958252": {
+"q": "Se é lícita a terceirização de qualquer atividade da empresa, inclusive a atividade-fim (Tema 725).",
+"d": "É lícita a terceirização ou qualquer outra forma de divisão do trabalho entre empresas, independentemente do objeto social, mantida a responsabilidade subsidiária da contratante.",
+"f": "Livre iniciativa e liberdade de organização empresarial (arts. 1º, IV, e 170); a distinção entre atividade-meio e atividade-fim é imprecisa, e a restrição criada pela Súmula 331 do TST não tinha base legal."
+},
+"Rcl 4335": {
+"q": "Se a declaração de inconstitucionalidade feita pelo STF num caso concreto (HC 82.959, que derrubou a vedação de progressão de regime nos crimes hediondos) vincula os demais juízes.",
+"d": "A reclamação foi julgada procedente, sobretudo porque, no curso do processo, foi editada a Súmula Vinculante 26 sobre o tema.",
+"f": "O debate sobre a \"abstrativização\" do controle difuso (mutação do art. 52, X) ficou sem maioria nesse caso; a tese ganhou força depois, nas ADIs do amianto (ADI 3.406 e 3.470)."
+},
+"SV 10": {
+"q": "Se um órgão fracionário de tribunal (turma ou câmara) pode deixar de aplicar uma lei, por entendê-la inconstitucional, sem dizer isso expressamente.",
+"d": "Não pode. Afastar a lei, no todo ou em parte, equivale a declará-la inconstitucional e exige decisão do plenário ou do órgão especial.",
+"f": "Cláusula de reserva de plenário (art. 97): só a maioria absoluta do tribunal pode declarar a inconstitucionalidade de lei."
+},
+"SV 11": {
+"q": "Quando o uso de algemas é permitido.",
+"d": "Só em caso de resistência, fundado receio de fuga ou perigo à integridade física, justificado por escrito. Do contrário, há responsabilidade do agente e nulidade da prisão ou do ato.",
+"f": "Dignidade da pessoa humana e presunção de inocência: a algema não pode ser usada como exposição ou humilhação do preso."
+},
+"SV 13": {
+"q": "Se é permitido nomear parentes de autoridades para cargos em comissão ou funções de confiança (nepotismo).",
+"d": "Não é. A nomeação de cônjuge, companheiro ou parente até o 3º grau da autoridade nomeante ou de servidor em cargo de direção da mesma pessoa jurídica viola a Constituição, inclusive por nomeações cruzadas.",
+"f": "Moralidade e impessoalidade (art. 37, caput), aplicáveis diretamente, sem depender de lei. O STF, em regra, exclui da súmula os cargos de natureza política, como secretários e ministros."
+},
+"SV 14": {
+"q": "Se o advogado do investigado pode ver os autos do inquérito.",
+"d": "Pode ver as provas já documentadas no procedimento que digam respeito ao direito de defesa. Diligências em andamento podem ficar em sigilo até serem concluídas.",
+"f": "Ampla defesa e direito à assistência de advogado (art. 5º, LV e LXIII) e prerrogativa do Estatuto da Advocacia."
+},
+"SV 2": {
+"q": "Se Estados e DF podem legislar sobre consórcios, sorteios, bingos e loterias.",
+"d": "Não podem. Lei estadual ou distrital sobre esses temas é inconstitucional.",
+"f": "Competência privativa da União para legislar sobre sistemas de consórcios e sorteios (art. 22, XX). Depois, nas ADPFs 492 e 493, o STF reconheceu que os Estados podem explorar loterias, sem legislar sobre elas."
+},
+"SV 22": {
+"q": "Qual Justiça julga a ação de indenização por acidente de trabalho movida pelo empregado contra o empregador.",
+"d": "A Justiça do Trabalho, inclusive nos processos que ainda não tinham sentença quando entrou em vigor a EC 45/2004.",
+"f": "A EC 45/2004 ampliou a competência trabalhista para as ações de indenização por dano moral ou patrimonial decorrentes da relação de trabalho (art. 114, VI)."
+},
+"SV 23": {
+"q": "Qual Justiça julga a ação possessória (como a reintegração de posse) movida por causa de greve de trabalhadores da iniciativa privada.",
+"d": "A Justiça do Trabalho.",
+"f": "Ações que envolvem o exercício do direito de greve são de competência da Justiça do Trabalho (art. 114, II)."
+},
+"SV 25": {
+"q": "Se ainda cabe prisão civil do depositário infiel.",
+"d": "Não cabe, em nenhuma modalidade de depósito. Só resta a prisão civil do devedor de alimentos.",
+"f": "Status supralegal do Pacto de San José da Costa Rica, que só admite prisão por dívida de alimentos (RE 466.343)."
+},
+"SV 36": {
+"q": "Qual Justiça julga o civil acusado de falsificar ou usar documentos náuticos expedidos pela Marinha (CIR ou CHA).",
+"d": "A Justiça Federal comum, não a Justiça Militar.",
+"f": "O crime atinge serviço de interesse da União (art. 109, IV) e não tem natureza militar; civil só se sujeita à Justiça Militar em casos excepcionais."
+},
+"SV 37": {
+"q": "Se o juiz pode aumentar o salário de servidores para igualá-lo ao de outra categoria, com base na isonomia.",
+"d": "Não pode.",
+"f": "Separação dos Poderes e reserva de lei para fixar remuneração (art. 37, X): o Judiciário não tem função legislativa."
+},
+"SV 38": {
+"q": "Quem fixa o horário de funcionamento do comércio.",
+"d": "O Município.",
+"f": "Assunto de interesse local (art. 30, I). Já o horário dos bancos é matéria federal (Súmula 19 do STJ)."
+},
+"SV 39": {
+"q": "Quem legisla sobre a remuneração das polícias civil e militar e dos bombeiros do Distrito Federal.",
+"d": "Privativamente a União.",
+"f": "A União organiza e mantém essas corporações do DF (art. 21, XIV) por meio do Fundo Constitucional do DF."
+},
+"SV 4": {
+"q": "Se o salário mínimo pode servir de base de cálculo para vantagens de servidores ou empregados (como o adicional de insalubridade).",
+"d": "Não pode, salvo nos casos previstos na Constituição, e o juiz não pode substituí-lo por outro índice.",
+"f": "Proibição de vincular o salário mínimo para qualquer fim (art. 7º, IV), para não transformá-lo em indexador da economia."
+},
+"SV 42": {
+"q": "Se o reajuste dos servidores estaduais ou municipais pode ser vinculado a índices federais de correção monetária.",
+"d": "Não pode. Essa vinculação é inconstitucional.",
+"f": "Autonomia dos entes federativos e proibição de vinculação remuneratória (arts. 25, 30 e 37, XIII)."
+},
+"SV 43": {
+"q": "Se o servidor pode passar para cargo de outra carreira sem novo concurso (ascensão, transposição, aproveitamento).",
+"d": "Não pode. Toda forma de provimento derivado em cargo fora da carreira original é inconstitucional.",
+"f": "Exigência de concurso público para cada cargo (art. 37, II)."
+},
+"SV 44": {
+"q": "Se o edital pode exigir exame psicotécnico sem previsão em lei.",
+"d": "Não pode. Só a lei pode exigir o psicotécnico.",
+"f": "Os requisitos de acesso a cargos públicos dependem de lei (art. 37, I). O exame também precisa ter critérios objetivos e permitir recurso."
+},
+"SV 46": {
+"q": "Quem pode definir os crimes de responsabilidade e o processo de julgamento, inclusive de governadores e prefeitos.",
+"d": "Só a União, privativamente.",
+"f": "Crimes de responsabilidade e seu processo são matéria penal e processual (art. 22, I); Constituições estaduais e leis locais não podem tratar do tema."
+},
+"SV 49": {
+"q": "Se uma lei municipal pode proibir a instalação de estabelecimentos do mesmo ramo numa mesma área (por exemplo, farmácias próximas).",
+"d": "Não pode.",
+"f": "Livre concorrência e livre iniciativa (art. 170, IV)."
+},
+"SV 53": {
+"q": "Até onde vai a competência da Justiça do Trabalho para executar de ofício as contribuições previdenciárias.",
+"d": "Alcança só as contribuições sobre os valores das sentenças condenatórias e dos acordos que ela homologar, não as de todo o vínculo reconhecido.",
+"f": "Art. 114, VIII: a execução de ofício pressupõe um título executivo com valor determinado."
+},
+"SV 54": {
+"q": "Se as medidas provisórias podiam ser reeditadas antes da EC 32/2001.",
+"d": "Podiam, se reeditadas dentro do prazo de 30 dias, com efeitos de lei mantidos desde a primeira edição.",
+"f": "Redação original do art. 62, que não proibia a reedição. A EC 32/2001 vedou a reedição na mesma sessão legislativa."
+},
+"SV 55": {
+"q": "Se os servidores aposentados têm direito ao auxílio-alimentação.",
+"d": "Não têm.",
+"f": "O auxílio-alimentação é verba indenizatória ligada ao exercício efetivo do cargo; não se incorpora aos proventos."
+},
+"SV 8": {
+"q": "Se lei ordinária pode fixar prazo de 10 anos de prescrição e decadência para contribuições previdenciárias (arts. 45 e 46 da Lei 8.212/91).",
+"d": "Não pode. Esses dispositivos são inconstitucionais e valem os prazos de 5 anos do Código Tributário Nacional.",
+"f": "Prescrição e decadência tributárias são reservadas à lei complementar (art. 146, III, b)."
+},
+"Súm 266": {
+"q": "Se cabe mandado de segurança contra uma lei genérica, que ainda não foi aplicada a ninguém.",
+"d": "Não cabe.",
+"f": "Lei em tese não fere direito concreto; o caminho para atacá-la é o controle abstrato. O MS cabe contra lei de efeitos concretos."
+},
+"Súm 365": {
+"q": "Se empresas e outras pessoas jurídicas podem propor ação popular.",
+"d": "Não podem.",
+"f": "A ação popular é direito do cidadão no gozo dos direitos políticos (art. 5º, LXXIII), comprovado pelo título de eleitor."
+},
+"Súm 5": {
+"q": "Se a sanção do chefe do Executivo corrige um projeto de lei que deveria ter sido proposto por ele (vício de iniciativa).",
+"d": "A súmula dizia que sim, mas está superada: hoje o STF entende que a sanção não corrige o vício de iniciativa.",
+"f": "As regras de iniciativa reservada protegem a separação dos Poderes e não podem ser renunciadas pela sanção (ADI 2.867 e outras)."
+},
+"Súm 642": {
+"q": "Se cabe ADI no STF contra lei distrital editada no exercício de competência municipal (como IPTU ou ISS).",
+"d": "Não cabe.",
+"f": "Lei municipal não pode ser objeto de ADI no STF; a lei do DF de natureza municipal segue o mesmo regime (art. 32, § 1º). Pode ser atacada por ADPF ou perante o TJDFT."
+},
+"Súm 650": {
+"q": "Se as terras de antigos aldeamentos indígenas já extintos continuam sendo bens da União.",
+"d": "Não continuam. As terras de aldeamentos extintos, ainda que ocupadas por indígenas no passado remoto, não são bens da União pelo art. 20, I e XI.",
+"f": "São da União as terras tradicionalmente ocupadas pelos indígenas, o que pressupõe ocupação atual, não a de um passado distante."
+},
+"Súm 654": {
+"q": "Se o próprio ente que editou uma lei pode invocar o direito adquirido, o ato jurídico perfeito ou a coisa julgada contra ela.",
+"d": "Não pode. A garantia da irretroatividade não serve à entidade estatal que editou a lei.",
+"f": "O art. 5º, XXXVI, protege as pessoas contra o Estado; quem fez a lei retroativa em benefício de terceiros não pode alegar a garantia contra si."
+},
+"Súm 683": {
+"q": "Se o concurso público pode fixar limite de idade para inscrição.",
+"d": "Só quando a natureza das atribuições do cargo justificar (por exemplo, carreiras policiais), e com previsão em lei.",
+"f": "Proibição de discriminar por idade na admissão (art. 7º, XXX, aplicado aos servidores pelo art. 39, § 3º), ressalvada a exigência razoável ligada ao cargo."
+},
+"Súm 691": {
+"q": "Se cabe habeas corpus no STF contra decisão de relator de tribunal superior que negou liminar em outro habeas corpus.",
+"d": "Em regra, não cabe. O STF afasta a súmula em casos de flagrante ilegalidade ou decisão teratológica.",
+"f": "Evita supressão de instância: o tribunal superior ainda não julgou o mérito do pedido."
+},
+"Súm 702": {
+"q": "Qual tribunal julga o prefeito acusado de crime.",
+"d": "O Tribunal de Justiça, nos crimes da Justiça estadual. Nos crimes federais, o TRF; nos eleitorais, o TRE.",
+"f": "O foro do art. 29, X, é de tribunal de segundo grau, mas a Justiça competente depende da natureza do crime."
+},
+"Tema 1031": {
+"q": "Se a demarcação de terras indígenas depende de ocupação em 5 de outubro de 1988 (\"marco temporal\") ou de conflito persistente naquela data.",
+"d": "Não depende. A demarcação apenas declara um direito originário. Há indenização das benfeitorias de boa-fé e, em certos casos, da terra nua ao particular com título de boa-fé.",
+"f": "Art. 231: a posse indígena é distinta da posse civil e abrange as terras necessárias à reprodução física e cultural da comunidade."
+},
+"Tema 1046": {
+"q": "Se acordos e convenções coletivas podem limitar ou afastar direitos trabalhistas não garantidos pela Constituição.",
+"d": "Podem, mesmo sem vantagem compensatória expressa, desde que respeitem os direitos absolutamente indisponíveis.",
+"f": "Reconhecimento das convenções e acordos coletivos (art. 7º, XXVI) e adequação setorial negociada."
+},
+"Tema 1075": {
+"q": "Se a sentença de ação civil pública pode ficar limitada ao território do juiz que a proferiu (art. 16 da Lei 7.347/85, na redação da Lei 9.494/97).",
+"d": "Não pode: essa redação é inconstitucional e volta a valer a original. Ações de alcance nacional ou regional seguem o art. 93, II, do CDC, com prevenção do primeiro juízo.",
+"f": "Igualdade, eficiência e efetividade da tutela coletiva, evitando decisões fragmentadas e ações repetidas."
+},
+"Tema 1118": {
+"q": "Quem deve provar a falha na fiscalização para que a administração responda pelas dívidas trabalhistas da terceirizada.",
+"d": "O trabalhador. Há negligência se a administração ficar inerte após notificação formal do descumprimento; ela também responde pela segurança e saúde do trabalho em suas dependências.",
+"f": "O art. 71, § 1º, da Lei 8.666/93 impede a responsabilidade automática (Tema 246); não há presunção de culpa do Poder Público."
+},
+"Tema 1199": {
+"q": "Se as mudanças da Lei 14.230/2021 na Lei de Improbidade (fim da modalidade culposa e novos prazos de prescrição) alcançam fatos e processos anteriores.",
+"d": "Exige-se dolo em todos os tipos. O fim da modalidade culposa não atinge condenações transitadas em julgado, mas vale nos processos sem condenação definitiva. Os novos prazos de prescrição só valem a partir da publicação da lei.",
+"f": "Coisa julgada (art. 5º, XXXVI); a retroatividade da lei penal benéfica não se transpõe automaticamente para a improbidade."
+},
+"Tema 1234": {
+"q": "Qual Justiça julga e qual ente responde nos pedidos de medicamentos registrados na Anvisa mas não incorporados ao SUS.",
+"d": "Se o tratamento anual custar 210 salários mínimos ou mais, a ação corre na Justiça Federal contra a União; abaixo disso, na Justiça estadual. Há regras de custeio e ressarcimento entre os entes, fruto de acordo homologado.",
+"f": "Federalismo cooperativo, organização do SUS e solução consensual construída numa comissão especial no STF."
+},
+"Tema 161": {
+"q": "Se o candidato aprovado dentro das vagas do edital tem direito à nomeação.",
+"d": "Tem direito subjetivo à nomeação, no prazo de validade do concurso.",
+"f": "Boa-fé, segurança jurídica e proteção da confiança: o edital vincula a administração, salvo situação excepcional, superveniente e grave, motivada."
+},
+"Tema 246": {
+"q": "Se a administração responde automaticamente pelas dívidas trabalhistas da terceirizada.",
+"d": "Não. O inadimplemento da contratada não transfere automaticamente ao Poder Público a responsabilidade, nem solidária nem subsidiária.",
+"f": "Constitucionalidade do art. 71, § 1º, da Lei 8.666/93 (ADC 16); a responsabilidade depende de culpa comprovada na fiscalização."
+},
+"Tema 280": {
+"q": "Se a polícia pode entrar numa casa sem mandado judicial.",
+"d": "Só com fundadas razões, justificadas depois, de que há flagrante dentro da casa, mesmo à noite. Do contrário, há responsabilidade do agente e nulidade das provas.",
+"f": "Inviolabilidade do domicílio (art. 5º, XI) com controle judicial posterior para evitar entradas arbitrárias."
+},
+"Tema 360": {
+"q": "Se a Fazenda pode deixar de cumprir sentença transitada em julgado que contrarie decisão do STF sobre a constitucionalidade de uma norma.",
+"d": "Pode alegar a inexigibilidade do título na impugnação ao cumprimento de sentença, seja a decisão do STF anterior ou posterior ao trânsito em julgado, salvo preclusão (tese ajustada em 2026, nos embargos do RE 586.068).",
+"f": "Os dispositivos do CPC harmonizam a coisa julgada com a supremacia da Constituição, paralisando sentenças com vício de inconstitucionalidade qualificado."
+},
+"Tema 384": {
+"q": "Se, para quem acumula licitamente dois cargos, o teto remuneratório incide sobre a soma das remunerações ou sobre cada uma.",
+"d": "Sobre cada vínculo, isoladamente.",
+"f": "Aplicar o teto à soma esvaziaria a acumulação que a própria Constituição autoriza e levaria a trabalho sem remuneração."
+},
+"Tema 399": {
+"q": "Se a expropriação de terras com cultivo ilegal de psicotrópicos atinge o proprietário sem culpa.",
+"d": "Não atinge, se o proprietário provar que não teve culpa, nem mesmo por falta de vigilância ou na escolha de terceiros.",
+"f": "A expropriação do art. 243 é sanção: a responsabilidade é subjetiva, com ônus da prova invertido."
+},
+"Tema 402": {
+"q": "Se incide ICMS sobre o transporte de encomendas feito pelos Correios.",
+"d": "Não incide.",
+"f": "Imunidade tributária recíproca (art. 150, VI, a): os Correios prestam serviço público postal da União, e as atividades em concorrência ajudam a custeá-lo."
+},
+"Tema 484": {
+"q": "Se o TJ pode controlar lei municipal com base na Constituição Federal, e se agentes pagos por subsídio podem receber 13º e terço de férias.",
+"d": "Sim para ambos: o TJ pode usar normas da Constituição Federal de reprodução obrigatória, e o subsídio é compatível com 13º e terço de férias.",
+"f": "O subsídio exclui outras parcelas mensais (art. 39, § 4º), não direitos anuais garantidos a todos os trabalhadores."
+},
+"Tema 500": {
+"q": "Se o Estado deve fornecer, por ordem judicial, medicamento sem registro na Anvisa.",
+"d": "Medicamento experimental, nunca. Sem registro, só excepcionalmente: demora irrazoável da Anvisa, pedido de registro feito (salvo doenças raras), registro em agência estrangeira renomada e falta de substituto. A ação deve ser contra a União.",
+"f": "O registro sanitário protege a saúde pública e o controle de preços."
+},
+"Tema 510": {
+"q": "Qual é o teto remuneratório dos procuradores municipais.",
+"d": "90,25% do subsídio dos ministros do STF, como os desembargadores, e não o subsídio do prefeito.",
+"f": "Os procuradores municipais integram a advocacia pública, função essencial à Justiça; o art. 37, XI, não distingue os municipais."
+},
+"Tema 531": {
+"q": "Se a administração deve descontar os dias de greve dos servidores.",
+"d": "Deve, permitida a compensação por acordo. Não há desconto se a greve foi provocada por conduta ilícita do Poder Público.",
+"f": "A greve suspende o vínculo funcional: sem trabalho, não há remuneração."
+},
+"Tema 533": {
+"q": "Se o provedor de internet tem de fiscalizar e retirar conteúdo ofensivo publicado por usuários sem ordem judicial (julgado com o Tema 987).",
+"d": "O art. 19 do Marco Civil é parcialmente inconstitucional: em regra, o provedor responde se não remover conteúdo ilícito após notificação; para crimes contra a honra continua sendo necessária ordem judicial; há dever de cuidado para conteúdos graves, como terrorismo e abuso infantil.",
+"f": "O modelo antigo protegia de forma insuficiente direitos fundamentais e a democracia (omissão parcial); a nova leitura vale até que o Congresso legisle."
+},
+"Tema 582": {
+"q": "Se o contribuinte pode usar habeas data para obter seus dados de pagamento de tributos nos sistemas da Receita.",
+"d": "Pode. O habeas data é a via adequada.",
+"f": "Os sistemas de apoio à arrecadação são bancos de dados de caráter público, e o contribuinte tem direito a conhecer as informações sobre si (art. 5º, LXXII)."
+},
+"Tema 6": {
+"q": "Se o Estado deve fornecer, por ordem judicial, medicamento fora das listas do SUS.",
+"d": "Em regra, não. Excepcionalmente, sim, se o autor provar ao mesmo tempo: negativa administrativa, ilegalidade ou demora da Conitec, falta de substituto no SUS, eficácia e segurança por evidência científica de alto nível, imprescindibilidade e incapacidade financeira.",
+"f": "Direito à saúde (art. 196) equilibrado com a política pública do SUS, a avaliação técnica de incorporação e a igualdade de acesso."
+},
+"Tema 698": {
+"q": "Até onde o Judiciário pode mandar o Estado fazer concurso, contratar pessoal e executar obras para garantir a saúde.",
+"d": "Pode intervir em caso de ausência ou deficiência grave do serviço. Em regra, deve fixar as finalidades e exigir um plano da administração, que pode usar concurso, remanejamento ou parcerias com OS e OSCIP.",
+"f": "Direitos fundamentais sociais conciliados com a separação dos Poderes e a capacidade técnica da administração."
+},
+"Tema 725": {
+"q": "Se a empresa pode terceirizar sua atividade-fim.",
+"d": "Pode. É lícita qualquer forma de divisão do trabalho entre empresas, mantida a responsabilidade subsidiária da contratante.",
+"f": "Livre iniciativa e livre concorrência (arts. 1º, IV, e 170); a distinção entre atividade-meio e atividade-fim não tem base constitucional."
+},
+"Tema 733": {
+"q": "Se a decisão do STF sobre a constitucionalidade de uma lei desfaz automaticamente sentenças anteriores em sentido contrário.",
+"d": "Não desfaz. É preciso recurso próprio ou ação rescisória, dentro do prazo.",
+"f": "O efeito vinculante só atinge atos posteriores à decisão do STF; a coisa julgada anterior é preservada até ser rescindida."
+},
+"Tema 784": {
+"q": "Se o aprovado fora das vagas tem direito à nomeação quando surgem novas vagas ou abre novo concurso durante a validade do anterior.",
+"d": "Em regra, não. Há direito quando: aprovado dentro das vagas; houver nomeação fora da ordem; ou houver preterição arbitrária e imotivada demonstrada pelo candidato.",
+"f": "Discricionariedade administrativa limitada pela boa-fé, impessoalidade e proteção da confiança."
+},
+"Tema 786": {
+"q": "Se existe direito ao esquecimento na esfera civil.",
+"d": "Não existe. Abusos na divulgação de fatos verdadeiros são examinados caso a caso.",
+"f": "Liberdade de expressão e de informação; a honra, a imagem e a privacidade se protegem pelas regras civis e penais já existentes."
+},
+"Tema 793": {
+"q": "Se União, Estados e Municípios respondem juntos pelas ações de saúde.",
+"d": "Respondem solidariamente. O juiz direciona o cumprimento conforme as regras do SUS e determina o ressarcimento a quem pagou.",
+"f": "Competência comum em saúde (art. 23, II), com descentralização e hierarquização do SUS."
+},
+"Tema 881": {
+"q": "Se a coisa julgada que dispensou um contribuinte de pagar tributo continua valendo depois que o STF declara o tributo constitucional.",
+"d": "Decisões do STF em ação direta ou repercussão geral interrompem automaticamente os efeitos futuros dessa coisa julgada, respeitadas irretroatividade e anterioridades. Decisões antigas em controle difuso, sem repercussão geral, não têm esse efeito.",
+"f": "Nas relações tributárias continuadas, a coisa julgada depende da situação jurídica; isonomia entre contribuintes e livre concorrência."
+},
+"Tema 885": {
+"q": "A mesma questão do Tema 881, pelo ângulo das decisões do STF em controle difuso.",
+"d": "Mesma tese: decisões em repercussão geral ou ação direta interrompem automaticamente os efeitos futuros da coisa julgada tributária, respeitadas as anterioridades; decisões difusas anteriores à repercussão geral, não.",
+"f": "Equivalência de força vinculante entre controle concentrado e repercussão geral; isonomia tributária."
+},
+"Tema 917": {
+"q": "Se vereador pode propor lei que obriga a instalar câmeras de segurança em escolas municipais.",
+"d": "Pode. A lei não invade a iniciativa privativa do prefeito.",
+"f": "Criar despesa não basta para haver vício: a iniciativa só é reservada quando a lei trata da estrutura ou das atribuições de órgãos ou do regime dos servidores (art. 61, § 1º, II)."
+},
+"Tema 940": {
+"q": "Se a vítima pode processar diretamente o agente público que lhe causou dano.",
+"d": "Não pode. A ação vai contra o Estado ou a prestadora de serviço público, que tem direito de regresso contra o agente em caso de dolo ou culpa.",
+"f": "Dupla garantia do art. 37, § 6º: protege a vítima e também o agente."
+},
+"Tema 987": {
+"q": "Se é constitucional exigir ordem judicial prévia para responsabilizar plataformas por conteúdo de terceiros (art. 19 do Marco Civil da Internet).",
+"d": "É parcialmente inconstitucional. Em regra, a plataforma responde se, notificada, não remover conteúdo ilícito; nos crimes contra a honra segue necessária a ordem judicial; anúncios pagos e conteúdos graves geram responsabilidade sem notificação.",
+"f": "Proteção insuficiente de direitos fundamentais e da democracia no regime anterior; a solução vale até que venha nova lei."
+},
+"Tema 990": {
+"q": "Se a UIF e a Receita podem compartilhar dados com o MP e a polícia sem ordem judicial.",
+"d": "Podem, por comunicações formais, com sigilo e controle judicial posterior.",
+"f": "Transferência de sigilo entre órgãos que devem preservá-lo, em procedimentos formais, para combater crimes graves."
+},
+"Tema 999": {
+"q": "Se prescreve a ação de reparação civil por dano ambiental.",
+"d": "Não prescreve.",
+"f": "O meio ambiente é bem de todos e das gerações futuras (art. 225), o que justifica a exceção à regra da prescrição."
+}
 }
