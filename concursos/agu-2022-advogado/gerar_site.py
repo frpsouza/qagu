@@ -98,6 +98,8 @@ code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9e
 details.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
 details.qlista>summary{cursor:pointer}
 details.qlista[open]>summary{margin-bottom:.6rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+div.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+div.qlista>.qtitulo{margin:.2rem 0 .6rem;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:.4rem}
 hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
 a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
 a.q::after{content:" ↗";font-size:.75em}
@@ -228,13 +230,14 @@ def expandir_lista(texto: str, blocos: dict[str, str]) -> str:
             if cods:
                 out.append(ln)
                 for c in cods:
-                    out += ['<details class="qlista">', f"<summary>{c}: enunciado, gabarito e comentário</summary>",
-                            "", blocos[c], "", "</details>"]
+                    # bloco sempre aberto e sem controle para recolher
+                    out += ['<div class="qlista aberta">', f'<p class="qtitulo">{c}</p>',
+                            "", blocos[c], "", "</div>"]
                 continue
         m = re.match(r"^(Q\d{5,8}) \(", ln) if na_lista else None
         if m and m.group(1) in blocos:
             resumo = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", ln)
-            out += ['<details class="qlista">', f"<summary>{resumo}</summary>", "", blocos[m.group(1)], "", "</details>"]
+            out += ['<div class="qlista aberta">', f'<p class="qtitulo">{resumo}</p>', "", blocos[m.group(1)], "", "</div>"]
         else:
             out.append(ln)
     return "\n".join(out)
