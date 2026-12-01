@@ -26,7 +26,7 @@ def norm(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
-def localizar(md: str) -> tuple[dict[int, str], dict[int, int]]:
+def localizar(md: str, inicio: int = 1) -> tuple[dict[int, str], dict[int, int]]:
     """Número -> texto da questão e número -> linha onde ela começa.
 
     Múltipla escolha: "### Questão N" (ou "Questão N"); certo/errado: linha iniciada pelo número do item.
@@ -36,7 +36,7 @@ def localizar(md: str) -> tuple[dict[int, str], dict[int, int]]:
     res: dict[int, str] = {}
     pos: dict[int, int] = {}
     atual = None
-    esperado = 1
+    esperado = inicio
     for i, ln in enumerate(linhas):
         ln = ln.strip()
         if mult:

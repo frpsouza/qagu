@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>pgm-mossoro-2024-procurador – prova</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+  :root{color-scheme:light;--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+  :root[data-tema=ardosia]{color-scheme:dark;--bg:#1e222a;--fg:#e5e9f0;--mut:#a7b0bf;--ac:#f2b880;--line:#39404c;--card:#252a33;--code:#2d333d;--enun:#93c5e6;--enunbar:#3d5a73;--nota:#7a8494}
+  :root[data-tema=floresta]{color-scheme:dark;--bg:#141a17;--fg:#e1e8e2;--mut:#9fb0a6;--ac:#e6c06a;--line:#2c3832;--card:#1a221e;--code:#222c27;--enun:#8fd0b0;--enunbar:#2f5a47;--nota:#6f8379}
+  :root[data-tema=grafite]{color-scheme:dark;--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578;--nota:#6e7787}
+  :root[data-tema=ameixa]{color-scheme:dark;--bg:#1a1519;--fg:#ece3ea;--mut:#b2a2af;--ac:#f09a8a;--line:#382d36;--card:#221b21;--code:#2b232a;--enun:#c8a8f0;--enunbar:#54406e;--nota:#85768a}
+  :root[data-tema=escuro]{color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}
+  :root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
+  @media (prefers-color-scheme:dark){:root:not([data-tema]){color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}}
+  .tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+  .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+  .fonte{padding:.15rem .45rem}
+  .nota{color:var(--nota);font-size:.9em}
+  .passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
+  .passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .passo a:hover{color:var(--ac)}
+  .passo .prox{margin-left:auto;text-align:right}
+  .tema{background:var(--card);margin-left:.4rem;padding:.15rem .4rem}
+  .tema option{background:var(--card);color:var(--fg)}
+  .controles{display:inline-flex;align-items:center;gap:.3rem}
+  html{transition:font-size .3s ease}
+  @media (prefers-reduced-motion:reduce){html{transition:none}}
+  .barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+  header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+  header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
+  header.site a.ativo{color:var(--ac);font-weight:600}
+  header.site .marca{font-weight:700;margin-right:auto}
+  .atualizado{max-width:1180px;margin:.6rem auto 0;padding:0 1.2rem;color:var(--mut);font-size:.85rem}
+  .wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
+  #TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
+  #TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
+  #TOC>ul{padding-left:0}
+  #TOC a{color:var(--mut);text-decoration:none;display:block;padding:.15rem 0}
+  #TOC a:hover{color:var(--ac)}
+  main{min-width:0}
+  h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 1rem}
+  h2{font-size:1.4rem;margin-top:2.6rem;padding-top:.6rem;border-top:2px solid var(--line)}
+  h3{font-size:1.15rem;margin-top:2.2rem;color:var(--ac)}
+  a{color:var(--ac)}
+  blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--ac);background:var(--card);border-radius:0 6px 6px 0}
+  blockquote p{margin:.2rem 0}
+  table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+  th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+  th{background:var(--code)}
+  tbody tr:nth-child(even){background:var(--card)}
+  code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+  .enunciado{color:var(--enun);border-left:3px solid var(--enunbar);padding:.1rem 0 .1rem .9rem;margin:.8rem 0}
+  .enunciado p{margin:.4rem 0}
+  .gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
+  .gabarito a{color:inherit}
+  hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
+  a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
+  a.q::after{content:" ↗";font-size:.75em}
+  li strong:first-child{color:var(--fg)}
+  footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
+  @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
+  @media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+
+  a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+  #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
+  #pop-lei .tit{font-weight:600;color:var(--ac);margin-bottom:.4rem}
+  #pop-lei p{margin:.25rem 0}
+  #pop-lei p.inc{padding-left:1rem}
+  #pop-lei p.ali{padding-left:2rem}
+  #pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
+  #pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}
+
+  a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+  #pop-lei .sub{color:var(--mut);font-size:.8rem;margin:-.25rem 0 .45rem}
+  #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
+  #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+  #pop-lei .resumo p{margin:.3rem 0}
+  #pop-lei .resumo b{color:var(--fg)}
+   body{max-width:900px;margin:auto;padding:1rem}table{display:table}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script>
+</head>
+<body>
+<div class="barra-tema"><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="ardosia">Ardósia</option><option value="floresta">Floresta</option><option value="grafite">Grafite</option><option value="ameixa">Ameixa</option><option value="escuro">☾ Escuro</option></select></span></div><p class="atualizado">Atualizado em 01/12/2026, 16:55:08</p>
+<h1
+id="cebraspe--prefeitura-de-mossoró--procurador-do-município-cargo-8-2024--prova-objetiva">Cebraspe
+– Prefeitura de Mossoró – Procurador do Município (cargo 8) 2024 – prova
+objetiva</h1>
+<ul>
+<li>Fonte oficial: <a
+href="https://cdn.cebraspe.org.br/concursos/PREF_MOSSORO_RN_24/arquivos/967_PREF_MOSSORO_PROCURADOR_008_01.PDF">967_PREF_MOSSORO_PROCURADOR_008_01.PDF</a>
+· <a
+href="https://www.cebraspe.org.br/concursos/PREF_MOSSORO_RN_24">página
+do concurso</a></li>
+<li>Conversão automática do PDF (texto extraído). Em caso de dúvida,
+vale o PDF ao lado.</li>
+</ul>
+<!-- página 1 -->
+
+<p>CEBRASPE – PREFEITURA DE MOSSORÓ/RN – Edital: 2024</p>
+<p>• Cada um dos itens da prova objetiva está vinculado ao comando que
+imediatamente o antecede. De acordo com o comando a que cada um deles
+esteja vinculado, marque, na Folha de Respostas, para cada item: o campo
+designado com o código C, caso julgue o item CERTO; ou o campo designado
+com o código E, caso julgue o item ERRADO. A ausência de marcação ou a
+marcação de ambos os campos não serão apenadas, ou seja, não receberão
+pontuação negativa. Para as devidas marcações, use a Folha de Respostas,
+único documento válido para a correção da sua prova objetiva. •
+Eventuais espaços livres — identificados ou não pela expressão “Espaço
+livre” — que constarem deste caderno de prova poderão ser utilizados
+para rascunho.</p>
+<p>-- PROVA OBJETIVA --</p>
+<p>-- CONHECIMENTOS ESPECÍFICOS -- Quanto ao poder constituinte, aos
+direitos e deveres individuais e coletivos e aos direitos políticos,
+julgue os itens a seguir.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7df22cb3-4e" target="_blank" rel="noopener" title="Q2548278 no Qconcursos">1</a>
+A segunda geração (ou dimensão) dos direitos fundamentais compreende os
+direitos sociais, cujo desenvolvimento se deveu, entre outras causas, à
+pressão de movimentos sociais.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7df89306-4e" target="_blank" rel="noopener" title="Q2548279 no Qconcursos">2</a>
+A todas as pessoas maiores de idade, capazes e sem condenação criminal
+ou por improbidade administrativa é garantido o exercício dos direitos
+políticos previstos constitucionalmente.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7dfb2df4-4e" target="_blank" rel="noopener" title="Q2548280 no Qconcursos">3</a>
+As limitações ao poder de revisão, como manifestação do poder
+constituinte derivado, são apenas de natureza temporal e material. Em
+relação aos municípios e à administração pública, julgue os itens que se
+seguem.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7dfdf9b5-4e" target="_blank" rel="noopener" title="Q2548281 no Qconcursos">4</a>
+A abstenção do poder público em classificar atos e documentos como
+sigilosos, quando em cumprimento aos ditames legais, bem como o
+deferimento de pedido de acesso a informações administrativas, na forma
+da lei, são exemplos de aplicação do princípio da publicidade.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7e00a70b-4e" target="_blank" rel="noopener" title="Q2548282 no Qconcursos">5</a>
+Por decorrência dos direitos sociais de base constitucional, os
+servidores públicos contratados por tempo determinado para atender a
+necessidade temporária de excepcional interesse público devem perceber
+vantagens como o décimo terceiro salário e férias remuneradas, estas
+acrescidas do terço constitucional.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7e032484-4e" target="_blank" rel="noopener" title="Q2548283 no Qconcursos">6</a>
+À parte discussões terminológicas, a auto-organização e o autogoverno
+são elementos essenciais da autonomia municipal estabelecidos na
+Constituição Federal de 1988. No que se refere à fiscalização contábil,
+financeira e orçamentária, julgue o item a seguir.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7e05c4f0-4e" target="_blank" rel="noopener" title="Q2548284 no Qconcursos">7</a>
+Não obstante a importância da função de controle dos tribunais de
+contas, estes não podem declarar em abstrato a inconstitucionalidade de
+norma legal, mesmo no âmbito administrativo. A respeito do controle de
+constitucionalidade, julgue os próximos itens.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7e085491-4e" target="_blank" rel="noopener" title="Q2548285 no Qconcursos">8</a>
+A Mesa do Congresso Nacional tem legitimidade para interpor ação direta
+de inconstitucionalidade, desde que demonstrada a pertinência temática.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7e0b01f8-4e" target="_blank" rel="noopener" title="Q2548286 no Qconcursos">9</a>
+Desde que previsto na Constituição estadual, é possível o controle
+concentrado de constitucionalidade de leis e atos normativos municipais
+contrários à lei orgânica do município.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7e0db087-4e" target="_blank" rel="noopener" title="Q2548287 no Qconcursos">10</a>
+Em razão da ausência de hierarquia entre os entes federativos, compete
+ao Supremo Tribunal Federal processar e julgar, originariamente, ação
+direta de inconstitucionalidade de lei ou de ato normativo municipal.
+Acerca da ordem econômica e financeira do Estado brasileiro e da
+política urbana, julgue os itens a seguir.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7e105f57-4e" target="_blank" rel="noopener" title="Q2548288 no Qconcursos">11</a>
+Em observância ao direito fundamental à moradia, a Constituição Federal
+de 1988 admite a aquisição, por usucapião especial urbana, de prédio
+público abandonado em área urbana com notório déficit habitacional.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7e1354c5-4e" target="_blank" rel="noopener" title="Q2548289 no Qconcursos">12</a>
+Em regra, nos termos da Constituição Federal de 1988, a exploração
+direta de atividade econômica pelo Estado só é permitida quando
+necessária aos imperativos da segurança nacional ou a relevante
+interesse coletivo.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7e1617e1-4e" target="_blank" rel="noopener" title="Q2548290 no Qconcursos">13</a>
+Preenchidos os requisitos constitucionais, o reconhecimento do direito à
+usucapião especial urbana não pode ser obstado por legislação
+infraconstitucional que estabeleça módulos urbanos mínimos na respectiva
+área em que esteja situado o imóvel objeto da referida usucapião.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7e18a172-4e" target="_blank" rel="noopener" title="Q2548291 no Qconcursos">14</a>
+Como agente normativo e regulador da atividade econômica, o Estado
+exercerá, na forma da lei, as funções de fiscalização, incentivo e
+planejamento, sendo este determinante para o setor público e indicativo
+para o setor privado. Julgue os itens a seguir, acerca da administração
+pública, do regime jurídico-administrativo, da organização
+administrativa, dos atos administrativos, do processo administrativo,
+dos serviços públicos e da intervenção do Estado na propriedade. 15 Nos
+termos da Lei n.º 9.784/1999, os processos administrativos de que
+resultem sanções poderão ser revistos, a qualquer tempo, a pedido ou de
+ofício, quando surgirem fatos novos ou circunstâncias relevantes
+suscetíveis de justificar a inadequação da sanção aplicada, não podendo
+essa revisão processual dar ensejo ao agravamento da sanção. 16 De
+acordo com a Lei n.º 11.079/2004, é defeso celebrar contrato de parceria
+público-privada cujo valor seja inferior a vinte milhões de reais ou que
+preveja período de prestação do serviço inferior a dez anos. 17 Segundo
+a doutrina majoritária, administração pública em sentido objetivo
+designa os entes que exercem a atividade administrativa, ao passo que
+administração pública em sentido subjetivo diz respeito à natureza da
+atividade exercida por tais entes. 18 Consoante a jurisprudência do STF,
+com base no princípio da intranscendência subjetiva das sanções
+financeiras, município pode obter certidão positiva de débitos com
+efeito de negativa caso a respectiva câmara municipal possua débitos com
+a União. 19 Conforme entendimento jurisprudencial do STF, é
+imprescindível autorização legislativa para a alienação de controle
+acionário de empresas subsidiárias. 20 De acordo com entendimento
+sumulado do STF, considera-se que quem pratica o ato administrativo no
+exercício de competência delegada é a autoridade delegante, razão pela
+qual contra ele cabe mandado de segurança ou medida judicial.</p>
+<!-- página 2 -->
+
+<p>CEBRASPE – PREFEITURA DE MOSSORÓ/RN – Edital: 2024</p>
+<p>21 Consoante entendimento do STJ, na limitação administrativa, para
+que seja devido o pagamento de indenização aos proprietários dos imóveis
+abrangidos em área delimitada por ato administrativo, é imprescindível a
+comprovação de efetivo prejuízo ou limitação além das já existentes.
+Julgue os itens a seguir, com base na Lei n.º 14.133/2021. 22 No caso de
+contratação de baixa complexidade realizada por município, poderá ser
+dispensada a análise jurídica caso haja autorização da autoridade
+jurídica máxima competente e sejam utilizadas minutas de editais e
+instrumentos de contrato previamente padronizados pelo órgão de
+assessoramento jurídico. 23 Em se tratando de contrato administrativo
+cujo objeto seja obra, o contratado deverá manter, no local de execução
+da obra, preposto aceito pela contratante. 24 Nas licitações e nos
+contratos administrativos, os municípios não podem adotar, como
+fundamento jurídico, regulamentos editados pela União, haja vista a
+autonomia político-administrativa dos entes federativos. A respeito de
+improbidade administrativa, convalidação de ato administrativo,
+responsabilidade civil da administração pública e uso de bens públicos
+por particular, julgue os itens a seguir. 25 A permissão de uso de bem
+público por particular, como é o caso da permissão para a instalação de
+bancas de jornais em praça pública, exige a realização de prévio
+procedimento licitatório e a celebração de contrato administrativo. 26
+Existirá responsabilidade civil do Estado por danos decorrentes do
+comércio de fogos de artifício caso violado um dever jurídico específico
+do Estado de agir, o que ocorre nas hipóteses de ser concedida a licença
+para funcionamento sem as cautelas legais ou de serem de conhecimento do
+poder público eventuais irregularidades praticadas pelo particular. 27
+De acordo com a Lei n.º 8.429/1992 e a jurisprudência correlata do STF,
+existe legitimidade ativa concorrente e disjuntiva do Ministério Público
+e da pessoa jurídica interessada para a celebração de acordo de não
+persecução civil, desde que assegurados à pessoa jurídica lesada o
+parcial ressarcimento do dano e a reversão da vantagem indevida obtida.
+28 É possível a convalidação de ato administrativo no caso de vício de
+competência, desde que não haja lesão ao interesse público nem prejuízo
+a terceiros e não se trate de competência exclusiva ou em razão da
+matéria. A respeito de impostos municipais previstos no texto
+constitucional, julgue os itens a seguir à luz da jurisprudência dos
+tribunais superiores. 29 Segundo a jurisprudência do STF, é legítima a
+exigência do ITBI em momento anterior ao registro do título de
+transferência da propriedade do bem, a exemplo de formalização de
+promessa de compra e venda. 30 O ISS, tributo de competência municipal,
+não incide sobre a locação de bens móveis. 31 A venda de medicamentos
+por farmácias de manipulação que realizem o preparo e o fornecimento
+desses remédios para posterior entrega aos clientes, em caráter pessoal,
+está sujeita ao ISS, ao passo que a venda de medicamentos padronizados
+em prateleira, por aqueles mesmos fornecedores, está sujeita ao ICMS. 32
+Lei municipal que, para fins de cobrança do IPTU, delegue ao Poder
+Executivo municipal a avaliação individualizada de imóvel novo não
+previsto na Planta Genérica de Valores será constitucional se os
+critérios para a avaliação técnica forem fixados em lei e for assegurado
+ao contribuinte o direito ao contraditório. Acerca da constituição e da
+cobrança do crédito tributário, observada a jurisprudência dos tribunais
+superiores, julgue os itens seguintes. 33 Segundo a jurisprudência do
+STF, considerado o direito de acesso à justiça, é ilegítimo condicionar
+o ajuizamento de execução fiscal à prévia tentativa de conciliação e
+adoção de solução administrativa, ou ao protesto do título. 34 O
+município que, na condição de executado em execução fiscal proposta pela
+União, apresente embargos à execução terá direito à expedição da
+certidão positiva de débito com efeitos negativos, independentemente de
+penhora ou garantia do juízo. 35 O crédito tributário constitui-se a
+partir da entrega de declaração de reconhecimento do débito fiscal pelo
+contribuinte sucedida, necessariamente, da verificação pelo fisco.
+Acerca de princípios comuns do processo e do procedimento administrativo
+geral e tributário e do lançamento tributário, julgue os próximos itens.
+36 O lançamento tributário poderá ser efetuado e revisto de ofício caso
+a pessoa legalmente obrigada, ainda que preste declaração no prazo e na
+forma da legislação tributária, deixe de atender, nesse prazo e nos
+termos legais, a pedido de esclarecimento formulado pela autoridade
+administrativa, recuse-se a prestá-lo ou não o preste satisfatoriamente,
+a juízo da referida autoridade. 37 São princípios do processo
+administrativo a legalidade, a finalidade, a motivação, a razoabilidade,
+a proporcionalidade, a ampla defesa, o contraditório, a segurança
+jurídica, o interesse público e a eficiência. No que se refere às ações
+tributárias, julgue os itens a seguir. 38 Conforme o entendimento
+jurisprudencial do STF, a compensação de créditos tributários pode ser
+objeto de mandado de segurança e até mesmo ser concedida por medida
+liminar. 39 O sujeito passivo tem direito, independentemente de prévio
+protesto, à restituição total ou parcial de tributo indevido, embora
+desacompanhada de eventuais juros de mora e penalidades pecuniárias
+cobradas e recolhidas. 40 A exceção de pré-executividade é mecanismo de
+defesa do executado na ação de execução fiscal, mesmo nos casos que
+demandem dilação probatória. 41 O crédito tributário pode ser consignado
+judicialmente pelo sujeito passivo mesmo quando o consignante não se
+propõe a pagar o crédito objeto da consignação, caso em que esta será
+convertida em ação declaratória de inexistência de relação jurídica
+tributária. 42 Prescreve em dois anos a ação anulatória da decisão
+administrativa que denegar a restituição, sem possibilidade de suspensão
+ou interrupção desse prazo. Acerca de disposições constitucionais
+relativas ao direito financeiro e orçamentário, julgue os itens que se
+seguem. 43 Em razão do princípio da não vinculação da receita, é
+proibida a alocação de recursos de taxas a qualquer outra finalidade que
+não o serviço a que ela se destina. 44 A receita corrente que decorra
+das receitas de capital deve constar do plano plurianual.</p>
+<!-- página 3 -->
+
+<p>CEBRASPE – PREFEITURA DE MOSSORÓ/RN – Edital: 2024</p>
+<p>Julgue os itens que se seguem, em conformidade com a Lei n.º
+4.320/1964. 45 Se um estado instituir um imposto cujo produto deva ser
+distribuído, em parte, aos seus municípios, o valor líquido da
+arrecadação prevista, ou seja, o valor bruto menos a parcela a ser
+transferida aos municípios, deverá ser computado como receita do estado
+em sua lei orçamentária. 46 Ao compor a lei do orçamento, o poder
+público deve nela inserir todas as receitas, inclusive as de operações
+de crédito de longo prazo. Julgue os seguintes itens à luz da Lei de
+Responsabilidade Fiscal. 47 Caso seja verificado, ao final de um
+bimestre, que a realização da receita poderá não comportar o cumprimento
+das metas de resultado primário estabelecidas no anexo de metas fiscais,
+deverá ser promovida, nos montantes necessários, limitação de empenho e
+movimentação financeira. 48 A lei de diretrizes orçamentárias deve
+dispor acerca do equilíbrio entre receitas e despesas. 49 No cálculo da
+receita corrente líquida, devem ser computadas as receitas
+agropecuárias. Considerando disposições legais e constitucionais acerca
+do crédito público, da dívida pública e da disciplina dos precatórios,
+julgue os itens subsequentes. 50 No projeto da lei orçamentária anual,
+devem constar todas as despesas relativas à dívida pública, excetuados
+os juros devidos. 51 Ao elaborar a lei orçamentária anual, o poder
+público deve incluir a previsão de dotações para os pagamentos
+decorrentes de sentença judiciária, especificando cada caso em uma
+diferente dotação orçamentária. 52 Os créditos da fazenda pública que
+sejam de natureza não tributária devem ser escriturados como receita do
+exercício de sua inscrição. A respeito da posse, dos direitos reais, da
+locação de imóveis urbanos e do contrato de fiança, julgue os itens a
+seguir. 53 É constitucional a penhora de bem de família pertencente a
+fiador de contrato de locação, seja residencial, seja comercial. 54 A
+ocupação indevida de imóvel de propriedade de um município configura
+mera detenção, de natureza precária, insuscetível de retenção ou
+indenização por acessões e benfeitorias. Com base na Lei de Parcelamento
+do Solo Urbano (Lei n.º 6.766/1979), julgue o seguinte item. 55 Qualquer
+alteração do loteamento registrado dependerá de acordo entre o loteador
+e os adquirentes de lotes por ela atingidos, dispensada sua aprovação
+pela prefeitura municipal se a alteração for previamente depositada no
+registro de imóveis, em complemento ao projeto original, com a devida
+averbação. No que se refere à desconsideração da personalidade jurídica
+e à transação no direito civil, julgue os itens que se seguem, de acordo
+com o Código Civil. 56 A transação é anulável por dolo, coação, erro
+essencial quanto à pessoa ou coisa controversa ou erro de direito a
+respeito de questões que tenham sido objeto de controvérsia entre as
+partes. 57 Caracteriza desvio de finalidade a utilização da pessoa
+jurídica com o propósito de lesar credores e para a prática de atos
+ilícitos de qualquer natureza, mas não a mera expansão ou a alteração da
+finalidade original da atividade econômica específica da pessoa
+jurídica. Com base na Lei de Introdução às Normas do Direito Brasileiro
+(LINDB) e nas disposições do Código Civil relativas à prescrição, julgue
+os itens seguintes. 58 À prescrição intercorrente se aplica o mesmo
+regramento aplicável à prescrição da pretensão, com redução à metade dos
+prazos previstos na legislação civil, devendo-se observar as causas de
+impedimento, de suspensão e de interrupção da prescrição. 59 Salvo
+disposição legal em sentido contrário, a lei começa a vigorar, em todo o
+país, 45 dias depois de oficialmente aplicada, e, nos Estados
+estrangeiros, a obrigatoriedade da lei brasileira, quando admitida, se
+inicia 90 dias depois de sua publicação oficial. Julgue os itens a
+seguir com base no Código de Processo Civil vigente e na jurisprudência
+do Superior Tribunal de Justiça. 60 Se necessário, é admissível o
+depoimento de testemunhas menores de idade, impedidas ou suspeitas. 61 É
+devida a condenação do município ao pagamento de honorários advocatícios
+de sucumbência se, em execução ou cumprimento de sentença, ele resistir
+à exceção oposta pelo devedor tendente ao reconhecimento da prescrição
+intercorrente, caso esse fato jurídico seja, ao final, reconhecido pelo
+Poder Judiciário. 62 Suponha que um juiz tenha atribuído a outro a
+competência para julgar determinada causa, mas que este, ao receber o
+processo, tenha declinado da competência e remetido os autos a um
+terceiro juiz. Nesse caso, há conflito de competência, o qual deve ser
+suscitado, de ofício, pelo terceiro juiz. 63 Município pode ser
+representado em juízo por associação de representação de municípios,
+desde que assim autorize o prefeito e haja indicação específica do
+direito ou da obrigação a ser objeto das medidas judiciais por ela
+propostas. 64 Conceitua-se o efeito preclusivo da coisa julgada como a
+proteção constitucional conferida ao titular de uma relação jurídica
+acertada por decisão judicial passada em julgado, nos termos do que
+restou discutido e definido no título. 65 Suspende-se o processo no caso
+de a sentença de mérito depender da produção de prova tempestivamente
+requisitada ao juízo da causa. 66 Caso a gratuidade da justiça seja
+requerida apenas no ato da interposição do recurso, o requerente ficará
+dispensado do preparo; contudo, se o requerimento for indeferido, seu
+recurso deverá ser considerado deserto. Considerando as disposições da
+Constituição Federal de 1988 referentes ao meio ambiente, a
+jurisprudência correlata e a Política Nacional do Meio Ambiente, julgue
+os itens subsequentes. 67 A servidão ambiental, instrumento da Política
+Nacional do Meio Ambiente, não se aplica às áreas de preservação
+permanente nem à reserva legal mínima exigida. 68 No âmbito do Sistema
+Nacional de Meio Ambiente (SISNAMA), é facultado aos municípios elaborar
+normas supletivas e complementares relacionadas ao meio ambiente, nas
+esferas de suas competências e nas áreas de sua jurisdição. 69 De acordo
+com a Constituição Federal de 1988, os titulares do direito ao meio
+ambiente ecologicamente equilibrado têm o dever de mantê-lo e
+preservá-lo. 70 Segundo a jurisprudência do STF, é defeso aos municípios
+legislar sobre proteção do meio ambiente e controle da poluição, uma vez
+que se trata de competência concorrente da União, dos estados e do
+Distrito Federal.</p>
+<!-- página 4 -->
+
+<p>CEBRASPE – PREFEITURA DE MOSSORÓ/RN – Edital: 2024</p>
+<p>Uma imobiliária de Mossoró – RN anunciou na Internet o lançamento de
+um condomínio horizontal em um bairro da cidade.</p>
+<p>A planta do empreendimento divulgada no anúncio evidenciava a
+subdivisão de uma gleba em um típico parcelamento urbano composto por
+lotes individualizados, com respectivas áreas de 125 m2 a 250 m2,
+dispostos às margens de um arruamento interno que dava acesso à via
+pública local. Em um dos limites, os fundos dos lotes do parcelamento
+confrontavam com um parcelamento consolidado e, em outro limite,
+confrontavam diretamente com uma gleba ainda não parcelada. O arruamento
+interno projetado para guarnecer os lotes do parcelamento situava-se, em
+uma de suas extremidades, a 30 m de distância de um rio, cujo leito
+regular, nesse trecho, media 30 m de largura. Em referência a essa
+situação hipotética e considerando a implementação do parcelamento
+urbano conforme a descrição apresentada, julgue os itens seguintes. 71 O
+arruamento interno projetado para o parcelamento, se executado nas
+condições descritas, guardará a distância mínima permitida da área de
+preservação permanente do referido curso d’água. 72 O parcelamento em
+questão viola o Código de Obras, Posturas e Edificações do Município de
+Mossoró, uma vez que os fundos dos lotes não podem limitar-se
+diretamente com as glebas ainda não parceladas. 73 De acordo com a
+descrição apresentada, o parcelamento em questão é exemplo de um
+desmembramento de gleba, caracterizado pela subdivisão em lotes
+destinados a edificação e pela abertura de nova via de circulação. 74 A
+instalação do parcelamento, se realizada sem a respectiva licença
+ambiental, configurará crime contra o meio ambiente. Com base no
+Estatuto da Cidade (Lei n.º 10.257/2001) e nos dispositivos
+constitucionais que regem a política urbana, julgue os itens
+subsecutivos. 75 O plano diretor, aprovado por lei municipal, é
+dispensável para cidades com até 50 mil habitantes. 76 O parcelamento
+compulsório é um instrumento da política urbana associado ao direito de
+preempção, que faculta aos municípios a desapropriação de imóvel que não
+cumpra sua função social. A respeito de aspectos diversos pertinentes ao
+direito do trabalho, julgue os itens seguintes. 77 Veículo fornecido
+pela empresa ao empregado, quando indispensável para a realização do
+trabalho, não possui natureza salarial, ainda que seja utilizado também
+em atividades particulares do empregado. 78 Em caso de rescisão do
+contrato de trabalho, a data de saída a ser lançada na carteira de
+trabalho deve coincidir com a data do término do aviso prévio, exceto
+quando este for indenizado, hipótese em que deve ser lançada a data do
+último dia trabalhado. 79 O membro da comissão interna de prevenção de
+acidentes (CIPA) eleito como suplente goza da mesma estabilidade
+provisória do emprego conferida aos membros eleitos como titulares. 80 É
+válida cláusula de convenção coletiva de trabalho que preveja a fixação
+de adicional de periculosidade proporcional ao tempo de exposição ao
+risco, ainda que o respectivo percentual seja inferior ao previsto em
+lei. 81 Gorjetas pagas de forma espontânea por clientes ao empregado
+integram a remuneração deste e devem ser consideradas na base de cálculo
+de horas extras e do repouso semanal remunerado. 82 O registro da
+candidatura de um empregado ao cargo de dirigente sindical, enquanto ele
+esteja cumprindo aviso prévio, ainda que indenizado, não lhe assegura a
+estabilidade. 83 A limitação da jornada suplementar a duas horas
+diárias, prevista na Consolidação das Leis do Trabalho (CLT), não
+desobriga o empregador de pagar ao empregado todas as horas trabalhadas.
+Julgue os itens a seguir, referentes a aspectos do direito processual do
+trabalho. 84 A justiça do trabalho é competente para determinar o
+recolhimento de contribuições fiscais, limitadas às sentenças que
+proferir. 85 Nas condenações impostas à fazenda pública na justiça do
+trabalho, não incidem juros de mora, sendo aplicado aos débitos apenas o
+fator de correção monetária. 86 A justiça do trabalho é competente para
+analisar pedido de complementação de pensão percebida por viúva de
+ex-empregado de empresa privada. 87 Nos casos em que houver recolhimento
+insuficiente de custas ou depósito recursal, o recurso deverá ser
+considerado deserto, pois o pagamento de custas ou o depósito recursal
+deve ser feito corretamente dentro do prazo do recurso. 88 Pessoa
+jurídica de direito público não está sujeita à revelia no processo do
+trabalho. 89 Suponha que uma testemunha arrolada em determinado processo
+trabalhista esteja litigando contra o mesmo empregador em outro
+processo. Nesse caso, ela, na condição de testemunha, não poderá ser
+ouvida mediante compromisso, pois certamente terá interesse no resultado
+da causa. 90 No processo do trabalho, os prazos são contados em dias
+úteis, sendo excluído o dia do começo da contagem do prazo e incluído o
+dia do vencimento.</p>
+<p>O prefeito de um município foi denunciado por diversas condutas que
+configuram crimes de responsabilidade conforme o Decreto-lei n.º
+201/1967. Entre as acusações, consta a utilização indevida de rendas
+públicas em proveito próprio e a omissão na prestação de contas da
+administração financeira do município à câmara de vereadores ao final de
+cada exercício financeiro. Considerando a situação hipotética
+apresentada, julgue os itens seguintes à luz do Decreto-lei n.º
+201/1967. 91 Conforme disposto no decreto-lei citado, depende de prévia
+autorização da câmara municipal a responsabilização do prefeito pela
+referida omissão na prestação de contas da administração financeira do
+município. 92 A utilização indevida de rendas públicas para fins
+pessoais pelo prefeito caracteriza crime de responsabilidade processado
+mediante ação penal pública e punível com pena de detenção. 93 A
+referida omissão na prestação de contas da administração financeira do
+município configura crime de responsabilidade punível com perda do cargo
+e inabilitação para o exercício de função pública pelo prazo de cinco
+anos, sujeitando-se o prefeito, ainda, à reparação civil do dano causado
+ao patrimônio público.</p>
+<!-- página 5 -->
+
+<p>CEBRASPE – PREFEITURA DE MOSSORÓ/RN – Edital: 2024</p>
+<p>Pedro, policial militar, foi convocado para acompanhar uma
+manifestação ao redor de prédios públicos. Em dado momento, parte dos
+manifestantes começou a apedrejar tais edifícios públicos, tendo
+ocasionado a destruição de uma vidraça da fachada de um deles. Em meio
+aos ataques, acreditando, erroneamente, que um dos manifestantes portava
+uma arma de fogo e iria disparar tiros contra ele, Pedro rapidamente
+sacou sua arma de fogo e disparou antecipadamente um tiro de advertência
+no chão, para tentar dispersar o manifestante. No entanto, o tiro acabou
+atingindo a perna do manifestante, causando-lhe lesão corporal grave. Em
+referência à situação hipotética apresentada, julgue os itens que se
+seguem. 94 Os manifestantes que causaram dano à vidraça do prédio
+público devem responder pelo crime de dano qualificado, punível com pena
+de reclusão. 95 Ainda que tenha agido em estrito cumprimento do dever
+legal, Pedro não poderá ser isentado de responsabilidade pela sua
+conduta, haja vista a lesão corporal grave causada em um manifestante.
+96 Pedro agiu em legítima defesa putativa, pois acreditou, erroneamente,
+que estivesse sendo atacado por um manifestante armado.</p>
+<p>Maria, dona de uma rede de lojas de roupas, foi denunciada por crimes
+contra a ordem tributária após uma investigação ter revelado que ela se
+utilizava de um esquema complexo para reduzir ilegalmente o valor dos
+tributos devidos. Entre as práticas ilegais de Maria, incluem-se a
+criação de empresas fictícias para emitir notas fiscais falsas e a
+realização de operações de compra e venda não registradas. Considerando
+essa situação hipotética e as disposições da Lei n.º 8.137/1990, julgue
+os itens a seguir. 97 A realização de operações de compra e venda não
+registradas, com a intenção de suprimir ou reduzir tributos, somente
+configura crime contra a ordem tributária se os valores não registrados
+ultrapassarem o montante autorizado em lei. 98 A criação de empresas
+fictícias para emitir notas fiscais falsas, com a finalidade de reduzir
+a carga tributária, configura crime contra a ordem tributária, mesmo que
+não ocorra efetivo prejuízo ao erário. Com base nas disposições do
+Código de Processo Penal e no entendimento jurisprudencial dos tribunais
+superiores acerca de provas no processo penal, julgue os próximos itens.
+99 A confissão obtida por meio de acordo de delação premiada, mesmo que
+tenha sido concedido ao delator algum benefício em troca da colaboração
+com a justiça, é considerada válida como prova no processo penal, desde
+que haja outros elementos de corroboração que sustentem a veracidade das
+declarações. 100 A prova obtida por meio de interceptação telefônica
+realizada sem autorização judicial prévia será considerada válida se a
+comunicação interceptada for posteriormente confirmada por provas
+lícitas. Considerando a evolução da seguridade social no Brasil, seu
+custeio e a competência legislativa a seu respeito, julgue os itens a
+seguir. 101 Suponha que uma empregada celetista tenha recebido, no mês
+de dezembro de 2023, a título de contraprestação da empresa, além do seu
+salário, a segunda parcela da gratificação natalina (13.º salário),
+horas extras, adicional de insalubridade e uma importância decorrente da
+cessão de direitos autorais, valores esses que, somados, não
+ultrapassaram o limite máximo de contribuição do regime geral de
+previdência social (RGPS). Nessa situação, a contribuição previdenciária
+deve ter incidido sobre as parcelas recebidas a título de salário, de
+gratificação natalina, de horas extras e de adicional de insalubridade,
+mas não sobre a importância recebida a título de cessão de direitos
+autorais. 102 A seguridade social no Brasil foi instituída e delineada
+pela Constituição Federal de 1988. 103 Incide contribuição social, a ser
+paga pelo empregador, pela empresa ou por entidade a ela equiparada,
+sobre a folha de salários e demais rendimentos do trabalho pagos ou
+creditados, a qualquer título, à pessoa física que lhe preste serviço,
+mesmo que sem vínculo empregatício. 104 A competência para legislar
+sobre seguridade social é privativa da União, ao passo que a competência
+para legislar sobre previdência social é concorrente entre a União, os
+estados e o Distrito Federal. Acerca de regimes próprios de previdência
+social (RPPS), julgue os itens subsecutivos. 105 No âmbito dos RPPS dos
+servidores públicos das unidades federativas, poderão ser criadas,
+implementadas e concedidas quaisquer espécies de benefícios a seus
+segurados, desde que cada benefício instituído esteja previsto na
+legislação própria do respectivo ente federativo e a origem da sua fonte
+de custeio seja demonstrada. 106 A contribuição para o custeio dos RPPS
+dos entes federativos deve incidir, exclusivamente, sobre a contribuição
+dos seus respectivos servidores, sendo os entes federativos responsáveis
+apenas pela cobertura mensal de eventuais insuficiências financeiras do
+regime no qual atuam como patrocinadores. 107 Os RPPS são de filiação
+obrigatória e adotam o regime de benefício definido, enquanto os regimes
+de previdência complementar do servidor público são de filiação
+facultativa e adotam o regime de contribuição definida. Acerca de
+previdência complementar, da contagem recíproca de tempo de contribuição
+e da concessão de aposentadoria após a última reforma constitucional
+previdenciária, julgue os próximos itens. 108 É admitida a contagem
+recíproca do tempo de contribuição para o RGPS e o de contribuição para
+a previdência privada fechada, desde que este último regime também
+assegure aos segurados do RGPS, mediante legislação própria, a contagem
+de tempo de contribuição em atividade vinculada ao RGPS. 109 A
+previdência complementar dos servidores públicos tem por objetivo
+instituir e executar planos de benefícios e de assistência médica e
+hospitalar aos servidores ativos e inativos e a seus dependentes, bem
+como fiscalizar, coordenar e supervisionar os serviços prestados aos
+seus beneficiários.</p>
+<!-- página 6 -->
+
+<p>CEBRASPE – PREFEITURA DE MOSSORÓ/RN – Edital: 2024</p>
+<p>110 Suponha que um segurado do RGPS tenha cumprido, em 20/9/2019,
+todos os requisitos legais para a aposentadoria por tempo de
+contribuição, mas não tenha pleiteado, à época, tal benefício.
+Considere, ainda, que ele, desde então, tenha deixado de contribuir para
+o RGPS e que, a partir de 15/12/2021, tenha perdido a sua qualidade de
+segurado desse regime previdenciário. Nessa situação, caso esse
+indivíduo pleiteie na atualidade sua aposentadoria por tempo de
+contribuição, tal pedido deverá ser deferido pelo Instituto Nacional do
+Seguro Social (INSS). À luz do disposto na Lei Orgânica do Município de
+Mossoró, julgue os itens a seguir. 111 O prefeito do município de
+Mossoró deve publicar, diariamente, por edital, o movimento de caixa do
+dia anterior. 112 No Poder Executivo municipal, o provimento e a
+vacância de cargos públicos, bem como a admissão de servidores
+temporários, são atos administrativos de competência do prefeito,
+formalizados por meio de portaria. 113 É cabível a edição de medida
+provisória pelo Poder Executivo do município de Mossoró. 114 A Câmara
+Municipal de Mossoró deve ser informada pelo prefeito sobre a celebração
+de convênios firmados pelo município com a União e o estado do Rio
+Grande do Norte nas áreas de saúde e segurança pública. Com base nas
+disposições do Código Tributário do Município de Mossoró (Lei
+Complementar municipal n.º 96/2013), julgue os itens que se seguem. 115
+O imposto sobre a transmissão de bens imóveis (ITBI) não incide na
+transmissão do domínio direto ou na nua-propriedade e na usucapião. 116
+Em razão de sua excepcional proteção jurídica, as pessoas imunes ao
+imposto sobre serviços (ISS) não podem assumir a condição de
+responsáveis, por substituição tributária. 117 No caso de imóvel objeto
+de compromisso de compra e venda, o lançamento do imposto sobre a
+propriedade predial e territorial urbana (IPTU) pode ser procedido,
+indistintamente, em nome do promitente vendedor ou do compromissário
+comprador, ou, ainda, no de ambos, sendo solidária a responsabilidade
+pelo pagamento do imposto. Considerando o disposto na Lei Complementar
+municipal n.º 29/2008, que institui o regime jurídico dos servidores
+públicos do município de Mossoró e das fundações públicas municipais, e
+na Lei Complementar municipal n.º 60/2011, que institui o regime próprio
+de previdência social do município de Mossoró, julgue os itens
+seguintes. 118 É permitida a aplicação das reservas financeiras do
+Instituto Municipal de Previdência Social dos Servidores de Mossoró
+(PREVI-MOSSORÓ) em títulos da dívida pública estadual e municipal. 119
+As mesmas hipóteses que ensejam a sanção disciplinar de destituição de
+cargo comissionado aplicam-se à sanção de cassação de aposentadoria. 120
+Às servidoras públicas do município de Mossoró é garantida
+licença-gestante pelo prazo de 210 dias. Espaço livre</p>
+<script>var TEMAS=['claro','sepia','ardosia','floresta','grafite','ameixa','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script>
+</body>
+</html>

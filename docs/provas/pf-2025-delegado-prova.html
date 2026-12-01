@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>pf-2025-delegado – prova</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+  :root{color-scheme:light;--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+  :root[data-tema=ardosia]{color-scheme:dark;--bg:#1e222a;--fg:#e5e9f0;--mut:#a7b0bf;--ac:#f2b880;--line:#39404c;--card:#252a33;--code:#2d333d;--enun:#93c5e6;--enunbar:#3d5a73;--nota:#7a8494}
+  :root[data-tema=floresta]{color-scheme:dark;--bg:#141a17;--fg:#e1e8e2;--mut:#9fb0a6;--ac:#e6c06a;--line:#2c3832;--card:#1a221e;--code:#222c27;--enun:#8fd0b0;--enunbar:#2f5a47;--nota:#6f8379}
+  :root[data-tema=grafite]{color-scheme:dark;--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578;--nota:#6e7787}
+  :root[data-tema=ameixa]{color-scheme:dark;--bg:#1a1519;--fg:#ece3ea;--mut:#b2a2af;--ac:#f09a8a;--line:#382d36;--card:#221b21;--code:#2b232a;--enun:#c8a8f0;--enunbar:#54406e;--nota:#85768a}
+  :root[data-tema=escuro]{color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}
+  :root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
+  @media (prefers-color-scheme:dark){:root:not([data-tema]){color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}}
+  .tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+  .tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+  .fonte{padding:.15rem .45rem}
+  .nota{color:var(--nota);font-size:.9em}
+  .passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
+  .passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .passo a:hover{color:var(--ac)}
+  .passo .prox{margin-left:auto;text-align:right}
+  .tema{background:var(--card);margin-left:.4rem;padding:.15rem .4rem}
+  .tema option{background:var(--card);color:var(--fg)}
+  .controles{display:inline-flex;align-items:center;gap:.3rem}
+  html{transition:font-size .3s ease}
+  @media (prefers-reduced-motion:reduce){html{transition:none}}
+  .barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+  header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+  header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
+  header.site a.ativo{color:var(--ac);font-weight:600}
+  header.site .marca{font-weight:700;margin-right:auto}
+  .atualizado{max-width:1180px;margin:.6rem auto 0;padding:0 1.2rem;color:var(--mut);font-size:.85rem}
+  .wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
+  #TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
+  #TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
+  #TOC>ul{padding-left:0}
+  #TOC a{color:var(--mut);text-decoration:none;display:block;padding:.15rem 0}
+  #TOC a:hover{color:var(--ac)}
+  main{min-width:0}
+  h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 1rem}
+  h2{font-size:1.4rem;margin-top:2.6rem;padding-top:.6rem;border-top:2px solid var(--line)}
+  h3{font-size:1.15rem;margin-top:2.2rem;color:var(--ac)}
+  a{color:var(--ac)}
+  blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--ac);background:var(--card);border-radius:0 6px 6px 0}
+  blockquote p{margin:.2rem 0}
+  table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+  th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+  th{background:var(--code)}
+  tbody tr:nth-child(even){background:var(--card)}
+  code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+  .enunciado{color:var(--enun);border-left:3px solid var(--enunbar);padding:.1rem 0 .1rem .9rem;margin:.8rem 0}
+  .enunciado p{margin:.4rem 0}
+  .gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
+  .gabarito a{color:inherit}
+  hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
+  a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
+  a.q::after{content:" ↗";font-size:.75em}
+  li strong:first-child{color:var(--fg)}
+  footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
+  @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
+  @media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+
+  a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+  #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
+  #pop-lei .tit{font-weight:600;color:var(--ac);margin-bottom:.4rem}
+  #pop-lei p{margin:.25rem 0}
+  #pop-lei p.inc{padding-left:1rem}
+  #pop-lei p.ali{padding-left:2rem}
+  #pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
+  #pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}
+
+  a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+  #pop-lei .sub{color:var(--mut);font-size:.8rem;margin:-.25rem 0 .45rem}
+  #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
+  #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+  #pop-lei .resumo p{margin:.3rem 0}
+  #pop-lei .resumo b{color:var(--fg)}
+   body{max-width:900px;margin:auto;padding:1rem}table{display:table}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script>
+</head>
+<body>
+<div class="barra-tema"><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="ardosia">Ardósia</option><option value="floresta">Floresta</option><option value="grafite">Grafite</option><option value="ameixa">Ameixa</option><option value="escuro">☾ Escuro</option></select></span></div><p class="atualizado">Atualizado em 01/12/2026, 16:55:08</p>
+<h1
+id="cebraspe--polícia-federal--delegado-de-polícia-federal-conhecimentos-específicos-cargo-1-2025--prova-objetiva">Cebraspe
+– Polícia Federal – Delegado de Polícia Federal (conhecimentos
+específicos, cargo 1) 2025 – prova objetiva</h1>
+<ul>
+<li>Fonte oficial: <a
+href="https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/106_PF_001_01.pdf">106_PF_001_01.pdf</a>
+· <a href="https://www.cebraspe.org.br/concursos/PF_25">página do
+concurso</a></li>
+<li>Conversão automática do PDF (texto extraído). Em caso de dúvida,
+vale o PDF ao lado.</li>
+</ul>
+<!-- página 1 -->
+
+<p>CEBRASPE – PF – Edital: 2025</p>
+<p>• Cada um dos itens da prova objetiva está vinculado ao comando que
+imediatamente o antecede. De acordo com o comando a que cada um deles
+esteja vinculado, marque, na Folha de Respostas, para cada item: o campo
+designado com o código C, caso julgue o item CERTO; ou o campo designado
+com o código E, caso julgue o item ERRADO. A ausência de marcação ou a
+marcação de ambos os campos não serão apenadas, ou seja, não receberão
+pontuação negativa. Para as devidas marcações, use a Folha de Respostas,
+único documento válido para a correção da sua prova objetiva. •
+Eventuais espaços livres — identificados ou não pela expressão “Espaço
+livre” — que constarem deste caderno de prova poderão ser utilizados
+para rascunho.</p>
+<p>PROVA OBJETIVA -- CONHECIMENTOS ESPECÍFICOS --</p>
+<p>Acerca de licitações, contratos e convênios, julgue os itens a
+seguir. 1 Nas licitações, a administração pública deve anular, de ofício
+ou mediante provocação de terceiros, os próprios atos que contenham
+vício de legalidade, podendo revogar o procedimento licitatório por
+motivo de conveniência ou oportunidade, respeitados os direitos
+adquiridos. 2 A administração pública federal pode celebrar convênios e
+contratos de repasse com entidades privadas com fins lucrativos. 3 É
+vedada a celebração de convênios e contratos de repasse entre órgãos e
+entidades da administração pública federal. Com fundamento na Lei de
+Improbidade Administrativa (Lei n.º 8.429/1992), julgue os itens
+subsequentes. 4 Constitui ato de improbidade administrativa que atenta
+contra os princípios da administração pública a dispensa indevida de
+processo licitatório com consequente perda patrimonial efetiva. 5
+Consideram-se atos de improbidade administrativa as condutas dos agentes
+públicos eivadas de erros grosseiros. 6 A conduta de frustrar, em ofensa
+à imparcialidade, o caráter concorrencial de procedimento licitatório,
+com vistas à obtenção de benefício de terceiros, constitui ato de
+improbidade administrativa que atenta contra os princípios da
+administração pública. 7 A prática de ato de improbidade administrativa,
+por ação ou omissão, requer a demonstração de culpa ou dolo por parte do
+agente público. 8 Aquele que, não sendo agente público, concorrer
+dolosamente para a prática de ato de improbidade não estará sujeito às
+disposições da Lei de Improbidade Administrativa e deverá responder por
+seus atos de acordo com a legislação penal comum. No que diz respeito
+aos atos administrativos, julgue os itens seguintes. 9 Em decorrência
+dos atributos da presunção de legitimidade e da imperatividade, o ato
+administrativo cria obrigações aos administrados desde a sua expedição,
+produzindo normalmente os seus efeitos, até que — se for o caso — seja
+anulado pela própria administração pública, de oficio ou por provocação,
+ou pelo Poder Judiciário. 10 O ato administrativo composto resulta da
+necessidade, para sua formação, da manifestação de vontade de dois ou
+mais diferentes órgãos ou autoridades. 11 Atos administrativos de gestão
+são aqueles praticados pela administração pública na qualidade de
+gestora de seus bens e serviços, sem exercício de supremacia sobre os
+particulares. 12 A prática de ato administrativo em desacordo com o que
+a lei estabeleça para qualquer de seus requisitos de validade torna-o
+nulo de pleno direito. Com base na legislação pertinente e na
+jurisprudência do STF, julgue os itens a seguir, relativos a diversos
+aspectos do direito constitucional.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bc534222-71" target="_blank" rel="noopener" title="Q3530617 no Qconcursos">13</a>
+Na ADI por omissão, pode o STF, excepcionalmente, em caso de urgência e
+relevância da matéria, conceder medida cautelar sem a prévia audiência
+dos órgãos ou das autoridades responsáveis pela omissão
+inconstitucional.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bc55d97c-71" target="_blank" rel="noopener" title="Q3530618 no Qconcursos">14</a>
+Em sede de ADI, a medida cautelar será concedida por decisão da maioria
+absoluta dos membros do STF.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bc588b60-71" target="_blank" rel="noopener" title="Q3530619 no Qconcursos">15</a>
+O STF reconheceu a mora do Congresso Nacional na regulamentação do
+dispositivo que prevê a excepcional participação dos trabalhadores
+urbanos e rurais na gestão da empresa, tendo fixado o prazo de 24 meses,
+a contar da publicação da ata do julgamento, para a adoção das medidas
+legislativas pertinentes à omissão.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bc5b2c72-71" target="_blank" rel="noopener" title="Q3530620 no Qconcursos">16</a>
+Considere que uma empresa jornalística tenha publicado entrevista na
+qual o entrevistado tenha imputado falsamente a prática de crime a
+terceiro, mesmo havendo, à época da divulgação da informação, indícios
+concretos da falsidade da imputação, de modo que não fora observado o
+dever de cuidado da veracidade dos fatos. Nessa situação, em razão da
+proteção constitucional à liberdade de imprensa, a empresa jornalística
+que publicou a entrevista não será responsabilizada. Julgue os itens
+seguintes, em relação ao Poder Executivo, ao Poder Legislativo e ao
+processo legislativo.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bc5da645-71" target="_blank" rel="noopener" title="Q3530621 no Qconcursos">17</a>
+É inconstitucional lei de iniciativa parlamentar que cria conselho de
+representantes da sociedade civil, integrante da estrutura do Poder
+Legislativo, com atribuição de acompanhar ações do Poder Executivo.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bc60786b-71" target="_blank" rel="noopener" title="Q3530622 no Qconcursos">18</a>
+É possível a edição de medida provisória que trate de matérias
+relacionadas a cidadania e a direito civil, tributário, urbanístico e
+financeiro.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bc62eddf-71" target="_blank" rel="noopener" title="Q3530623 no Qconcursos">19</a>
+Não tem direito a imunidade parlamentar o deputado ou senador que
+assumir o cargo de ministro de Estado, estando ele, nesse caso, sujeito
+à responsabilização pelos atos que praticar.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bc659452-71" target="_blank" rel="noopener" title="Q3530624 no Qconcursos">20</a>
+É competência privativa do Senado Federal aprovar previamente a escolha
+dos chefes de missão diplomática de caráter permanente. Julgue os itens
+subsequentes, que versam sobre a ordem social e os direitos indígenas.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bc682f58-71" target="_blank" rel="noopener" title="Q3530625 no Qconcursos">21</a>
+A ordem social tem como fundamentos o trabalho e a justiça social e,
+como objetivos, o bem-estar e a distribuição de renda.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bc6aafda-71" target="_blank" rel="noopener" title="Q3530626 no Qconcursos">22</a>
+A tradicionalidade da ocupação indígena abrange as áreas habitadas por
+indígenas em caráter permanente, as utilizadas para suas atividades
+produtivas, as imprescindíveis à preservação dos recursos ambientais
+necessários a seu bem-estar e as necessárias à sua reprodução física e
+cultural sempre segundo os usos, costumes e tradição da comunidade.</p>
+<!-- página 2 -->
+
+<p>CEBRASPE – PF – Edital: 2025</p>
+<p>Julgue os seguintes itens, acerca das perspectivas sociológica,
+política e jurídica do direito constitucional e dos sentidos
+sociológico, político e jurídico da Constituição.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bc6d9aef-71" target="_blank" rel="noopener" title="Q3530627 no Qconcursos">23</a>
+Segundo a concepção política, a Constituição é um complexo normativo
+estabelecido de uma só vez, em que, de maneira total, exaustiva e
+sistemática, são estabelecidas as funções fundamentais do Estado e
+regulados os órgãos, o âmbito de suas competências e as relações entre
+eles.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bc7066f3-71" target="_blank" rel="noopener" title="Q3530628 no Qconcursos">24</a>
+O sociologismo constitucional fundamenta-se em afirmações como, por
+exemplo, a de que a Constituição é imanência das situações e estruturas
+sociais do presente e a de que a Constituição não se sustenta em uma
+norma transcendente. Considerando o disposto na Convenção Relativa ao
+Estatuto dos Refugiados, na Convenção sobre a Eliminação de Todas as
+Formas de Discriminação Racial e na Convenção sobre a Eliminação de
+Todas as Formas de Discriminação contra a Mulher, julgue os itens a
+seguir. 25 Os Estados-partes da Convenção sobre a Eliminação de Todas as
+Formas de Discriminação contra a Mulher devem conceder às mulheres
+prioridades no que diz respeito a direitos e responsabilidades
+referentes a tutela, curatela, guarda e adoção dos filhos, ou institutos
+análogos. 26 De acordo com a Convenção Relativa ao Estatuto dos
+Refugiados, os Estados contratantes não devem impor aos refugiados
+despesas fiscais, a exemplo de taxas e impostos. 27 A adesão à Convenção
+Relativa ao Estatuto dos Refugiados impõe ao Estado contratante a
+obrigação de conceder aos refugiados o mesmo tratamento concedido aos
+nacionais no que se refere ao ensino primário. 28 Os Estados-partes da
+Convenção sobre a Eliminação de Todas as Formas de Discriminação Racial
+devem assegurar a qualquer pessoa que estiver sob sua jurisdição o
+direito de pleitear, perante os tribunais nacionais, reparação justa e
+adequada por qualquer dano de que tenha sido vítima em decorrência de
+tal discriminação. No que concerne aos direitos humanos, julgue os itens
+seguintes. 29 De acordo com o STF, a expressão "grave violação dos
+direitos humanos" remete especificamente ao rol taxativo e restritivo de
+atentados de grande monta aos direitos humanos previstos nos
+instrumentos normativos internacionais de proteção a cuja aplicabilidade
+o Brasil formalmente aderiu. 30 Pelo atributo da inerência dos direitos
+humanos, esses direitos são extensíveis a todos os indivíduos, sem
+qualquer distinção, enquanto, pelo atributo da transnacionalidade,
+reconhecem-se os direitos humanos onde quer que o indivíduo esteja.
+Julgue os itens seguintes, de acordo com a Convenção para a Prevenção e
+Punição ao Crime de Genocídio, a Convenção contra a Tortura e Outros
+Tratamentos ou Penas Cruéis, Desumanos ou Degradantes, e a Convenção
+Internacional para a Proteção de Todas as Pessoas contra o
+Desaparecimento Forçado. 31 Os Estados-partes das citadas convenções
+referentes a tortura e desaparecimento forçado são impedidos de promover
+a expulsão, devolução ou extradição de pessoa a Estado onde haja risco
+de ela ser vítima de desaparecimento forçado ou submetida a tortura. 32
+O genocídio não pode ser considerado crime político para efeitos de
+extradição.</p>
+<p>Durante operação da Polícia Federal na fronteira do Brasil, os
+policiais montaram bloqueio em via pública, no intuito de encontrar
+motorista de caminhão suspeito de tráfico de drogas. Tendo avistado o
+caminhão se aproximando, os policiais fizeram sinal para que ele
+parasse, mas o motorista acelerou para o lado oposto do bloqueio
+policial. Os policiais então entraram na viatura e iniciaram a
+perseguição ao caminhão. Ao emparelhar a viatura com o caminhão, os
+policiais notaram que o motorista estava armado. Eles, então, se
+identificaram como policiais federais, anunciaram que estavam armados e
+pediram que o motorista parasse o caminhão. O motorista não parou, tendo
+acelerado contra a viatura. Os policiais então atiraram nos pneus, de
+modo que o caminhão perdeu o controle, bateu na mureta de proteção e
+capotou. Considerando os princípios básicos sobre o uso da força e armas
+de fogo e o disposto na Lei n.º 13.060/2014, julgue os itens a seguir.
+33 A conduta dos policiais de não atirar no momento em que o caminhão
+acelerou para o lado oposto do bloqueio policial foi adequada,
+considerada a inexistência de risco de morte ou lesão aos policiais
+naquele momento. 34 A conduta dos policiais de se identificarem perante
+o motorista do caminhão antes de atirar foi equivocada, uma vez que,
+ante a probabilidade de reação, o recomendado é agir de imediato, no
+intuito de interromper a ação delituosa. Julgue os itens a seguir,
+relativos à posse, à propriedade, à responsabilidade civil e à
+prescrição, de acordo com o entendimento do STJ. 35 A pretensão de
+reparação de danos decorrentes de liminar concedida e posteriormente
+revogada configura hipótese de responsabilidade extracontratual,
+sujeitando-se ao prazo prescricional de três anos. 36 A configuração do
+nexo de causalidade, necessária à responsabilização civil do agente,
+exige a comprovação de uma conduta comissiva ou omissiva que tenha
+contribuído, de forma direta ou indireta, para a ocorrência do dano. 37
+Somente com o registro imobiliário é que se cria um direito oponível a
+terceiros em relação à transferência do domínio do bem imóvel. 38 A
+apreensão física de bem móvel por meio de furto ou roubo impede a
+caracterização da posse. Julgue os itens que se seguem, a respeito de
+homologação de sentença estrangeira e continência, conforme o
+entendimento do STJ. 39 Reconhecida a continência, a ação contida deve
+ser extinta sem resolução de mérito, independentemente de ter sido
+proposta antes ou depois da ação continente. 40 É possível a decretação
+da prescrição do direito material constante do título estrangeiro, na
+ação de homologação de decisão estrangeira. Em relação à ação popular e
+ao mandado de segurança individual, julgue os itens seguintes, de acordo
+com o entendimento do STF. 41 Não cabe mandado de segurança individual
+para a proteção de interesses coletivos ou a defesa da ordem jurídica de
+forma abstrata. 42 A demonstração de prejuízo material aos cofres
+públicos não é condição para o cabimento da ação popular.</p>
+<!-- página 3 -->
+
+<p>CEBRASPE – PF – Edital: 2025</p>
+<p>Em relação ao conceito de sociedade, à classificação e liquidação das
+sociedades, bem como à recuperação judicial e à falência, julgue os
+itens seguintes com base no Código Civil e no entendimento dos tribunais
+superiores. 43 Para fins de apuração de haveres em sociedades simples,
+entende-se impossível levar em consideração os elementos típicos de
+sociedade empresária, assim como ocorre com relação aos bens
+incorpóreos, como a clientela, visto que não há propriamente um fundo de
+comércio, mas um acervo técnico-científico subjetivo acumulado pela
+sociedade. 44 A sociedade de propósito específico (SPE) constitui um
+novo tipo societário previsto no Código Civil de 2002, podendo
+estabelecer-se, por exemplo, sob a forma de sociedade limitada (Ltda.)
+ou sociedade anônima (S.A.). 45 Não se aplica a Lei de Recuperação
+Judicial e Falência, entre outros casos, a cooperativa de crédito,
+consórcio, entidade de previdência complementar, bem como a sociedade
+operadora de plano de assistência à saúde, exceto quando esta for
+cooperativa médica. Acerca de asilo político, extradição e expulsão,
+julgue os itens a seguir. 46 Estrangeiros com prole brasileira sob sua
+guarda, dependência econômica ou socioafetiva não estão sujeitos a
+expulsão, conforme previsto nos direitos e garantias constitucionais
+fundamentais. 47 A concessão de asilo político constitui princípio que
+rege as relações internacionais da República Federativa do Brasil. 48
+Como princípio constitucional que rege as relações internacionais
+brasileiras, não será concedida a extradição de estrangeiros por crime
+político ou de opinião. 49 Por ser vedada a distinção entre brasileiros
+natos e naturalizados, estes não estão sujeitos a extradição. A respeito
+de instrumentos de cooperação internacional, julgue os itens que se
+seguem. 50 A Convenção de Palermo, promovida pela ONU e destinada ao
+enfrentamento do crime organizado transnacional, ainda não foi
+ratificada pelo Brasil. 51 O Protocolo de Assistência Jurídica Mútua em
+Assuntos Penais, ou Protocolo de São Luís, já ratificado pelo Brasil,
+destina-se aos países do MERCOSUL. Julgue os itens a seguir, relativos à
+evolução da teoria do bem jurídico e suas emanações. 52 O conceito de
+bem jurídico foi criado por Johann Birnbaum, segundo o qual a enunciação
+do bem jurídico correspondente ao modelo proibitivo de conduta é um
+critério de interpretação da norma, confundindo-se com a ratio legis. 53
+Segundo doutrinadores em direito penal, expressões como "segurança
+pública" e "paz pública" não aludem a bens jurídicos reais, mas apenas a
+bens jurídicos aparentes, seja porque correspondem à soma de bens
+jurídicos individuais verdadeiros, que, todavia, não cria um bem
+jurídico coletivo, seja porque a sua indeterminação não permite que a
+teoria do bem jurídico cumpra sua função crítica. 54 Modernamente,
+defende-se que os bens jurídicos penais emanam da Constituição, de modo
+que todos os interesses ou valores constitucionalmente contemplados
+exigem proteção penal, ainda que essa tutela represente uma forma de
+paternalismo rígido e direto.</p>
+<p>Caetano, português, membro do pessoal administrativo da missão da
+Embaixada de Portugal no Brasil, praticou um crime no exercício de suas
+funções, em concurso de pessoas com sua filha, Ana, igualmente
+portuguesa. A ação criminosa como um todo e seu resultado ocorreram no
+interior da embaixada, exatamente conforme planejado por Caetano.
+Caetano e Ana não fixaram residência de forma permanente no Brasil.
+Considerando a situação hipotética precedente, julgue os itens que se
+seguem. 55 No caso concreto, Ana, ainda que não exerça qualquer função
+na Embaixada de Portugal no Brasil, gozará de imunidade diplomática por
+ser filha de Caetano. 56 A lei brasileira não pode ser aplicada a
+Caetano, salvo se reconhecida alguma hipótese de extraterritorialidade,
+uma vez que a ação criminosa não ocorreu em território brasileiro,
+sequer em parte dele, e tampouco nele aconteceu, ou se pretendia que
+acontecesse, o resultado da conduta. 57 Agindo na função a ele atribuída
+como membro do pessoal administrativo da missão, Caetano somente ficará
+sujeito à jurisdição brasileira se o Estado acreditante expressamente
+renunciar à imunidade diplomática. A respeito dos crimes contra a honra
+previstos no Código Penal e dos crimes resultantes de preconceitos de
+raça ou de cor previstos na Lei n.º 7.716/1989, julgue os seguintes
+itens, com base na legislação de regência e na jurisprudência dos
+tribunais superiores. 58 A conduta de incitar a discriminação de raça,
+cor ou etnia constitui crime cuja pena aplicável é de reclusão, de um a
+três anos, e multa, independentemente de ser cometida em redes sociais
+na Internet ou no contexto de atividades religiosas, artísticas ou
+culturais destinadas ao público. 59 Com base no conceito político-social
+de racismo definido no caso Ellwanger, o STF considerou aplicáveis aos
+casos de homotransfobia os tipos penais previstos na Lei n.º 7.716/1989.
+60 Consoante jurisprudência do STF, o ato de dirigir a uma pessoa com
+deficiência ofensas vagas atreladas à deficiência com a qual ela convive
+constitui o crime de injúria tipificado no Código Penal e viola o bem
+jurídico da honra subjetiva. A respeito dos crimes contra a fé pública e
+contra a administração pública, julgue os itens subsequentes, com base
+na legislação de regência, na doutrina e na jurisprudência dos tribunais
+superiores. 61 Empregados de associações civis qualificadas como
+organizações sociais (OS) podem ser considerados funcionários públicos
+por equiparação, para fins de responsabilização por crimes funcionais.
+62 Aquele que, agindo fraudulentamente e sob o falso pretexto de influir
+em uma decisão judicial, ludibria alguém e recebe dinheiro da pessoa
+enganada comete crime de tráfico de influência, não podendo a pessoa que
+entrega o dinheiro ser responsabilizada por tentativa de corrupção
+passiva, pois houve um delito putativo. 63 No crime de denunciação
+caluniosa, é necessária, segundo a doutrina, a caracterização de dolo
+direto no que concerne ao fato imputado, pois o autor deve conhecer a
+inocência da pessoa a quem atribui sua prática; contudo, é possível o
+reconhecimento de culpa no tocante ao comportamento imprudente
+caracterizado como dar causa à instauração de inquérito policial, de
+procedimento investigatório criminal, de processo judicial, de processo
+administrativo disciplinar, de inquérito civil ou de ação de improbidade
+administrativa contra alguém.</p>
+<!-- página 4 -->
+
+<p>CEBRASPE – PF – Edital: 2025</p>
+<p>64 Considere que, durante o cumprimento de medida judicialmente
+deferida de busca e apreensão, policiais federais encontrem, em uma
+fábrica clandestina, diversos selos de imposto sobre importação de
+produtos industrializados (IPI) falsificados que seriam posteriormente
+afixados em maços de cigarro fabricados naquele mesmo local, os quais,
+simulando procedência estrangeira, dariam aparência de autenticidade aos
+maços. Nessa hipótese, em relação aos selos, segundo o STJ, não há crime
+tributário contra a União, mas existe crime contra a fé pública. 65 No
+crime de falsificação de documento público, na situação em que o
+documento seja fabricado pelo sujeito ativo, exige-se como requisito
+para a configuração do delito a imitatio veri, sem a qual a conduta não
+terá aptidão para lesionar a fé pública. Em relação a crimes ambientais,
+julgue os itens a seguir, de acordo com a legislação de regência e a
+jurisprudência dos tribunais superiores. 66 Considere que a empresa
+fabricante de solventes XRT tenha sido denunciada pela prática do delito
+de poluição previsto no art. 54 da Lei n.º 9.605/1998 e que, no curso da
+ação penal, tenha ocorrido a sua incorporação legítima e regular pela
+empresa ABC Química. Nessa situação, consoante entendimento do STJ,
+eventual sanção penal atingirá a empresa incorporadora. 67 Diversos
+delitos previstos na Lei n.º 9.605/1998 são classificados como crimes de
+acumulação, ou seja, crimes em que a lesividade da conduta individual é
+diminuta, todavia, quando há a demonstração de que o comportamento é
+repetido por um grande número de pessoas em um mesmo contexto de risco,
+a soma dessas ações permite a constatação de uma lesividade relevante;
+assim, projetando-se uma proteção ao bem jurídico para o longo prazo,
+pune-se a conduta individual. 68 De acordo com o STJ, a exploração não
+autorizada de ouro caracteriza uma extração criminosa de recursos
+minerais de propriedade da União e, consequentemente, configura crime
+contra o patrimônio tipificado na Lei n.º 8.176/1991. A respeito de
+crimes contra a pessoa, julgue os próximos itens, conforme a legislação
+de regência, a doutrina e a jurisprudência dos tribunais superiores. 69
+Ao tipificar o crime de tráfico de pessoas, o Código Penal enumera uma
+série de finalidades especiais que devem se concretizar para que se
+repute consumado o delito. 70 Considere que Marcelino, policial federal,
+tenha falecido durante uma troca de tiros ocorrida no desempenho de sua
+função, depois de ter sido atingido por um disparo realizado por um
+contrabandista que tentava escapar à ação policial. Considere, ainda,
+que, após a captura desse contrabandista, tenha sido descoberto que a
+arma usada no disparo fatal era um revólver calibre 32, com os sinais
+identificadores suprimidos por ação mecânica voluntária. Nessa situação,
+como o Estatuto do Desarmamento equipara em punibilidade o porte de arma
+de fogo de uso restrito e o porte de arma de fogo com sinais
+identificadores suprimidos, a conduta do contrabandista, em relação ao
+resultado morte, caracteriza homicídio qualificado pelo emprego de arma
+de fogo de uso restrito. 71 Conforme previsto no Código Penal, o crime
+de perseguição é majorado quando praticado contra mulher por razões da
+condição do sexo feminino. 72 Segundo entendimento do STF, nem toda
+violação a direitos trabalhistas serve à caracterização do crime de
+redução à condição análoga à de escravo, exigindo-se, para tanto, que a
+violação a direitos seja intensa e persistente, embora se dispensem a
+coação física e o cerceamento da liberdade de locomoção, bastando, por
+exemplo, como meios executórios, a submissão a trabalhos forçados ou a
+jornada exaustiva, ou a sujeição a condições degradantes de trabalho,
+naquilo que constitui um tipo misto alternativo. 73 Caracteriza o crime
+de violação de domicílio qualificada a ação de um policial, consciente e
+voluntariamente, conhecendo a ilegalidade de sua conduta, ingressar em
+casa alheia às 4 horas da madrugada, em cumprimento a mandado de busca e
+apreensão.</p>
+<p>Durante investigação de suposto crime de lavagem de dinheiro, o
+delegado de polícia instaurou de ofício inquérito policial com base em
+relatório de inteligência financeira do Conselho de Controle de
+Atividades Financeiras (COAF), que apontou movimentações atípicas em
+nome de servidor público federal. O investigado foi intimado a prestar
+esclarecimentos, mas se recusou a comparecer perante a autoridade
+policial. Considerando a situação hipotética apresentada, julgue os
+itens a seguir, à luz da legislação e da jurisprudência do Supremo
+Tribunal Federal (STF) e do Superior Tribunal de Justiça (STJ) relativas
+a inquérito policial. 74 Ainda que o investigado se recuse a prestar
+depoimento, o inquérito policial pode prosseguir regularmente, sendo
+possível sua conclusão com relatório final sem oitiva do investigado. 75
+A ausência de indiciamento formal em inquérito policial não impede o
+controle judicial da legalidade das diligências investigativas. 76 A
+instauração do inquérito policial, por iniciativa da autoridade
+policial, com base no relatório de inteligência financeira do COAF é
+nula, por ausência de notitia criminis formal. 77 Eventual advogado do
+investigado terá acesso apenas aos documentos do inquérito policial em
+que haja prévia autorização judicial ou que digam respeito diretamente à
+defesa. 78 Mesmo diante da recusa do acusado em prestar esclarecimentos,
+a autoridade policial não poderá requisitar dados fiscais ou bancários
+dele diretamente a órgãos administrativos sem autorização judicial, sob
+pena de violação do sigilo legal e nulidade das provas eventualmente
+obtidas dessa maneira. Julgue os itens seguintes, acerca da competência
+da justiça federal, dos tribunais regionais federais, do STJ e do STF,
+bem como do conflito de competência. 79 Compete à justiça federal o
+julgamento de crimes praticados contra bens, serviços ou interesses de
+empresa pública federal, como os Correios, ainda que o bem jurídico
+lesado não esteja diretamente vinculado à função pública desempenhada
+pela empresa. 80 A justiça federal é competente para julgar o agente do
+delito de tráfico internacional de drogas, independentemente de ter
+havido ou não ingresso efetivo da droga em território estrangeiro. 81
+Conflito de competência entre um juiz estadual e um juiz federal deve
+ser resolvido pelo tribunal regional federal ao qual estiver vinculado o
+juiz federal. 82 Compete ao STJ processar e julgar, originariamente,
+desembargadores dos tribunais de justiça dos estados por eventual
+prática de crimes comuns.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bd111eff-71" target="_blank" rel="noopener" title="Q3530687 no Qconcursos">83</a>
+Compete ao STF dirimir conflito de competência entre juízes federais
+vinculados a tribunais regionais federais distintos.</p>
+<!-- página 5 -->
+
+<p>CEBRASPE – PF – Edital: 2025</p>
+<p>A respeito das provas no processo penal, julgue os itens que se
+seguem. 84 Em matéria penal, admite-se a inversão do ônus da prova
+contra o réu quando houver indícios consistentes de autoria e
+materialidade colhidos durante o inquérito policial. 85 O procedimento
+de busca e apreensão em domicílio realizado fora do horário comercial,
+ainda que com autorização judicial, é nulo, por desrespeitar o princípio
+da inviolabilidade domiciliar. 86 A confissão extrajudicial isolada,
+quando corroborada por outros elementos probatórios na mesma linha da
+prova produzida, pode ser valorada pelo juiz na condenação penal. 87 As
+provas ilícitas por derivação, em regra, são inadmissíveis, salvo se
+demonstrada a existência de fonte independente ou a descoberta
+inevitável do elemento probatório. Com base na jurisprudência do STJ,
+julgue os itens subsequentes, acerca do interrogatório do acusado no
+processo penal. 88 O réu foragido tem direito à participação no
+interrogatório por videoconferência, ainda que a audiência esteja sendo
+realizada de forma presencial, por se tratar de direito fundamental
+assegurado a todo acusado. 89 Na fase do interrogatório, a defesa de
+corréus não pode acompanhar o ato referente aos demais acusados, salvo
+se houver prova de prejuízo concreto. 90 É ilegítimo encerrar o
+interrogatório judicial sem facultar ao defensor do acusado a formulação
+de perguntas, ainda que o réu se tenha limitado a permanecer em silêncio
+perante o magistrado. 91 O interrogatório, como meio de defesa, assegura
+ao acusado a prerrogativa de responder a todas as perguntas, a nenhuma
+delas ou a apenas algumas delas, mas o exercício parcial do direito ao
+silêncio pode ser valorado negativamente pelo juiz em sua decisão, desde
+que ele o faça de forma motivada. 92 É admissível, em situações
+excepcionais e justificadas, o interrogatório do acusado por
+videoconferência no plenário do tribunal do júri, sem violação ao
+princípio da ampla defesa. Julgue os itens a seguir com base na Lei n.º
+9.613/1998, que dispõe sobre lavagem de dinheiro. 93 A colaboração
+premiada, no âmbito do processo penal por crime de lavagem de dinheiro,
+exige acordo homologado judicialmente antes do oferecimento da denúncia,
+sob pena de nulidade. 94 Havendo indícios suficientes de infração penal,
+é admissível a indisponibilidade de bens, direitos e valores registrados
+em nome de interpostas pessoas, físicas ou jurídicas, cuja existência
+indicar que o acusado por crime de lavagem de dinheiro é o seu
+verdadeiro titular. 95 A denúncia pelo crime de lavagem de capitais pode
+ser instruída com indícios suficientes da existência da infração penal
+antecedente, ainda que esta não tenha sido julgada. 96 A autoridade
+policial deverá requerer autorização judicial para poder ter acesso a
+dados cadastrais de investigado por crime de lavagem de dinheiro que
+sejam mantidos pela justiça eleitoral. A respeito das teorias
+sociológicas da criminologia, julgue os itens seguintes. 97 Segundo a
+teoria das janelas quebradas (broken windows theory), desenvolvida por
+James Wilson e George Kelling, há uma relação de causalidade entre a
+percepção de desordem e o aumento da criminalidade, o que sustentaria a
+necessidade de o Estado reprimir de forma imediata as pequenas infrações
+a fim de prevenir a prática de delitos mais graves. 98 A expressão
+"crime do colarinho branco" (white-collar crime) foi desenvolvida para
+se referir às condutas criminosas praticadas por indivíduos de alto
+status social no exercício de suas atividades profissionais, rompendo
+com a ideia equivocada e largamente difundida de que a criminalidade
+seria um fenômeno restrito a classes economicamente desfavorecidas.
+Julgue os itens a seguir, relativos a modelos teóricos da criminologia.
+99 O modelo ressocializador tem como finalidade o restabelecimento do
+status quo ante dos envolvidos no conflito criminal, priorizando a
+composição de interesses entre as partes e a reparação do dano causado à
+vítima. 100 Como expressão do modelo restaurador, a justiça restaurativa
+caracteriza-se pelo formalismo procedimental e pela transferência da
+responsabilidade pela solução do conflito à figura do mediador, que
+exerce função decisória. No que se refere ao Regime Geral de Previdência
+Social (RGPS) e às receitas da seguridade social, julgue os itens
+seguintes. 101 É permitido que lei complementar discipline a cobertura
+de benefícios não programados, inclusive os decorrentes de acidente do
+trabalho, devendo tal cobertura ser atendida concorrentemente pelo RGPS
+e pelo setor privado. 102 Recebida denúncia da participação de
+dependente em tentativa de homicídio qualificado do segurado titular, o
+acusado perde definitivamente a qualidade de dependente. 103 De acordo
+com a legislação previdenciária, 40% do resultado dos leilões dos bens
+apreendidos pelo Departamento da Receita Federal constitui receita da
+seguridade social. 104 O segurado contribuinte individual não faz jus ao
+auxílio-acidente. A respeito de crimes contra a seguridade e a
+previdência social e da extinção da punibilidade de seu agente,
+considerando a legislação previdenciária e o entendimento dos tribunais
+superiores, julgue os itens que se seguem. 105 O pagamento integral,
+pela pessoa jurídica relacionada com o agente do crime de sonegação de
+contribuição previdenciária, dos débitos oriundos de contribuições
+sociais, inclusive acessórios, que tiverem sido objeto de concessão de
+parcelamento não extingue a punibilidade da pessoa física que cometeu o
+referido crime. 106 A consumação do crime de apropriação indébita
+previdenciária prescinde da constituição definitiva, na via
+administrativa, do crédito tributário.</p>
+<!-- página 6 -->
+
+<p>CEBRASPE – PF – Edital: 2025</p>
+<p>Julgue os itens a seguir com base nas normas de direito financeiro.
+107 A dívida pública corresponde aos créditos inscritos em dívida ativa
+da União, oriundos de tributos não pagos e de outras obrigações
+inadimplidas. 108 A despesa pública pode ser classificada, quanto à sua
+natureza, em despesas correntes e em despesas de capital, estando os
+juros da dívida pública incluídos nas despesas de capital. 109 Embora a
+Constituição Federal de 1988 preveja diversos tipos de leis
+orçamentárias, ela consagra o princípio da unidade orçamentária, razão
+por que cada ente federativo deve ter apenas um único orçamento anual
+para cada exercício financeiro. Julgue os itens que se seguem, relativos
+ao Sistema Tributário Nacional. 110 A contribuição para o financiamento
+da seguridade social (COFINS) admite os regimes de apuração cumulativo e
+não cumulativo, sendo, neste último, permitida a dedução de créditos
+apurados com base em custos, despesas e encargos da pessoa jurídica
+contribuinte. 111 A administração tributária pode delegar a função de
+arrecadação de tributos a instituições financeiras sem que isso implique
+a delegação da competência tributária. 112 Considera-se como domicílio
+tributário da pessoa natural o local da sua residência habitual, sendo
+vedada a indicação de outro domicílio pelo contribuinte.</p>
+<p>Foi concedida licença ambiental para a construção de determinada obra
+em área com vegetação nativa de restinga. No decorrer da obra, um
+popular questionou a administração pública sobre a legalidade da
+licença. A construtora, diante do Poder Judiciário, alegou fato
+consumado. A partir dessa situação hipotética, julgue os próximos itens
+com base na legislação ambiental e na jurisprudência dos tribunais
+superiores. 113 De acordo com a jurisprudência do STJ, seria cabível a
+aplicação da teoria do fato consumado ao caso apenas se a construção já
+estivesse consolidada. 114 Na situação apresentada, foi indevida a
+concessão da licença ambiental, pois a vegetação nativa de restinga é
+sempre considerada área de preservação permanente. 115 Eventual
+condenação da construtora a recuperar a área lesionada não a isentará do
+dever de indenizar pelo dano que permanecer até o pleno restabelecimento
+do meio ambiente afetado, pelo dano moral coletivo e pelo dano residual,
+segundo entendimento do STJ. Em relação à proteção jurídica do
+conhecimento tradicional associado e à biossegurança, julgue os itens a
+seguir. 116 Em situações devidamente justificadas, é permitida a
+comercialização de células-tronco embrionárias obtidas de embriões
+humanos produzidos por fertilização in vitro e não utilizados no
+respectivo procedimento, desde que haja autorização dos genitores. 117
+IBAMA, ICMBio, Marinha do Brasil e Ministério da Agricultura, Pecuária e
+Abastecimento têm competência para a apuração e fiscalização das
+infrações administrativas contra o patrimônio genético nacional ou o
+conhecimento tradicional associado, conforme o tipo de infração e o
+local de sua ocorrência. Com fundamento na Constituição Federal de 1988
+(CF), julgue o seguinte item.
+<a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bd76dd44-71" target="_blank" rel="noopener" title="Q3530722 no Qconcursos">118</a>
+A CF consagra o princípio da responsabilidade ambiental entre as
+gerações, impondo às gerações presentes o dever de defender e preservar
+o meio ambiente ecologicamente equilibrado para si e para as gerações
+vindouras.</p>
+<p>José transportava produtos florestais sem a devida licença ambiental
+e, durante abordagem policial, foi constatada a prática de infração
+ambiental, tendo sido apreendidos o caminhão que ele utilizava e a
+motosserra e os produtos florestais que ele trazia consigo. A partir
+dessa situação hipotética, julgue os itens a seguir. 119 A Lei de Crimes
+Ambientais determina que os instrumentos utilizados na prática de
+infração ambiental sejam doados a instituições científicas e
+educacionais. 120 Considerando-se a jurisprudência do STJ, é correto
+afirmar que, independentemente de o uso dos instrumentos apreendidos com
+José ser específico, exclusivo ou habitual, é permitida sua apreensão,
+uma vez que ele praticou infração ambiental. Espaço livre</p>
+<script>var TEMAS=['claro','sepia','ardosia','floresta','grafite','ameixa','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script>
+</body>
+</html>
