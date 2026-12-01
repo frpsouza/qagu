@@ -274,6 +274,60 @@ CF, art. 60, § 2º
 
 > § 2º A proposta será discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros.
 
+**Q2457274** (FGV, ALE-TO 2024, questão 49, múltipla escolha)
+
+<div class="enunciado">
+
+A Constituição do Estado do Tocantins foi emendada para permitir, no processo legislativo de modificação dela, quórum de aprovação de dois terços dos votos dos respectivos membros. Depois disso, no texto constitucional estadual, foi incluída a concessão de porte de arma de fogo para o Procurador do Estado. Por conta do trâmite do processo objetivo inaugurado no Supremo Tribunal Federal, foi ouvida a Casa Legislativa de origem que, acertadamente, explicou que
+
+</div>
+
+<div class="enunciado">
+
+**A** o assunto versa sobre segurança pública, matéria de competência legislativa concorrente a todos os entes políticos, o que significa a constitucionalidade formal da concessão de porte de arma de fogo para Procurador do Estado.
+
+</div>
+
+**Errada.** Porte de arma não é tema de competência concorrente. Autorizar e fiscalizar a produção e o comércio de material bélico é competência da **União** (art. 21, VI), que também legisla privativamente sobre material bélico (art. 22, XXI). O STF declara inconstitucionais as normas estaduais que concedem porte de arma a carreiras do estado.
+
+<div class="enunciado">
+
+**B** a modificação da Constituição estadual obedece a critérios próprios específicos de cada ente político, em homenagem a autoadministração e auto-organização e normatização própria, fruto da forma de estado adotada pela Constituição da República de 1988.
+
+</div>
+
+**Errada.** O poder constituinte decorrente não é livre para fixar o próprio procedimento de reforma: as regras do art. 60 sobre emenda são de observância obrigatória pelos estados.
+
+<div class="enunciado">
+
+**C** a concessão de porte de arma de fogo para Procurador do Estado não importa em tratamento anti-isonômico, se comparado com outras carreiras do sistema de justiça, já que o fator de diferenciação guarda justificação, posto a atividade ter vinculação com matéria penal.
+
+</div>
+
+**Errada.** O problema da norma é **formal** (competência da União sobre material bélico e porte de arma), e o argumento de isonomia não a salva.
+
+<div class="enunciado">
+
+**D** é de competência legislativa privativa dos Estados a edição de normas gerais sobre material bélico e de competência administrativa exclusiva desse ente político a autorização e fiscalização do comércio de material bélico.
+
+</div>
+
+**Errada.** A competência sobre material bélico é da **União** (arts. 21, VI, e 22, XXI), e não dos estados.
+
+<div class="enunciado">
+
+**E** as regras e parâmetros do processo legislativo federal são de reprodução obrigatória nas Constituições estaduais, sendo inconstitucional a previsão de quórum diverso de três quintos dos membros do Poder Legislativo para aprovação de emenda constitucional.
+
+</div>
+
+**Correta.** O STF entende que as regras básicas do processo legislativo federal, inclusive o **quórum de três quintos** para aprovar emenda (art. 60, § 2º), são de **reprodução obrigatória** nas Constituições estaduais. A emenda que reduz ou altera o quórum para dois terços, por isso, é inconstitucional.
+
+<div class="gabarito">
+
+Gabarito: E ([gabarito definitivo](../questoes/provas/fgv-aleto-2024-procurador/gabarito.md), [caderno](../questoes/provas/fgv-aleto-2024-procurador/prova.md)).
+
+</div>
+
 **Cláusulas pétreas**
 
 CF, art. 60, § 4º
@@ -702,6 +756,8 @@ Q4142600 (PGM Porto Velho 2026, questão 2) – organização dos estados. **Gab
 Q3720461 (PGE-ES 2025, questão 2) – constituições estaduais. **Gabarito: E**
 
 Q3513671 (PGE-PI 2025, questão 6) – constituições estaduais. **Gabarito: C**
+
+Q2457274 (FGV, ALE-TO 2024, questão 49) – quórum de aprovação da emenda. **Gabarito: E**
 
 ---
 

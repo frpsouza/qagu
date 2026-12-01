@@ -306,6 +306,60 @@ CF, art. 129, III
 >
 > III - promover o inquérito civil e a ação civil pública, para a proteção do patrimônio público e social, do meio ambiente e de outros interesses difusos e coletivos;
 
+**Q2367561** (FGV, MP-GO 2024, questão 11, múltipla escolha)
+
+<div class="enunciado">
+
+O Ministério Público do Estado Alfa ajuizou ação civil pública contra o Estado Alfa e um policial militar, sob o fundamento da tutela do patrimônio público, postulando a anulação do ato administrativo que transferiu o referido policial para a reserva, porquanto ele não contava com tempo de serviço suficiente para esse fim, além de pleitear a exclusão do pagamento de gratificações e limitação da remuneração ao teto salarial estadual. Diante do exposto e da jurisprudência do Supremo Tribunal Federal, assinale a afirmativa correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** A referida ação não merece prosperar, pois há restrição, de ordem constitucional, que veda ao Ministério Público a representação judicial e a consultoria jurídica de entidades públicas.
+
+</div>
+
+**Errada.** A vedação de o MP fazer a representação judicial e a consultoria de entidades públicas (art. 129, IX) não o impede de ajuizar ação civil pública em **defesa do patrimônio público**, que é função institucional própria (art. 129, III).
+
+<div class="enunciado">
+
+**B** A referida ação merece prosperar, pois o Ministério Público possui legitimidade concorrente com o ente estatal para, na qualidade de substituto processual de toda a coletividade, exercer a tutela do patrimônio público.
+
+</div>
+
+**Correta.** O Ministério Público tem legitimidade para propor ação civil pública em defesa do **patrimônio público e social** (art. 129, III), como substituto processual da coletividade, em legitimação **concorrente** com o próprio ente lesado. É o entendimento do STF e do STJ (Súmula 329 do STJ), inclusive para anular ato que concede vantagem indevida a servidor.
+
+<div class="enunciado">
+
+**C** A referida ação não merece prosperar, pois a extensão material do conceito de patrimônio público se limita aos bens e direitos de valor econômico, artístico, estético, histórico ou turístico.
+
+</div>
+
+**Errada.** A jurisprudência não restringe o patrimônio público tutelável aos bens de valor econômico, artístico, estético, histórico ou turístico: abrange o **erário** e a **moralidade administrativa**.
+
+<div class="enunciado">
+
+**D** A referida ação merece prosperar, pois é função institucional do Ministério Público a defesa do patrimônio público e social, desde que não titularizado por uma pessoa jurídica de direito público.
+
+</div>
+
+**Errada.** A defesa do patrimônio público pelo MP alcança justamente os bens e direitos das **pessoas jurídicas de direito público**.
+
+<div class="enunciado">
+
+**E** A referida ação não merece prosperar, pois entende-se que o direito deduzido nos autos é individual e disponível, falecendo legitimidade ao Ministério Público para exercer a sua defesa em juízo.
+
+</div>
+
+**Errada.** A tutela do patrimônio público é de **interesse público e indisponível**, e não de direito individual disponível.
+
+<div class="gabarito">
+
+Gabarito: B ([gabarito definitivo](../questoes/provas/fgv-mpgo-2024-promotor/gabarito.md), [caderno](../questoes/provas/fgv-mpgo-2024-promotor/prova.md)).
+
+</div>
+
 **Ação popular: pessoa jurídica pode contestar**
 
 Lei 4.717/1965, art. 6, § 3º
@@ -366,6 +420,8 @@ Q2476409 (DPE-AC 2024, questão 35) – mandado de segurança. **Gabarito: D**
 Q2516301 (Câmara de Maceió 2024, item 14) – mandado de injunção. **Gabarito: Certo**
 
 Q3961804 (Câmara de Boa Vista 2025, questão 20) – mandado de injunção. **Gabarito: D**
+
+Q2367561 (FGV, MP-GO 2024, questão 11) – ação civil pública (Ministério Público). **Gabarito: B**
 
 ---
 

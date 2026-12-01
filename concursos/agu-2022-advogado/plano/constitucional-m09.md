@@ -354,6 +354,60 @@ CF, art. 23
 >
 > XII - estabelecer e implantar política de educação para a segurança do trânsito.
 
+**Q3742423** (FGV, TRF6 2025, questão 80, múltipla escolha)
+
+<div class="enunciado">
+
+Em tema de regime jurídico dos recursos minerais, avalie as afirmativas a seguir. I. É competência comum da União, dos Estados, do Distrito Federal e dos Municípios registrar, acompanhar e fiscalizar as concessões de direitos de pesquisa e exploração de recursos hídricos e minerais em seus territórios. II. É indispensável a autorização federal para a utilização de água mineral obtida diretamente do solo como insumo em processo industrial, mesmo que não destinada ao envase e consumo humano. III. É imprescritível a pretensão de ressarcimento ao erário decorrente da exploração irregular do patrimônio mineral da União, porquanto indissociável do dano ambiental causado. Com base na Constituição Federal e na jurisprudência dos Tribunais Superiores, está correto o que se afirma em
+
+</div>
+
+<div class="enunciado">
+
+**A** I, II e III.
+
+</div>
+
+**Correta.** **I** reproduz o art. 23, XI: é competência **comum** registrar, acompanhar e fiscalizar as concessões de direitos de pesquisa e exploração de recursos hídricos e minerais nos respectivos territórios. **II:** a água mineral é recurso mineral, bem da União (art. 20, IX), e seu aproveitamento depende de autorização ou concessão federal (art. 176, § 1º), mesmo quando usada como insumo industrial. **III:** o STF fixou, em repercussão geral, que é **imprescritível** a pretensão de ressarcimento ao erário pela exploração irregular do patrimônio mineral da União, por ser indissociável do dano ambiental.
+
+<div class="enunciado">
+
+**B** II, apenas.
+
+</div>
+
+**Errada.** As afirmativas I e III também estão certas.
+
+<div class="enunciado">
+
+**C** III, apenas.
+
+</div>
+
+**Errada.** As afirmativas I e II também estão certas.
+
+<div class="enunciado">
+
+**D** II e III, apenas.
+
+</div>
+
+**Errada.** A afirmativa I também está certa.
+
+<div class="enunciado">
+
+**E** I e III, apenas.
+
+</div>
+
+**Errada.** A afirmativa II também está certa.
+
+<div class="gabarito">
+
+Gabarito: A ([gabarito definitivo](../questoes/provas/fgv-trf6-2025-juiz/gabarito.md), [caderno](../questoes/provas/fgv-trf6-2025-juiz/prova.md)).
+
+</div>
+
 **Competência concorrente**
 
 CF, art. 24
@@ -1130,6 +1184,8 @@ Q2385820 (PGE-RN 2024, questão 4) – intervenção nos municípios. **Gabarito
 Q2516304 (Câmara de Maceió 2024, item 17) – decretação da intervenção. **Gabarito: Certo**
 
 Q2516305 (Câmara de Maceió 2024, item 18) – decretação da intervenção. **Gabarito: Certo**
+
+Q3742423 (FGV, TRF6 2025, questão 80) – competência comum. **Gabarito: A**
 
 ---
 

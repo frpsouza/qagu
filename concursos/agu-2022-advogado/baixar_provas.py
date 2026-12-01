@@ -158,6 +158,28 @@ PROVAS = {
         CDN + "PC_MA_26_DELEGADO/arquivos/656D00BAE831C932D2309E85E6891E3D78938C176E115A3AFEEF23B66F3D607E.pdf",
         CDN + "PC_MA_26_DELEGADO/arquivos/BEC521E94B711EE3ACE839AA60BE52A99AE00C5BAF32FD73CCF3E3499BD291A1.pdf",
         "https://www.cebraspe.org.br/concursos/PC_MA_26_DELEGADO"),
+
+    # --- FGV (bancas de perfil semelhante), questões para tópicos sem questão ---
+    "fgv-aleto-2024-procurador": ("FGV – ALE-TO – Procurador Jurídico 2024 (caderno tipo 1)",
+        "https://conhecimento.fgv.br/sites/default/files/concursos/procurador-juridicocns100-tipo-1.pdf",
+        "https://conhecimento.fgv.br/sites/default/files/concursos/aletoprocurador2024_gabarito_definitivo_das1ca64.pdf",
+        "https://conhecimento.fgv.br/concursos/aleto/2"),
+    "fgv-trf6-2025-juiz": ("FGV – TRF 6ª Região – Juiz Federal Substituto 2025 (caderno tipo 1)",
+        "https://conhecimento.fgv.br/sites/default/files/concursos/trf6-jf-t1.pdf",
+        "https://conhecimento.fgv.br/sites/default/files/concursos/trf6-juiz-substituto-gabarito-definitivo-v3-1.pdf",
+        "https://conhecimento.fgv.br/concursos/trf6"),
+    "fgv-alerj-2026-procurador": ("FGV – ALERJ – Procurador Legislativo (edital 2025; Qconcursos: 2026; caderno tipo 1)",
+        "https://conhecimento.fgv.br/sites/default/files/concursos/procurador-legislativo-1-cns301-tipo-1.pdf",
+        "https://conhecimento.fgv.br/sites/default/files/concursos/procurador-alerj-gabarito-definitivo.pdf",
+        "https://conhecimento.fgv.br/concursos/alerj2025/2"),
+    "fgv-pcpi-2026-delegado": ("FGV – PC-PI – Delegado de Polícia Civil (edital 2025; Qconcursos: 2026; caderno tipo 1)",
+        "https://conhecimento.fgv.br/sites/default/files/concursos/delegado-de-policia-cns100-tipo-1.pdf",
+        "https://conhecimento.fgv.br/sites/default/files/concursos/pcpi-delegado-gabarito-definitivo.pdf",
+        "https://conhecimento.fgv.br/concursos/pcpi25/1"),
+    "fgv-mpgo-2024-promotor": ("FGV – MP-GO – Promotor de Justiça Substituto (edital 2023; Qconcursos: 2024; caderno tipo 1)",
+        "https://conhecimento.fgv.br/sites/default/files/concursos/promotor-de-justica-substitutocns001-tipo-1.pdf",
+        "https://conhecimento.fgv.br/sites/default/files/concursos/comissaodeconcurso_comunicado-n.-11.pdf",
+        "https://conhecimento.fgv.br/concursos/mpgo23"),
 }
 
 
