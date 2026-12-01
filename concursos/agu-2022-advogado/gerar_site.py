@@ -221,6 +221,16 @@ def expandir_lista(texto: str, blocos: dict[str, str]) -> str:
             na_lista = True
         elif ln.startswith("---"):
             na_lista = False
+        indice = re.match(r"^Questões: (.*)$", ln)
+        if indice and not na_lista:
+            # índice de tópico ("Questões: Q277704, Q248558"): cada código vira um bloco recolhível
+            cods = [c for c in re.findall(r"Q\d{5,8}", indice.group(1)) if c in blocos]
+            if cods:
+                out.append(ln)
+                for c in cods:
+                    out += ['<details class="qlista">', f"<summary>{c}: enunciado, gabarito e comentário</summary>",
+                            "", blocos[c], "", "</details>"]
+                continue
         m = re.match(r"^(Q\d{5,8}) \(", ln) if na_lista else None
         if m and m.group(1) in blocos:
             resumo = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", ln)
