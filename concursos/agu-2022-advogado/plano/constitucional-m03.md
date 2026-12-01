@@ -266,6 +266,30 @@ Pontos cobrados:
 - O controle é **concreto e incidental**: o MS perde o objeto se a emenda for promulgada ou se o parlamentar perder o mandato.
 - No MS 32.033 (2013), o STF limitou o controle preventivo de **projetos de lei** a vícios formais do processo legislativo. Para **PEC**, admite também o vício material, quando a proposta afronta cláusula pétrea.
 
+**Q2134175** (2023, questão 9, múltipla escolha)
+
+<div class="enunciado">
+
+Em relação ao constitucionalismo e ao sistema constitucional brasileiro, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**B** No Brasil, adota-se o sistema de dupla revisão das normas constitucionais.
+
+</div>
+
+**Errada.** A **dupla revisão** (ou dupla reforma) é a manobra em dois tempos: primeiro uma emenda revoga ou flexibiliza o art. 60, § 4º (ou o próprio procedimento de reforma); depois uma segunda emenda aprova o conteúdo que antes era vedado. Seria uma forma de driblar as cláusulas pétreas, e por isso a doutrina majoritária a rejeita como **fraude à Constituição**: o art. 60 e seu procedimento são **limites implícitos** ao poder de reforma, e o STF nunca admitiu a dupla revisão.
+
+Ligação com o controle preventivo: a proposta que **tende a abolir** cláusula pétrea, ainda que por via indireta (primeiro eliminar a proteção, depois suprimir o direito), "não será objeto de deliberação" e pode ser barrada por mandado de segurança do parlamentar. Ver M1 (item 3, constitucionalismo) e M2 (cláusulas pétreas implícitas).
+
+<div class="gabarito">
+
+Gabarito: C, letra da prova oficial; a alternativa B está errada ([gabarito definitivo](../questoes/provas/agu-2023-advogado/gabarito.md), [caderno](../questoes/provas/agu-2023-advogado/prova.md)).
+
+</div>
+
 **Incidente de arguição de inconstitucionalidade**
 
 CPC, art. 948

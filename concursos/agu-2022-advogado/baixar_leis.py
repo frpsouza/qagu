@@ -69,6 +69,7 @@ def paragrafos(t: str) -> list[str]:
         s = NOTA.sub("", s)
         s = re.sub(r"((?:Art\.|§)\s*\d+(?:\.\d+)?)\s+o\b", r"\1º", s)  # "Art. 7 o" (º em <sup>)
         s = re.sub(r"\s+([,;.:])", r"\1", re.sub(r"\s{2,}", " ", s)).strip()
+        s = re.sub(r"([.;:])\.+$", r"", s)  # sobra do ponto após nota removida ("texto..")
         if len(re.sub(r"[\W\d_]", "", s)) < 3:  # sobras de texto revogado ("c) ;")
             continue
         saida.append(s)
