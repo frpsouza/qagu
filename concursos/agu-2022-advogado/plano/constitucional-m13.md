@@ -497,6 +497,242 @@ CF, art. 232
 > Art. 232. Os índios, suas comunidades e organizações são partes legítimas para ingressar em juízo em defesa de seus direitos e interesses, intervindo o Ministério Público em todos os atos do processo.
 
 
+**Orçamento público**
+
+CF, arts. 165, §§ 1º, 2º e 8º, e 167, IV e VI
+
+> Art. 165. Leis de iniciativa do Poder Executivo estabelecerão:
+>
+> § 1º A lei que instituir o plano plurianual estabelecerá, de forma regionalizada, as diretrizes, objetivos e metas da administração pública federal para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada.
+>
+> § 2º A lei de diretrizes orçamentárias compreenderá as metas e prioridades da administração pública federal, estabelecerá as diretrizes de política fiscal e respectivas metas, em consonância com trajetória sustentável da dívida pública, orientará a elaboração da lei orçamentária anual, disporá sobre as alterações na legislação tributária e estabelecerá a política de aplicação das agências financeiras oficiais de fomento.
+>
+> § 8º A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da despesa, não se incluindo na proibição a autorização para abertura de créditos suplementares e contratação de operações de crédito, ainda que por antecipação de receita, nos termos da lei.
+
+> Art. 167. São vedados:
+>
+> IV - a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas a repartição do produto da arrecadação dos impostos a que se referem os arts. 158 e 159, a destinação de recursos para as ações e serviços públicos de saúde, para manutenção e desenvolvimento do ensino e para realização de atividades da administração tributária, como determinado, respectivamente, pelos arts. 198, § 2º, 212 e 37, XXII, e a prestação de garantias às operações de crédito por antecipação de receita, previstas no art. 165, § 8º, bem como o disposto no § 4º deste artigo;
+>
+> VI - a transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra ou de um órgão para outro, sem prévia autorização legislativa;
+
+O tema é de Direito Financeiro, mas a base constitucional está aqui. As questões da AGU de 2004 e 2009 abaixo cobram os princípios orçamentários (exclusividade, universalidade, não afetação) e as regras de iniciativa e controle.
+
+**Q277729** (2004, item 51, Certo/Errado)
+
+<div class="enunciado">
+
+Os orçamentos públicos, em razão de sua importância financeira e política para o Estado, mereceram tratamento jurídico em sede constitucional.
+
+**51** Nos termos constitucionais, admite-se que a Lei do Plano Plurianual contemple outras aplicações de recursos públicos que não sejam da espécie despesa de capital.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. O plano plurianual estabelece, de forma regionalizada, as diretrizes, objetivos e metas da administração para as **despesas de capital e outras delas decorrentes** e para as relativas aos **programas de duração continuada** (art. 165, § 1º). Não se limita, portanto, às despesas de capital: alcança as despesas correntes que delas decorrem (a manutenção do investimento) e os programas continuados.
+
+**Q277730** (2004, item 52, Certo/Errado)
+
+<div class="enunciado">
+
+Os orçamentos públicos, em razão de sua importância financeira e política para o Estado, mereceram tratamento jurídico em sede constitucional.
+
+**52** No sistema da Constituição de 1988, reserva-se ao Poder Legislativo, em algumas hipóteses, a iniciativa da lei orçamentária anual.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. A **iniciativa** das três leis orçamentárias (plano plurianual, diretrizes orçamentárias e orçamento anual) é **privativa do chefe do Poder Executivo** (art. 165, *caput*, e art. 84, XXIII), sem exceção. Os demais Poderes, o Ministério Público e a Defensoria elaboram suas **propostas orçamentárias** dentro dos limites da LDO (arts. 99 e 127, § 3º), mas elas são encaminhadas ao Executivo, que as consolida no projeto.
+
+**Q277731** (2004, item 53, Certo/Errado)
+
+<div class="enunciado">
+
+Os orçamentos públicos, em razão de sua importância financeira e política para o Estado, mereceram tratamento jurídico em sede constitucional.
+
+**53** A vinculação de taxas a determinadas despesas públicas é compatível com o princípio constitucional-orçamentário da não-afetação das receitas.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. O princípio da **não afetação** (art. 167, IV) proíbe a vinculação da receita de **impostos** a órgão, fundo ou despesa, ressalvadas as exceções constitucionais (saúde, ensino, repartição de receitas, garantias de operações de crédito, entre outras). A vedação não alcança as **taxas**, cuja receita pode ser vinculada à despesa com o serviço ou com o poder de polícia que as justifica. Também as contribuições têm receita vinculada por natureza.
+
+**Q277732** (2004, item 54, Certo/Errado)
+
+<div class="enunciado">
+
+Os orçamentos públicos, em razão de sua importância financeira e política para o Estado, mereceram tratamento jurídico em sede constitucional.
+
+**54** Eventual alteração na legislação tributária da União depende de autorização prévia e expressa da Lei de Diretrizes Orçamentárias.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. A LDO **disporá sobre as alterações na legislação tributária** (art. 165, § 2º), isto é, sinaliza as mudanças previstas para orientar a elaboração do orçamento, mas não é **condição** para que a lei tributária seja alterada. A alteração depende de lei própria, sujeita às limitações do poder de tributar (legalidade, anterioridade), e não de autorização prévia da LDO.
+
+**Q277733** (2004, item 55, Certo/Errado)
+
+<div class="enunciado">
+
+O Estado, visando à consecução dos fins coletivos, obtém recursos financeiros, promove gastos e, na esfera da gestão do seu patrimônio, deve guiar-se pela responsabilidade fiscal.
+
+**55** Em linha distinta da doutrina majoritária, a vigente classificação legal da receita inclui alguns ingressos ou entradas financeiras cuja índole não se compatibiliza com a noção de receita pública stricto sensu.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. A doutrina majoritária (Aliomar Baleeiro) só chama de **receita pública** o ingresso **definitivo** que se incorpora ao patrimônio do Estado sem contrapartida no passivo. A classificação legal da Lei 4.320/1964 (art. 11), porém, inclui entre as **receitas de capital** ingressos como as **operações de crédito** e a alienação de bens, que não se ajustam ao conceito estrito porque geram obrigação de devolver ou apenas trocam um ativo por outro. O item descreve essa diferença entre a lei e a doutrina.
+
+**Q277734** (2004, item 56, Certo/Errado)
+
+<div class="enunciado">
+
+O Estado, visando à consecução dos fins coletivos, obtém recursos financeiros, promove gastos e, na esfera da gestão do seu patrimônio, deve guiar-se pela responsabilidade fiscal.
+
+**56** É vedada a criação por medida provisória ou por ato administrativo normativo de despesas obrigatórias de caráter continuado que fixem para o setor público obrigação legal de gasto corrente por período superior a dois exercícios financeiros.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. A Lei de Responsabilidade Fiscal (art. 17) **define** a despesa obrigatória de caráter continuado como a despesa corrente derivada de lei, **medida provisória** ou **ato administrativo normativo** que fixe para o ente a obrigação legal de execução por período superior a dois exercícios. Ela não é proibida: sua criação exige **estimativa do impacto** orçamentário-financeiro e **demonstração da origem dos recursos**, com compensação pelo aumento permanente de receita ou pela redução permanente de despesa (§§ 1º e 2º).
+
+**Q277735** (2004, item 57, Certo/Errado)
+
+<div class="enunciado">
+
+O Estado, visando à consecução dos fins coletivos, obtém recursos financeiros, promove gastos e, na esfera da gestão do seu patrimônio, deve guiar-se pela responsabilidade fiscal.
+
+**57** A despesa pública apenas será empenhada se estiver incluída na lei orçamentária anual, estando o seu pagamento dependente da regular liquidação.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. É vedada a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou adicionais (art. 167, II): sem dotação na lei orçamentária, não há **empenho**. Os estágios da despesa seguem a Lei 4.320/1964: **empenho** (reserva da dotação, art. 58), **liquidação** (verificação do direito do credor, art. 63) e **pagamento**, que só ocorre depois da regular liquidação (art. 62).
+
+**Q32890** (2009, item 53, Certo/Errado)
+
+<div class="enunciado">
+
+Acerca das normas constitucionais que regem os orçamentos, julgue os itens a seguir.
+
+**53** A LOA não conterá dispositivo estranho à fixação da receita e à previsão de despesa.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado, por uma troca de palavras. O **princípio da exclusividade** (art. 165, § 8º) diz que a LOA não conterá dispositivo estranho à **previsão da receita** e à **fixação da despesa**. A receita se **prevê** (é estimativa), e a despesa se **fixa** (é limite). O item inverte os verbos. As exceções ao princípio são a autorização para abrir créditos suplementares e para contratar operações de crédito, ainda que por antecipação de receita.
+
+**Q32891** (2009, item 54, Certo/Errado)
+
+<div class="enunciado">
+
+Acerca das normas constitucionais que regem os orçamentos, julgue os itens a seguir.
+
+**54** A LOA poderá conter contratação de operações de crédito, ainda que por antecipação de receita.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. É a exceção expressa ao **princípio da exclusividade**: não se inclui na proibição de matéria estranha ao orçamento a **autorização para abertura de créditos suplementares** e para **contratação de operações de crédito, ainda que por antecipação de receita** (art. 165, § 8º). Rigorosamente, a LOA contém a **autorização** para contratar, e não a contratação em si, mas a banca aceitou a redação.
+
+**Q32894** (2009, item 57, Certo/Errado)
+
+<div class="enunciado">
+
+Ainda acerca dos orçamentos, julgue os itens que se seguem.
+
+**57** O orçamento é um ato administrativo da administração pública.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. O orçamento é aprovado por **lei** (art. 165, *caput*), de iniciativa do Executivo e votada pelo Congresso. A doutrina clássica o via como lei apenas em sentido formal, de efeitos concretos, mas não como ato administrativo. O STF, a partir da ADI 4.048, admite inclusive o controle concentrado de leis orçamentárias, reconhecendo seu caráter de lei.
+
+**Q32895** (2009, item 58, Certo/Errado)
+
+<div class="enunciado">
+
+Ainda acerca dos orçamentos, julgue os itens que se seguem.
+
+**58** O controle externo do cumprimento orçamentário é feito, ordinariamente, pelo Poder Judiciário.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União é exercida pelo **Congresso Nacional**, mediante **controle externo**, com o auxílio do **Tribunal de Contas da União** (arts. 70 e 71), e pelo sistema de controle interno de cada Poder. O Judiciário só atua quando provocado, no controle de legalidade, e não é o órgão ordinário do controle externo.
+
+**Q32896** (2009, item 59, Certo/Errado)
+
+<div class="enunciado">
+
+De acordo com o que estabelece a CF acerca das finanças públicas, julgue os itens subsequentes.
+
+**59** É possível a transposição de recursos de uma categoria de programação para outra, com a prévia autorização legislativa.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. O art. 167, VI, veda a **transposição**, o **remanejamento** ou a **transferência** de recursos de uma categoria de programação para outra, ou de um órgão para outro, **sem prévia autorização legislativa**. Com a autorização, a operação é possível. A exceção constitucional são as transferências no âmbito das atividades de ciência, tecnologia e inovação, que podem ser feitas por ato do Executivo (art. 167, § 5º, incluído pela EC 85/2015).
+
 **Súmulas e teses:**
 
 Tributário: **SV 8, 19, 21, 28, 29, 31, 41, 48, 50, 52, 57 e 58**; **Tema 402** (RE 601.392, imunidade recíproca dos Correios). MP pode instituir ou majorar imposto, com a eficácia do art. 62, § 2º.
@@ -545,7 +781,29 @@ Q32907 (2009) – planejamento: determinante (setor público) × indicativo (set
 
 Q277861 (2004) – PIS/PASEP (art. 239) (comentada no M7, bloco "PIS/Pasep").
 
-*Orçamento, para estudar em Direito Financeiro:* Q277729, Q277730, Q277731, Q277732, Q277733, Q277734, Q277735, Q32890, Q32891, Q32894, Q32895, Q32896
+Q277729 (2004, item 51) – orçamento público. **Gabarito: Certo**
+
+Q277730 (2004, item 52) – orçamento público. **Gabarito: Errado**
+
+Q277731 (2004, item 53) – orçamento público. **Gabarito: Certo**
+
+Q277732 (2004, item 54) – orçamento público. **Gabarito: Errado**
+
+Q277733 (2004, item 55) – orçamento público. **Gabarito: Certo**
+
+Q277734 (2004, item 56) – orçamento público. **Gabarito: Errado**
+
+Q277735 (2004, item 57) – orçamento público. **Gabarito: Certo**
+
+Q32890 (2009, item 53) – orçamento público. **Gabarito: Errado**
+
+Q32891 (2009, item 54) – orçamento público. **Gabarito: Certo**
+
+Q32894 (2009, item 57) – orçamento público. **Gabarito: Errado**
+
+Q32895 (2009, item 58) – orçamento público. **Gabarito: Errado**
+
+Q32896 (2009, item 59) – orçamento público. **Gabarito: Certo**
 
 ---
 

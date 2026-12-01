@@ -850,177 +850,773 @@ Para cada autor do item 2 e do item 7, saiba a tese em uma frase e a palavra que
 
 **3. Para discursiva e oral:** Tema 698, processo estrutural (ADPF 347), constitucionalismo abusivo e ADI 6.457, eficácia horizontal e plataformas (Temas 987 e 533), críticas à ponderação com a LINDB e o CPC, art. 489, § 2º.
 
-**4. Questões recentes para treinar M1.** Números e gabaritos tirados do caderno original e do gabarito oficial definitivo:
+**4. Questões recentes para treinar M1.** Enunciado transcrito do caderno original, gabarito oficial definitivo e comentário:
 
-**Q4142599**
+**Q4142599** (PGM Porto Velho 2026, questão 1, múltipla escolha)
 
-Prova: PGM Porto Velho 2026.
+<div class="enunciado">
 
-No caderno: [questão 1](../questoes/provas/pgm-porto-velho-2026/prova.md)
+Assinale a opção em que é corretamente citado o método moderno de interpretação constitucional em que o intérprete deve partir do pressuposto de que há uma ordem de valores e um sistema cultural que precedem o texto constitucional, devendo ser tal ordem e tal sistema os objetos de maior de proteção do intérprete, de modo que suas interpretações devem ser feitas a partir de uma visão sistêmica da realidade social, levando em consideração os elementos valorativo, integrativo e sociológico.
 
-Gabarito definitivo: [E](../questoes/provas/pgm-porto-velho-2026/gabarito.md)
+</div>
 
-Tema: método científico-espiritual
+<div class="enunciado">
 
-**Q3720460**
+**A** método tópico-problemático
 
-Prova: PGE/ES 2025
+</div>
 
-No caderno: [questão 1](../questoes/provas/pge-es-2025/prova.md)
+**Errada.** O método **tópico-problemático** (Viehweg) parte do **problema concreto** para a norma, usando *topoi* (lugares comuns de argumentação) como pontos de partida.
 
-Gabarito definitivo: [A](../questoes/provas/pge-es-2025/gabarito.md)
+<div class="enunciado">
 
-Tema: efeito integrador (Canotilho)
+**B** método hermenêutico-concretizador
 
-**Q4174517**
+</div>
 
-Prova: PC/DF Delegado 2026
+**Errada.** O **hermenêutico-concretizador** (Hesse) parte da **norma** para o problema, com destaque para a **pré-compreensão** do intérprete.
 
-No caderno: [item 21](../questoes/provas/pc-df-2026-delegado/prova.md)
+<div class="enunciado">
 
-Gabarito definitivo: [Errado](../questoes/provas/pc-df-2026-delegado/gabarito.md)
+**C** método normativo-estruturante
 
-Tema: efeito integrador × máxima efetividade (o caderno traz a justificativa da banca).
+</div>
 
-**Q2156642**
+**Errada.** O **normativo-estruturante** (Friedrich Müller) distingue texto e norma: a norma resulta do **programa normativo** (texto) e do **âmbito normativo** (realidade).
 
-Prova: AGU Procurador Federal 2023.
+<div class="enunciado">
 
-No caderno: [questão 1](../questoes/provas/agu-2023-procurador-federal/prova.md)
+**D** método jurídico ou hermenêutico clássico
 
-Gabarito definitivo: [A](../questoes/provas/agu-2023-procurador-federal/gabarito.md)
+</div>
 
-Tema: máxima efetividade
+**Errada.** O **jurídico** ou **hermenêutico clássico** (Forsthoff) trata a Constituição como lei e usa os elementos tradicionais de interpretação (gramatical, lógico, histórico, sistemático).
 
-**Q2171936**
+<div class="enunciado">
 
-Prova: AGU PFN 2023
+**E** método científico-espiritual
 
-No caderno: [questão 69](../questoes/provas/agu-2023-procurador-fazenda/prova.md)
+</div>
 
-Gabarito definitivo: [B](../questoes/provas/agu-2023-procurador-fazenda/gabarito.md)
+**Correta.** O **científico-espiritual** (Rudolf Smend) vê a Constituição como expressão de uma **ordem de valores** e de um **sistema cultural**, interpretada de forma sistêmica, com os elementos valorativo, **integrativo** e sociológico. As palavras-chave "valores", "sistema cultural" e "integração" identificam o método.
 
-Tema: primazia da norma mais favorável (*pro persona*).
+<div class="gabarito">
 
-**Q3231078**
+Gabarito: E ([gabarito definitivo](../questoes/provas/pgm-porto-velho-2026/gabarito.md), [caderno](../questoes/provas/pgm-porto-velho-2026/prova.md)).
 
-Prova: PGM Aracaju (edital 2024).
+</div>
 
-No caderno: [item 3](../questoes/provas/pgm-aracaju-2024/prova.md)
+**Q3720460** (PGE-ES 2025, questão 1, múltipla escolha)
 
-Gabarito definitivo: [Errado](../questoes/provas/pgm-aracaju-2024/gabarito.md)
+<div class="enunciado">
 
-Tema: Häberle: sociedade aberta dos intérpretes.
+Acerca dos métodos de interpretação do texto constitucional, assinale a opção correta.
 
-**Q3231079**
+</div>
 
-Prova: PGM Aracaju (edital 2024).
+<div class="enunciado">
 
-No caderno: [item 4](../questoes/provas/pgm-aracaju-2024/prova.md)
+**A** Segundo o princípio do efeito integrador, na resolução dos problemas jurídico-constitucionais, deve-se dar primazia aos critérios que favoreçam a integração política e social, bem como o reforço à unidade política.
 
-Gabarito definitivo: [Errado](../questoes/provas/pgm-aracaju-2024/gabarito.md)
+</div>
 
-Tema: Bachof e normas originárias.
+**Correta.** É a definição de Canotilho do **efeito integrador**: na resolução dos problemas jurídico-constitucionais, deve-se dar primazia aos critérios que favoreçam a **integração política e social** e o **reforço da unidade política**.
 
-**Q3961802**
+<div class="enunciado">
 
-Prova: Câmara de Boa Vista – Procurador (edital 2025).
+**B** Considera-se interpretação autêntica da constituição a que seja realizada pelo legislador ordinário quando este for o mesmo legitimado do poder constituinte.
 
-No caderno: [questão 18](../questoes/provas/camara-boa-vista-2025-procurador/prova.md)
+</div>
 
-Gabarito definitivo: [B (só o item I)](../questoes/provas/camara-boa-vista-2025-procurador/gabarito.md)
+**Errada.** Interpretação **autêntica** é a feita pelo **próprio órgão que editou a norma**. Para a Constituição, seria a do poder constituinte (ou do reformador, por emenda), e não a do legislador ordinário.
 
-Tema: Loewenstein
+<div class="enunciado">
 
-**Q2276534**
+**C** A mutação constitucional é admissível quando favorecer a recondução a um problema normativo exogenético, mas não quando a natureza do problema for endogenética.
 
-Prova: PGE/PA 2023
+</div>
 
-No caderno: [questão 4](../questoes/provas/pge-pa-2023/prova.md)
+**Errada.** A afirmação não corresponde a nenhuma categoria da doutrina sobre mutação. A mutação é a mudança do sentido da norma sem alteração do texto, admitida nos limites do próprio texto.
 
-Gabarito definitivo: [A (só o item I)](../questoes/provas/pge-pa-2023/gabarito.md)
+<div class="enunciado">
 
-Tema: Kelsen; Hesse × Lassalle (item III inverte os autores).
+**D** De acordo com o método normativo-estruturante, há uma solução constitucional, levando-se em conta a norma e o problema, com o primado daquela em relação a este.
 
-**Q3093887**
+</div>
 
-Prova: PGE/PR 2024
+**Errada.** O primado da norma sobre o problema caracteriza o método **hermenêutico-concretizador**. O normativo-estruturante trabalha a relação entre texto (programa normativo) e realidade (âmbito normativo).
 
-No caderno: [questão 1](../questoes/provas/pge-pr-2024/prova.md)
+<div class="enunciado">
 
-Gabarito definitivo: [D](../questoes/provas/pge-pr-2024/gabarito.md)
+**E** As premissas de aplicação do método científico-espiritual são: caráter prático da interpretação constitucional; caráter aberto, fragmentário ou indeterminado da lei constitucional; e preferência pela discussão do problema.
 
-Tema: rigidez: imutabilidade temporária
+</div>
 
-**Q2542351**
+**Errada.** Caráter prático da interpretação, abertura e fragmentariedade da Constituição e preferência pela discussão do problema são premissas do método **tópico-problemático**, e não do científico-espiritual.
 
-Prova: PGM Cuiabá 2024
+<div class="gabarito">
 
-No caderno: [questão 1](../questoes/provas/pgm-cuiaba-2024/prova.md)
+Gabarito: A ([gabarito definitivo](../questoes/provas/pge-es-2025/gabarito.md), [caderno](../questoes/provas/pge-es-2025/prova.md)).
 
-Gabarito definitivo: [A](../questoes/provas/pgm-cuiaba-2024/gabarito.md)
+</div>
 
-Tema: neoconstitucionalismo e jurisdição constitucional.
+**Q4174517** (PC-DF 2026, item 21, Certo/Errado)
 
-**Q2542352**
+<div class="enunciado">
 
-Prova: PGM Cuiabá 2024
+**21** Em atenção ao princípio do efeito integrador, deve-se dar à Constituição o sentido que lhe confira maior eficácia, com vistas à garantia de um sistema unitário de normas e princípios.
 
-No caderno: [questão 2](../questoes/provas/pgm-cuiaba-2024/prova.md)
+</div>
 
-Gabarito definitivo: [C (itens I e II)](../questoes/provas/pgm-cuiaba-2024/gabarito.md)
+<div class="gabarito">
 
-Tema: efeitos das normas de eficácia limitada.
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/pc-df-2026-delegado/gabarito.md), [caderno](../questoes/provas/pc-df-2026-delegado/prova.md)).
 
-**Q2304573**
+</div>
 
-Prova: PGE/SE 2023
+**Comentário.** Item errado, e o caderno do Cebraspe traz a justificativa da banca. O **efeito integrador** manda dar primazia, na solução dos problemas constitucionais, aos critérios que favoreçam a **integração política e social** e o reforço da **unidade política**. O sentido que confere **maior eficácia** à norma é o princípio da **máxima efetividade**, e a ideia de um **sistema unitário** de normas é o princípio da **unidade da Constituição**. O item mistura os três princípios de Canotilho, e as palavras-chave de cada um são a forma de não cair na troca.
 
-No caderno: [questão 11](../questoes/provas/pge-se-2023/prova.md)
+**Q2156642** (AGU, Procurador Federal 2023, questão 1, múltipla escolha)
 
-Gabarito definitivo: [A](../questoes/provas/pge-se-2023/gabarito.md)
+<div class="enunciado">
 
-Tema: mutação contra o texto e fatores reais de poder.
+No campo da hermenêutica constitucional, a via de interpretação que orienta os intérpretes a buscar a maior concretude possível das normas constitucionais, sem lhes alterar o conteúdo, corresponde ao princípio da
 
-**Q2208126**
+</div>
 
-Prova: PGE/RR 2023
+<div class="enunciado">
 
-No caderno: [item 2](../questoes/provas/pge-rr-2023/prova.md)
+**A** máxima efetividade.
 
-Gabarito definitivo: [Errado](../questoes/provas/pge-rr-2023/gabarito.md)
+</div>
 
-Tema: convocação da Constituinte de 1987 (EC 26/1985).
+**Correta.** O princípio da **máxima efetividade** (ou da eficiência, ou da interpretação efetiva) orienta o intérprete a atribuir à norma constitucional o sentido que lhe dê **maior eficácia**, sem alterar seu conteúdo. É especialmente invocado para os direitos fundamentais.
 
-**Q2215616**
+<div class="enunciado">
 
-Prova: MP/BA Promotor 2023
+**B** interpretação conforme a Constituição.
 
-No caderno: [questão 2](../questoes/provas/mpba-2023-promotor/prova.md)
+</div>
 
-Gabarito definitivo: [B](../questoes/provas/mpba-2023-promotor/gabarito.md)
+**Errada.** A **interpretação conforme** se aplica a normas **infraconstitucionais** polissêmicas: entre os sentidos possíveis, escolhe-se o compatível com a Constituição.
 
-Tema: Constituição de 1824 semirrígida.
+<div class="enunciado">
 
-**Q4343981**
+**C** concordância prática ou da harmonização.
 
-Prova: PGE/AL 2026
+</div>
 
-No caderno: [questão 29](../questoes/provas/pge-al-2026/prova.md)
+**Errada.** A **concordância prática** (harmonização) manda coordenar bens constitucionais em conflito, sem sacrificar totalmente nenhum deles.
 
-Gabarito definitivo: [D](../questoes/provas/pge-al-2026/gabarito.md)
+<div class="enunciado">
 
-Tema: revisão constitucional (ADCT, art. 3º).
+**D** proporcionalidade.
 
-**Q3012644**
+</div>
 
-Prova: TCE/PR Auditor jurídico 2024.
+**Errada.** A **proporcionalidade** é critério de controle de restrições a direitos (adequação, necessidade e proporcionalidade em sentido estrito).
 
-No caderno: [questão 60](../questoes/provas/tce-pr-2024-auditor-juridica/prova.md)
+<div class="enunciado">
 
-Gabarito definitivo: [B](../questoes/provas/tce-pr-2024-auditor-juridica/gabarito.md)
+**E** razoabilidade.
 
-Tema: controle de emendas; ADI 7.047 e Ackerman.
+</div>
+
+**Errada.** A **razoabilidade** veda medidas arbitrárias ou desarrazoadas, e não trata da concretude das normas constitucionais.
+
+<div class="gabarito">
+
+Gabarito: A ([gabarito definitivo](../questoes/provas/agu-2023-procurador-federal/gabarito.md), [caderno](../questoes/provas/agu-2023-procurador-federal/prova.md)).
+
+</div>
+
+**Q2171936** (AGU, PFN 2023, questão 69, múltipla escolha)
+
+<div class="enunciado">
+
+Considerando a interpretação do texto constitucional pelo STF e a doutrina acerca desse tema, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** A interpretação ubi eadem ratio, ubi eadem jus (expressão latina que, em português, significa onde há a mesma razão, há o mesmo direito) é técnica de hermenêutica rechaçada pelo STF.
+
+</div>
+
+**Errada.** O STF não rechaça o argumento de que onde há a mesma razão aplica-se o mesmo direito: ele é usado com frequência na aplicação analógica e na extensão de precedentes.
+
+<div class="enunciado">
+
+**B** Os magistrados devem buscar extrair a máxima eficácia das declarações internacionais, observando, internamente, o princípio hermenêutico básico da primazia da norma que se revelar mais favorável à pessoa humana.
+
+</div>
+
+**Correta.** O STF afirma que os magistrados devem extrair a **máxima eficácia das declarações internacionais** de direitos e observar o princípio da **primazia da norma mais favorável à pessoa humana** (*pro homine*), como fez o ministro Celso de Mello em julgados sobre tratados de direitos humanos.
+
+<div class="enunciado">
+
+**C** Os princípios da interpretação constitucional e os jurídico-constitucionais se confundem na hermenêutica ligada ao caráter compromissório do constitucionalismo contemporâneo.
+
+</div>
+
+**Errada.** Princípios de **interpretação** constitucional (instrumentais, como unidade e máxima efetividade) não se confundem com princípios **jurídico-constitucionais** (materiais, como dignidade e igualdade).
+
+<div class="enunciado">
+
+**D** O STF, nas várias oportunidades em que debateu sobre a questão da hermenêutica constitucional aplicada ao tema das imunidades tributárias, afastou a interpretação teleológica do instituto.
+
+</div>
+
+**Errada.** Nas imunidades tributárias o STF adota com frequência a **interpretação teleológica**, como ao estender a imunidade dos livros aos livros eletrônicos (Tema 593).
+
+<div class="enunciado">
+
+**E** A manutenção de decisões das instâncias ordinárias divergentes da interpretação adotada pelo STF não constitui afronta ao princípio da máxima efetividade da norma constitucional.
+
+</div>
+
+**Errada.** O STF entende que manter decisões divergentes da interpretação constitucional por ele fixada **enfraquece a força normativa** da Constituição e afronta a máxima efetividade, razão pela qual afasta a Súmula 343 em matéria constitucional.
+
+<div class="gabarito">
+
+Gabarito: B ([gabarito definitivo](../questoes/provas/agu-2023-procurador-fazenda/gabarito.md), [caderno](../questoes/provas/agu-2023-procurador-fazenda/prova.md)).
+
+</div>
+
+**Q3231078** (PGM Aracaju 2024, item 3, Certo/Errado)
+
+<div class="enunciado">
+
+**3** Conforme a lição de Peter Häberle, a Constituição deve ser vista como um ato isolado e pontual do poder constituinte originário, razão por que a teoria da interpretação constitucional se vincula a uma interpretação a ser realizada por uma sociedade fechada, concentrando-se primariamente na interpretação constitucional dos juízes e nos procedimentos formalizados.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/pgm-aracaju-2024/gabarito.md), [caderno](../questoes/provas/pgm-aracaju-2024/prova.md)).
+
+</div>
+
+**Comentário.** Item errado: é o oposto da tese de **Peter Häberle**. Em *A sociedade aberta dos intérpretes da Constituição*, ele sustenta que a Constituição é um **processo público** e que a interpretação não é monopólio dos juízes nem dos procedimentos formais: todos os que vivem a norma (órgãos estatais, cidadãos, grupos, opinião pública) são seus intérpretes, em uma **sociedade aberta**. A teoria influenciou a admissão do **amicus curiae** e das **audiências públicas** no controle concentrado (Lei 9.868/1999, arts. 7º, § 2º, e 9º, § 1º).
+
+**Q3231079** (PGM Aracaju 2024, item 4, Certo/Errado)
+
+<div class="enunciado">
+
+**4** A teoria de Otto Bachof acerca da existência de hierarquia entre normas da Constituição é plenamente admitida pela jurisprudência do STF, o que se confirma pela possibilidade do controle de constitucionalidade de normas oriundas do poder constituinte de primeiro grau no ordenamento jurídico pátrio.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/pgm-aracaju-2024/gabarito.md), [caderno](../questoes/provas/pgm-aracaju-2024/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. A teoria de **Otto Bachof** das normas constitucionais inconstitucionais **não** é admitida pelo STF, que nega hierarquia entre normas constitucionais **originárias** e não admite controle sobre elas (ADI 815). O controle de constitucionalidade só alcança normas do poder **derivado** (emendas). O item inverte a jurisprudência.
+
+**Q3961802** (Câmara de Boa Vista 2025, questão 18, múltipla escolha)
+
+<div class="enunciado">
+
+A partir do conceito de constituição pelo sentido ontológico de Karl Loewenstein, julgue os próximos itens. I A constituição nominal ou nominativa é aquela incapaz de conformar integralmente o processo político às suas normas, embora tenha pretensão de moldar a realidade. II A constituição normativa é aquela cujas normas são instrumentos para a estabilização e perpetuação do controle do poder político pelos detentores do poder fático, cujo objetivo é apenas legitimar os detentores de poder. III A constituição semântica é respeitada por todos os Poderes, fruto de uma política em que há perfeita sintonia entre o texto constitucional e a conjuntura política e social do Estado. Assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** Nenhum item está certo.
+
+</div>
+
+**Errada.** O item I está certo.
+
+<div class="enunciado">
+
+**B** Apenas o item I está certo.
+
+</div>
+
+**Correta.** Na classificação **ontológica** de Loewenstein, a constituição **normativa** efetivamente rege o processo político; a **nominal** tem a pretensão de conformá-lo, mas não consegue (item I, certo); a **semântica** serve apenas para legitimar e perpetuar o poder de quem já o detém. O item II descreve a constituição semântica, e o III, a normativa.
+
+<div class="enunciado">
+
+**C** Apenas o item III está certo.
+
+</div>
+
+**Errada.** O item III descreve a constituição **normativa**, e não a semântica.
+
+<div class="enunciado">
+
+**D** Apenas os itens I e II estão certos.
+
+</div>
+
+**Errada.** O item II descreve a constituição **semântica**, e não a normativa.
+
+<div class="enunciado">
+
+**E** Apenas os itens II e III estão certos.
+
+</div>
+
+**Errada.** Os itens II e III trocam as definições de normativa e semântica.
+
+<div class="gabarito">
+
+Gabarito: B ([gabarito definitivo](../questoes/provas/camara-boa-vista-2025-procurador/gabarito.md), [caderno](../questoes/provas/camara-boa-vista-2025-procurador/prova.md)).
+
+</div>
+
+**Q2276534** (PGE-PA 2023, questão 4, múltipla escolha)
+
+<div class="enunciado">
+
+Acerca do controle de constitucionalidade e da aplicabilidade, interpretação e mutação das normas constitucionais, julgue os próximos itens. I No Brasil, o poder que os juízes singulares têm de declarar a inconstitucionalidade de uma norma jurídica não é contido, de forma expressa, no texto da Constituição Federal de 1988, sendo resultado de constructo jurisprudencial. II A teoria originária de Kelsen acerca do controle de constitucionalidade preocupa-se, precipuamente, com a preservação da supremacia constitucional, na medida em que reconhece, em regra, a nulidade da norma julgada inconstitucional pelo tribunal constitucional, muito embora tal tribunal possa modular os efeitos de sua decisão no tempo. III Hesse e Lassalle divergem amplamente quanto à força normativa da Constituição. Para o primeiro, a Constituição jurídica jamais poderá impor-se à Constituição real ou transformá-la. Para o segundo, tal prevalência da Constituição jurídica não seria inexorável, mas, para tanto, seria importante a presença de certos pressupostos, entre os quais a vontade humana de cumprir a Constituição. IV É possível afirmar que, quando o direito ignora a realidade, esta se vinga, ignorando o direito. Nesse sentido, dada a premissa de que texto e norma não se confundem, a mutação constitucional seria a solução para o problema da desatualização do texto constitucional frente à práxis social, alterando-se a norma sem a necessidade de alterar-se o texto. Consoante a doutrina de Hesse acerca da mutação constitucional, a referida mutação poderá ocorrer até mesmo contra o texto da norma, o qual não se revelaria, assim, como um limite insuperável da interpretação constitucional. Assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** Apenas o item I está certo.
+
+</div>
+
+**Correta.** Só o item I está certo. **I:** a CF não diz expressamente que o juiz singular pode declarar a inconstitucionalidade de lei; o controle difuso pelo juiz de primeiro grau decorre da tradição de 1891 e da construção jurisprudencial. **II:** Kelsen via a decisão do tribunal constitucional como **anulação**, com efeitos, em regra, **para o futuro** (anulabilidade), e não como reconhecimento de nulidade. **III:** os autores estão trocados: para **Lassalle**, a Constituição escrita sucumbe aos fatores reais de poder; para **Hesse**, ela tem **força normativa**, dependente da "vontade de Constituição". **IV:** para Hesse, o **texto é limite** da mutação constitucional, que não pode ser contra ele.
+
+<div class="enunciado">
+
+**B** Apenas o item II está certo.
+
+</div>
+
+**Errada.** O item II está errado: Kelsen adotava a anulabilidade, e não a nulidade.
+
+<div class="enunciado">
+
+**C** Apenas os itens I e III estão certos.
+
+</div>
+
+**Errada.** O item III inverte as posições de Hesse e Lassalle.
+
+<div class="enunciado">
+
+**D** Apenas os itens II e IV estão certos.
+
+</div>
+
+**Errada.** Os itens II e IV estão errados.
+
+<div class="enunciado">
+
+**E** Apenas os itens III e IV estão certos.
+
+</div>
+
+**Errada.** Os itens III e IV estão errados.
+
+<div class="gabarito">
+
+Gabarito: A ([gabarito definitivo](../questoes/provas/pge-pa-2023/gabarito.md), [caderno](../questoes/provas/pge-pa-2023/prova.md)).
+
+</div>
+
+**Q3093887** (PGE-PR 2024, questão 1, múltipla escolha)
+
+<div class="enunciado">
+
+A respeito da rigidez constitucional, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** A rigidez constitucional decorre da supremacia material e formal das normas constitucionais.
+
+</div>
+
+**Errada.** A relação é inversa: a **rigidez** (processo de alteração mais difícil que o das leis) é que dá origem à **supremacia formal** da Constituição.
+
+<div class="enunciado">
+
+**B** Constituições flexíveis existem apenas em países com alta instabilidade política e jurídica.
+
+</div>
+
+**Errada.** O Reino Unido tem constituição flexível e grande estabilidade política e jurídica.
+
+<div class="enunciado">
+
+**C** São equivalentes os conceitos de constituição escrita e de constituição rígida.
+
+</div>
+
+**Errada.** Escrita e rígida não são sinônimos: pode haver constituição escrita flexível ou semirrígida, como a de 1824.
+
+<div class="enunciado">
+
+**D** É possível haver constituições que sejam imutáveis apenas por determinado prazo.
+
+</div>
+
+**Correta.** A Constituição pode prever **imutabilidade temporária**. A de 1824, por exemplo, só admitia reforma depois de quatro anos de vigência (art. 174).
+
+<div class="enunciado">
+
+**E** A rigidez ou a flexibilidade de uma constituição é característica que atinge necessariamente a integralidade de seu texto normativo.
+
+</div>
+
+**Errada.** A Constituição pode ser **semirrígida**, com uma parte rígida e outra flexível, como a de 1824 (art. 178).
+
+<div class="gabarito">
+
+Gabarito: D ([gabarito definitivo](../questoes/provas/pge-pr-2024/gabarito.md), [caderno](../questoes/provas/pge-pr-2024/prova.md)).
+
+</div>
+
+**Q2542351** (PGM Cuiabá 2024, questão 1, múltipla escolha)
+
+<div class="enunciado">
+
+Em relação ao constitucionalismo, ao neoconstitucionalismo e ao pós-positivismo, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** O neoconstitucionalismo está associado à expansão da jurisdição dos tribunais constitucionais.
+
+</div>
+
+**Correta.** O neoconstitucionalismo está associado à **força normativa** da Constituição e à **expansão da jurisdição constitucional**, com tribunais constitucionais fortes, desde o pós-Segunda Guerra.
+
+<div class="enunciado">
+
+**B** O neoconstitucionalismo surgiu como movimento doutrinário no início do século XVIII.
+
+</div>
+
+**Errada.** O neoconstitucionalismo surge depois da **Segunda Guerra Mundial**, no século XX. No século XVIII está o constitucionalismo moderno (revoluções americana e francesa).
+
+<div class="enunciado">
+
+**C** Não há constitucionalismo sem constituição escrita e formal.
+
+</div>
+
+**Errada.** Há constitucionalismo sem constituição escrita, como o do **Reino Unido**.
+
+<div class="enunciado">
+
+**D** Na perspectiva do pós-positivismo, o elemento ético é irrelevante na consideração do direito.
+
+</div>
+
+**Errada.** O pós-positivismo **reaproxima direito e ética**, com a normatividade dos princípios.
+
+<div class="enunciado">
+
+**E** O neoconstitucionalismo defende uma interpretação constitucional dogmática e formal.
+
+</div>
+
+**Errada.** O neoconstitucionalismo valoriza os **princípios**, a **ponderação** e a argumentação, e não uma interpretação dogmática e formal.
+
+<div class="gabarito">
+
+Gabarito: A ([gabarito definitivo](../questoes/provas/pgm-cuiaba-2024/gabarito.md), [caderno](../questoes/provas/pgm-cuiaba-2024/prova.md)).
+
+</div>
+
+**Q2542352** (PGM Cuiabá 2024, questão 2, múltipla escolha)
+
+<div class="enunciado">
+
+Acerca da aplicabilidade das normas constitucionais, julgue os itens a seguir. I As normas de eficácia limitada podem produzir determinados efeitos, como a não recepção de normas pré-constitucionais incompatíveis. II As normas de eficácia limitada, ainda que não regulamentadas, influem na interpretação das normas infraconstitucionais. III As normas de eficácia contida são desprovidas de eficácia até que lei as regulamente. IV As normas de eficácia plena são próprias do campo dos direitos fundamentais, em que se mostram capazes de produzir todos os efeitos almejados pelo legislador constituinte. Assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** Apenas o item I está certo.
+
+</div>
+
+**Errada.** O item II também está certo.
+
+<div class="enunciado">
+
+**B** Apenas o item IV está certo.
+
+</div>
+
+**Errada.** O item IV está errado.
+
+<div class="enunciado">
+
+**C** Apenas os itens I e II estão certos.
+
+</div>
+
+**Correta.** **I** e **II** estão certos: mesmo sem regulamentação, a norma de eficácia **limitada** produz efeitos, como impedir a recepção de normas anteriores incompatíveis e orientar a interpretação das leis. **III** está errado: a norma de eficácia **contida** tem aplicabilidade imediata e produz todos os efeitos até que a lei a restrinja. **IV** está errado: normas de eficácia plena existem em toda a Constituição, e não só no campo dos direitos fundamentais.
+
+<div class="enunciado">
+
+**D** Apenas os itens II e III estão certos.
+
+</div>
+
+**Errada.** O item III está errado.
+
+<div class="enunciado">
+
+**E** Apenas os itens III e IV estão certos.
+
+</div>
+
+**Errada.** Os itens III e IV estão errados.
+
+<div class="gabarito">
+
+Gabarito: C ([gabarito definitivo](../questoes/provas/pgm-cuiaba-2024/gabarito.md), [caderno](../questoes/provas/pgm-cuiaba-2024/prova.md)).
+
+</div>
+
+**Q2304573** (PGE-SE 2023, questão 11, múltipla escolha)
+
+<div class="enunciado">
+
+A respeito da normatividade constitucional, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** O reconhecimento de mutações constitucionais contrárias ao texto da Constituição a torna excessivamente dependente dos fatores reais de poder.
+
+</div>
+
+**Correta.** Admitir mutações **contrárias ao texto** submeteria a Constituição aos **fatores reais de poder** (Lassalle), negando a sua força normativa (Hesse). Por isso a doutrina majoritária só admite mutação nos limites do texto.
+
+<div class="enunciado">
+
+**B** A norma constitucional tem seu texto expresso na Constituição.
+
+</div>
+
+**Errada.** Texto e norma não se confundem: há normas constitucionais **implícitas**, extraídas por interpretação, como a proporcionalidade.
+
+<div class="enunciado">
+
+**C** A repristinação constitucional ou constitucionalidade superveniente é acolhida pelo ordenamento jurídico brasileiro.
+
+</div>
+
+**Errada.** O STF **não** acolhe a constitucionalidade superveniente: lei inconstitucional na origem não se convalida com a mudança da Constituição.
+
+<div class="enunciado">
+
+**D** A teoria positivista rejeita a hipótese de lacunas constitucionais.
+
+</div>
+
+**Errada.** As principais vertentes positivistas (Bobbio, Hart) reconhecem **lacunas** e preveem meios de integração. A tese da completude absoluta do ordenamento não é a do positivismo em geral.
+
+<div class="enunciado">
+
+**E** O Poder Judiciário monopoliza a competência para interpretar as normas constitucionais.
+
+</div>
+
+**Errada.** O Judiciário dá a última palavra, mas não monopoliza a interpretação constitucional: Legislativo, Executivo e a sociedade também interpretam a Constituição (Häberle).
+
+<div class="gabarito">
+
+Gabarito: A ([gabarito definitivo](../questoes/provas/pge-se-2023/gabarito.md), [caderno](../questoes/provas/pge-se-2023/prova.md)).
+
+</div>
+
+**Q2208126** (PGE-RR 2023, item 2, Certo/Errado)
+
+<div class="enunciado">
+
+**2** A Assembleia Nacional Constituinte de 1987-1988, no que se refere à forma de convocação, seguiu modelo ortodoxo, por haver sido convocada em ato jurídico autônomo, inovador, desconectado da ordem jurídica pretérita.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/pge-rr-2023/gabarito.md), [caderno](../questoes/provas/pge-rr-2023/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. A Assembleia Nacional Constituinte de 1987–1988 foi convocada pela **Emenda Constitucional 26/1985**, isto é, por **emenda à Constituição anterior** (de 1967/1969), dentro da ordem jurídica vigente. Por isso a doutrina chama a convocação de **heterodoxa** ou atípica: o poder originário foi chamado por um ato do poder derivado. O modelo **ortodoxo** seria a convocação por ato autônomo, desconectado da ordem anterior, como ocorre nas rupturas revolucionárias.
+
+**Q2215616** (MP-BA 2023, questão 2, múltipla escolha)
+
+<div class="enunciado">
+
+Acerca da história das constituições brasileiras, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** A Emenda Constitucional n.º 1/1969, que alterou profundamente a Constituição de 1967, resultou de assembleia constituinte composta por parlamentares indicados pelo regime militar autoritário da época.
+
+</div>
+
+**Errada.** A EC 1/1969 foi editada pela **junta militar** (os ministros da Marinha, do Exército e da Aeronáutica), com base no AI-5, e não por assembleia constituinte.
+
+<div class="enunciado">
+
+**B** O Brasil já teve uma Constituição considerada semirrígida, a de 1824, pois parte de suas normas podia ser alterada por leis infraconstitucionais.
+
+</div>
+
+**Correta.** A Constituição de **1824** era **semirrígida**: só o que dizia respeito aos limites e às atribuições dos poderes e aos direitos políticos e individuais exigia o procedimento especial; o resto podia ser alterado por lei ordinária (art. 178).
+
+<div class="enunciado">
+
+**C** A forma de convocação da assembleia nacional constituinte de 1987 foi juridicamente atípica, porque nasceu de um decreto do então presidente da República.
+
+</div>
+
+**Errada.** A convocação foi feita pela **EC 26/1985**, e não por decreto presidencial. A atipicidade está em ter sido convocada por emenda.
+
+<div class="enunciado">
+
+**D** A primeira assembleia constituinte a produzir um texto constitucional adotado no Brasil foi a de 1823.
+
+</div>
+
+**Errada.** A Constituinte de 1823 foi **dissolvida** por D. Pedro I, que **outorgou** a Constituição de 1824. A primeira constituinte a produzir texto adotado foi a de 1890–1891.
+
+<div class="enunciado">
+
+**E** Apesar de outorgada e à parte desse aspecto, a Constituição de 1937 é considerada, em linhas gerais, uma carta democrática.
+
+</div>
+
+**Errada.** A Constituição de 1937 ("Polaca") era **autoritária**, base do Estado Novo, e não democrática.
+
+<div class="gabarito">
+
+Gabarito: B ([gabarito definitivo](../questoes/provas/mpba-2023-promotor/gabarito.md), [caderno](../questoes/provas/mpba-2023-promotor/prova.md)).
+
+</div>
+
+**Q4343981** (PGE-AL 2026, questão 29, múltipla escolha)
+
+<div class="enunciado">
+
+De acordo com a Constituição Federal de 1988 (CF) e a jurisprudência do STF, a revisão constitucional prevista no art. 3.º do Ato das Disposições Constitucionais Transitórias (ADCT) deveria ocorrer, após cinco anos da promulgação da CF,
+
+</div>
+
+<div class="enunciado">
+
+**A** mais de uma vez, mediante aprovação de três quintos dos membros de cada casa do Congresso Nacional.
+
+</div>
+
+**Errada.** A revisão foi feita **uma única vez** e com quórum de **maioria absoluta** em sessão unicameral. Três quintos em cada casa é o quórum da emenda do art. 60.
+
+<div class="enunciado">
+
+**B** mais de uma vez, mediante aprovação da maioria absoluta dos membros do Congresso Nacional, reunidos em sessão unicameral.
+
+</div>
+
+**Errada.** O quórum e a sessão unicameral estão certos, mas a revisão não podia ocorrer mais de uma vez.
+
+<div class="enunciado">
+
+**C** mais de uma vez, mediante aprovação da maioria absoluta dos membros de cada casa do Congresso Nacional, em sessões separadas.
+
+</div>
+
+**Errada.** A revisão não era repetível e a votação era em **sessão unicameral**, não em sessões separadas.
+
+<div class="enunciado">
+
+**D** uma única vez, mediante aprovação da maioria absoluta dos membros do Congresso Nacional, reunidos em sessão unicameral.
+
+</div>
+
+**Correta.** O art. 3º do ADCT previa a revisão após cinco anos da promulgação, pelo voto da **maioria absoluta** dos membros do Congresso Nacional, em **sessão unicameral**. O STF entendeu que ela tinha eficácia exaurida com sua realização, em **uma única vez** (1993–1994, que produziu as seis emendas constitucionais de revisão), e não pode ser renovada.
+
+<div class="enunciado">
+
+**E** uma única vez, mediante aprovação da maioria absoluta dos membros de cada casa do Congresso Nacional, em sessões separadas.
+
+</div>
+
+**Errada.** A votação era em sessão unicameral, e não em cada casa separadamente.
+
+<div class="gabarito">
+
+Gabarito: D ([gabarito definitivo](../questoes/provas/pge-al-2026/gabarito.md), [caderno](../questoes/provas/pge-al-2026/prova.md)).
+
+</div>
+
+**Q3012644** (TCE-PR 2024 (auditor, área jurídica), questão 60, múltipla escolha)
+
+<div class="enunciado">
+
+Conforme jurisprudência do STF, “o exercício do poder constituinte de maneira legítima precisa estar acorde ao pensamento social vigente ao momento em que as alterações constitucionais são processadas. Esta é, em verdade, umas das implicações da teoria dos ‘momentos constitucionais’, desenvolvida por Bruce Ackerman” (STF, Tribunal Pleno, ADI n.º 7.047/DF, relator ministro Luiz Fux, julgamento em 1.º/12/2023, DJe-s/n.º, divulgação em 18/12/2023, publicação em 19/12/2023). No que se refere ao poder constituinte, o STF entende que
+
+</div>
+
+<div class="enunciado">
+
+**A** os estados-membros, ao editarem as respectivas constituições, não estão condicionados aos limites impostos pela Constituição Federal, pois atuam como poder constituinte originário.
+
+</div>
+
+**Errada.** Os estados exercem o poder constituinte **derivado decorrente**, limitado pela Constituição Federal (art. 25 e ADCT, art. 11), e não o originário.
+
+<div class="enunciado">
+
+**B** é cabível o controle jurisdicional da constitucionalidade de emendas constitucionais, observadas as limitações formais e materiais impostas pelo constituinte originário.
+
+</div>
+
+**Correta.** O STF admite o controle de constitucionalidade de **emendas**, observadas as limitações **formais** (procedimento do art. 60) e **materiais** (cláusulas pétreas) impostas pelo constituinte originário. Na ADI 7.047, citada no enunciado, examinou emendas sobre precatórios à luz dessas limitações.
+
+<div class="enunciado">
+
+**C** o poder constituinte originário não está sujeito a limitação normativa formal, mas sim apenas a limitação normativa material.
+
+</div>
+
+**Errada.** O poder originário não está sujeito a limitação normativa, nem formal nem material.
+
+<div class="enunciado">
+
+**D** é vedado ao poder constituinte derivado alterar, por meio de emendas constitucionais, as chamadas cláusulas pétreas.
+
+</div>
+
+**Errada.** O que se veda é a emenda **tendente a abolir** as cláusulas pétreas (art. 60, § 4º). Alterações que não as atinjam no núcleo essencial são possíveis.
+
+<div class="enunciado">
+
+**E** não se admite o controle de constitucionalidade de emendas constitucionais.
+
+</div>
+
+**Errada.** O controle de constitucionalidade de emendas é admitido desde a ADI 939.
+
+<div class="gabarito">
+
+Gabarito: B ([gabarito definitivo](../questoes/provas/tce-pr-2024-auditor-juridica/gabarito.md), [caderno](../questoes/provas/tce-pr-2024-auditor-juridica/prova.md)).
+
+</div>
 
 ---
 
