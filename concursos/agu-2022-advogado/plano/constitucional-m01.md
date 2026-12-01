@@ -508,7 +508,7 @@ Palavras que denunciam o método na prova: "direito comparado", "sociedade abert
 
 Mais: interpretação conforme a Constituição (técnica de decisão, Lei 9.868/1999, art. 28, parágrafo único), presunção de constitucionalidade das leis e proporcionalidade ou razoabilidade.
 
-**Questões comentadas**
+**Questão que o bloco de conceitos cobra (AGU 2023, questão 4).** A questão e o comentário de cada alternativa estão transcritos abaixo; o gabarito é a letra C.
 
 **Q2134170** (2023, questão 4, múltipla escolha)
 
@@ -581,6 +581,8 @@ Gabarito: C, científico-espiritual. A letra é a da prova oficial; no Qconcurso
 </div>
 
 **Como estudar:** decore as palavras que denunciam cada método, listadas acima. O Cebraspe tende a cobrar o método a partir de uma citação doutrinária sem nomear o autor.
+
+**Questões comentadas**
 
 **Q248559** (2012, item 28, Certo/Errado)
 
