@@ -262,6 +262,60 @@ CF, art. 17
 
 > Art. 17. É livre a criação, fusão, incorporação e extinção de partidos políticos, resguardados a soberania nacional, o regime democrático, o pluripartidarismo, os direitos fundamentais da pessoa humana e observados os seguintes preceitos: Regulamento
 
+**Q3044156** (FGV, Prefeitura de Vitória 2024, questão 8, múltipla escolha)
+
+<div class="enunciado">
+
+Nas eleições para a Câmara dos Deputados, o Partido Político Alfa elegeu Deputados Federais em oito unidades da federação, somente obtendo votos válidos nessas unidades; o Partido Político Beta elegeu quinze Deputados Federais e recebeu 2% (dois por cento) dos votos válidos; e o Partido Político Sigma elegeu vinte Deputados Federais, por vinte Estados distintos, recebendo 1% (um por cento) dos votos válidos em cada um deles. À luz da sistemática constitucional afeta à cláusula de desempenho dos partidos políticos, e a partir dos dados fornecidos, é correto afirmar, em relação a Alfa, Beta e Sigma, que, observado o eventual preenchimento de outros requisitos constitucionais,
+
+</div>
+
+<div class="enunciado">
+
+**A** todos podem preenchê-la.
+
+</div>
+
+**Errada.** O Partido Alfa não preenche a cláusula: elegeu deputados em apenas oito unidades da Federação, menos de um terço delas (nove das 27).
+
+<div class="enunciado">
+
+**B** apenas o Partido Político Alfa pode preenchê-la.
+
+</div>
+
+**Errada.** Alfa é justamente o partido que não atinge a distribuição mínima por um terço das unidades da Federação.
+
+<div class="enunciado">
+
+**C** apenas o Partido Político Beta pode preenchê-la.
+
+</div>
+
+**Errada.** Sigma também preenche a cláusula, pelo número de deputados eleitos em mais de um terço das unidades.
+
+<div class="enunciado">
+
+**D** apenas os Partidos Políticos Alfa e Sigma podem preenchê-la.
+
+</div>
+
+**Errada.** Alfa não preenche; Beta preenche.
+
+<div class="enunciado">
+
+**E** apenas os Partidos Políticos Beta e Sigma podem preenchê-la.
+
+</div>
+
+**Correta.** A cláusula de desempenho do art. 17, § 3º (EC 97/2017) dá acesso ao fundo partidário e ao tempo gratuito de rádio e TV ao partido que obtiver, nas eleições para a Câmara, **3% dos votos válidos** distribuídos em pelo menos um terço das unidades da Federação, com no mínimo 2% em cada uma (inciso I), **ou** que eleger pelo menos **quinze deputados federais** distribuídos em pelo menos um terço das unidades (inciso II). **Sigma** elegeu vinte deputados em vinte estados e preenche o inciso II. **Beta** elegeu quinze deputados e a banca o considerou dentro do inciso II, embora o enunciado não detalhe a distribuição. **Alfa** elegeu deputados em só oito unidades, menos de um terço, e fica de fora. Os percentuais e números são aplicados de forma gradual até 2030 (EC 97/2017, art. 3º).
+
+<div class="gabarito">
+
+Gabarito: E ([gabarito definitivo](../questoes/provas/fgv-pmvitoria-2024-procurador/gabarito.md), [caderno](../questoes/provas/fgv-pmvitoria-2024-procurador/prova.md)).
+
+</div>
+
 **Condutas vedadas aos agentes públicos**
 
 Lei 9.504/1997, art. 73
@@ -348,6 +402,8 @@ Q2548279 (PGM Mossoró 2024, item 2) – soberania popular e sufrágio. **Gabari
 Q2461733 (PGM Cachoeiro de Itapemirim 2024, item 47) – soberania popular e sufrágio. **Gabarito: Certo**
 
 Q3231084 (PGM Aracaju 2024, item 9) – condições de elegibilidade. **Gabarito: Errado**
+
+Q3044156 (FGV, Prefeitura de Vitória 2024, questão 8) – partidos políticos. **Gabarito: E**
 
 ---
 
