@@ -452,6 +452,60 @@ CF, art. 25
 
 > Art. 25. Os Estados organizam-se e regem-se pelas Constituições e leis que adotarem, observados os princípios desta Constituição.
 
+**Q4142602** (PGM Porto Velho 2026, questão 4, múltipla escolha)
+
+<div class="enunciado">
+
+Acerca da organização do Estado, assinale a opção correta, considerando, no que couber, a jurisprudência do STF.
+
+</div>
+
+<div class="enunciado">
+
+**A** Os territórios reger-se-ão por lei orgânica, votada em dois turnos com interstício mínimo de dez dias, e aprovada por dois terços da casa legislativa, sendo vedada sua divisão em municípios.
+
+</div>
+
+**Errada.** A organização administrativa e judiciária dos Territórios é disposta em **lei federal** (art. 33), e os Territórios **podem** ser divididos em municípios (art. 33, § 1º).
+
+<div class="enunciado">
+
+**B** Lei estadual pode estabelecer a presença obrigatória de representante da Ordem dos Advogados do Brasil na composição de corregedoria tributária de controle externo da respectiva unidade da Federação.
+
+</div>
+
+**Errada.** O STF declara inconstitucional a lei estadual que impõe a presença de representante da OAB em órgãos de controle da administração estadual: interfere na organização administrativa do Executivo e não tem amparo constitucional.
+
+<div class="enunciado">
+
+**C** É constitucional lei municipal que determine a obrigatoriedade de equipar os ônibus utilizados no serviço público de transporte coletivo com dispositivos redutores de estresse para motoristas e cobradores.
+
+</div>
+
+**Errada.** O STF entende que normas sobre equipamentos obrigatórios em veículos de transporte invadem a competência privativa da União para legislar sobre **trânsito e transporte** (art. 22, XI).
+
+<div class="enunciado">
+
+**D** Lei federal que permita que os estados e o Distrito Federal sejam demandados fora de seus respectivos limites territoriais é inconstitucional, pois desconsidera a prerrogativa constitucional de auto-organização dos referidos entes.
+
+</div>
+
+**Correta.** O STF considerou inconstitucional permitir que estados e DF sejam demandados fora de seus limites territoriais (CPC, arts. 46, § 5º, e 52, parágrafo único, na ADI 5.737 e na ADI 5.492): a regra fere a autonomia e a auto-organização dos entes, que se estruturam no seu território.
+
+<div class="enunciado">
+
+**E** A vocação sucessória dos cargos de prefeito e vice-prefeito deve atender à previsão constitucional federal e estadual, haja vista a necessária simetria constitucional. CEBRASPE – PREF. PORTO VELHO– Edital: 2026
+
+</div>
+
+**Errada.** A sucessão do prefeito e do vice é matéria de **autonomia municipal**, regulada na lei orgânica, e a Constituição estadual não pode discipliná-la a título de simetria.
+
+<div class="gabarito">
+
+Gabarito: D ([gabarito definitivo](../questoes/provas/pgm-porto-velho-2026/gabarito.md), [caderno](../questoes/provas/pgm-porto-velho-2026/prova.md)).
+
+</div>
+
 **Bens dos estados**
 
 CF, art. 26
@@ -644,6 +698,60 @@ CF, art. 29
 >
 > XIV - perda do mandato do Prefeito, nos termos do art. 28, parágrafo único.
 
+**Q2548283** (PGM Mossoró 2024, item 6, Certo/Errado)
+
+<div class="enunciado">
+
+Em relação aos municípios e à administração pública, julgue os itens que se seguem.
+
+**6** À parte discussões terminológicas, a auto-organização e o autogoverno são elementos essenciais da autonomia municipal estabelecidos na Constituição Federal de 1988.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/pgm-mossoro-2024-procurador/gabarito.md), [caderno](../questoes/provas/pgm-mossoro-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. A autonomia municipal tem quatro elementos que a doutrina identifica na CF: **auto-organização** (o município se rege por **lei orgânica**, votada em dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços da câmara, art. 29, *caput*), **autogoverno** (eleição de prefeito, vice e vereadores, art. 29, I e II), **autolegislação** (competência para legislar sobre interesse local, art. 30, I) e **autoadministração** (art. 30, III a IX). A ressalva das "discussões terminológicas" alude ao debate sobre se o município tem poder constituinte decorrente, que a maioria nega.
+
+**Q2516381** (Câmara de Maceió 2024, item 94, Certo/Errado)
+
+<div class="enunciado">
+
+A respeito da autonomia municipal, da intervenção de estados em municípios, do governo, da competência e da responsabilidade nos municípios, julgue os itens a seguir.
+
+**94** O poder de criar leis sobre a própria organização não diz respeito à autonomia municipal, pois depende da repartição constitucional de competências.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/camara-maceio-2024-procurador/gabarito.md), [caderno](../questoes/provas/camara-maceio-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. O poder de editar leis sobre a **própria organização** é a **auto-organização**, que integra o núcleo da autonomia municipal: o município se rege por **lei orgânica** própria (art. 29). É verdade que essa lei orgânica observa a CF e a Constituição estadual, mas isso limita a autonomia, não a nega. O item usa a repartição de competências como argumento para afastar a autonomia, quando, na verdade, é a própria CF que a assegura.
+
+**Q2516378** (Câmara de Maceió 2024, item 91, Certo/Errado)
+
+<div class="enunciado">
+
+Acerca da organização municipal brasileira, julgue os itens seguintes.
+
+**91** A limitação imposta ao chefe do Poder Executivo municipal no que tange à competência de expedir decretos é norma aplicável aos municípios em razão do princípio da simetria.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/camara-maceio-2024-procurador/gabarito.md), [caderno](../questoes/provas/camara-maceio-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. Pelo **princípio da simetria**, as regras básicas do modelo federal de separação dos poderes se aplicam a estados e municípios. A limitação do art. 84, VI, que só permite ao Presidente dispor por decreto sobre a organização e o funcionamento da administração quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos, vale também para o **prefeito**. A criação de órgãos e o aumento de despesa continuam dependendo de lei municipal.
+
 **Competências dos municípios**
 
 CF, art. 30
@@ -697,6 +805,42 @@ CF, art. 31
 CF, art. 32
 
 > Art. 32. O Distrito Federal, vedada sua divisão em Municípios, reger- se-á por lei orgânica, votada em dois turnos com interstício mínimo de dez dias, e aprovada por dois terços da Câmara Legislativa, que a promulgará, atendidos os princípios estabelecidos nesta Constituição.
+
+**Q3113263** (TC-DF 2024, item 31, Certo/Errado)
+
+<div class="enunciado">
+
+Em relação às disposições constitucionais acerca do Distrito Federal (DF) e ao cabimento de ação direta de inconstitucionalidade (ADI) contra suas leis, julgue os itens a seguir.
+
+**31** Ao DF são atribuídas as competências legislativas reservadas aos estados e aos municípios, cabendo-lhe exercer, em seu território, todas as competências que não lhe sejam vedadas pela Constituição Federal de 1988. JUSTIFICATIVA - Certo. Constituição Federal de 1988: “Art. 32 (...) § 1.º Ao Distrito Federal são atribuídas as competências legislativas reservadas aos estados e municípios.”.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/tcdf-2024-procurador/gabarito.md), [caderno](../questoes/provas/tcdf-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. Ao Distrito Federal são atribuídas as **competências legislativas reservadas aos estados e aos municípios** (art. 32, § 1º), porque ele não pode ser dividido em municípios (art. 32, *caput*). Como os estados, o DF tem a competência **residual**: pode exercer tudo o que não lhe for vedado pela Constituição (art. 25, § 1º, aplicado ao DF). As exceções importantes: a União organiza e mantém o Poder Judiciário, o Ministério Público, a Defensoria Pública do DF e as polícias civil, penal e militar e o corpo de bombeiros militar do DF (art. 21, XIII e XIV), e a lei federal dispõe sobre a utilização dessas polícias pelo governo distrital (art. 32, § 4º).
+
+**Q3113267** (TC-DF 2024, item 35, Certo/Errado)
+
+<div class="enunciado">
+
+Em relação às disposições constitucionais acerca do Distrito Federal (DF) e ao cabimento de ação direta de inconstitucionalidade (ADI) contra suas leis, julgue os itens a seguir.
+
+**35** Admite-se que o DF, por meio de lei distrital, estabeleça os casos em que suas disponibilidades de caixa poderão ser depositadas em instituições privadas. JUSTIFICATIVA - Errado. Em consonância com o art. 164, § 3.º, da CF, não se admite que o DF, por meio de lei distrital, estabeleça os casos em que suas disponibilidades de caixa poderão ser depositadas em instituições privadas, devendo, tal previsão constar de lei federal, a ser editada pelo Congresso Nacional.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/tcdf-2024-procurador/gabarito.md), [caderno](../questoes/provas/tcdf-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. As disponibilidades de caixa dos estados, do DF e dos municípios devem ser depositadas em **instituições financeiras oficiais**, ressalvados os casos previstos em lei (art. 164, § 3º). Segundo o STF, a lei que pode prever exceções é **lei federal de caráter nacional**, porque a matéria envolve o sistema financeiro e normas gerais de finanças públicas. O ente federado não pode, por lei própria, autorizar o depósito em instituições privadas.
 
 **Territórios**
 
@@ -770,6 +914,114 @@ CF, art. 35
 >
 > IV - o Tribunal de Justiça der provimento a representação para assegurar a observância de princípios indicados na Constituição Estadual, ou para prover a execução de lei, de ordem ou de decisão judicial.
 
+**Q2371811** (PGM Camaçari 2024, questão 1, múltipla escolha)
+
+<div class="enunciado">
+
+De forma expressa, a Constituição Federal de 1988 (CF) permite, excepcionalmente, a intervenção dos estados em seus municípios
+
+</div>
+
+<div class="enunciado">
+
+**A** para assegurar a observância de princípios indicados na respectiva Constituição estadual.
+
+</div>
+
+**Errada.** A hipótese existe (art. 35, IV), mas não é intervenção espontânea do estado: depende de o **tribunal de justiça dar provimento a representação** para assegurar a observância dos princípios da Constituição estadual. A alternativa omite essa condição.
+
+<div class="enunciado">
+
+**B** para pôr termo a grave comprometimento da ordem pública.
+
+</div>
+
+**Errada.** Pôr termo a grave comprometimento da ordem pública é hipótese de intervenção **federal** nos estados (art. 34, III), e não está no art. 35.
+
+<div class="enunciado">
+
+**C** para garantir o livre exercício de qualquer dos Poderes nas unidades da Federação.
+
+</div>
+
+**Errada.** Garantir o livre exercício dos Poderes é hipótese de intervenção **federal** (art. 34, IV).
+
+<div class="enunciado">
+
+**D** para reorganizar as finanças da unidade da Federação.
+
+</div>
+
+**Errada.** Reorganizar as finanças é hipótese de intervenção **federal** (art. 34, V).
+
+<div class="enunciado">
+
+**E** quando não ocorrer a aplicação do mínimo exigido da receita municipal na manutenção e no desenvolvimento do ensino.
+
+</div>
+
+**Correta.** Art. 35, III: o estado pode intervir no município quando não tiver sido aplicado o mínimo exigido da receita municipal na **manutenção e desenvolvimento do ensino** e nas ações e serviços públicos de saúde.
+
+<div class="gabarito">
+
+Gabarito: E ([gabarito definitivo](../questoes/provas/pgm-camacari-2024-procurador/gabarito.md), [caderno](../questoes/provas/pgm-camacari-2024-procurador/prova.md)).
+
+</div>
+
+**Q2385820** (PGE-RN 2024, questão 4, múltipla escolha)
+
+<div class="enunciado">
+
+O município X sofreu intervenção estadual por ter deixado de pagar, sem motivo de força maior, por dois anos consecutivos, em diferentes gestões, a dívida fundada. Entretanto, a Constituição estadual apenas autoriza a intervenção nos casos em que o inadimplemento não esteja vinculado à gestão anterior. Nessa situação hipotética, a intervenção estadual é
+
+</div>
+
+<div class="enunciado">
+
+**A** constitucional, pois é possível a intervenção estadual no município por qualquer dívida.
+
+</div>
+
+**Errada.** A intervenção por dívida exige **dívida fundada** não paga por **dois anos consecutivos**, sem motivo de força maior (art. 35, I). Não é qualquer dívida.
+
+<div class="enunciado">
+
+**B** inconstitucional, cabendo ao constituinte estadual restringir a intervenção no município.
+
+</div>
+
+**Errada.** As hipóteses do art. 35 são **taxativas** e de observância obrigatória: a Constituição estadual não pode ampliá-las nem restringi-las.
+
+<div class="enunciado">
+
+**C** inconstitucional, pois é indevida a intervenção estadual em município por falta de pagamento de dívida fundada.
+
+</div>
+
+**Errada.** A falta de pagamento da dívida fundada é justamente a primeira hipótese do art. 35.
+
+<div class="enunciado">
+
+**D** inconstitucional, pois é indevida a intervenção estadual em município por falta de pagamento de qualquer dívida.
+
+</div>
+
+**Errada.** O art. 35, I, admite a intervenção pelo não pagamento da dívida fundada.
+
+<div class="enunciado">
+
+**E** constitucional, não cabendo ao constituinte estadual restringir a intervenção no município.
+
+</div>
+
+**Correta.** Configurada a hipótese do art. 35, I (dívida fundada não paga por dois anos consecutivos, sem força maior), a intervenção é constitucional, pouco importando a mudança de gestão. A restrição da Constituição estadual é inválida, porque o rol é fixado pela CF.
+
+<div class="gabarito">
+
+Gabarito: E ([gabarito definitivo](../questoes/provas/pge-rn-2024-procurador/gabarito.md), [caderno](../questoes/provas/pge-rn-2024-procurador/prova.md)).
+
+</div>
+
 **Decretação da intervenção**
 
 CF, art. 36
@@ -782,6 +1034,42 @@ CF, art. 36
 >
 > III - de provimento, pelo Supremo Tribunal Federal, de representação do Procurador-Geral da República, na hipótese do art. 34, VII, e no caso de recusa à execução de lei federal.
 
+
+**Q2516304** (Câmara de Maceió 2024, item 17, Certo/Errado)
+
+<div class="enunciado">
+
+Acerca da intervenção federal nos estados e da decretação dos estados de defesa e de sítio, julgue os itens seguintes.
+
+**17** A intervenção federal pode ser decretada para garantir o livre exercício do Poder Judiciário nas unidades da Federação, hipótese em que é demandada requisição do Supremo Tribunal Federal (STF).
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/camara-maceio-2024-procurador/gabarito.md), [caderno](../questoes/provas/camara-maceio-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. A intervenção para garantir o **livre exercício de qualquer dos Poderes** (art. 34, IV) depende de **solicitação** do Poder Legislativo ou Executivo coacto ou impedido, ou de **requisição do STF**, se a coação for exercida contra o **Poder Judiciário** (art. 36, I). Na requisição, o Presidente da República está vinculado: deve decretar a intervenção. Na solicitação, a decisão é discricionária.
+
+**Q2516305** (Câmara de Maceió 2024, item 18, Certo/Errado)
+
+<div class="enunciado">
+
+Acerca da intervenção federal nos estados e da decretação dos estados de defesa e de sítio, julgue os itens seguintes.
+
+**18** O decreto de intervenção da União nos estados deve ser submetido à apreciação do Congresso Nacional no prazo de vinte e quatro horas.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/camara-maceio-2024-procurador/gabarito.md), [caderno](../questoes/provas/camara-maceio-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. O decreto de intervenção, que especifica a amplitude, o prazo e as condições de execução e, se couber, nomeia o interventor, é submetido à apreciação do **Congresso Nacional** (ou da assembleia legislativa, na intervenção estadual) **no prazo de vinte e quatro horas** (art. 36, § 1º). Se o Congresso não estiver funcionando, é convocado extraordinariamente no mesmo prazo (§ 2º). A apreciação é **dispensada** nos casos do art. 34, VI e VII, e do art. 35, IV, quando o decreto se limitar a suspender a execução do ato impugnado (§ 3º).
 
 **Súmulas e teses:**
 
@@ -822,6 +1110,26 @@ Q32878 (2009) – subdivisão × desmembramento de estados.
 Q32879 (2009) – suspensão da eficácia de lei estadual por norma geral superveniente.
 
 Q248570 (2012) – leis estaduais em matérias de competência concorrente.
+
+Q4142602 (PGM Porto Velho 2026, questão 4) – organização dos estados. **Gabarito: D**
+
+Q3113263 (TC-DF 2024, item 31) – distrito Federal. **Gabarito: Certo**
+
+Q3113267 (TC-DF 2024, item 35) – distrito Federal. **Gabarito: Errado**
+
+Q2548283 (PGM Mossoró 2024, item 6) – lei orgânica do município. **Gabarito: Certo**
+
+Q2516381 (Câmara de Maceió 2024, item 94) – lei orgânica do município. **Gabarito: Errado**
+
+Q2516378 (Câmara de Maceió 2024, item 91) – lei orgânica do município. **Gabarito: Certo**
+
+Q2371811 (PGM Camaçari 2024, questão 1) – intervenção nos municípios. **Gabarito: E**
+
+Q2385820 (PGE-RN 2024, questão 4) – intervenção nos municípios. **Gabarito: E**
+
+Q2516304 (Câmara de Maceió 2024, item 17) – decretação da intervenção. **Gabarito: Certo**
+
+Q2516305 (Câmara de Maceió 2024, item 18) – decretação da intervenção. **Gabarito: Certo**
 
 ---
 

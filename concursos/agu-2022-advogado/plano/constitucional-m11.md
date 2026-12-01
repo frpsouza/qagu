@@ -359,6 +359,114 @@ CF, art. 132
 > Art. 132. Os Procuradores dos Estados e do Distrito Federal, organizados em carreira, na qual o ingresso dependerá de concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as suas fases, exercerão a representação judicial e a consultoria jurídica das respectivas unidades federadas.
 
 
+**Q4343984** (PGE-AL 2026, questão 32, múltipla escolha)
+
+<div class="enunciado">
+
+Conforme o disposto na CF e o entendimento do STF, a escolha e a nomeação do procurador-geral dos estados e do Distrito Federal
+
+</div>
+
+<div class="enunciado">
+
+**A** devem recair sobre advogado inscrito na Ordem dos Advogados do Brasil há pelo menos dez anos, requisito de observância obrigatória pelos estados e pelo Distrito Federal.
+
+</div>
+
+**Errada.** A CF não fixa requisito de dez anos de inscrição na OAB para o procurador-geral do estado. A matéria é de cada estado.
+
+<div class="enunciado">
+
+**B** devem observar os mesmos requisitos constitucionais previstos para a nomeação do advogado-geral da União, por se tratar de norma de reprodução obrigatória pelos estados e pelo Distrito Federal.
+
+</div>
+
+**Errada.** O modelo de nomeação do Advogado-Geral da União (art. 131, § 1º) **não** é de reprodução obrigatória pelos estados.
+
+<div class="enunciado">
+
+**C** devem recair sobre integrante da carreira de procurador do estado ou do Distrito Federal, escolhido dentre os membros mais antigos da carreira e com mais de 35 anos de idade.
+
+</div>
+
+**Errada.** A Constituição estadual **pode** exigir que o procurador-geral seja integrante da carreira (o STF admite essa opção), mas a CF não impõe esse requisito, nem o de antiguidade ou idade.
+
+<div class="enunciado">
+
+**D** devem ser precedidas da formação de lista tríplice elaborada pelos membros da carreira, a partir da qual o chefe do Poder Executivo escolherá o nomeado.
+
+</div>
+
+**Errada.** A CF não exige lista tríplice para a escolha do procurador-geral do estado. A lista tríplice é regra do Ministério Público estadual (art. 128, § 3º).
+
+<div class="enunciado">
+
+**E** devem ser disciplinadas por cada estado e pelo Distrito Federal, no exercício de sua autonomia política e organizacional, não sendo obrigatória a observância do modelo estabelecido na CF para a nomeação do advogado-geral da União.
+
+</div>
+
+**Correta.** Segundo o STF, a forma de escolha e de nomeação do procurador-geral do estado e do DF é matéria de **auto-organização** de cada ente, que não está obrigado a seguir o modelo do AGU. A Constituição estadual pode, por exemplo, exigir que ele seja membro da carreira.
+
+<div class="gabarito">
+
+Gabarito: E ([gabarito definitivo](../questoes/provas/pge-al-2026/gabarito.md), [caderno](../questoes/provas/pge-al-2026/prova.md)).
+
+</div>
+
+**Q3720468** (PGE-ES 2025, questão 9, múltipla escolha)
+
+<div class="enunciado">
+
+Assinale a opção correta em relação à advocacia pública.
+
+</div>
+
+<div class="enunciado">
+
+**A** A atuação de órgãos da advocacia pública em prol de empresas públicas e sociedades de economia mista, além de descaracterizar o perfil constitucional atribuído às procuradorias dos estados, implicaria favorecimento indevido a entidades que não gozam do regime jurídico de fazenda pública, em afronta ao princípio constitucional da isonomia.
+
+</div>
+
+**Correta.** O STF declara inconstitucional atribuir à procuradoria do estado a representação judicial de **empresas públicas e sociedades de economia mista**: elas são pessoas jurídicas de direito privado, sujeitas ao regime das empresas privadas (art. 173, § 1º, II), e a atuação da PGE em seu favor desvirtua o art. 132 e daria vantagem indevida a entes que concorrem no mercado.
+
+<div class="enunciado">
+
+**B** O STF sedimentou o entendimento no sentido da inconstitucionalidade da percepção dos honorários sucumbenciais pelos membros da advocacia pública, os quais ostentam nítida natureza remuneratória pelos exitosos serviços prestados, razão por que é incompatível com a remuneração por intermédio de subsídio.
+
+</div>
+
+**Errada.** O STF julgou **constitucional** o recebimento de honorários de sucumbência pelos advogados públicos, observado o teto remuneratório (art. 37, XI), na ADI 6.053 e em ações seguintes.
+
+<div class="enunciado">
+
+**C** O modelo constitucional da atividade de representação judicial e consultoria jurídica dos estados exige a unicidade orgânica da advocacia pública estadual, sendo possível, entretanto, a criação de órgãos jurídicos paralelos para o desempenho das mesmas atribuições no âmbito da administração pública direta ou indireta.
+
+</div>
+
+**Errada.** O art. 132 impõe a **unicidade orgânica** da advocacia pública estadual, e o STF não admite a criação de órgãos jurídicos paralelos, ressalvadas situações específicas, como as consultorias jurídicas preexistentes mantidas pelo ADCT (art. 69).
+
+<div class="enunciado">
+
+**D** À advocacia pública são asseguradas autonomia funcional e administrativa e a iniciativa de sua proposta orçamentária dentro dos limites estabelecidos na lei de diretrizes orçamentárias.
+
+</div>
+
+**Errada.** Autonomia funcional e administrativa e iniciativa da proposta orçamentária são garantias da **Defensoria Pública** (art. 134, § 2º). O STF declara inconstitucional a extensão dessas garantias às procuradorias por constituição estadual.
+
+<div class="enunciado">
+
+**E** Há posicionamento pacificado no âmbito do STF no sentido da não obrigatoriedade de o advogado público estar filiado à Ordem dos Advogados do Brasil.
+
+</div>
+
+**Errada.** Não há posição pacificada que dispense o advogado público da inscrição na OAB. A dispensa reconhecida pelo STF é a do **defensor público**, cuja capacidade postulatória decorre da nomeação.
+
+<div class="gabarito">
+
+Gabarito: A ([gabarito definitivo](../questoes/provas/pge-es-2025/gabarito.md), [caderno](../questoes/provas/pge-es-2025/prova.md)).
+
+</div>
+
 **Súmulas e teses:**
 
 ADI 3.367: o CNJ é constitucional e não tem competência sobre o STF.
@@ -398,6 +506,10 @@ Q248575 (2012) – quarentena de juízes aposentados ou exonerados.
 Q32838 (2009) – modelo italiano de advocacia de Estado.
 
 Q32886 (2009) – requisitos para nomeação do AGU.
+
+Q4343984 (PGE-AL 2026, questão 32) – procuradores dos estados e do DF. **Gabarito: E**
+
+Q3720468 (PGE-ES 2025, questão 9) – procuradores dos estados e do DF. **Gabarito: A**
 
 ---
 

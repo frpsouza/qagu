@@ -76,6 +76,76 @@ CF, art. 58, § 3º
 
 > § 3º As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos das respectivas Casas, serão criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores.
 
+**Q4447872** (PC-MA 2026, questão 34, múltipla escolha)
+
+<div class="enunciado">
+
+Assinale a opção correta a respeito das comissões parlamentares de inquérito (CPI).
+
+</div>
+
+<div class="enunciado">
+
+**A** A criação de CPI depende de requerimento subscrito pela maioria absoluta dos membros da respectiva casa legislativa.
+
+</div>
+
+**Errada.** A CPI é criada mediante requerimento de **um terço** dos membros da casa (art. 58, § 3º), e não da maioria absoluta. É direito da minoria parlamentar.
+
+<div class="enunciado">
+
+**B** As CPI têm competência para presidir inquérito policial, substituindo a atuação da polícia judiciária na apuração dos fatos objeto da investigação.
+
+</div>
+
+**Errada.** A CPI não preside inquérito policial nem substitui a polícia judiciária. Tem poderes de investigação próprios das autoridades judiciais, para investigar fato determinado.
+
+<div class="enunciado">
+
+**C** As conclusões da CPI serão, quando cabível, encaminhadas ao Poder Judiciário, ao qual competirá promover eventual responsabilização civil ou criminal dos infratores.
+
+</div>
+
+**Errada.** As conclusões são encaminhadas, se for o caso, ao **Ministério Público**, para que promova a responsabilidade civil ou criminal dos infratores (art. 58, § 3º), e não ao Judiciário.
+
+<div class="enunciado">
+
+**D** As CPI podem ser instituídas para a apuração de fatos genéricos relacionados à administração pública, cabendo à própria comissão deliberar sobre a fixação do prazo para a conclusão dos trabalhos.
+
+</div>
+
+**Errada.** A CPI exige **fato determinado** e **prazo certo** (art. 58, § 3º). Não se admite investigação genérica, e o prazo não fica ao arbítrio da comissão.
+
+<div class="enunciado">
+
+**E** As CPI, criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, terão poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos das respectivas casas legislativas.
+
+</div>
+
+**Correta.** É o art. 58, § 3º: as CPIs, criadas pela Câmara e pelo Senado, em conjunto ou separadamente, têm poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos.
+
+<div class="gabarito">
+
+Gabarito: E ([gabarito definitivo](../questoes/provas/pc-ma-2026-delegado/gabarito.md), [caderno](../questoes/provas/pc-ma-2026-delegado/prova.md)).
+
+</div>
+
+**Q4174524** (PC-DF 2026, item 28, Certo/Errado)
+
+<div class="enunciado">
+
+**28** Comissão parlamentar de inquérito não pode determinar busca e apreensão domiciliar ante a cláusula de reserva de jurisdição, podendo ordenar, entretanto, busca e apreensão de bens, objetos e computadores, desde que essa diligência não se efetive em local inviolável. JUSTIFICATIVA - Certo. No julgamento do MS 33.663 MC, o STF assim assentou: “Impossibilidade jurídica de CPI praticar atos sobre os quais incida a cláusula constitucional da reserva de jurisdição, como a busca e apreensão domiciliar (...). Possibilidade, contudo, de a CPI ordenar busca e apreensão de bens, objetos e computadores, desde que essa diligência não se efetive em local inviolável, como os espaços domiciliares, sob pena, em tal hipótese, de invalidade da diligência e de ineficácia probatória dos elementos informativos dela resultantes. Deliberação da CPI/Petrobras que, embora não abrangente do domicílio dos impetrantes, ressentir-se-ia da falta da necessária fundamentação substancial. Ausência de indicação, na espécie, de causa provável e de fatos concretos que, se presentes, autorizariam a medida excepcional da busca e apreensão, mesmo a de caráter não domiciliar.” <FimJust>
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/pc-df-2026-delegado/gabarito.md), [caderno](../questoes/provas/pc-df-2026-delegado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. Os poderes de investigação da CPI são próprios das autoridades judiciais, mas não alcançam as matérias sob **reserva de jurisdição**: a CPI **não pode** determinar **busca e apreensão domiciliar** (a casa é inviolável, art. 5º, XI), interceptação telefônica (art. 5º, XII) nem prisão, salvo em flagrante. Pode, por ato fundamentado, quebrar sigilos bancário, fiscal e de dados e determinar diligências, inclusive a apreensão de bens e documentos, desde que **fora de local protegido pela inviolabilidade**. A distinção entre o que a CPI pode fazer por conta própria e o que depende de juiz é a pegadinha recorrente.
+
 **Decreto autônomo**
 
 CF, art. 84, VI
@@ -584,6 +654,10 @@ Q32885 (2009) – perda de eficácia da MP não convertida.
 Q277738 (2004) – competências do Senado (finanças).
 
 Q277755 (2004) – Senado e avaliação das administrações tributárias (art. 52, XV).
+
+Q4447872 (PC-MA 2026, questão 34) – comissões parlamentares de inquérito. **Gabarito: E**
+
+Q4174524 (PC-DF 2026, item 28) – comissões parlamentares de inquérito. **Gabarito: Certo**
 
 ---
 

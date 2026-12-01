@@ -167,6 +167,42 @@ CF, art. 40
 > Art. 40. O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial.
 
 
+**Q3231209** (PGM Aracaju 2024, item 134, Certo/Errado)
+
+<div class="enunciado">
+
+Julgue o próximo item de acordo com o Estatuto dos Servidores Públicos do Município de Aracaju (Lei Complementar municipal n.º 153/2016).
+
+**134** O texto vigente da Constituição Federal de 1988 determina que os municípios instituam, por lei de iniciativa do respectivo Poder Executivo, regime de previdência complementar para servidores públicos ocupantes de cargo efetivo, observado o limite máximo dos benefícios do RGPS para o valor das aposentadorias e das pensões em regime próprio de previdência social.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/pgm-aracaju-2024/gabarito.md), [caderno](../questoes/provas/pgm-aracaju-2024/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. Depois da EC 103/2019, o art. 40, § 14, **obriga** a União, os estados, o DF e os **municípios** a instituir, por lei de iniciativa do respectivo Poder Executivo, **regime de previdência complementar** para os servidores ocupantes de cargo efetivo, observado o **limite máximo dos benefícios do RGPS** para as aposentadorias e pensões do regime próprio. Antes da emenda a instituição era facultativa ("poderão"). O teto do RGPS só se aplica a quem ingressar depois da instituição do regime complementar, ou a quem optar expressamente por ele (§ 16).
+
+**Q2516386** (Câmara de Maceió 2024, item 99, Certo/Errado)
+
+<div class="enunciado">
+
+No que se refere aos poderes constituídos dos municípios e aos servidores públicos municipais, julgue os itens que se seguem.
+
+**99** Em regra, o limite máximo dos benefícios dos regimes próprios de previdência social (RPPS) de servidores públicos municipais deve ser o mesmo a ser observado nos benefícios do Regime Geral de Previdência Social (RGPS).
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/camara-maceio-2024-procurador/gabarito.md), [caderno](../questoes/provas/camara-maceio-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. Com a instituição obrigatória do regime de previdência complementar (art. 40, § 14, na redação da EC 103/2019), o valor das aposentadorias e pensões do regime próprio passa a observar o **limite máximo do RGPS**. O "em regra" do item é importante: o teto vale para os servidores que ingressarem depois da instituição do regime complementar, e para os anteriores apenas se fizerem **prévia e expressa opção** (§ 16). Quem entrou antes e não optou mantém as regras de cálculo anteriores.
+
 **Súmulas e teses:**
 
 **SV 13** (nepotismo; não se aplica a cargos políticos, salvo fraude), **SV 37** (o Judiciário não aumenta vencimentos com base na isonomia), **SV 42** (vedada a vinculação a índices federais), **SV 43** (provimento derivado sem concurso é inconstitucional), **SV 44** (psicotécnico), **SV 55** (auxílio-alimentação não vai para inativos); **Súm. 683 e 684** (limite de idade em concurso; veto imotivado de candidato).
@@ -198,6 +234,10 @@ Q32875 (2009) – equiparação de vencimentos pelo Judiciário (SV 37).
 Q32880 (2009) – nepotismo sem lei formal (SV 13).
 
 Q32881 (2009) – ascensão funcional (SV 43).
+
+Q3231209 (PGM Aracaju 2024, item 134) – regime previdenciário dos servidores. **Gabarito: Certo**
+
+Q2516386 (Câmara de Maceió 2024, item 99) – regime previdenciário dos servidores. **Gabarito: Certo**
 
 ---
 
