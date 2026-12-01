@@ -212,7 +212,7 @@ Assinale a opção correta relativamente à arguição de descumprimento de prec
 
 <div class="enunciado">
 
-**E** O objeto da ADPF é necessariamente ato de natureza normativa. CEBRASPE – PGEPR – Edital: 2024
+**E** O objeto da ADPF é necessariamente ato de natureza normativa.
 
 </div>
 
@@ -530,7 +530,7 @@ Determinado partido político ajuizou ADI perante o STF, impugnando diversos dis
 
 <div class="enunciado">
 
-**E** I, II, III e IV. CEBRASPE – PGE/AL – Edital: 2026
+**E** I, II, III e IV.
 
 </div>
 
@@ -596,7 +596,7 @@ De acordo com o entendimento do Supremo Tribunal Federal (STF), as entidades que
 
 <div class="enunciado">
 
-**E** não possuem legitimidade para interpor recursos em sede de controle objetivo de normas, exceto em caso de oposição de embargos de declaração. CEBRASPE – DPE/AC – Edital: 2024
+**E** não possuem legitimidade para interpor recursos em sede de controle objetivo de normas, exceto em caso de oposição de embargos de declaração.
 
 </div>
 

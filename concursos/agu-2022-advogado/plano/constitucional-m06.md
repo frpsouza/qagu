@@ -44,6 +44,60 @@ CF, art. 5, LXIX
 >
 > LXIX - conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por "habeas-corpus" ou "habeas-data", quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público;
 
+**Q2476409** (DPE-AC 2024, questão 35, múltipla escolha)
+
+<div class="enunciado">
+
+No que diz respeito às ações constitucionais, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** A entidade de classe não tem legitimidade para impetrar mandado de segurança coletivo quando a pretensão interessar apenas a uma parte da respectiva categoria.
+
+</div>
+
+**Errada.** Súmula 630 do STF: a entidade de classe tem legitimidade para o mandado de segurança coletivo **ainda quando a pretensão interesse apenas a uma parte** da categoria.
+
+<div class="enunciado">
+
+**B** É cabível habeas corpus contra a imposição da pena de exclusão de militar ou de perda de patente ou de função pública.
+
+</div>
+
+**Errada.** Súmula 694 do STF: **não cabe** habeas corpus contra a imposição da pena de exclusão de militar ou de perda de patente ou de função pública. Não há ameaça à liberdade de locomoção.
+
+<div class="enunciado">
+
+**C** É inconstitucional lei que fixe prazo decadencial para impetração de mandado de segurança, por restringir excessivamente o emprego do remédio constitucional.
+
+</div>
+
+**Errada.** Súmula 632 do STF: é **constitucional** lei que fixa prazo de decadência para a impetração de mandado de segurança (hoje, 120 dias, Lei 12.016/2009, art. 23).
+
+<div class="enunciado">
+
+**D** Não cabe habeas corpus contra decisão condenatória a pena de multa, ou relativo a processo em curso por infração penal a que a pena pecuniária seja a única cominada.
+
+</div>
+
+**Correta.** É a Súmula 693 do STF: não cabe habeas corpus contra decisão condenatória a pena de multa, ou relativo a processo por infração penal a que a pena pecuniária seja a única cominada. Sem risco à liberdade de locomoção, não há HC.
+
+<div class="enunciado">
+
+**E** O habeas data não se presta à obtenção, pelo contribuinte, dos dados concernentes ao pagamento de tributos constantes de sistemas informatizados de apoio à arrecadação dos órgãos da administração fazendária dos entes estatais.
+
+</div>
+
+**Errada.** O STF decidiu o contrário (Tema 582, RE 673.707): o **habeas data** é a garantia adequada para o contribuinte obter os dados sobre o pagamento de seus tributos que constem de sistemas informatizados de apoio à arrecadação.
+
+<div class="gabarito">
+
+Gabarito: D ([gabarito definitivo](../questoes/provas/dpe-ac-2024-defensor/gabarito.md), [caderno](../questoes/provas/dpe-ac-2024-defensor/prova.md)).
+
+</div>
+
 **Mandado de segurança coletivo**
 
 CF, art. 5, LXX
@@ -81,6 +135,78 @@ CF, art. 5, LXXI
 > Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes:
 >
 > LXXI - conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania;
+
+**Q2516301** (Câmara de Maceió 2024, item 14, Certo/Errado)
+
+<div class="enunciado">
+
+A respeito dos remédios constitucionais, julgue os itens que se seguem.
+
+**14** O mandado de injunção é cabível diante da ausência, total ou parcial, de norma regulamentadora que inviabilize o exercício dos direitos e das liberdades constitucionais.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/camara-maceio-2024-procurador/gabarito.md), [caderno](../questoes/provas/camara-maceio-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item certo, reproduz o art. 2º da Lei 13.300/2016, que desenvolve o art. 5º, LXXI, da CF: concede-se mandado de injunção sempre que a **falta total ou parcial** de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania. A omissão **parcial** ocorre quando a norma existe, mas é insuficiente (parágrafo único). O pressuposto é norma constitucional de **eficácia limitada** que dependa de regulamentação para ser exercida.
+
+**Q3961804** (Câmara de Boa Vista 2025, questão 20, múltipla escolha)
+
+<div class="enunciado">
+
+No que se refere a direitos e garantias fundamentais, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** Em relação ao mandado de injunção, o STF adota a teoria não concretista, de forma que o Poder Judiciário apenas constitui em mora o legislador, sem, contudo, regular a matéria.
+
+</div>
+
+**Errada.** O STF abandonou a teoria não concretista e adota a **concretista** (MI 670, 708 e 712, sobre a greve dos servidores). A Lei 13.300/2016, art. 8º, prevê que o Judiciário estabeleça as condições de exercício do direito, se o impetrado não editar a norma no prazo fixado.
+
+<div class="enunciado">
+
+**B** A dissolução da sociedade conjugal no curso do mandato afasta a inelegibilidade reflexa do cônjuge.
+
+</div>
+
+**Errada.** Súmula Vinculante 18: a dissolução da sociedade ou do vínculo conjugal no curso do mandato **não afasta** a inelegibilidade reflexa do art. 14, § 7º.
+
+<div class="enunciado">
+
+**C** Caberá impetração de habeas data quando houver a recusa de fornecimento de certidão pela autoridade pública.
+
+</div>
+
+**Errada.** A recusa de fornecer **certidão** se combate por **mandado de segurança** (direito de certidão, art. 5º, XXXIV, "b"). O habeas data é para conhecer ou retificar informações pessoais em registros de caráter público.
+
+<div class="enunciado">
+
+**D** O STF admite a possibilidade de direitos fundamentais fora de catálogo, ou seja, que não estejam expressos no título a eles destinado.
+
+</div>
+
+**Correta.** O STF reconhece direitos fundamentais **fora do catálogo** do Título II, com base no art. 5º, § 2º. O exemplo clássico é a anterioridade tributária (art. 150, III, "b"), tida como garantia individual e cláusula pétrea na ADI 939.
+
+<div class="enunciado">
+
+**E** O sigilo profissional constitucionalmente determinado impede o cumprimento de mandado de busca e apreensão em escritório de advocacia.
+
+</div>
+
+**Errada.** O sigilo profissional do advogado não é absoluto: a busca e apreensão em escritório é possível por decisão judicial fundamentada, na presença de representante da OAB (Lei 8.906/1994, art. 7º, § 6º).
+
+<div class="gabarito">
+
+Gabarito: D ([gabarito definitivo](../questoes/provas/camara-boa-vista-2025-procurador/gabarito.md), [caderno](../questoes/provas/camara-boa-vista-2025-procurador/prova.md)).
+
+</div>
 
 **Habeas data**
 
@@ -234,6 +360,12 @@ Q248568 (2012) – estado-membro e MS coletivo contra a União.
 Q32840 (2009) – Lei 4.717: abstenção de contestar e atuação ao lado do autor.
 
 Q277832 (2004) – alcance do HC além da liberdade de locomoção.
+
+Q2476409 (DPE-AC 2024, questão 35) – mandado de segurança. **Gabarito: D**
+
+Q2516301 (Câmara de Maceió 2024, item 14) – mandado de injunção. **Gabarito: Certo**
+
+Q3961804 (Câmara de Boa Vista 2025, questão 20) – mandado de injunção. **Gabarito: D**
 
 ---
 

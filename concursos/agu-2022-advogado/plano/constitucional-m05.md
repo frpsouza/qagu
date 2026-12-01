@@ -76,11 +76,101 @@ CF, art. 182
 
 > Art. 182. A política de desenvolvimento urbano, executada pelo Poder Público municipal, conforme diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem- estar de seus habitantes.
 
+**Q2542359** (PGM Cuiabá 2024, questão 9, múltipla escolha)
+
+<div class="enunciado">
+
+Considerando a função social da propriedade e seu regime constitucional, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** Sem embargo da função social da propriedade, o titular do direito de propriedade não pode ser sancionado pela falta de uso de imóvel dele.
+
+</div>
+
+**Errada.** A CF sanciona o não uso: o município pode exigir do proprietário de solo urbano não edificado, subutilizado ou não utilizado o parcelamento ou a edificação compulsórios, aplicar IPTU progressivo no tempo e, por fim, desapropriar com pagamento em títulos da dívida pública (art. 182, § 4º).
+
+<div class="enunciado">
+
+**B** A obrigação de que a propriedade atenda a deveres para com a comunidade surgiu com a promulgação da CF.
+
+</div>
+
+**Errada.** A ideia de que a propriedade tem deveres para com a comunidade já estava em Constituições anteriores (1934, 1946, e a expressão "função social da propriedade" na de 1967). A CF/1988 a reforçou (arts. 5º, XXIII, e 170, III).
+
+<div class="enunciado">
+
+**C** As normas sobre a função social da propriedade impõem condicionantes ao proprietário, que deve submeter-se a certos interesses da coletividade.
+
+</div>
+
+**Correta.** A função social impõe condicionantes ao exercício da propriedade, que se submete a interesses da coletividade sem deixar de ser direito fundamental (art. 5º, XXII e XXIII).
+
+<div class="enunciado">
+
+**D** A previsão constitucional da função social da propriedade, na prática, esvazia o conteúdo jurídico do direito à propriedade.
+
+</div>
+
+**Errada.** A função social integra o conteúdo do direito de propriedade, mas não o esvazia: a propriedade continua garantida (art. 5º, XXII).
+
+<div class="enunciado">
+
+**E** A CF adota o mesmo regime jurídico para as propriedades urbanas e rurais.
+
+</div>
+
+**Errada.** O regime é diferente. A propriedade **urbana** cumpre sua função social quando atende às exigências do **plano diretor** (art. 182, § 2º). A **rural**, quando atende simultaneamente aos requisitos do art. 186.
+
+<div class="gabarito">
+
+Gabarito: C ([gabarito definitivo](../questoes/provas/pgm-cuiaba-2024/gabarito.md), [caderno](../questoes/provas/pgm-cuiaba-2024/prova.md)).
+
+</div>
+
 **Usucapião de imóvel urbano**
 
 CF, art. 183
 
 > Art. 183. Aquele que possuir como sua área urbana de até duzentos e cinqüenta metros quadrados, por cinco anos, ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirir-lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano ou rural.
+
+**Q2548288** (PGM Mossoró 2024, item 11, Certo/Errado)
+
+<div class="enunciado">
+
+Acerca da ordem econômica e financeira do Estado brasileiro e da política urbana, julgue os itens a seguir.
+
+**11** Em observância ao direito fundamental à moradia, a Constituição Federal de 1988 admite a aquisição, por usucapião especial urbana, de prédio público abandonado em área urbana com notório déficit habitacional.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/pgm-mossoro-2024-procurador/gabarito.md), [caderno](../questoes/provas/pgm-mossoro-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. **Imóveis públicos não são adquiridos por usucapião** (art. 183, § 3º, e art. 191, parágrafo único; Súmula 340 do STF). A regra vale mesmo para prédio público abandonado e mesmo diante do déficit habitacional: o direito à moradia (art. 6º) não afasta a imprescritibilidade dos bens públicos. A usucapião especial urbana do art. 183 alcança apenas área **particular** de até 250 m², possuída por cinco anos, ininterruptamente e sem oposição, para moradia do possuidor ou de sua família, que não seja proprietário de outro imóvel.
+
+**Q2548290** (PGM Mossoró 2024, item 13, Certo/Errado)
+
+<div class="enunciado">
+
+Acerca da ordem econômica e financeira do Estado brasileiro e da política urbana, julgue os itens a seguir.
+
+**13** Preenchidos os requisitos constitucionais, o reconhecimento do direito à usucapião especial urbana não pode ser obstado por legislação infraconstitucional que estabeleça módulos urbanos mínimos na respectiva área em que esteja situado o imóvel objeto da referida usucapião.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/pgm-mossoro-2024-procurador/gabarito.md), [caderno](../questoes/provas/pgm-mossoro-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. É a tese do STF no **Tema 815** (RE 422.349): preenchidos os requisitos do art. 183 da CF, o reconhecimento da usucapião especial urbana **não pode ser obstado por lei** que estabeleça módulos urbanos mínimos (dimensão mínima de lote) na área do imóvel. Os requisitos da usucapião são os constitucionais, e a lei municipal de parcelamento do solo não pode criar requisito novo para impedir a aquisição da propriedade.
 
 **Desapropriação para reforma agrária**
 
@@ -98,6 +188,60 @@ CF, art. 185
 >
 > II - a propriedade produtiva.
 
+**Q2388727** (PC-PE 2024, questão 11, múltipla escolha)
+
+<div class="enunciado">
+
+No que se refere à política urbana, agrícola e fundiária e à reforma agrária, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** Na execução da política fundiária, todos os imóveis classificados como latifúndios se sujeitam, em princípio, a desapropriação para fins de reforma agrária.
+
+</div>
+
+**Errada.** O que sujeita o imóvel à desapropriação para reforma agrária é o **descumprimento da função social** (art. 184), e não a classificação como latifúndio. A pequena e a média propriedade, se o dono não tiver outra, e a propriedade produtiva têm proteção especial (art. 185).
+
+<div class="enunciado">
+
+**B** Aspectos ligados ao cumprimento da legislação trabalhista não são juridicamente apropriados para definição de imóveis aptos a desapropriação para fins de reforma agrária.
+
+</div>
+
+**Errada.** A **observância das disposições que regulam as relações de trabalho** é um dos requisitos da função social da propriedade rural (art. 186, III). Seu descumprimento pode levar à desapropriação.
+
+<div class="enunciado">
+
+**C** Em respeito à autonomia municipal, a CF preconiza a adoção de plano diretor como recomendação para os municípios, sem caráter vinculante.
+
+</div>
+
+**Errada.** O plano diretor é **obrigatório** para cidades com mais de vinte mil habitantes (art. 182, § 1º), e é o instrumento básico da política de desenvolvimento urbano.
+
+<div class="enunciado">
+
+**D** Um imóvel pode ser produtivo e, ao mesmo tempo, não cumprir sua função social, caso em que poderá ser objeto de desapropriação para fins de reforma agrária.
+
+</div>
+
+**Correta (gabarito).** A banca adotou a leitura segundo a qual a produtividade não basta: a função social exige o atendimento **simultâneo** dos requisitos do art. 186 (aproveitamento racional, uso adequado dos recursos naturais e preservação ambiental, respeito às relações de trabalho e bem-estar), e o art. 185, parágrafo único, remete à lei a fixação das normas para que a propriedade produtiva cumpra a função social. Atenção: o art. 185, II, declara a propriedade produtiva insuscetível de desapropriação para reforma agrária, e há quem entenda que essa proteção é absoluta. Na prova do Cebraspe, vale a leitura do gabarito.
+
+<div class="enunciado">
+
+**E** Devido à proteção do direito de propriedade como direito fundamental, são limitados os meios de execução da política urbana, sendo proibido ao poder público, por exemplo, exigir edificação compulsória em imóvel. –INCORRETA. A própria Constituição da República expressamente dispõe que a propriedade produtiva não é suscetível de desapropriação para fins de reforma agrária (art. 185, inciso II). Portanto, ainda que um imóvel rural seja classificado como latifúndio, segundo seu porte, se for produtivo não poderá ser desapropriado para reforma agrária.*/  –INCORRETA. O art. 184, caput, da Constituição da República, prevê que imóveis podem ser desapropriados para fins de reforma agrária se não cumprirem sua função social, e o art. 186, inciso III, estatui que o cumprimento da legislação trabalhista é um dos elementos a serem analisados na verificação do cumprimento da função social.*/  –INCORRETA. A adoção de plano diretor é obrigatória para municípios com mais de vinte mil habitantes, de acordo com o art. 182, § 1.º, da Constituição da República. A esse respeito, observa Alexandre de Moraes: “O plano diretor, aprovado pela Câmara Municipal, obrigatório para cidades com mais de vinte mil habitantes, é o instrumento básico da política de desenvolvimento e de expansão urbana, sendo que, por expressa previsão constitucional, a propriedade urbana cumpre sua função social quando atende às exigências fundamentais de ordenação da cidade expressas no plano diretor.” (MORAES, Alexandre de. Direito Constitucional. 39. ed. Barueri, SP: Atlas, 2023. Livro eletrônico, cap. 8 [Organização político-administrativa], item 2.4.1 [Quadro geral de repartição de competência legislativa], p. 398, destaque no original).*/  – _CORRETA. A função social dos imóveis rurais, de acordo com a Constituição da República, não se restringe à produtividade. É necessário cumprir os requisitos do art. 186 da CR, como “utilização adequada dos recursos naturais disponíveis e preservação do meio ambiente” (inc. II), de modo que um imóvel pode ser produtivo e não cumprir tais requisitos, razão pela qual se sujeitará a desapropriação, com base no art. 184, caput, da CR.*/  –INCORRETA. A edificação compulsória é um dos mecanismos de que a administração pública dispõe para executar a política urbana, como autoriza o art. 182, § 4.º, inciso I, da Constituição da República.*/
+
+</div>
+
+**Errada.** A CF admite expressamente o **parcelamento ou a edificação compulsórios** (art. 182, § 4º, I), na forma da lei federal (Estatuto da Cidade) e do plano diretor.
+
+<div class="gabarito">
+
+Gabarito: D ([gabarito definitivo](../questoes/provas/pc-pe-2024-delegado/gabarito.md), [caderno](../questoes/provas/pc-pe-2024-delegado/prova.md)).
+
+</div>
+
 **Função social da propriedade rural**
 
 CF, art. 186
@@ -111,6 +255,24 @@ CF, art. 186
 > III - observância das disposições que regulam as relações de trabalho;
 >
 > IV - exploração que favoreça o bem-estar dos proprietários e dos trabalhadores.
+
+**Q3231148** (PGM Aracaju 2024, item 73, Certo/Errado)
+
+<div class="enunciado">
+
+Em relação ao regime constitucional brasileiro sobre meio ambiente, julgue os itens a seguir.
+
+**73** Para o atendimento da função social em propriedades rurais, a preservação ambiental é um requisito alternativo à utilização adequada dos recursos naturais disponíveis.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/pgm-aracaju-2024/gabarito.md), [caderno](../questoes/provas/pgm-aracaju-2024/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. A função social da propriedade rural é cumprida quando o imóvel atende **simultaneamente** aos requisitos do art. 186: aproveitamento racional e adequado (I), **utilização adequada dos recursos naturais disponíveis e preservação do meio ambiente** (II), observância das normas sobre relações de trabalho (III) e exploração que favoreça o bem-estar dos proprietários e dos trabalhadores (IV). A preservação ambiental não é alternativa ao uso adequado dos recursos naturais: as duas exigências estão no mesmo inciso e são **cumulativas**. A palavra "simultaneamente" no caput é a chave da questão.
 
 **Expropriação de glebas com plantações ilegais**
 
@@ -144,6 +306,16 @@ Q277873 (2004) – responsabilidade internacional do Estado por violação de di
 Q32874 (2009) – reserva legal absoluta × relativa.
 
 Poucas questões na base da AGU: complemente com Direitos Fundamentais das provas de PGE/PGM do Cebraspe.
+
+Q2542359 (PGM Cuiabá 2024, questão 9) – política de desenvolvimento urbano. **Gabarito: C**
+
+Q2548288 (PGM Mossoró 2024, item 11) – usucapião de imóvel urbano. **Gabarito: Errado**
+
+Q2548290 (PGM Mossoró 2024, item 13) – usucapião de imóvel urbano. **Gabarito: Certo**
+
+Q2388727 (PC-PE 2024, questão 11) – propriedade produtiva. **Gabarito: D**
+
+Q3231148 (PGM Aracaju 2024, item 73) – função social da propriedade rural. **Gabarito: Errado**
 
 ---
 
