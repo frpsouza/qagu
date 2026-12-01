@@ -510,6 +510,60 @@ CF, art. 85
 >
 > VII - o cumprimento das leis e das decisões judiciais.
 
+**Q2448940** (FGV, AL-PR 2024, questão 26, múltipla escolha)
+
+<div class="enunciado">
+
+Lei Orgânica distrital atribuiu à Câmara Legislativa o julgamento do Governador por crime de responsabilidade. Sobre o tema é correto afirmar que a referida lei é
+
+</div>
+
+<div class="enunciado">
+
+**A** inconstitucional, pois a concentração do juízo de admissibilidade da acusação e do julgamento dos crimes de responsabilidade do Governador na Câmara Legislativa do Distrito Federal ofende a lógica do juízo institucional bifásico, prevista na Constituição.
+
+</div>
+
+**Correta.** Nos crimes de responsabilidade do governador, a Lei 1.079/1950 (art. 78, § 3º) prevê que a assembleia faz o juízo de admissibilidade e o julgamento cabe a um **tribunal especial misto**, composto por cinco membros do Legislativo e cinco desembargadores, presidido pelo presidente do tribunal de justiça. A lei orgânica distrital não pode concentrar admissibilidade e julgamento na Câmara Legislativa: a definição dos crimes e das normas de processo é **competência privativa da União** (SV 46).
+
+<div class="enunciado">
+
+**B** constitucional, pois o Julgamento pelo crime de responsabilidade do governador deve ser definido pela Constituição do respectivo Estado ou Lei Orgânica Distrital.
+
+</div>
+
+**Errada.** Constituição estadual e lei orgânica distrital não podem definir o órgão de julgamento: é matéria de lei federal (SV 46).
+
+<div class="enunciado">
+
+**C** inconstitucional, pois a competência para julgar crimes de responsabilidade será do Tribunal de Justiça do respectivo Estado e está prevista na Lei Nacional nº 1.079/50.
+
+</div>
+
+**Errada.** O julgamento não é do tribunal de justiça, e sim do tribunal especial misto previsto na Lei 1.079/1950.
+
+<div class="enunciado">
+
+**D** constitucional, pois em razão do princípio da simetria é reprodução da norma prevista na Constituição da República em relação ao Presidente.
+
+</div>
+
+**Errada.** A simetria não vale aqui: a matéria está regulada por lei federal, e o modelo do Presidente (julgamento pelo Senado) não se transpõe ao governador.
+
+<div class="enunciado">
+
+**E** constitucional, pois a Constituição Federal de 1988 assim determina em relação aos crimes de responsabilidade praticados por Governadores e Prefeitos.
+
+</div>
+
+**Errada.** A CF não disciplina o julgamento dos crimes de responsabilidade de governadores e prefeitos. Para prefeitos, a regra é o Decreto-Lei 201/1967.
+
+<div class="gabarito">
+
+Gabarito: A ([gabarito preliminar, cópia do Qconcursos](../questoes/provas/fgv-alpr-2024-procurador/gabarito.md), [caderno](../questoes/provas/fgv-alpr-2024-procurador/prova.md)).
+
+</div>
+
 **Processo contra o Presidente**
 
 CF, art. 86
@@ -658,6 +712,8 @@ Q277755 (2004) – Senado e avaliação das administrações tributárias (art. 
 Q4447872 (PC-MA 2026, questão 34) – comissões parlamentares de inquérito. **Gabarito: E**
 
 Q4174524 (PC-DF 2026, item 28) – comissões parlamentares de inquérito. **Gabarito: Certo**
+
+Q2448940 (FGV, AL-PR 2024, questão 26) – crimes de responsabilidade do Presidente. **Gabarito: A**
 
 ---
 

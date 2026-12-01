@@ -98,6 +98,60 @@ CF, art. 19
 >
 > III - criar distinções entre brasileiros ou preferências entre si.
 
+**Q2346669** (FGV, Prefeitura de Caraguatatuba 2024, questão 35, múltipla escolha)
+
+<div class="enunciado">
+
+Nos termos do Art. 19, inciso I, da Constituição da República, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios estabelecer cultos religiosos, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público. Considerando a classificação das normas constitucionais, é correto afirmar que, a partir da interpretação do referido preceito, é obtida uma norma de eficácia
+
+</div>
+
+<div class="enunciado">
+
+**A** limitada, definidora de princípio programático.
+
+</div>
+
+**Errada.** A norma não depende de lei para produzir efeitos: a vedação de estabelecer, subvencionar ou embaraçar cultos é exigível desde a promulgação. Não é programática.
+
+<div class="enunciado">
+
+**B** limitada, definidora de princípio institutivo.
+
+</div>
+
+**Errada.** Não há órgão ou instituto a ser criado por lei. A norma já proíbe condutas e tem aplicabilidade imediata.
+
+<div class="enunciado">
+
+**C** contida e de aplicabilidade imediata.
+
+</div>
+
+**Correta.** A vedação do art. 19, I, tem aplicabilidade **imediata**, mas a parte final ("ressalvada, **na forma da lei**, a colaboração de interesse público") permite que o legislador defina hipóteses de colaboração com entidades religiosas, o que restringe o alcance da proibição. É a estrutura das normas de eficácia **contida** (José Afonso da Silva): plenas na origem, mas restringíveis por lei.
+
+<div class="enunciado">
+
+**D** plena e de aplicabilidade restringível.
+
+</div>
+
+**Errada.** "Plena e restringível" é contradição na classificação tripartite: a norma restringível pela lei é a de eficácia contida.
+
+<div class="enunciado">
+
+**E** plena e de aplicabilidade mediata.
+
+</div>
+
+**Errada.** Norma de eficácia plena tem aplicabilidade imediata, e não mediata.
+
+<div class="gabarito">
+
+Gabarito: C ([gabarito definitivo](../questoes/provas/fgv-pmcaraguatatuba-2024-procurador/gabarito.md), [caderno](../questoes/provas/fgv-pmcaraguatatuba-2024-procurador/prova.md)).
+
+</div>
+
 **Bens da União**
 
 CF, art. 20
@@ -854,6 +908,60 @@ CF, art. 31
 
 > Art. 31. A fiscalização do Município será exercida pelo Poder Legislativo Municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo Municipal, na forma da lei.
 
+**Q2448933** (FGV, AL-PR 2024, questão 19, múltipla escolha)
+
+<div class="enunciado">
+
+O ex-Prefeito do Município Gama, localizado no Estado Beta, ajuizou ação declaratória de nulidade de ato administrativo, objetivando a anulação de acórdão proferido pelo Tribunal de Contas do Estado Beta, em procedimento de tomada de contas especial, o qual condenou o ex-agente político ao pagamento de valores a título de débito e de multa, por irregularidades na execução de convênio firmado entre os entes estadual e municipal. Diante do exposto e da jurisprudência do Supremo Tribunal Federal, assinale a opção em que está correto o julgamento da ação.
+
+</div>
+
+<div class="enunciado">
+
+**A** Procedente, pois a função dos tribunais de contas limita-se a emitir um parecer, sugerindo o resultado do julgamento que deverá ser proferido pelo Poder Legislativo competente, diante da impossibilidade de julgar quaisquer contas do Chefe do Poder Executivo, seja por gestão ou execução de convênio.
+
+</div>
+
+**Errada.** O parecer prévio com julgamento pela câmara vale para as **contas de governo** do prefeito (art. 31, § 2º). Na tomada de contas especial de **convênio** estadual, o tribunal de contas exerce competência própria e pode julgar e sancionar.
+
+<div class="enunciado">
+
+**B** Improcedente, diante da possibilidade da Corte de Contas aplicar ao Prefeito as sanções administrativas previstas em lei, quando o legislativo se silenciar sobre o parecer do Tribunal de Contas (julgamento ficto)
+
+</div>
+
+**Errada.** O fundamento não é o silêncio do Legislativo sobre o parecer, e sim a competência própria do tribunal de contas para imputar débito e multa pela gestão de recursos repassados por convênio.
+
+<div class="enunciado">
+
+**C** Procedente, diante da impossibilidade da Corte de Contas aplicar ao Prefeito as sanções administrativas previstas em lei, quando o legislativo se silenciar sobre o parecer do Tribunal de Contas (julgamento ficto).
+
+</div>
+
+**Errada.** O STF reconheceu que o tribunal de contas **pode** imputar débito e multa ao ex-prefeito nesse caso.
+
+<div class="enunciado">
+
+**D** Procedente, em razão da violação ao devido processo legal, pois o juiz natural das contas do prefeito sempre será a Câmara Municipal, ofendendo, portanto, a democracia, a soberania popular, a independência e a autonomia do órgão legislativo local.
+
+</div>
+
+**Errada.** A câmara municipal é o juiz das contas **de governo** e das de gestão do prefeito ordenador de despesas no âmbito municipal (Tema 835), mas isso não impede o controle pelo tribunal de contas dos recursos de **outro ente** repassados por convênio.
+
+<div class="enunciado">
+
+**E** Improcedente, pois o Tribunal de Contas tem a competência para realizar a imputação administrativa de débito e multa a ex-prefeito, em procedimento de tomada de contas especial, decorrente de irregularidades na execução de convênio firmado entre entes federativos.
+
+</div>
+
+**Correta.** O STF fixou, em repercussão geral (Tema 1.287), que o tribunal de contas pode, em **tomada de contas especial**, condenar o ex-prefeito ao pagamento de **débito e multa** por irregularidades na execução de **convênio** firmado com outro ente, sem necessidade de julgamento das contas pela câmara municipal.
+
+<div class="gabarito">
+
+Gabarito: E ([gabarito preliminar, cópia do Qconcursos](../questoes/provas/fgv-alpr-2024-procurador/gabarito.md), [caderno](../questoes/provas/fgv-alpr-2024-procurador/prova.md)).
+
+</div>
+
 **Distrito Federal**
 
 CF, art. 32
@@ -1186,6 +1294,10 @@ Q2516304 (Câmara de Maceió 2024, item 17) – decretação da intervenção. *
 Q2516305 (Câmara de Maceió 2024, item 18) – decretação da intervenção. **Gabarito: Certo**
 
 Q3742423 (FGV, TRF6 2025, questão 80) – competência comum. **Gabarito: A**
+
+Q2346669 (FGV, Prefeitura de Caraguatatuba 2024, questão 35) – vedações aos entes federados. **Gabarito: C**
+
+Q2448933 (FGV, AL-PR 2024, questão 19) – fiscalização do município. **Gabarito: E**
 
 ---
 
