@@ -95,6 +95,9 @@ code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9e
 .enunciado p{margin:.4rem 0}
 .gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
 .gabarito a{color:inherit}
+details.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+details.qlista>summary{cursor:pointer}
+details.qlista[open]>summary{margin-bottom:.6rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
 hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
 a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
 a.q::after{content:" ↗";font-size:.75em}
@@ -183,8 +186,53 @@ def links_qc() -> dict[str, str]:
     return m
 
 
+_TOPICO = re.compile(r"^\*\*[^*].*[^*]\*\*$")
+_BLOCO = re.compile(r"^\*\*(Q\d{5,8})\*\* \(")
+
+
+def blocos_questoes() -> dict[str, str]:
+    """Código -> bloco markdown da questão transcrita (enunciado, gabarito e comentário) nos módulos."""
+    res: dict[str, str] = {}
+    for f in sorted((AQUI / "plano").glob("constitucional-m*.md")):
+        linhas = f.read_text(encoding="utf-8").split("\n")
+        i = 0
+        while i < len(linhas):
+            m = _BLOCO.match(linhas[i])
+            if not m:
+                i += 1
+                continue
+            j = i + 1
+            while j < len(linhas) and not (_BLOCO.match(linhas[j]) or _TOPICO.match(linhas[j].strip())
+                                           or linhas[j].startswith(("**Questões", "**Súmulas", "**Jurisprudência", "---"))):
+                j += 1
+            res.setdefault(m.group(1), "\n".join(linhas[i + 1:j]).strip())
+            i = j
+    return res
+
+
+def expandir_lista(texto: str, blocos: dict[str, str]) -> str:
+    """Na lista final "Questões" de cada módulo, cada linha "Q... (ano) – tema" vira um bloco
+    recolhível (<details>) com a questão transcrita: enunciado oficial, gabarito e comentário."""
+    linhas = texto.split("\n")
+    na_lista = False
+    out = []
+    for ln in linhas:
+        if ln.startswith("**Questões"):
+            na_lista = True
+        elif ln.startswith("---"):
+            na_lista = False
+        m = re.match(r"^(Q\d{5,8}) \(", ln) if na_lista else None
+        if m and m.group(1) in blocos:
+            resumo = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", ln)
+            out += ['<details class="qlista">', f"<summary>{resumo}</summary>", "", blocos[m.group(1)], "", "</details>"]
+        else:
+            out.append(ln)
+    return "\n".join(out)
+
+
 def main() -> None:
     SAIDA.mkdir(exist_ok=True)
+    blocos = blocos_questoes()
     carimbo = datetime.now().strftime("Atualizado em %d/%m/%Y, %H:%M:%S")
     atualizado = f'<p class="atualizado">{carimbo}</p>'
     qc = links_qc()
@@ -195,6 +243,8 @@ def main() -> None:
     jk = juris_popup.Linkador()
     for md, html, titulo in todas:
         texto = (AQUI / md).read_text(encoding="utf-8")
+        if html.startswith("constitucional-m"):
+            texto = expandir_lista(texto, blocos)
 
         texto = jk.texto(lk.texto(texto))
 
@@ -214,8 +264,8 @@ def main() -> None:
         menu = "".join(f'<a href="{h}"{" class=ativo" if h == ativa else ""}>{t}</a>' for _, h, t in PAGINAS)
         antes = (f'<header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a>{menu}{BOTAO_TEMA}</nav></header>'
                  f'{atualizado}<div class="wrap">')
-        depois = (TEMA_JS + '<script src="leis.js"></script><script src="juris.js"></script>' + leis_popup.JS + '</div><footer>Plano de estudos pessoal. Questões: só código e tema (descrição própria); '
-                  'o enunciado e o gabarito comentado ficam no Qconcursos.</footer>')
+        depois = (TEMA_JS + '<script src="leis.js"></script><script src="juris.js"></script>' + leis_popup.JS + '</div><footer>Plano de estudos pessoal. Questões: enunciado do caderno oficial do Cebraspe, '
+                  'gabarito definitivo e comentário próprio; o código leva à questão no Qconcursos.</footer>')
         tpl = AQUI / "_tpl.html"
         tpl.write_text("""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>$pagetitle$</title>

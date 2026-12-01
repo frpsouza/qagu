@@ -252,6 +252,78 @@ CF, art. 125, § 2º
 
 > § 2º Cabe aos Estados a instituição de representação de inconstitucionalidade de leis ou atos normativos estaduais ou municipais em face da Constituição Estadual, vedada a atribuição da legitimação para agir a um único órgão.
 
+**Q4343983** (PGE-AL 2026, questão 31, múltipla escolha)
+
+<div class="enunciado">
+
+De acordo com o disposto na CF e com o entendimento do STF, a atribuição, por Constituição estadual, de legitimidade ativa para a propositura de ação direta de inconstitucionalidade (ADI) a um único órgão é
+
+</div>
+
+<div class="enunciado">
+
+**A** vedada, devendo o governador do estado constar entre os legitimados, obrigatoriamente.
+
+</div>
+
+**Errada.** O art. 125, § 2º, veda atribuir a legitimação a um único órgão, mas não obriga a incluir o governador. A autoridade cuja presença o STF considera obrigatória é o procurador-geral de justiça.
+
+<div class="enunciado">
+
+**B** vedada, devendo o procurador-geral de justiça constar entre os legitimados, obrigatoriamente.
+
+</div>
+
+**Correta.** A Constituição estadual não pode concentrar a legitimidade em um único órgão (art. 125, § 2º), e, segundo o STF, deve incluir o **procurador-geral de justiça** entre os legitimados, em simetria com o papel do PGR no controle concentrado federal (art. 103, VI) e com a função do Ministério Público de defesa da ordem jurídica (art. 127).
+
+<div class="enunciado">
+
+**C** vedada, devendo o procurador-geral da República constar entre os legitimados, obrigatoriamente.
+
+</div>
+
+**Errada.** O PGR atua no controle concentrado perante o STF. Na representação de inconstitucionalidade estadual, julgada pelo tribunal de justiça, o legitimado do Ministério Público é o procurador-geral de justiça.
+
+<div class="enunciado">
+
+**D** admitida, desde que o legitimado seja o procurador-geral de justiça.
+
+</div>
+
+**Errada.** A atribuição a um único órgão é **vedada** pela própria CF, qualquer que seja ele, inclusive o procurador-geral de justiça.
+
+<div class="enunciado">
+
+**E** vedada, mas não é obrigatória a inclusão de qualquer autoridade específica no rol de legitimados.
+
+</div>
+
+**Errada.** A vedação existe, mas o STF entende que o procurador-geral de justiça deve constar do rol. A alternativa nega essa exigência.
+
+<div class="gabarito">
+
+Gabarito: B ([gabarito definitivo](../questoes/provas/pge-al-2026/gabarito.md), [caderno](../questoes/provas/pge-al-2026/prova.md)).
+
+</div>
+
+**Q2548286** (PGM Mossoró 2024, item 9, Certo/Errado)
+
+<div class="enunciado">
+
+A respeito do controle de constitucionalidade, julgue os próximos itens.
+
+**9** Desde que previsto na Constituição estadual, é possível o controle concentrado de constitucionalidade de leis e atos normativos municipais contrários à lei orgânica do município.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/pgm-mossoro-2024-procurador/gabarito.md), [caderno](../questoes/provas/pgm-mossoro-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. A representação de inconstitucionalidade estadual (art. 125, § 2º) tem como **parâmetro a Constituição estadual**: impugna leis ou atos normativos estaduais ou municipais **em face da Constituição do estado**. A **lei orgânica do município** não é parâmetro de controle concentrado: o conflito entre lei municipal e lei orgânica é questão de **legalidade**, resolvida pelo controle difuso ou por ação própria, e não por ADI no tribunal de justiça. A previsão na Constituição estadual não muda isso, porque o § 2º só autoriza o controle em face dela. Para o confronto de lei municipal com a **CF**, a via concentrada é a **ADPF** no STF (ou a ADI estadual, se a norma da CF for de reprodução obrigatória na Constituição estadual).
+
 **Controle preventivo de PEC**
 
 CF, art. 60, § 4º
@@ -482,6 +554,10 @@ Q32865 (2009) – controle preventivo de PEC por MS de parlamentar.
 Q32866 (2009) – efeito repristinatório e sua modulação.
 
 Q32867 (2009) – o efeito vinculante não alcança o Poder Legislativo.
+
+Q4343983 (PGE-AL 2026, questão 31) – representação de inconstitucionalidade estadual: legitimidade de um único órgão. **Gabarito: B**
+
+Q2548286 (PGM Mossoró 2024, item 9) – lei orgânica do município como parâmetro de controle concentrado. **Gabarito: Errado**
 
 ---
 

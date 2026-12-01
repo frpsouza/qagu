@@ -3,7 +3,11 @@
     "allow": [
       "ClaudeInChromeDomain(www.qconcursos.com)",
       "mcp__claude-in-chrome__tabs_create_mcp",
-      "ClaudeInChromeDomain(127.0.0.1:8766)"
+      "ClaudeInChromeDomain(127.0.0.1:8766)",
+      "Bash(python -)",
+      "Read(//c/docs/**)",
+      "Bash(grep -o \"function jur\\(a\\){.\\\\{0,420\\\\}\" docs/direito-constitucional.html)",
+      "ClaudeInChromeDomain(www.cebraspe.org.br)"
     ]
   }
 }

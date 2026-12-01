@@ -20,11 +20,263 @@ CF, art. 102, I, "a"
 >
 > a) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal;
 
+**Q2548287** (PGM Mossoró 2024, item 10, Certo/Errado)
+
+<div class="enunciado">
+
+A respeito do controle de constitucionalidade, julgue os próximos itens.
+
+**10** Em razão da ausência de hierarquia entre os entes federativos, compete ao Supremo Tribunal Federal processar e julgar, originariamente, ação direta de inconstitucionalidade de lei ou de ato normativo municipal.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/pgm-mossoro-2024-procurador/gabarito.md), [caderno](../questoes/provas/pgm-mossoro-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. O STF julga originariamente a ADI de lei ou ato normativo **federal ou estadual** (art. 102, I, "a"). **Lei municipal não é objeto de ADI no STF**, e a ausência de hierarquia entre os entes não muda essa regra, que está no texto. A lei municipal pode ser controlada em face da **Constituição estadual**, por representação no tribunal de justiça (art. 125, § 2º), e em face da **CF** por **ADPF** no STF (Lei 9.882/1999, art. 1º, parágrafo único, I) ou no controle difuso, chegando ao STF por recurso extraordinário.
+
+**Q3113264** (TC-DF 2024, item 32, Certo/Errado)
+
+<div class="enunciado">
+
+Em relação às disposições constitucionais acerca do Distrito Federal (DF) e ao cabimento de ação direta de inconstitucionalidade (ADI) contra suas leis, julgue os itens a seguir.
+
+**32** Não é cabível ADI em face de lei distrital cuja matéria seja derivada de competência legislativa municipal, entretanto podem ser impugnadas mediante ADI as leis distritais editadas pelo DF no desempenho de sua competência estadual. JUSTIFICATIVA - Certo. De acordo com a Súmula 642 do STF. Em complemento, a doutrina entende ser possível impugnar, por meio do ajuizamento de ADI perante o STF, leis distritais editadas no desempenho de competência estadual.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/tcdf-2024-procurador/gabarito.md), [caderno](../questoes/provas/tcdf-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item certo, é a **Súmula 642** do STF: não cabe ADI de lei do Distrito Federal derivada da sua **competência legislativa municipal**. O DF acumula as competências legislativas reservadas aos estados e aos municípios (art. 32, § 1º). Quando legisla como estado, a lei distrital equivale a lei estadual e pode ser impugnada por ADI no STF (art. 102, I, "a"). Quando legisla como município, a lei equivale a lei municipal, que não é objeto de ADI no STF. O controle dessa lei se faz pela ADPF ou, em face da Lei Orgânica do DF, pelo TJDFT.
+
+**Q3720469** (PGE-ES 2025, questão 10, múltipla escolha)
+
+<div class="enunciado">
+
+Em conformidade com a jurisprudência do STF, é cabível ação direta de inconstitucionalidade para impugnar
+
+</div>
+
+<div class="enunciado">
+
+**A** previsão oriunda do poder constituinte originário que seja incompatível com cláusula pétrea e os princípios fundamentais.
+
+</div>
+
+**Errada.** O STF não admite controle de constitucionalidade de norma do poder constituinte **originário** (ADI 815). Não há hierarquia entre normas originárias.
+
+<div class="enunciado">
+
+**B** decreto autônomo editado pelo presidente da República.
+
+</div>
+
+**Correta.** O **decreto autônomo** retira seu fundamento diretamente da Constituição (art. 84, VI) e é ato normativo **primário**, por isso pode ser impugnado por ADI. O decreto meramente regulamentar, ao contrário, gera controle de legalidade, não de constitucionalidade.
+
+<div class="enunciado">
+
+**C** resolução do TSE que interpreta a lei eleitoral.
+
+</div>
+
+**Errada.** A resolução do TSE que apenas **interpreta** a lei eleitoral é ato secundário: eventual vício é de legalidade (ofensa reflexa à CF), o que afasta a ADI. A ADI cabe contra resolução do TSE de caráter autônomo, que inove na ordem jurídica.
+
+<div class="enunciado">
+
+**D** lei revogada, desde que remanesçam efeitos concretos.
+
+</div>
+
+**Errada.** A revogação da lei impugnada leva, em regra, à **perda de objeto** da ADI, ainda que remanesçam efeitos concretos. Os efeitos residuais se discutem nas vias ordinárias.
+
+<div class="enunciado">
+
+**E** a Lei n.º 5.260/1967 — Lei de Imprensa —, haja vista sua total incompatibilidade com as liberdades de manifestação do pensamento, de informação e de expressão previstas na Constituição Federal de 1988.
+
+</div>
+
+**Errada.** A Lei de Imprensa é **anterior** à CF/1988. Norma pré-constitucional não se submete a ADI (o problema é de recepção), e a lei foi declarada não recepcionada na **ADPF 130**.
+
+<div class="gabarito">
+
+Gabarito: B ([gabarito definitivo](../questoes/provas/pge-es-2025/gabarito.md), [caderno](../questoes/provas/pge-es-2025/prova.md)).
+
+</div>
+
+**Q4343989** (PGE-AL 2026, questão 37, múltipla escolha)
+
+<div class="enunciado">
+
+Suponha que tenha sido proposta ADI na qual se impugnou projeto de lei ainda pendente de sanção ou veto do presidente da República. Nesse caso, de acordo com o STF, a ADI deve ser
+
+</div>
+
+<div class="enunciado">
+
+**A** conhecida sempre que houver alegação de violação direta a cláusula pétrea, ainda que o ato impugnado ainda não tenha ingressado validamente no ordenamento jurídico.
+
+</div>
+
+**Errada.** A alegação de ofensa a cláusula pétrea não autoriza ADI contra projeto. O controle preventivo pelo Judiciário só existe por **mandado de segurança de parlamentar**, para garantir o devido processo legislativo.
+
+<div class="enunciado">
+
+**B** conhecida, pois o controle concentrado de constitucionalidade admite a impugnação de projetos de lei sempre que já aprovados pelo Poder Legislativo.
+
+</div>
+
+**Errada.** Projeto aprovado, mas pendente de sanção ou veto, ainda não é lei. Não há norma em vigor para ser objeto de ADI.
+
+<div class="enunciado">
+
+**C** suspensa até a manifestação do presidente da República quanto à sanção ou ao veto, momento em que será analisada a admissibilidade da ação.
+
+</div>
+
+**Errada.** O STF não suspende a ADI à espera da sanção: a ação é inadmissível desde a origem, por falta de objeto.
+
+<div class="enunciado">
+
+**D** extinta sem resolução de mérito, pois proposições legislativas não gozam de força normativa e a CF não autoriza o controle abstrato preventivo de leis e atos normativos.
+
+</div>
+
+**Correta.** Proposições legislativas não têm força normativa e a CF não prevê **controle abstrato preventivo**. A ADI contra projeto de lei é extinta sem resolução do mérito. Se a lei vier a ser promulgada, a ação deve ser proposta de novo.
+
+<div class="enunciado">
+
+**E** conhecida, desde que a matéria veiculada no projeto de lei seja de observância obrigatória pelos entes federados.
+
+</div>
+
+**Errada.** A natureza da matéria (de observância obrigatória pelos entes) não muda a inexistência de ato normativo a controlar.
+
+<div class="gabarito">
+
+Gabarito: D ([gabarito definitivo](../questoes/provas/pge-al-2026/gabarito.md), [caderno](../questoes/provas/pge-al-2026/prova.md)).
+
+</div>
+
 **ADPF**
 
 CF, art. 102, § 1º
 
 > § 1º A argüição de descumprimento de preceito fundamental, decorrente desta Constituição, será apreciada pelo Supremo Tribunal Federal, na forma da lei. (Transformado em § 1º pela Emenda Constitucional nº 3, de 17/03/93)
+
+**Q3093892** (PGE-PR 2024, questão 6, múltipla escolha)
+
+<div class="enunciado">
+
+Assinale a opção correta relativamente à arguição de descumprimento de preceito fundamental (ADPF).
+
+</div>
+
+<div class="enunciado">
+
+**A** Cabe ao Congresso Nacional, mediante lei ordinária, definir os preceitos fundamentais passíveis de proteção por ADPF.
+
+</div>
+
+**Errada.** A lei não define os preceitos fundamentais. Cabe ao **STF** identificá-los, caso a caso (princípios fundamentais, direitos e garantias, cláusulas pétreas, princípios sensíveis, entre outros).
+
+<div class="enunciado">
+
+**B** A ADPF é ação destinada à reparação de lesões a preceitos constitucionais, de modo que não admite finalidade preventiva.
+
+</div>
+
+**Errada.** A ADPF tem por objeto **evitar ou reparar** lesão a preceito fundamental (Lei 9.882/1999, art. 1º): é também preventiva.
+
+<div class="enunciado">
+
+**C** Em regra, se contra lei municipal couber ação direta de inconstitucionalidade (ADI) perante tribunal de justiça, não caberá ADPF.
+
+</div>
+
+**Correta.** Pela **subsidiariedade** (art. 4º, § 1º), não cabe ADPF quando houver outro meio eficaz. Se a lei municipal pode ser impugnada por ADI no tribunal de justiça, com eficácia geral, em regra esse é o meio eficaz, e a ADPF não é admitida.
+
+<div class="enunciado">
+
+**D** Por meio da ADPF, podem-se impugnar tanto atos do poder público quanto atos de pessoas privadas praticados enquanto estas atuavam estritamente nessa condição.
+
+</div>
+
+**Errada.** A ADPF se dirige a atos do **poder público** (art. 1º). Atos de particulares não são objeto dela.
+
+<div class="enunciado">
+
+**E** O objeto da ADPF é necessariamente ato de natureza normativa. CEBRASPE – PGEPR – Edital: 2024
+
+</div>
+
+**Errada.** A ADPF admite atos **não normativos**, como decisões judiciais e atos administrativos, e normas pré-constitucionais e municipais.
+
+<div class="gabarito">
+
+Gabarito: C ([gabarito definitivo](../questoes/provas/pge-pr-2024/gabarito.md), [caderno](../questoes/provas/pge-pr-2024/prova.md)).
+
+</div>
+
+**Q4142609** (PGM Porto Velho 2026, questão 11, múltipla escolha)
+
+<div class="enunciado">
+
+No que concerne à arguição de descumprimento de preceito fundamental (ADPF), assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** Não se admite o controle de constitucionalidade de lei municipal em sede de ADPF.
+
+</div>
+
+**Errada.** A ADPF é justamente o meio de controle concentrado de **lei municipal** em face da CF no STF (Lei 9.882/1999, art. 1º, parágrafo único, I).
+
+<div class="enunciado">
+
+**B** A ADPF só é cabível se o autor demonstrar o esgotamento das instâncias ordinárias no controle difuso.
+
+</div>
+
+**Errada.** A subsidiariedade não exige esgotamento das instâncias ordinárias, mas a inexistência de outro meio **eficaz**, de alcance geral e imediato, para sanar a lesão.
+
+<div class="enunciado">
+
+**C** Não será admitida ADPF quando houver qualquer outro meio eficaz de sanar a lesividade.
+
+</div>
+
+**Correta.** É o art. 4º, § 1º, da Lei 9.882/1999: não será admitida ADPF quando houver qualquer outro meio eficaz de sanar a lesividade.
+
+<div class="enunciado">
+
+**D** A ADPF é instrumento adequado para o controle direto de leis estaduais em face das constituições estaduais, no STF.
+
+</div>
+
+**Errada.** O controle de leis estaduais em face da Constituição estadual é feito pelo **tribunal de justiça** (art. 125, § 2º), e não pela ADPF no STF.
+
+<div class="enunciado">
+
+**E** O parâmetro de controle na ADPF são as cláusulas pétreas previstas na Constituição Federal de 1988.
+
+</div>
+
+**Errada.** O parâmetro são os **preceitos fundamentais**, categoria mais ampla que as cláusulas pétreas (inclui, por exemplo, os princípios fundamentais e os princípios sensíveis).
+
+<div class="gabarito">
+
+Gabarito: C ([gabarito definitivo](../questoes/provas/pgm-porto-velho-2026/gabarito.md), [caderno](../questoes/provas/pgm-porto-velho-2026/prova.md)).
+
+</div>
 
 **Legitimados à ADI e à ADC**
 
@@ -170,6 +422,126 @@ Gabarito: A ([gabarito definitivo](../questoes/provas/agu-2023-advogado/gabarito
 
 </div>
 
+**Causa de pedir aberta e prejudicialidade**
+
+Lei 9.868/1999, art. 3º
+
+> Art. 3º A petição indicará:
+>
+> I - o dispositivo da lei ou do ato normativo impugnado e os fundamentos jurídicos do pedido em relação a cada uma das impugnações;
+>
+> II - o pedido, com suas especificações.
+
+No controle concentrado a **causa de pedir é aberta**: o STF não fica preso aos fundamentos da inicial e pode declarar a inconstitucionalidade com base em outros dispositivos da CF, mas o autor continua obrigado a fundamentar cada impugnação. A ação fica **prejudicada** quando o objeto ou o parâmetro desaparecem ou se alteram substancialmente durante o processo.
+
+**Q4343987** (PGE-AL 2026, questão 35, múltipla escolha)
+
+<div class="enunciado">
+
+Nas ações de controle concentrado de constitucionalidade, segundo a lei de regência e a jurisprudência do STF, a causa de pedir é
+
+</div>
+
+<div class="enunciado">
+
+**A** aberta, de modo que a mera indicação do ato normativo impugnado é suficiente para instaurar o controle de constitucionalidade, independentemente de expor na petição inicial as razões jurídicas que sustentam a pretensão.
+
+</div>
+
+**Errada.** A causa de pedir é aberta, mas o autor tem o **ônus de fundamentar**: a petição deve indicar os fundamentos jurídicos em relação a cada impugnação (Lei 9.868/1999, art. 3º, I). A mera indicação do ato não basta, e a inicial sem fundamentação é inepta (art. 4º).
+
+<div class="enunciado">
+
+**B** fechada, de modo que o tribunal está vinculado aos fundamentos constitucionais apresentados na petição inicial, sendo vedado o exame de outros parâmetros constitucionais não indicados pelo proponente da ação.
+
+</div>
+
+**Errada.** O STF não fica vinculado aos fundamentos da inicial, e pode declarar a inconstitucionalidade por violação a outro dispositivo da CF.
+
+<div class="enunciado">
+
+**C** aberta, de modo que o tribunal pode apreciar fundamentos constitucionais diversos daqueles indicados na petição inicial, sem prejuízo do ônus do proponente da ação de demonstrar minimamente a incompatibilidade concreta entre o ato impugnado e o previsto na CF.
+
+</div>
+
+**Correta.** É a definição de **causa de pedir aberta**: o tribunal pode apreciar fundamentos constitucionais diversos dos invocados, sem dispensar o proponente do ônus de demonstrar a incompatibilidade entre o ato e a CF.
+
+<div class="enunciado">
+
+**D** fechada, de modo que o tribunal somente pode declarar a inconstitucionalidade do ato impugnado com fundamentos nos parâmetros constitucionais expressamente invocados pelo proponente da ação.
+
+</div>
+
+**Errada.** É a ideia de causa de pedir fechada, que o STF rejeita no controle concentrado.
+
+<div class="enunciado">
+
+**E** aberta, de modo que o tribunal pode apreciar fundamentos constitucionais diversos daqueles indicados na petição inicial, sendo dispensável a demonstração da incompatibilidade entre o ato impugnado e o previsto na CF.
+
+</div>
+
+**Errada.** A primeira parte está certa, mas a dispensa da demonstração da incompatibilidade não: o ônus de fundamentar subsiste.
+
+<div class="gabarito">
+
+Gabarito: C ([gabarito definitivo](../questoes/provas/pge-al-2026/gabarito.md), [caderno](../questoes/provas/pge-al-2026/prova.md)).
+
+</div>
+
+**Q4343988** (PGE-AL 2026, questão 36, múltipla escolha)
+
+<div class="enunciado">
+
+Determinado partido político ajuizou ADI perante o STF, impugnando diversos dispositivos de lei federal. Durante a tramitação do processo, verificaram-se os seguintes fatos. I Um dos dispositivos impugnados foi expressamente revogado por lei posterior. II Outro dispositivo impugnado foi reconhecido como constitucional pelo STF em ação de controle concentrado de constitucionalidade anteriormente julgada. III Determinado dispositivo impugnado possuía vigência temporária e teve sua eficácia integralmente exaurida antes do julgamento da ação. IV Sobreveio emenda constitucional que promoveu alteração substancial nos dispositivos constitucionais apontados como parâmetro de controle na petição inicial. Considerando-se a situação hipotética apresentada e a jurisprudência do STF, é correto afirmar que são hipóteses de prejudicialidade das ações de controle concentrado de constitucionalidade as situações descritas em
+
+</div>
+
+<div class="enunciado">
+
+**A** I, II e III, apenas.
+
+</div>
+
+**Errada.** Omite a hipótese IV, que também gera prejudicialidade.
+
+<div class="enunciado">
+
+**B** I, II e IV, apenas.
+
+</div>
+
+**Errada.** Omite a hipótese III, que também gera prejudicialidade.
+
+<div class="enunciado">
+
+**C** I, III e IV, apenas.
+
+</div>
+
+**Errada.** Omite a hipótese II, que também gera prejudicialidade.
+
+<div class="enunciado">
+
+**D** II, III e IV, apenas.
+
+</div>
+
+**Errada.** Omite a hipótese I, que também gera prejudicialidade.
+
+<div class="enunciado">
+
+**E** I, II, III e IV. CEBRASPE – PGE/AL – Edital: 2026
+
+</div>
+
+**Correta.** As quatro situações tornam a ação prejudicada. A **revogação** superveniente do dispositivo (I) e o **exaurimento da eficácia** de norma temporária (III) retiram o objeto da ação. O **reconhecimento anterior da constitucionalidade** em controle concentrado (II) já vincula todos e esgota a controvérsia. A **alteração substancial do parâmetro** de controle por emenda (IV) impede o confronto, porque a ADI examina a norma em face do texto constitucional vigente.
+
+<div class="gabarito">
+
+Gabarito: E ([gabarito definitivo](../questoes/provas/pge-al-2026/gabarito.md), [caderno](../questoes/provas/pge-al-2026/prova.md)).
+
+</div>
+
 **Sem intervenção de terceiros na ADI**
 
 Lei 9.868/1999, art. 7
@@ -182,11 +554,119 @@ Lei 9.868/1999, art. 7, § 2º
 
 > § 2º O relator, considerando a relevância da matéria e a representatividade dos postulantes, poderá, por despacho irrecorrível, admitir, observado o prazo fixado no parágrafo anterior, a manifestação de outros órgãos ou entidades.
 
+**Q2476411** (DPE-AC 2024, questão 37, múltipla escolha)
+
+<div class="enunciado">
+
+De acordo com o entendimento do Supremo Tribunal Federal (STF), as entidades que participam dos processos objetivos de controle de constitucionalidade na condição de amicus curiae
+
+</div>
+
+<div class="enunciado">
+
+**A** possuem legitimidade para interpor recursos em sede de controle objetivo de normas, exceto em caso de oposição de embargos de declaração.
+
+</div>
+
+**Errada.** O amicus curiae não tem legitimidade recursal no controle concentrado, nem para embargos de declaração.
+
+<div class="enunciado">
+
+**B** possuem legitimidade recursal para opor embargos de declaração, independentemente de trazer contribuição relevante aos autos.
+
+</div>
+
+**Errada.** O STF nega ao amicus a oposição de embargos, qualquer que seja a relevância da contribuição.
+
+<div class="enunciado">
+
+**C** não possuem legitimidade para interpor recursos em sede de controle objetivo de normas, ainda que se trate da oposição de embargos de declaração.
+
+</div>
+
+**Correta.** Segundo o STF, o amicus curiae **não tem legitimidade para recorrer** nos processos objetivos, **nem por embargos de declaração**. Sua função é fornecer subsídios ao tribunal, e não defender interesse próprio. A exceção admitida é o recurso contra a decisão que **inadmite** o seu ingresso.
+
+<div class="enunciado">
+
+**D** possuem legitimidade recursal para opor embargos de declaração quando trouxerem aos autos informações relevantes.
+
+</div>
+
+**Errada.** A relevância das informações não abre a via recursal ao amicus.
+
+<div class="enunciado">
+
+**E** não possuem legitimidade para interpor recursos em sede de controle objetivo de normas, exceto em caso de oposição de embargos de declaração. CEBRASPE – DPE/AC – Edital: 2024
+
+</div>
+
+**Errada.** A exceção para embargos não existe. O STF rejeita embargos de declaração opostos pelo amicus curiae.
+
+<div class="gabarito">
+
+Gabarito: C ([gabarito definitivo](../questoes/provas/dpe-ac-2024-defensor/gabarito.md), [caderno](../questoes/provas/dpe-ac-2024-defensor/prova.md)).
+
+</div>
+
 **Medida cautelar na ADI**
 
 Lei 9.868/1999, art. 10
 
 > Art. 10. Salvo no período de recesso, a medida cautelar na ação direta será concedida por decisão da maioria absoluta dos membros do Tribunal, observado o disposto no art. 22, após a audiência dos órgãos ou autoridades dos quais emanou a lei ou ato normativo impugnado, que deverão pronunciar-se no prazo de cinco dias.
+
+**Q4142608** (PGM Porto Velho 2026, questão 10, múltipla escolha)
+
+<div class="enunciado">
+
+Acerca da ação direta de inconstitucionalidade (ADI) e da ação declaratória de constitucionalidade (ADC), assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** Admite-se a desistência da ADI pelo proponente até o momento imediatamente anterior ao início da votação pelo plenário do STF.
+
+</div>
+
+**Errada.** Proposta a ADI, **não se admite desistência** (Lei 9.868/1999, art. 5º), em nenhum momento.
+
+<div class="enunciado">
+
+**B** O rol de legitimados para a propositura de ADC é mais restrito que o rol de legitimados para a propositura de ADI.
+
+</div>
+
+**Errada.** Desde a EC 45/2004 os legitimados da ADC são os **mesmos** da ADI (art. 103, *caput*).
+
+<div class="enunciado">
+
+**C** A concessão de medida cautelar em ADI torna aplicável a legislação anterior, caso existente, salvo expressa manifestação em sentido contrário.
+
+</div>
+
+**Correta.** É o art. 11, § 2º, da Lei 9.868/1999: a concessão da cautelar torna aplicável a legislação anterior acaso existente, salvo expressa manifestação em sentido contrário (**efeito repristinatório** da cautelar).
+
+<div class="enunciado">
+
+**D** O parâmetro de constitucionalidade da ADI é a totalidade da Constituição, ao passo que o da ADC restringe-se às normas fundamentais do sistema financeiro.
+
+</div>
+
+**Errada.** O parâmetro da ADC é a Constituição inteira, como o da ADI. Não há restrição às normas do sistema financeiro.
+
+<div class="enunciado">
+
+**E** Salvo no período de recesso, a medida cautelar na ADI será concedida por decisão da maioria simples dos membros do STF.
+
+</div>
+
+**Errada.** Fora do recesso, a cautelar é concedida por **maioria absoluta** dos membros do STF (art. 10), não por maioria simples.
+
+<div class="gabarito">
+
+Gabarito: C ([gabarito definitivo](../questoes/provas/pgm-porto-velho-2026/gabarito.md), [caderno](../questoes/provas/pgm-porto-velho-2026/prova.md)).
+
+</div>
 
 **Publicação da medida cautelar**
 
@@ -213,6 +693,60 @@ Lei 9.868/1999, art. 13
 > III - a Mesa do Senado Federal;
 >
 > IV - o Procurador-Geral da República.
+
+**Q3961807** (Câmara de Boa Vista 2025, questão 23, múltipla escolha)
+
+<div class="enunciado">
+
+A respeito do controle concentrado de constitucionalidade, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** É incabível a propositura de ação declaratória de constitucionalidade por governador de estado.
+
+</div>
+
+**Errada.** O governador de estado é legitimado para a ADC (art. 103, V), porque, desde a EC 45/2004, o rol da ADC é o mesmo da ADI.
+
+<div class="enunciado">
+
+**B** Por ser instrumento do controle concentrado de constitucionalidade, não há possibilidade de análise de ato não normativo na arguição de descumprimento de preceito fundamental.
+
+</div>
+
+**Errada.** A ADPF admite atos **não normativos** do poder público, como decisões judiciais e atos administrativos concretos.
+
+<div class="enunciado">
+
+**C** A ação direta de inconstitucionalidade é a medida correta para impugnar norma municipal que viole a CF.
+
+</div>
+
+**Errada.** Norma municipal que viola a CF não é objeto de ADI no STF (art. 102, I, "a"). A via concentrada é a ADPF.
+
+<div class="enunciado">
+
+**D** A ação direta de inconstitucionalidade por omissão envolve normas de eficácia contida ou limitada como parâmetro de controle.
+
+</div>
+
+**Errada.** A ADO tem por parâmetro normas de eficácia **limitada**, que dependem de regulamentação. As de eficácia contida já produzem efeitos plenos e não geram omissão.
+
+<div class="enunciado">
+
+**E** Somente há possibilidade de propositura da arguição de descumprimento de preceito fundamental quando não houver outro meio eficaz de sanar a lesão.
+
+</div>
+
+**Correta.** É a **subsidiariedade** da ADPF: não será admitida quando houver outro meio eficaz de sanar a lesividade (Lei 9.882/1999, art. 4º, § 1º).
+
+<div class="gabarito">
+
+Gabarito: E ([gabarito definitivo](../questoes/provas/camara-boa-vista-2025-procurador/gabarito.md), [caderno](../questoes/provas/camara-boa-vista-2025-procurador/prova.md)).
+
+</div>
 
 **Medida cautelar na ADC**
 
@@ -339,6 +873,24 @@ Lei 9.868/1999, art. 12-E
 Lei 9.868/1999, art. 12-F
 
 > Art. 12-F. Em caso de excepcional urgência e relevância da matéria, o Tribunal, por decisão da maioria absoluta de seus membros, observado o disposto no art. 22, poderá conceder medida cautelar, após a audiência dos órgãos ou autoridades responsáveis pela omissão inconstitucional, que deverão pronunciar-se no prazo de 5 (cinco) dias..
+
+**Q3530617** (PF 2025, item 13, Certo/Errado)
+
+<div class="enunciado">
+
+Com base na legislação pertinente e na jurisprudência do STF, julgue os itens a seguir, relativos a diversos aspectos do direito constitucional.
+
+**13** Na ADI por omissão, pode o STF, excepcionalmente, em caso de urgência e relevância da matéria, conceder medida cautelar sem a prévia audiência dos órgãos ou das autoridades responsáveis pela omissão inconstitucional.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/pf-2025-delegado/gabarito.md), [caderno](../questoes/provas/pf-2025-delegado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. O art. 12-F prevê a cautelar na ADO, por maioria absoluta, **após** a audiência dos órgãos responsáveis pela omissão, no prazo de cinco dias. Mas o art. 12-E manda aplicar à ADO, no que couber, as regras da ADI, e o art. 10, § 3º, da Lei 9.868/1999 autoriza, **em caso de excepcional urgência**, a concessão da cautelar **sem a audiência** dos órgãos ou autoridades. A combinação das duas regras permite que o STF, excepcionalmente, dispense a audiência prévia também na ADO. A cautelar pode suspender a aplicação da norma (omissão parcial), suspender processos ou fixar outra providência (art. 12-F, § 1º).
 
 **Publicação da medida cautelar na ADO**
 
@@ -582,6 +1134,30 @@ Q248565 (2012) – ato normativo revogado como objeto de ADPF.
 Q248566 (2012) – controvérsia judicial relevante na ADC × ADPF.
 
 Q32870 (2009) – efeitos da decisão de mérito em ADC.
+
+Q2548287 (PGM Mossoró 2024, item 10) – ADI de lei municipal no STF. **Gabarito: Errado**
+
+Q3113264 (TC-DF 2024, item 32) – ADI contra lei distrital (Súmula 642). **Gabarito: Certo**
+
+Q3720469 (PGE-ES 2025, questão 10) – objeto da ADI: decreto autônomo, norma originária, lei revogada. **Gabarito: B**
+
+Q4343989 (PGE-AL 2026, questão 37) – ADI contra projeto de lei. **Gabarito: D**
+
+Q3093892 (PGE-PR 2024, questão 6) – ADPF: preceitos fundamentais, caráter preventivo, subsidiariedade. **Gabarito: C**
+
+Q4142609 (PGM Porto Velho 2026, questão 11) – ADPF: lei municipal e subsidiariedade. **Gabarito: C**
+
+Q3961807 (Câmara de Boa Vista 2025, questão 23) – legitimados da ADC, objeto da ADPF e da ADO. **Gabarito: E**
+
+Q4142608 (PGM Porto Velho 2026, questão 10) – ADI e ADC: desistência, legitimados, efeitos da cautelar. **Gabarito: C**
+
+Q2476411 (DPE-AC 2024, questão 37) – amicus curiae e legitimidade recursal. **Gabarito: C**
+
+Q4343987 (PGE-AL 2026, questão 35) – causa de pedir aberta. **Gabarito: C**
+
+Q4343988 (PGE-AL 2026, questão 36) – hipóteses de prejudicialidade da ADI. **Gabarito: E**
+
+Q3530617 (PF 2025, item 13) – cautelar na ADO sem audiência prévia. **Gabarito: Certo**
 
 ---
 
