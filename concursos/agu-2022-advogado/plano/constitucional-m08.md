@@ -60,6 +60,102 @@ CF, art. 14
 >
 > III - iniciativa popular.
 
+**Q2461729** (PGM Cachoeiro de Itapemirim 2024, item 43, Certo/Errado)
+
+<div class="enunciado">
+
+Com relação aos direitos sociais e políticos, julgue os itens a seguir.
+
+**43** No Brasil, o direito de sufrágio não é censitário, mas universal, de modo que todas as pessoas têm o direito e, simultaneamente, o dever de votar nas eleições periódicas.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/pgm-cachoeiro-2024-procurador/gabarito.md), [caderno](../questoes/provas/pgm-cachoeiro-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. O sufrágio é de fato **universal**, e não censitário (art. 14, *caput*), mas não é verdade que todos tenham o **dever** de votar. O alistamento e o voto são **obrigatórios** só para os maiores de dezoito anos, e **facultativos** para os analfabetos, os maiores de setenta anos e os maiores de dezesseis e menores de dezoito (art. 14, § 1º). Além disso, estrangeiros e conscritos, durante o serviço militar obrigatório, não podem se alistar (§ 2º). A primeira parte do item é verdadeira, e a conclusão generaliza demais.
+
+**Q2548279** (PGM Mossoró 2024, item 2, Certo/Errado)
+
+<div class="enunciado">
+
+**2** A todas as pessoas maiores de idade, capazes e sem condenação criminal ou por improbidade administrativa é garantido o exercício dos direitos políticos previstos constitucionalmente.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/pgm-mossoro-2024-procurador/gabarito.md), [caderno](../questoes/provas/pgm-mossoro-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. Maioridade, capacidade e ausência de condenação não bastam para o exercício dos direitos políticos. É preciso ser **brasileiro** (o estrangeiro não se alista, art. 14, § 2º, ressalvado o português equiparado), não estar no período do **serviço militar obrigatório** como conscrito (§ 2º) e não incidir nas demais causas de perda ou suspensão do art. 15, como o cancelamento da naturalização e a **recusa de cumprir obrigação a todos imposta** (inciso IV). Para a capacidade eleitoral passiva, ainda há as condições de elegibilidade (§ 3º) e as inelegibilidades (§§ 4º a 9º).
+
+**Q2461733** (PGM Cachoeiro de Itapemirim 2024, item 47, Certo/Errado)
+
+<div class="enunciado">
+
+No que concerne aos municípios, às prerrogativas parlamentares e ao Poder Judiciário, julgue os itens seguintes.
+
+**47** Por ocasião das eleições municipais, os municípios podem consultar a população sobre matérias locais, mediante aprovação da câmara municipal e comunicação prévia à justiça eleitoral.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/pgm-cachoeiro-2024-procurador/gabarito.md), [caderno](../questoes/provas/pgm-cachoeiro-2024-procurador/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. A EC 111/2021 incluiu o § 12 no art. 14: serão realizadas **concomitantemente às eleições municipais** as **consultas populares sobre questões locais** aprovadas pelas **câmaras municipais** e encaminhadas à **Justiça Eleitoral até 90 dias antes** da data das eleições, observados os limites operacionais quanto ao número de quesitos. O § 13 veda manifestações de candidatos sobre essas questões na propaganda gratuita. A pegadinha possível está no prazo (90 dias) e no órgão que aprova a consulta (a câmara municipal).
+
+**Condições de elegibilidade**
+
+CF, art. 14, § 3º
+
+> § 3º São condições de elegibilidade, na forma da lei:
+>
+> I - a nacionalidade brasileira;
+>
+> II - o pleno exercício dos direitos políticos;
+>
+> III - o alistamento eleitoral;
+>
+> IV - o domicílio eleitoral na circunscrição;
+>
+> V - a filiação partidária;
+>
+> VI - a idade mínima de:
+>
+> a) trinta e cinco anos para Presidente e Vice-Presidente da República e Senador;
+>
+> b) trinta anos para Governador e Vice-Governador de Estado e do Distrito Federal;
+>
+> c) vinte e um anos para Deputado Federal, Deputado Estadual ou Distrital, Prefeito, Vice-Prefeito e juiz de paz;
+>
+> d) dezoito anos para Vereador.
+
+**Q3231084** (PGM Aracaju 2024, item 9, Certo/Errado)
+
+<div class="enunciado">
+
+Acerca da organização do Estado, da administração pública, do processo legislativo, do Poder Executivo e do regime de precatórios, julgue os itens que se seguem, com fundamento na legislação vigente e na jurisprudência do STF.
+
+**9** O regime constitucional relativo ao preenchimento do cargo eletivo de prefeito municipal prevê o cumprimento dos seguintes requisitos, entre outros: ter idade mínima de dezoito anos; ser registrado por partido político; e obter a maioria absoluta de votos, não computados os em branco e os nulos, nos municípios com mais de duzentos mil habitantes.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/pgm-aracaju-2024/gabarito.md), [caderno](../questoes/provas/pgm-aracaju-2024/prova.md)).
+
+</div>
+
+**Comentário.** Item errado em três pontos. A idade mínima para prefeito é de **vinte e um anos** (art. 14, § 3º, VI, "c"); dezoito é a de vereador. A condição de elegibilidade é a **filiação partidária** (inciso V), e não "ser registrado por partido". E o segundo turno, com maioria absoluta dos votos válidos, só se aplica aos municípios com mais de **duzentos mil eleitores** (art. 29, II), e não habitantes. O Cebraspe costuma trocar eleitores por habitantes e as idades mínimas dos cargos.
+
 **Perda e suspensão de direitos políticos**
 
 CF, art. 15
@@ -244,6 +340,14 @@ Q2134181 (2023, questão 15) – direitos políticos, partidos e cláusula de ba
 Q563856 (2015) – desincompatibilização de vice-governador (art. 14, § 6º).
 
 Q248672 (2012) – cargos privativos de brasileiro nato (art. 12, § 3º; tema de Internacional, itens 49–50).
+
+Q2461729 (PGM Cachoeiro de Itapemirim 2024, item 43) – soberania popular e sufrágio. **Gabarito: Errado**
+
+Q2548279 (PGM Mossoró 2024, item 2) – soberania popular e sufrágio. **Gabarito: Errado**
+
+Q2461733 (PGM Cachoeiro de Itapemirim 2024, item 47) – soberania popular e sufrágio. **Gabarito: Certo**
+
+Q3231084 (PGM Aracaju 2024, item 9) – condições de elegibilidade. **Gabarito: Errado**
 
 ---
 

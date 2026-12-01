@@ -106,6 +106,60 @@ CF, art. 7
 >
 > XXXIV - igualdade de direitos entre o trabalhador com vínculo empregatício permanente e o trabalhador avulso
 
+**Q3093958** (PGE-PR 2024, questão 72, múltipla escolha)
+
+<div class="enunciado">
+
+Considerando os direitos dos trabalhadores assegurados pelo art. 7.º da Constituição Federal de 1988, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** É direito dos trabalhadores urbanos e rurais a assistência gratuita a seus filhos e dependentes, desde o nascimento até os cinco anos de idade, em creches e pré-escolas.
+
+</div>
+
+**Correta.** Art. 7º, XXV: assistência gratuita aos filhos e dependentes desde o nascimento **até cinco anos** de idade em creches e pré-escolas (redação da EC 53/2006).
+
+<div class="enunciado">
+
+**B** É garantida ao trabalhador a irredutibilidade do salário, sendo vedada sua redução por meio de acordo ou convenção coletiva de trabalho.
+
+</div>
+
+**Errada.** A irredutibilidade do salário admite exceção por **convenção ou acordo coletivo** (art. 7º, VI).
+
+<div class="enunciado">
+
+**C** Aos trabalhadores, exceto os que percebem remuneração variável, é garantido salário nunca inferior ao mínimo.
+
+</div>
+
+**Errada.** O art. 7º, VII, garante salário nunca inferior ao mínimo **justamente** para os que percebem remuneração variável.
+
+<div class="enunciado">
+
+**D** O salário-família é direito constitucional exclusivo dos trabalhadores urbanos de baixa renda que tenham dependentes.
+
+</div>
+
+**Errada.** O salário-família é direito dos trabalhadores **urbanos e rurais**, pago em razão do dependente do trabalhador de baixa renda (art. 7º, XII).
+
+<div class="enunciado">
+
+**E** Entre os direitos dos trabalhadores urbanos e rurais, para a melhoria de sua condição social, inclui-se o recebimento de seguro-desemprego em caso de desemprego voluntário.
+
+</div>
+
+**Errada.** O seguro-desemprego é devido em caso de desemprego **involuntário** (art. 7º, II).
+
+<div class="gabarito">
+
+Gabarito: A ([gabarito definitivo](../questoes/provas/pge-pr-2024/gabarito.md), [caderno](../questoes/provas/pge-pr-2024/prova.md)).
+
+</div>
+
 **Liberdade sindical**
 
 CF, art. 8
@@ -127,6 +181,60 @@ CF, art. 8
 > VII - o aposentado filiado tem direito a votar e ser votado nas organizações sindicais;
 >
 > VIII - é vedada a dispensa do empregado sindicalizado a partir do registro da candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente, até um ano após o final do mandato, salvo se cometer falta grave nos termos da lei.
+
+**Q2476410** (DPE-AC 2024, questão 36, múltipla escolha)
+
+<div class="enunciado">
+
+Em relação aos direitos sociais assegurados pela CF, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** É direito primário do trabalhador urbano e rural assistência gratuita aos filhos e dependentes, desde o nascimento até os seis anos de idade, em creches e pré-escolas.
+
+</div>
+
+**Errada.** O limite é de **cinco anos** de idade (art. 7º, XXV, após a EC 53/2006), e não seis.
+
+<div class="enunciado">
+
+**B** A fundação de sindicato está sujeita a registro e autorização estatal no Ministério do Trabalho e Emprego, que deverá zelar pela observância do princípio da unicidade sindical.
+
+</div>
+
+**Errada.** A lei **não pode exigir autorização do Estado** para a fundação de sindicato, ressalvado o **registro** no órgão competente (art. 8º, I). O registro no Ministério do Trabalho serve para controlar a unicidade (Súmula 677 do STF), mas não é autorização.
+
+<div class="enunciado">
+
+**C** Segundo a CF, é direito do trabalhador urbano e rural a relação de emprego protegida contra despedida arbitrária ou sem justa causa, admitida a dispensa em massa de trabalhadores, independentemente de prévia intervenção sindical, desde que assegurada indenização compensatória.
+
+</div>
+
+**Errada.** O STF fixou que a **intervenção sindical prévia** é exigência procedimental imprescindível para a dispensa em massa de trabalhadores (Tema 638, RE 999.435).
+
+<div class="enunciado">
+
+**D** A CF assegura à gestante o direito à licença, sem prejuízo do emprego e do salário, com a duração de 120 dias, direito não extensível ao genitor do sexo masculino.
+
+</div>
+
+**Errada.** A licença-gestante é de 120 dias (art. 7º, XVIII), mas o STF a estendeu ao **pai solo** (genitor monoparental), em razão da proteção à criança. A afirmação de que o direito não é extensível ao homem está superada.
+
+<div class="enunciado">
+
+**E** Os prazos da licença-adotante não podem ser inferiores aos prazos da licença-gestante, o mesmo valendo para as respectivas prorrogações; e, em relação à licença-adotante, não é possível fixar prazos diversos em função da idade da criança adotada.
+
+</div>
+
+**Correta.** Tema 782 do STF (RE 778.889): os prazos da licença-adotante não podem ser inferiores aos da licença-gestante, o mesmo valendo para as prorrogações, e não se admite fixar prazos diversos conforme a idade da criança adotada.
+
+<div class="gabarito">
+
+Gabarito: E ([gabarito definitivo](../questoes/provas/dpe-ac-2024-defensor/gabarito.md), [caderno](../questoes/provas/dpe-ac-2024-defensor/prova.md)).
+
+</div>
 
 **Direito de greve**
 
@@ -254,11 +362,119 @@ CF, art. 198
 >
 > IV - atuação obrigatória e permanente de agentes comunitários de saúde e de agentes de combate às endemias, cuja atividade é essencial ao sistema único de saúde e exclusiva de Estado.
 
+**Q2542360** (PGM Cuiabá 2024, questão 10, múltipla escolha)
+
+<div class="enunciado">
+
+Acerca do direito à saúde no ordenamento jurídico pátrio e do Sistema Único de Saúde (SUS), julgue os próximos itens. I A CF adota o modelo de financiamento múltiplo do SUS. II De acordo com o STF, apesar do caráter fundamental do direito à saúde, o poder público não tem o dever de fornecer medicamentos experimentais para tratamentos médicos. III No contexto da pandemia de covid-19, decisão do STF entendeu o Poder Executivo federal como o ente central na coordenação de ações de saúde, sem impedimento, entretanto, de que estados e municípios adotassem, em tal contexto, medidas restritivas para proteção sanitária no respectivo território. Assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** Apenas o item I está certo.
+
+</div>
+
+**Errada.** Os itens II e III também estão certos.
+
+<div class="enunciado">
+
+**B** Apenas o item II está certo.
+
+</div>
+
+**Errada.** Os itens I e III também estão certos.
+
+<div class="enunciado">
+
+**C** Apenas os itens I e III estão certos.
+
+</div>
+
+**Errada.** O item II também está certo.
+
+<div class="enunciado">
+
+**D** Apenas os itens II e III estão certos.
+
+</div>
+
+**Errada.** O item I também está certo.
+
+<div class="enunciado">
+
+**E** Todos os itens estão certos.
+
+</div>
+
+**Correta.** **I:** o SUS é financiado com recursos do orçamento da seguridade social da União, dos estados, do DF e dos municípios, além de outras fontes (art. 198, § 1º), modelo de financiamento múltiplo. **II:** o Estado não pode ser obrigado a fornecer medicamentos **experimentais** (Tema 500 do STF). **III:** na pandemia, o STF afirmou a **competência comum** em saúde (art. 23, II): a União coordena, mas estados e municípios podem adotar medidas sanitárias no seu território (ADI 6.341 e ADPF 672).
+
+<div class="gabarito">
+
+Gabarito: E ([gabarito definitivo](../questoes/provas/pgm-cuiaba-2024/gabarito.md), [caderno](../questoes/provas/pgm-cuiaba-2024/prova.md)).
+
+</div>
+
 **Assistência à saúde pela iniciativa privada**
 
 CF, art. 199
 
 > Art. 199. A assistência à saúde é livre à iniciativa privada.
+
+**Q3093894** (PGE-PR 2024, questão 8, múltipla escolha)
+
+<div class="enunciado">
+
+Considerando a jurisprudência do STF pertinente ao direito à saúde, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** Serviços de saúde pública não podem ser prestados por organizações sociais ou organizações da sociedade civil de interesse público.
+
+</div>
+
+**Errada.** O STF julgou constitucional a prestação de serviços públicos de saúde por **organizações sociais**, mediante contrato de gestão (ADI 1.923). A iniciativa privada pode participar do SUS de forma complementar (art. 199, § 1º).
+
+<div class="enunciado">
+
+**B** O STF entende não caber ao Poder Judiciário interferir em políticas públicas de saúde, em razão do princípio da separação dos poderes.
+
+</div>
+
+**Errada.** O Judiciário pode determinar medidas para assegurar direitos fundamentais diante de omissão ou deficiência grave do serviço, sem violar a separação dos poderes (Tema 698).
+
+<div class="enunciado">
+
+**C** A pessoa interessada em obter acesso a medicamento pela via judicial deve ajuizar ação contra as três esferas de entes da Federação.
+
+</div>
+
+**Errada.** A responsabilidade é **solidária** (Tema 793): o interessado pode demandar qualquer dos entes, isolada ou conjuntamente.
+
+<div class="enunciado">
+
+**D** Se uma pessoa contratante de plano de saúde privado obtiver atendimento no Sistema Único de Saúde (SUS) para procedimento que seria de responsabilidade da empresa responsável pelo plano de saúde, não caberá o ressarcimento do SUS por tal empresa, dado o direito do paciente de escolher onde buscar tratamento.
+
+</div>
+
+**Errada.** O STF julgou constitucional o **ressarcimento ao SUS** pelas operadoras de plano de saúde (art. 32 da Lei 9.656/1998, Tema 345).
+
+<div class="enunciado">
+
+**E** São admissíveis, em princípio, ações judiciais nas quais se postule o fornecimento de medicamento sem registro na Agência Nacional de Vigilância Sanitária (ANVISA).
+
+</div>
+
+**Correta.** As ações são admissíveis. Pelo Tema 500, a falta de registro na Anvisa impede, como regra, o fornecimento por decisão judicial, mas ele é possível excepcionalmente: mora irrazoável da Anvisa em apreciar o pedido, existência de registro em renomadas agências estrangeiras e inexistência de substituto terapêutico registrado. Essas ações devem ser propostas contra a União.
+
+<div class="gabarito">
+
+Gabarito: E ([gabarito definitivo](../questoes/provas/pge-pr-2024/gabarito.md), [caderno](../questoes/provas/pge-pr-2024/prova.md)).
+
+</div>
 
 **Competências do SUS**
 
@@ -281,6 +497,60 @@ CF, art. 200
 > VII - participar do controle e fiscalização da produção, transporte, guarda e utilização de substâncias e produtos psicoativos, tóxicos e radioativos;
 >
 > VIII - colaborar na proteção do meio ambiente, nele compreendido o do trabalho.
+
+**Q2385821** (PGE-RN 2024, questão 5, múltipla escolha)
+
+<div class="enunciado">
+
+Entre as competências constitucionais do Sistema Único de Saúde, está a de
+
+</div>
+
+<div class="enunciado">
+
+**A** colaborar na proteção do meio ambiente, nele compreendido o do trabalho.
+
+</div>
+
+**Correta.** Art. 200, VIII: compete ao SUS colaborar na proteção do meio ambiente, **nele compreendido o do trabalho**.
+
+<div class="enunciado">
+
+**B** tratar a incapacidade temporária para o trabalho, para o retorno às atividades laborais.
+
+</div>
+
+**Errada.** O tratamento da incapacidade temporária para o trabalho é tema de **previdência social** (art. 201, I), não das atribuições do SUS do art. 200.
+
+<div class="enunciado">
+
+**C** reabilitar as pessoas com deficiência para o exercício das atividades profissionais.
+
+</div>
+
+**Errada.** A habilitação e reabilitação das pessoas com deficiência é objetivo da **assistência social** (art. 203, IV).
+
+<div class="enunciado">
+
+**D** proteger a maternidade, especialmente a gestante, em toda a fase da gestação.
+
+</div>
+
+**Errada.** A proteção à maternidade, especialmente à gestante, é tema da **previdência social** (art. 201, II) e da assistência social (art. 203, I).
+
+<div class="enunciado">
+
+**E** proteger a família, a infância e a velhice, independentemente da idade do idoso.
+
+</div>
+
+**Errada.** A proteção à família, à maternidade, à infância, à adolescência e à velhice é objetivo da **assistência social** (art. 203, I).
+
+<div class="gabarito">
+
+Gabarito: A ([gabarito definitivo](../questoes/provas/pge-rn-2024-procurador/gabarito.md), [caderno](../questoes/provas/pge-rn-2024-procurador/prova.md)).
+
+</div>
 
 **Competências da União no SUS**
 
@@ -478,6 +748,16 @@ Q563855 (2015) – responsabilidade de estado e município pelo atendimento de s
 Q248567 (2012) – contribuição compulsória estadual para custeio de saúde.
 
 Q565849 (2015) – gestão da seguridade social (art. 194, parágrafo único, VII).
+
+Q3093958 (PGE-PR 2024, questão 72) – direitos dos trabalhadores. **Gabarito: A**
+
+Q2476410 (DPE-AC 2024, questão 36) – liberdade sindical. **Gabarito: E**
+
+Q2542360 (PGM Cuiabá 2024, questão 10) – sistema Único de Saúde. **Gabarito: E**
+
+Q2385821 (PGE-RN 2024, questão 5) – competências do SUS. **Gabarito: A**
+
+Q3093894 (PGE-PR 2024, questão 8) – assistência à saúde pela iniciativa privada. **Gabarito: E**
 
 ---
 
