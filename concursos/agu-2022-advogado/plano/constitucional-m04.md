@@ -280,24 +280,6 @@ Gabarito: A ([gabarito definitivo](../questoes/provas/agu-2023-advogado/gabarito
 
 </div>
 
-**Q277711** (2004, item 34, Certo/Errado)
-
-<div class="enunciado">
-
-Julgue os itens subseqüentes, relativos à evolução histórica do controle de constitucionalidade no sistema brasileiro, à ação direta de inconstitucionalidade, à ação declaratória de constitucionalidade e à argüição de descumprimento de preceito fundamental.
-
-**34** Deve haver a manifestação do Advogado-Geral da União nas ações declaratórias de constitucionalidade, em virtude da possibilidade de declaração, nessas ações, da inconstitucionalidade da lei ou do ato normativo federal.
-
-</div>
-
-<div class="gabarito">
-
-Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
-
-</div>
-
-**Comentário.** O art. 103, § 3º, da CF manda citar o AGU para **defender o ato ou texto impugnado**, o que só faz sentido na ação em que se alega a inconstitucionalidade (ADI). Na ADC o autor já defende a constitucionalidade da norma, então o AGU **não é citado**: não há ato impugnado a defender. A Lei 9.868/1999 prevê a oitiva do AGU nos arts. 8º e 9º (ADI) e não a repete no capítulo da ADC. Pegadinha: a possibilidade de a ADC ser julgada improcedente (ação dúplice, art. 24) não obriga a manifestação do AGU.
-
 **Proclamação do resultado**
 
 Lei 9.868/1999, art. 23
@@ -587,7 +569,7 @@ Q2134171 (2023, questão 5) – via adequada para questionar lei federal de 1970
 
 Q277710 (2004) – ADI de partido que perde a representação.
 
-Q277711 (2004) – manifestação do AGU em ADC.
+Q277711 (2004) – manifestação do AGU em ADC (comentada no M3, bloco "AGU como curador da norma").
 
 Q277712 (2004) – ADPF autônoma e incidental.
 

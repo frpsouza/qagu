@@ -194,6 +194,30 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gab
 
 **Comentário.** Duas razões afastam o dever de defesa. Primeiro, há **precedente do STF** pela inconstitucionalidade de norma igual, o que dispensa a defesa (ADI 1.616). Segundo, o próprio AGU **assinou a inicial** ao lado do presidente: seria contraditório exigir que defendesse a lei que ajudou a impugnar, contra o interesse da União (ADI 3.916). A capacidade postulatória do presidente na ADI é própria (CF, art. 103, I), e a assinatura do AGU não muda isso.
 
+**Q277711** (2004, item 34, Certo/Errado)
+
+<div class="enunciado">
+
+Julgue os itens subseqüentes, relativos à evolução histórica do controle de constitucionalidade no sistema brasileiro, à ação direta de inconstitucionalidade, à ação declaratória de constitucionalidade e à argüição de descumprimento de preceito fundamental.
+
+**34** Deve haver a manifestação do Advogado-Geral da União nas ações declaratórias de constitucionalidade, em virtude da possibilidade de declaração, nessas ações, da inconstitucionalidade da lei ou do ato normativo federal.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** O art. 103, § 3º, da CF manda citar o AGU para **defender o ato ou texto impugnado**, o que só faz sentido na ação em que se alega a inconstitucionalidade, a ADI. Na ADC o autor já defende a constitucionalidade da norma, então o AGU **não é citado**: não há ato impugnado a defender. O item erra ao tratar a ADC como se tivesse o mesmo rito da ADI.
+
+A lei confirma. Na ADI, a Lei 9.868/1999, art. 8º, manda ouvir **sucessivamente o AGU e o PGR**, cada um em 15 dias. Na ADC, o art. 19 abre vista **só ao PGR**, também em 15 dias, e não menciona o AGU. Na ADO, a manifestação do AGU é **facultativa**: o relator "poderá solicitar" (art. 12-E, § 2º). Em resumo: dever de citação do AGU na ADI, nenhum na ADC e faculdade do relator na ADO.
+
+A justificativa do item ("possibilidade de declaração, nessas ações, da inconstitucionalidade") é a pegadinha. É verdade que a ADC pode ser julgada **improcedente**, e então a norma é declarada inconstitucional: a ação é dúplice (art. 24: proclamada a inconstitucionalidade, julga-se improcedente a ação declaratória). Mas essa possibilidade não cria o dever de manifestação do AGU, que decorre do art. 103, § 3º, e se limita à ação que impugna o ato. O Cebraspe monta o item com uma premissa verdadeira e uma conclusão que a lei não autoriza.
+
+Nem na ADI o dever é absoluto: o STF dispensou a defesa quando já declarou inconstitucional norma igual (ADI 1.616) e admite que o AGU se manifeste pela inconstitucionalidade (ADI 3.916). Ver as questões Q32887 e Q563851 acima, no mesmo bloco.
+
 **Suspensão de lei pelo Senado**
 
 CF, art. 52, X
@@ -450,6 +474,8 @@ Q32872 (2009) – modulação de efeitos no controle difuso.
 Q32887 (2009) – AGU como curador da presunção de constitucionalidade: dever absoluto?.
 
 Q563851 (2015) – ADI do presidente da República assinada pelo AGU (capacidade postulatória).
+
+Q277711 (2004) – manifestação do AGU em ADC (citação só na ADI).
 
 Q32865 (2009) – controle preventivo de PEC por MS de parlamentar.
 
