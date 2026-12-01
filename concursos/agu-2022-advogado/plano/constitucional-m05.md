@@ -16,6 +16,24 @@ CF, art. 5, § 1º
 
 > § 1º As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.
 
+**Q32874** (2009, item 37, Certo/Errado)
+
+<div class="enunciado">
+
+Com referência aos princípios constitucionais, julgue os seguintes itens.
+
+**37** Segundo a doutrina, a aplicação do princípio da reserva legal absoluta é constatada quando a CF remete à lei formal apenas a fixação dos parâmetros de atuação para o órgão administrativo, permitindo que este promova a correspondente complementação por ato infralegal.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado: ele descreve a reserva legal **relativa**, e não a absoluta. Na **reserva legal absoluta**, a CF exige que a matéria seja regulada **inteiramente pela lei formal**, sem deixar espaço para complementação por ato infralegal (exemplo: a tipificação de crimes e penas, art. 5º, XXXIX). Na **reserva legal relativa**, a lei fixa os parâmetros e deixa ao órgão administrativo a complementação por ato infralegal (regulamento, portaria). Há ainda a **reserva legal qualificada**, em que a CF indica os fins ou as condições a que a lei deve obedecer (exemplo: art. 5º, XII, que exige lei para as comunicações telefônicas, só para fins de investigação ou instrução penal). Para o Cebraspe, quando a lei remete a complementação ao ato infralegal, a reserva é relativa.
+
 **Cláusula de abertura**
 
 CF, art. 5, § 2º
@@ -27,6 +45,24 @@ CF, art. 5, § 2º
 CF, art. 5, § 3º
 
 > § 3º Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais.
+
+**Q277873** (2004, item 195, Certo/Errado)
+
+<div class="enunciado">
+
+Julgue o item a seguir, acerca da responsabilidade internacional do Estado na proteção dos direitos humanos.
+
+**195** O Estado não pode eximir-se de sua responsabilidade internacional pela violação de obrigações específicas relacionadas com a proteção do direito à vida e à integridade pessoal por motivos de ordem interna, como a forma federativa do Estado e a conseqüente divisão de competências materiais e legislativas próprias à União e aos Estados-Membros.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. A responsabilidade internacional é do **Estado**, único sujeito que responde perante a Corte Interamericana, e ele não pode invocar o direito interno para se eximir. A Convenção de Viena sobre o Direito dos Tratados diz isso no art. 27: nenhuma parte pode invocar disposições de direito interno para justificar o descumprimento de um tratado. A forma federativa e a divisão de competências entre União e estados são matéria de direito interno, então não afastam a responsabilidade do Brasil, mesmo quando a violação é de órgão estadual (no caso Urso Branco, uma penitenciária estadual de Rondônia). A Convenção Americana tem a "cláusula federal" do art. 28, que obriga o governo nacional a tomar as medidas para que as autoridades locais cumpram o tratado. No direito interno, o instrumento criado pela EC 45/2004 é o **incidente de deslocamento de competência** para a Justiça Federal (CF, art. 109, § 5º), suscitado pelo PGR perante o STJ em caso de grave violação de direitos humanos.
 
 **Tribunal Penal Internacional**
 
@@ -101,7 +137,7 @@ Presunção de inocência: ADCs 43, 44 e 54 (2019).
 
 Propriedade: **Tema 399** (RE 635.336). A expropriação do art. 243 é afastada se o proprietário provar que não teve culpa. Súm. 654: a garantia do art. 5º, XXXVI, não pode ser invocada pela entidade estatal que editou a lei.
 
-**Questões:**
+**Questões** (enunciado oficial e comentário junto aos tópicos acima):
 
 Q277873 (2004) – responsabilidade internacional do Estado por violação de direitos humanos.
 

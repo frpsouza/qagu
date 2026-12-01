@@ -10,6 +10,44 @@ Convenções: **CF** = Constituição de 1988; **SV** = súmula vinculante; **S�
 
 **Legislação:** CF, arts. 14 a 17 (EC 97/2017: cláusula de barreira e fim das coligações proporcionais; EC 111/2021); **LC 64/1990** e LC 135/2010 (Ficha Limpa); **Lei 9.096/1995** (partidos); **Lei 9.504/1997**, arts. 73 a 78 (condutas vedadas); Lei 14.208/2021 (federações partidárias).
 
+**Cargos privativos de brasileiro nato**
+
+CF, art. 12, § 3º
+
+> § 3º São privativos de brasileiro nato os cargos:
+>
+> I - de Presidente e Vice-Presidente da República;
+>
+> II - de Presidente da Câmara dos Deputados;
+>
+> III - de Presidente do Senado Federal;
+>
+> IV - de Ministro do Supremo Tribunal Federal;
+>
+> V - da carreira diplomática;
+>
+> VI - de oficial das Forças Armadas;
+>
+> VII - de Ministro de Estado da Defesa.
+
+**Q248672** (2012, item 141, Certo/Errado)
+
+<div class="enunciado">
+
+Em relação à condição jurídica do estrangeiro e aos direitos de nacionalidade, julgue os itens que se seguem.
+
+**141** É privativo de brasileiro nato o cargo de governador de estado.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gabarito.md), [caderno](../questoes/provas/agu-2012-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. O art. 12, § 3º, lista os cargos privativos de brasileiro **nato**: Presidente e Vice-Presidente da República, Presidentes da Câmara e do Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro de Estado da Defesa. **Governador de estado não está no rol**, então pode ser exercido por brasileiro naturalizado, desde que preencha as condições de elegibilidade (art. 14, § 3º). A lista é taxativa e é exceção ao art. 12, § 2º, pelo qual a lei não pode distinguir entre natos e naturalizados senão nos casos da própria Constituição. Para memorizar: são cargos na linha de sucessão presidencial, a cúpula do Judiciário e as carreiras ligadas à soberania.
+
 **Soberania popular e sufrágio**
 
 CF, art. 14
@@ -37,6 +75,84 @@ CF, art. 15
 > IV - recusa de cumprir obrigação a todos imposta ou prestação alternativa, nos termos do art. 5º, VIII;
 >
 > V - improbidade administrativa, nos termos do art. 37, § 4º.
+
+**Q2134181** (2023, questão 15, múltipla escolha)
+
+<div class="enunciado">
+
+Em relação aos direitos políticos e aos partidos políticos, assinale a opção correta.
+
+</div>
+
+<div class="enunciado">
+
+**A** É prescindível a renúncia do presidente da República ao mandato que ocupa, antes do pleito eleitoral, para concorrer a cargo diverso.
+
+</div>
+
+**Errada.** Para concorrer a **outro cargo**, o Presidente da República, os governadores e os prefeitos devem renunciar ao mandato até seis meses antes do pleito (art. 14, § 6º). A renúncia é dispensada só para a **reeleição** ao mesmo cargo (art. 14, § 5º).
+
+<div class="enunciado">
+
+**B** O condenado por improbidade administrativa à sanção de suspensão dos direitos políticos por oito anos, cuja sentença tenha transitado em julgado, não poderá concorrer a cargo eletivo na próxima eleição, mas poderá nela votar.
+
+</div>
+
+**Errada.** A suspensão dos direitos políticos por improbidade (art. 15, V) priva da capacidade eleitoral **ativa e passiva**: o condenado não pode votar nem ser votado enquanto durarem seus efeitos. O prazo de oito anos que o item cita é o da inelegibilidade da LC 64/1990 (art. 1º, I, "l"), instituto diferente.
+
+<div class="enunciado">
+
+**C** O direito de participação em debates eleitorais e a propaganda eleitoral gratuita no rádio e na televisão deverão ser designados proporcionalmente ao número de candidatos, não podendo sofrer restrições pela via legislativa.
+
+</div>
+
+**Errada.** O tempo de propaganda gratuita no rádio e na televisão é distribuído de forma proporcional à **representação na Câmara dos Deputados**, e não ao número de candidatos (Lei 9.504/1997, art. 47, § 2º). O acesso gratuito é assegurado aos partidos que cumprem a cláusula de desempenho do art. 17, § 3º.
+
+<div class="enunciado">
+
+**D** É constitucional a cumulação da inelegibilidade com a suspensão dos direitos políticos.
+
+</div>
+
+**Correta.** Inelegibilidade e suspensão de direitos políticos são institutos distintos, com fundamentos e efeitos diferentes. A inelegibilidade não é pena, e sim condição que protege a probidade e a moralidade das eleições (STF, ADC 29 e 30 e ADI 4.578, que declararam a Lei da Ficha Limpa constitucional). Por isso podem ser cumulados.
+
+<div class="enunciado">
+
+**E** As atividades dos partidos políticos poderão ser financiadas por doação de entidades estrangeiras, desde que haja regular prestação de contas dos valores recebidos.
+
+</div>
+
+**Errada.** A CF veda ao partido político receber recursos financeiros de **entidade ou governo estrangeiro** ou de subordinação a eles (art. 17, II), sem exceção para quem preste contas.
+
+<div class="gabarito">
+
+Gabarito: D ([gabarito definitivo](../questoes/provas/agu-2023-advogado/gabarito.md), [caderno](../questoes/provas/agu-2023-advogado/prova.md)).
+
+</div>
+
+**Desincompatibilização do chefe do Executivo**
+
+CF, art. 14, § 6º
+
+> § 6º Para concorrerem a outros cargos, o Presidente da República, os Governadores de Estado e do Distrito Federal e os Prefeitos devem renunciar aos respectivos mandatos até seis meses antes do pleito.
+
+**Q563856** (2015, item 37, Certo/Errado)
+
+<div class="enunciado">
+
+Com base nas normas constitucionais e na jurisprudência do STF, julgue os itens seguintes.
+
+**37** Vice-governador de estado que não tenha sucedido ou substituído o governador durante o mandato não precisará se desincompatibilizar do cargo atual no período de seis meses antes do pleito para concorrer a outro cargo eletivo.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gabarito.md), [caderno](../questoes/provas/agu-2015-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. O art. 14, § 6º, só exige renúncia dos **titulares** do Poder Executivo (Presidente, governadores e prefeitos), e a regra vale para quem disputa **outro cargo**, não para a reeleição. O vice-governador que **não sucedeu nem substituiu** o titular no período não ocupa a chefia, então não precisa renunciar nem se afastar para concorrer a outro cargo no prazo de seis meses. A situação muda se ele tiver substituído ou sucedido o titular nos seis meses anteriores: aí é tratado como titular. É a distinção que a banca explora.
 
 **Anualidade da lei eleitoral**
 
@@ -121,7 +237,7 @@ Lei 9.504/1997, art. 78
 
 **Jurisprudência:** ADCs 29 e 30 e ADI 4.578 (Ficha Limpa é constitucional e alcança fatos anteriores); ADI 5.081 (perda do mandato por infidelidade não se aplica a cargos majoritários); ADI 4.650 (doação de pessoa jurídica a campanha é inconstitucional); ADI 7.021 (federações partidárias são constitucionais); art. 16 da CF (anualidade eleitoral, cláusula pétrea: RE 633.703 sobre a Ficha Limpa em 2010).
 
-**Questões:**
+**Questões** (enunciado oficial e comentário junto aos tópicos acima):
 
 Q2134181 (2023, questão 15) – direitos políticos, partidos e cláusula de barreira. **Gabarito: D**
 

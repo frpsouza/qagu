@@ -16,6 +16,22 @@ CF, art. 6
 
 > Art. 6º São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Constituição.
 
+**Q277714** (2004, item 35, Certo/Errado)
+
+<div class="enunciado">
+
+**35** A efetivação dos direitos sociais que impliquem uma prestação estatal submete-se a uma reserva do possível, cujo conteúdo, lato sensu, compreende tanto a capacidade do Estado de cumprir a obrigação como a razoabilidade da prestação exigida, em face do caso concreto.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo, e reproduz a posição do STF (ADPF 45, rel. Min. Celso de Mello). A **reserva do possível** compreende dois elementos: a **capacidade financeira** do Estado de cumprir a obrigação e a **razoabilidade da pretensão** deduzida, diante do caso concreto. O Estado não pode, porém, invocá-la para frustrar o **mínimo existencial**, núcleo mínimo de condições de vida que a dignidade da pessoa humana exige. Na prova, a versão errada diz que a reserva do possível é argumento absoluto que afasta qualquer direito prestacional, ou que a ausência de recursos dispensa o Estado de provar a impossibilidade.
+
 **Direitos dos trabalhadores**
 
 CF, art. 7
@@ -136,6 +152,24 @@ CF, art. 194
 
 > Art. 194. A seguridade social compreende um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social.
 
+**Q565849** (2015, item 187, Certo/Errado)
+
+<div class="enunciado">
+
+No que diz respeito à seguridade social, julgue os itens a seguir.
+
+**187** De acordo com a CF, a gestão administrativa da seguridade social deve ser tripartite, ou seja, formada por trabalhadores, empregadores e governo.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gabarito.md), [caderno](../questoes/provas/agu-2015-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. O art. 194, parágrafo único, VII, determina o **caráter democrático e descentralizado** da administração, mediante gestão **quadripartite**, com participação dos **trabalhadores, dos empregadores, dos aposentados e do Governo** nos órgãos colegiados. Antes da EC 20/1998 a gestão era tripartite, e o item repete essa redação antiga, sem os aposentados. É uma pegadinha de quantidade: o Cebraspe troca "quadripartite" por "tripartite" para ver quem estudou o texto desatualizado.
+
 **Financiamento da seguridade**
 
 CF, art. 195
@@ -158,11 +192,47 @@ CF, art. 195
 >
 > V - sobre bens e serviços, nos termos de lei complementar.
 
+**Q248567** (2012, item 36, Certo/Errado)
+
+<div class="enunciado">
+
+Julgue os itens que se seguem com base na legislação de regência e na jurisprudência acerca das ações diretas no controle concentrado de constitucionalidade ajuizadas perante o STF.
+
+**36** Embora a proteção à saúde esteja inserida no rol de competências de todos os entes da Federação, os estados-membros não têm competência para criar contribuição compulsória destinada ao custeio de serviços médicos, hospitalares, farmacêuticos e odontológicos prestados aos seus servidores.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gabarito.md), [caderno](../questoes/provas/agu-2012-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. A CF só autoriza os estados a instituir contribuição dos servidores para o **regime próprio de previdência** (art. 149, § 1º). Contribuição compulsória para custeio de serviços **médicos, hospitalares, farmacêuticos e odontológicos** dos servidores não tem previsão constitucional, e o STF a declarou inconstitucional (ADI 3.106, sobre norma de Minas Gerais): a assistência à saúde é direito de todos, custeada pelo sistema orçamentário do SUS, e a adesão a plano de saúde do ente, quando existe, é **facultativa**. A competência comum para cuidar da saúde (art. 23, II) não cria competência tributária. A pegadinha é o início do item ("embora a proteção à saúde esteja no rol de competências de todos os entes"), que é verdadeiro: a competência material não gera competência para criar tributo.
+
 **Direito à saúde**
 
 CF, art. 196
 
 > Art. 196. A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação.
+
+**Q563855** (2015, item 36, Certo/Errado)
+
+<div class="enunciado">
+
+Com base nas normas constitucionais e na jurisprudência do STF, julgue os itens seguintes.
+
+**36** Situação hipotética: Determinado estado e um dos seus municípios estão sendo processados judicialmente em razão de denúncias acerca da má qualidade do serviço de atendimento à saúde prestado à população em um hospital do referido município. Assertiva: Nessa situação, o estado, em sua defesa, poderá alegar que, nesse caso específico, ele não deverá figurar no polo passivo da demanda, já que a responsabilidade pela prestação adequada dos serviços de saúde à população é do município, e, subsidiariamente, da União.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gabarito.md), [caderno](../questoes/provas/agu-2015-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. A responsabilidade pela prestação de serviços de saúde é **solidária** entre União, estados, Distrito Federal e municípios (CF, arts. 23, II, e 196; Lei 8.080/1990). O STF fixou que os entes federados respondem solidariamente pelo dever de prestar assistência à saúde, de modo que o usuário pode acionar qualquer deles, isolada ou conjuntamente (Tema 793 da repercussão geral, RE 855.178). O estado, portanto, **não pode** se eximir alegando que a responsabilidade é do município e, subsidiariamente, da União: não há subsidiariedade, e sim solidariedade. A divisão de competências do SUS pode ser invocada para o direito de regresso entre os entes, mas não contra o usuário.
 
 **Saúde: relevância pública**
 
@@ -365,6 +435,24 @@ CF, art. 239
 > Art. 239. A arrecadação decorrente das contribuições para o Programa de Integração Social, criado pela Lei Complementar nº 7, de 7 de setembro de 1970, e para o Programa de Formação do Patrimônio do Servidor Público, criado pela Lei Complementar nº 8, de 3 de dezembro de 1970, passa, a partir da promulgação desta Constituição, a financiar, nos termos que a lei dispuser, o programa do seguro-desemprego, outras ações da previdência social e o abono de que trata o § 3º deste artigo.
 
 
+**Q277861** (2004, item 182, Certo/Errado)
+
+<div class="enunciado">
+
+Julgue os itens seguintes de acordo com a Constituição Federal de 1988.
+
+**182** A arrecadação de contribuições para o Programa de Integração Social (PIS) e para o Programa de Formação do Servidor Público (PASEP) destina-se ao pagamento do seguro-desemprego e do abono, no valor de um salário mínimo por ano, aos empregados que recebam mensalmente até dois salários mínimos.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo, é o art. 239, *caput* e § 3º. A arrecadação das contribuições para o **PIS** e para o **PASEP** financia o programa do **seguro-desemprego**, outras ações da previdência social e o **abono salarial**. O abono é de **um salário mínimo anual** e é assegurado aos empregados que percebam de empregadores contribuintes do PIS/Pasep **até dois salários mínimos** de remuneração mensal. Em resumo: o PIS/Pasep deixou de formar patrimônio individual de forma plena, com a CF/88, e passou a **financiar** o seguro-desemprego e o abono. A pegadinha usual é mudar o teto (dois salários mínimos), o valor do abono ou o destino da arrecadação.
+
 **Súmulas e teses:**
 
 **Tema 793** (RE 855.178): responsabilidade solidária dos entes na saúde; o juiz direciona o cumprimento conforme as regras de repartição e determina o ressarcimento.
@@ -381,7 +469,7 @@ Trabalho: **SV 4** (salário mínimo não serve de indexador); **Tema 725** (RE 
 
 **Para a AGU:** a judicialização da saúde é um dos maiores contenciosos da União. Os Temas 6, 500, 793 e 1.234 têm de estar na ponta da língua, também para a peça (P3) e a oral.
 
-**Questões:**
+**Questões** (enunciado oficial e comentário junto aos tópicos acima):
 
 Q277714 (2004) – reserva do possível e direitos prestacionais.
 

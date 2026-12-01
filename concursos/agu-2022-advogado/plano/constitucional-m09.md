@@ -32,6 +32,60 @@ CF, art. 18
 
 > Art. 18. A organização político-administrativa da República Federativa do Brasil compreende a União, os Estados, o Distrito Federal e os Municípios, todos autônomos, nos termos desta Constituição.
 
+**Q563860** (2015, item 41, Certo/Errado)
+
+<div class="enunciado">
+
+Julgue os itens seguintes, que se referem ao Estado federal, à Federação brasileira e à intervenção federal.
+
+**41** Entre as características do Estado federal, inclui-se a possibilidade de formação de novos estados-membros e de modificação dos já existentes conforme as regras estabelecidas na CF.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gabarito.md), [caderno](../questoes/provas/agu-2015-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. A CF admite a **incorporação** (fusão entre estados), a **subdivisão** e o **desmembramento** para anexação a outro estado ou formação de novo estado ou território (art. 18, § 3º). O procedimento tem dois requisitos: **plebiscito** com a população diretamente interessada e aprovação do Congresso Nacional por **lei complementar**, ouvidas as respectivas Assembleias Legislativas (art. 48, VI). A possibilidade de alteração é compatível com o princípio federativo porque é feita por regras que a própria Constituição estabelece, o que preserva a **indissolubilidade** do vínculo federativo (art. 1º) e impede a secessão.
+
+**Q32878** (2009, item 41, Certo/Errado)
+
+<div class="enunciado">
+
+No que concerne à Federação brasileira, julgue os itens de 39 a 42.
+
+**41** No tocante às hipóteses de alteração da divisão interna do território brasileiro, é correto afirmar que, na subdivisão, há a manutenção da identidade do ente federativo primitivo, enquanto, no desmembramento, tem-se o desaparecimento da personalidade jurídica do estado originário.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado: ele **inverte** os conceitos. Na **subdivisão**, o estado primitivo se divide em dois ou mais, **desaparece** e surgem novos entes. No **desmembramento**, o estado **mantém a personalidade** e apenas perde parte do território, que se **anexa** a outro estado ou forma novo estado ou território. Na **incorporação** (fusão), dois ou mais estados se unem e deixam de existir para formar um novo. Todas essas hipóteses exigem plebiscito e lei complementar (art. 18, § 3º). A memorização útil é: subdivisão e incorporação extinguem o ente original, desmembramento preserva.
+
+**Q277716** (2004, item 38, Certo/Errado)
+
+<div class="enunciado">
+
+Acerca da Federação brasileira, da organização dos poderes, das competências da União e dos estados-membros, julgue os itens a seguir.
+
+**38** O federalismo brasileiro constitui um federalismo de duplo grau por ter a Constituição da República reconhecido aos municípios autonomia política, administrativa, normativa e financeira e definido suas competências privativas, regra geral, de forma expressa.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado, por dois motivos. Primeiro, o federalismo brasileiro, ao reconhecer os municípios como entes federativos (arts. 1º e 18), é qualificado pela doutrina como de **três níveis** (ou de terceiro grau): União, estados e municípios, com Distrito Federal que reúne competências estaduais e municipais. "Duplo grau" descreveria a federação clássica, com dois níveis. Segundo, as competências municipais **não** são definidas, em regra, de forma expressa: o art. 30, I, usa o conceito aberto de **interesse local**, que o intérprete preenche caso a caso. A parte do item sobre a autonomia política, administrativa, normativa e financeira do município está certa, e é a isca da questão.
+
 **Vedações aos entes federados**
 
 CF, art. 19
@@ -71,6 +125,24 @@ CF, art. 20
 > X - as cavidades naturais subterrâneas e os sítios arqueológicos e pré-históricos;
 >
 > XI - as terras tradicionalmente ocupadas pelos índios.
+
+**Q32859** (2009, item 22, Certo/Errado)
+
+<div class="enunciado">
+
+Relativamente aos bens públicos, julgue os itens seguintes.
+
+**22** Os rios públicos são bens da União quando situados em terrenos de seu domínio, ou ainda quando banharem mais de um estado da Federação, ou servirem de limites com outros países, ou se estenderem a território estrangeiro ou dele provierem. Os demais rios públicos bem como os respectivos potenciais de energia hidráulica pertencem aos estados- membros da Federação.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado na segunda parte. A primeira parte repete o art. 20, III (rios em terrenos da União, que banhem mais de um estado, sirvam de limite com outros países, se estendam a território estrangeiro ou dele provenham). O erro está em dizer que os potenciais de energia hidráulica dos demais rios pertencem aos estados: os **potenciais de energia hidráulica** são bens da **União** em qualquer caso (art. 20, VIII; art. 176), e a CF os considera propriedade distinta da do solo. Aos estados pertencem as águas superficiais ou subterrâneas, fluentes, emergentes e em depósito, ressalvadas as da União (art. 26, I), o que não alcança o potencial hidráulico.
 
 **Competências materiais da União**
 
@@ -216,6 +288,42 @@ CF, art. 22
 >
 > XXX - proteção e tratamento de dados pessoais.
 
+**Q563861** (2015, item 42, Certo/Errado)
+
+<div class="enunciado">
+
+A respeito das competências atribuídas aos estados-membros da Federação brasileira, julgue os itens subsecutivos à luz da jurisprudência do STF.
+
+**42** Seria constitucional norma instituída por lei estadual exigindo depósito recursal como pressuposto para sua interposição no âmbito dos juizados especiais cíveis do estado, uma vez que esse tema está inserido entre as competências legislativas dos estados-membros acerca de procedimento em matéria processual.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gabarito.md), [caderno](../questoes/provas/agu-2015-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. A regra do art. 22, I, atribui à **União** a competência privativa para legislar sobre **direito processual**, e o depósito recursal é requisito de **admissibilidade de recurso**, matéria de processo. Os estados têm competência concorrente para legislar sobre **procedimentos em matéria processual** (art. 24, XI) e sobre o processo no juizado de pequenas causas (art. 24, X), mas a exigência de pressuposto recursal novo extrapola o procedimento e invade o direito processual. O STF aplica essa distinção entre **processo** (privativo da União) e **procedimento** (concorrente) e declara inconstitucionais as leis estaduais que criam ou alteram pressupostos de recurso.
+
+**Q32877** (2009, item 40, Certo/Errado)
+
+<div class="enunciado">
+
+No que concerne à Federação brasileira, julgue os itens de 39 a 42.
+
+**40** Na hipótese de alteração, por uma nova Constituição Federal, do rol de competência legislativa dos entes da Federação, para inserir na competência federal matéria até então da competência legislativa estadual ou municipal, ocorre o fenômeno da federalização da lei estadual ou municipal, a qual permanecerá em vigor como se lei federal fosse, em atenção ao princípio da continuidade do ordenamento jurídico.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. O Brasil não adota a "federalização" automática da lei estadual ou municipal quando uma nova Constituição passa a matéria para a competência da União. A lei estadual ou municipal compatível materialmente com a nova ordem é **recepcionada com a natureza que já tinha**, isto é, continua sendo estadual ou municipal, e só deixa de valer se contrariar lei federal ou for revogada por outra. O item confunde a continuidade do ordenamento (recepção) com a mudança de natureza da norma. Dizer que a lei estadual "permanecerá em vigor como se lei federal fosse" é a parte errada.
+
 **Competência comum**
 
 CF, art. 23
@@ -284,6 +392,60 @@ CF, art. 24
 >
 > XVI - organização, garantias, direitos e deveres das polícias civis.
 
+**Q277717** (2004, item 40, Certo/Errado)
+
+<div class="enunciado">
+
+Acerca da Federação brasileira, da organização dos poderes, das competências da União e dos estados-membros, julgue os itens a seguir.
+
+**40** No âmbito da competência legislativa concorrente entre União e estados, revogada a norma geral federal que disciplinava a matéria de forma contrária ao disposto em lei estadual, esta recobra sua eficácia, caso não tenha sido revogada por outra lei estadual.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. No âmbito da competência concorrente, a União edita **normas gerais** e os estados as suplementam (art. 24, §§ 1º e 2º). Se a União não editar a norma geral, os estados exercem a competência legislativa **plena** (§ 3º). Superveniente a lei federal, a estadual tem a **eficácia suspensa**, no que lhe for contrário (§ 4º). Por ser suspensão, e não revogação, **revogada a norma geral federal, a lei estadual recobra a eficácia**, se não tiver sido revogada por outra lei estadual. É a diferença entre suspender e revogar que a banca cobra.
+
+**Q32879** (2009, item 42, Certo/Errado)
+
+<div class="enunciado">
+
+No que concerne à Federação brasileira, julgue os itens de 39 a 42.
+
+**42** No âmbito da competência legislativa concorrente, caso a União não tenha editado a norma geral, o estado-membro poderá exercer a competência legislativa ampla. Contudo, sobrevindo a norma federal faltante, o diploma estadual terá sua eficácia suspensa no que lhe for contrário, operando-se, a partir de então, um verdadeiro bloqueio de competência, já que o estado-membro não mais poderá legislar sobre normas gerais quanto ao tema tratado na legislação federal.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo, é o art. 24, §§ 3º e 4º, da CF. Se a União não editou a norma geral, o estado exerce **competência plena**, para atender às suas peculiaridades. Se a norma geral federal vem depois, a lei estadual tem a **eficácia suspensa**, no que lhe for contrário (**bloqueio de competência**). Não há revogação: a lei estadual fica suspensa e volta a valer se a lei federal for revogada, ponto que a banca explora (ver Q277717). A suspensão só atinge a parte que contraria a norma geral, e não a lei estadual inteira.
+
+**Q248570** (2012, item 39, Certo/Errado)
+
+<div class="enunciado">
+
+A respeito do processo legislativo e da competência legislativa da União e dos estados, julgue os próximos itens.
+
+**39** Serão constitucionais leis estaduais que disponham sobre direito tributário, financeiro, penitenciário, econômico e urbanístico, matérias que se inserem no âmbito da competência concorrente da União, dos estados e do DF.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gabarito.md), [caderno](../questoes/provas/agu-2012-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. O art. 24 atribui à União, aos estados e ao Distrito Federal competência **concorrente** para legislar sobre **direito tributário, financeiro, penitenciário, econômico e urbanístico** (inciso I). A União edita as normas gerais e os estados as suplementam, de modo que a lei estadual sobre esses temas é constitucional, desde que respeite as normas gerais federais (§§ 1º a 4º). Cuidado com os temas **privativos** da União (art. 22), que a banca costuma misturar: direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico e do trabalho não admitem lei estadual, salvo lei complementar que autorize (art. 22, parágrafo único).
+
 **Organização dos estados**
 
 CF, art. 25
@@ -304,6 +466,60 @@ CF, art. 26
 >
 > IV - as terras devolutas não compreendidas entre as da União.
 
+**Q2134177** (2023, questão 11, múltipla escolha)
+
+<div class="enunciado">
+
+A área técnica do Ministério do Desenvolvimento Regional constatou que determinada faixa de terras situada na área do município X, no estado Y, jamais integrou o patrimônio de um particular nem teve qualquer destinação atribuída ao poder público. A partir dessa situação hipotética, assinale a opção correta no que tange à titularidade das terras devolutas.
+
+</div>
+
+<div class="enunciado">
+
+**A** Por se tratar de terras devolutas, a titularidade da área descrita será, em regra, da União.
+
+</div>
+
+**Errada.** A regra é a **titularidade estadual** das terras devolutas (CF, art. 26, IV). A União só fica com as indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental, definidas em lei (art. 20, II).
+
+<div class="enunciado">
+
+**B** Será do município X a titularidade das terras devolutas se elas forem caracterizadas como área de preservação ambiental.
+
+</div>
+
+**Errada.** O município não é titular de terras devolutas. A exceção da preservação ambiental favorece a **União**, não o município.
+
+<div class="enunciado">
+
+**C** A área pertencerá ao município X, porque está em sua delimitação territorial.
+
+</div>
+
+**Errada.** Estar no território do município não dá a ele a propriedade da terra. Domínio e território são coisas distintas: o município só tem os bens que a lei ou o título lhe atribuírem.
+
+<div class="enunciado">
+
+**D** A titularidade das terras devolutas somente será da União se a área descrita for comprovadamente indispensável à defesa de fronteiras, fortificações militares ou vias de comunicação.
+
+</div>
+
+**Errada.** Está incompleta, porque omite a **preservação ambiental** entre as exceções do art. 20, II, e a atribui à União "somente" nas hipóteses que lista. Além disso inverte a regra, pois a titularidade é, em regra, estadual.
+
+<div class="enunciado">
+
+**E** A área pertencerá ao estado Y, salvo se for indispensável à defesa das fronteiras, das fortificações militares e das vias federais de comunicação e à preservação ambiental.
+
+</div>
+
+**Correta.** É o texto combinado dos arts. 26, IV (terras devolutas não compreendidas entre as da União pertencem aos estados) e 20, II (as indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental são da União).
+
+<div class="gabarito">
+
+Gabarito: E ([gabarito definitivo](../questoes/provas/agu-2023-advogado/gabarito.md), [caderno](../questoes/provas/agu-2023-advogado/prova.md)).
+
+</div>
+
 **Assembleia Legislativa**
 
 CF, art. 27
@@ -315,6 +531,24 @@ CF, art. 27
 CF, art. 28
 
 > Art. 28. A eleição do Governador e do Vice-Governador de Estado, para mandato de 4 (quatro) anos, realizar-se-á no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato de seus antecessores, e a posse ocorrerá em 6 de janeiro do ano subsequente, observado, quanto ao mais, o disposto no art. 77 desta Constituição.
+
+**Q277718** (2004, item 39, Certo/Errado)
+
+<div class="enunciado">
+
+Acerca da Federação brasileira, da organização dos poderes, das competências da União e dos estados-membros, julgue os itens a seguir.
+
+**39** A constituição estadual, em face do princípio da simetria, pode definir os crimes de responsabilidade do governador do estado, ampliando as hipóteses previstas no texto da Constituição Federal, para fazer as adaptações necessárias no nível estadual.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gabarito.md), [caderno](../questoes/provas/agu-2004-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. A definição dos **crimes de responsabilidade** e o estabelecimento das respectivas normas de processo e julgamento são de competência legislativa **privativa da União** (CF, art. 22, I), e foi esse o entendimento sumulado na **Súmula Vinculante 46**. Por isso a Constituição estadual **não pode** criar ou ampliar hipóteses de crime de responsabilidade do governador, mesmo invocando o princípio da simetria: a simetria obriga o estado a seguir o modelo federal, e não lhe dá liberdade para criar tipos. A Lei 1.079/1950 (arts. 74 e seguintes) já define os crimes de responsabilidade dos governadores.
 
 **Lei orgânica do município**
 
@@ -434,6 +668,24 @@ CF, art. 30
 >
 > IX - promover a proteção do patrimônio histórico-cultural local, observada a legislação e a ação fiscalizadora federal e estadual.
 
+**Q32876** (2009, item 39, Certo/Errado)
+
+<div class="enunciado">
+
+No que concerne à Federação brasileira, julgue os itens de 39 a 42.
+
+**39** Suponha que a constituição de determinado estado-membro tenha assegurado a estudantes o direito à meia-passagem nos transportes coletivos urbanos rodoviários municipais. Nessa situação, de acordo com o entendimento do STF, a previsão é constitucional, pois o ente estadual atuou no âmbito de sua competência, dando tratamento equânime aos estudantes em toda a sua esfera de atuação.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. O **transporte coletivo local** é serviço público de **interesse local** e sua organização e prestação são competência **municipal** (CF, art. 30, V), de modo que a Constituição estadual não pode impor a meia-passagem em transporte municipal. Estados legislam sobre transporte coletivo **intermunicipal** (competência residual, art. 25, § 1º). A previsão estadual invade a autonomia do município, e o STF a declara inconstitucional. A equidade entre estudantes que o item invoca não afasta a regra de repartição de competências.
+
 **Fiscalização do município**
 
 CF, art. 31
@@ -486,6 +738,24 @@ CF, art. 34
 >
 > e) aplicação do mínimo exigido da receita resultante de impostos estaduais, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde.
 
+**Q563859** (2015, item 40, Certo/Errado)
+
+<div class="enunciado">
+
+Julgue os itens seguintes, que se referem ao Estado federal, à Federação brasileira e à intervenção federal.
+
+**40** No federalismo pátrio, é admitida a decretação de intervenção federal fundada em grave perturbação da ordem pública em caso de ameaça de irrupção da ordem no âmbito de estado-membro, não se exigindo para tal fim que o transtorno da vida social seja efetivamente instalado e duradouro.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gabarito.md), [caderno](../questoes/provas/agu-2015-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item errado. O art. 34, III, autoriza a intervenção para "pôr termo a **grave comprometimento** da ordem pública", expressão que pressupõe uma situação **efetivamente instalada**, grave, e não a simples ameaça de irrupção da ordem. O item troca "comprometimento" por "perturbação" e dispensa que o transtorno seja efetivo e duradouro, o que a Constituição não autoriza. Quando a situação é de mera ameaça, os instrumentos são outros: o estado de defesa (art. 136), para preservar ou prontamente restabelecer a ordem pública ameaçada por grave e iminente instabilidade institucional, e a atuação ordinária das forças de segurança. Nessa hipótese do art. 34, III, a intervenção é decretada de ofício pelo Presidente da República (art. 36, § 1º), sem necessidade de requisição de outro poder.
+
 **Intervenção nos municípios**
 
 CF, art. 35
@@ -525,7 +795,7 @@ Criação de estados: o plebiscito ouve toda a população dos estados envolvido
 
 Competência concorrente (art. 24, §§ 1º a 4º): a superveniência de lei geral federal **suspende** a eficácia da lei estadual, não a revoga. Processo civil e recursos são competência privativa da União (art. 22, I), por isso é inconstitucional lei estadual sobre depósito recursal nos juizados.
 
-**Questões:**
+**Questões** (enunciado oficial e comentário junto aos tópicos acima):
 
 Q2134177 (2023, questão 11) – faixa de terras: bens da União × do estado, caso concreto. **Gabarito: E**
 
