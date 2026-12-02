@@ -36,12 +36,18 @@ LEIS = {
     "l4320": ("Lei 4.320/1964", P + "leis/l4320.htm"),
     "lc73": ("LC 73/1993 (Lei Orgânica da AGU)", P + "leis/lcp/lcp73.htm"),
     "lc64": ("LC 64/1990 (inelegibilidades)", P + "leis/lcp/lcp64.htm"),
+    # Tratados (texto anexo ao decreto de promulgação; dispositivos citados como "artigo N")
+    "viena": ("Convenção de Viena sobre o Direito dos Tratados (Decreto 7.030/2009)",
+              P + "_ato2007-2010/2009/decreto/d7030.htm"),
+    "cadh": ("Convenção Americana sobre Direitos Humanos (Decreto 678/1992)", P + "decreto/d0678.htm"),
 }
+TRATADOS = {"viena", "cadh"}
 
 NOTA = re.compile(r"\((?:\s*(?:Reda[çc][ãa]o dada|Inclu[íi]d[oa]|Vide|Renumerad[oa]|Regulamento|Promulga[çc][ãa]o"
                   r"|Produ[çc][ãa]o de efeitos|Vig[êe]ncia|Acrescid[oa]|Expressão|Revogad[oa]|Vetado|VETADO)"
                   r"[^()]*(?:\([^()]*\)[^()]*)*)\)", re.I)
 ART = re.compile(r"^Art\.\s*(\d+(?:\.\d+)?)\s*(?:º|°|o)?\s*(-\s*[A-Z])?\s*[.º°-]?\s")
+ARTIGO = re.compile(r"^(?:Artigo|ARTIGO)\s+(\d+)()\s*$")  # tratados: "Artigo 27" sozinho, título na linha seguinte
 
 
 def baixar(chave: str, url: str) -> str:
@@ -77,7 +83,9 @@ def paragrafos(t: str) -> list[str]:
 
 
 def artigos(chave: str, ps: list[str]) -> dict[str, dict[str, list[str]]]:
-    """Agrupa os parágrafos por artigo. Na CF, o ADCT vira uma lei à parte ("adct")."""
+    """Agrupa os parágrafos por artigo. Na CF, o ADCT vira uma lei à parte ("adct").
+    Nos tratados, só contam os "Artigo N" do texto anexo (os "Art." do decreto de promulgação ficam de fora)."""
+    padrao = ARTIGO if chave in TRATADOS else ART
     grupos: dict[str, dict[str, list[str]]] = {chave: {}}
     atual = None
     lei = chave
@@ -86,7 +94,7 @@ def artigos(chave: str, ps: list[str]) -> dict[str, dict[str, list[str]]]:
             lei, atual = "adct", None
             grupos["adct"] = {}
             continue
-        m = ART.match(s + " ")
+        m = padrao.match(s + ("" if chave in TRATADOS else " "))
         if m:
             num = m.group(1).replace(".", "") + (m.group(2) or "").replace(" ", "")
             if num in grupos[lei]:  # numeração repetida (texto original revogado etc.): mantém a primeira

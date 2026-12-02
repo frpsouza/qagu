@@ -4,6 +4,8 @@ O texto dos artigos vem de legislacao/<lei>.json (gerado por baixar_leis.py, a p
 A lei de cada citação é deduzida do contexto: "do ADCT" logo depois; senão a última lei citada na mesma
 oração (até o último ";" ou fim de frase); senão a CF/1988. Citações de Constituições antigas, de Weimar
 ou de Portugal não viram link.
+Dispositivos de tratados são citados como "artigo 27" (nunca "art."): só viram link se o tratado estiver
+nomeado logo depois ("artigo 27 da Convenção de Viena") ou antes, na mesma oração.
 """
 import json
 import re
@@ -26,10 +28,22 @@ ANTIGA = re.compile(r"\b(1824|1891|1934|1937|1946|1967|1969|Weimar|Portugal|port
                     r"|CF/(?!1988)\d{4})")
 DEPOIS = re.compile(r"[^;()]{0,15}?\s*,?\s*d[oa]s?\s+(ADCT|CPC|LINDB|LACP|CF/\d{4}|CF\b|Constituição(?: de \d{4})?"
                     r"|(?:Lei Complementar|LC)\s*(?:n[ºo.]\s*)?[\d.]+|Lei\s*(?:n[ºo.]\s*)?[\d.]+)")
-OUTRA = re.compile(r"\s*,?\s*d[oa]s?\s+(?!CF|Constitui)[A-Z]")
+OUTRA = re.compile(r"\s*,?\s*d[oa]s?\s+(?!CF|Constitui)[A-Z]")
 NUM = r"(\d+(?:\.\d{3})*)(?:\s*º|°)?(-[A-Z])?"
 UNID = r"(?:,\s*(?:§\s*\d+\s*º?|parágrafo único|[IVXLC]+(?![\wº-])|\"[a-z]\"))"
 CIT = re.compile(r"\b(art)\.\s*" + NUM + r"(" + UNID + r"*)")
+# tratados: nome citado no texto -> chave do json
+TRATADO = (r"Convenção de Viena(?: sobre o Direito dos Tratados)?|Convenção Americana(?: sobre Direitos Humanos)?"
+           r"|Pacto de S(?:an|ão) José(?: da Costa Rica)?")
+MARCA_T = re.compile(r"\b(" + TRATADO + r")")
+DEPOIS_T = re.compile(r"\s*,?\s*d[oa]\s+(" + TRATADO + r")")
+CIT_T = re.compile(r"\b(artigo)\s+(\d+)()()")
+
+
+def chave_tratado(nome: str) -> str:
+    return "viena" if "Viena" in nome else "cadh"
+
+
 LISTA = re.compile(r"\b(arts)\.\s*" + NUM + r"((?:\s*(?:,|e|a|–|ou)\s*\d+(?:\.\d{3})*(?:\s*º|°)?(?:-[A-Z])?(?![\d/]))*)")
 
 
@@ -77,6 +91,15 @@ class Linkador:
             return None if generica and antiga else chave_de(marca)
         return None if antiga else "cf"
 
+    def tratado_para(self, par: str, ini: int, fim: int):
+        m = DEPOIS_T.match(par[fim:fim + 60])
+        if m:
+            return chave_tratado(m.group(1))
+        antes = par[:ini]
+        corte = max(antes.rfind(";"), *(x.end() for x in re.finditer(r"[.!?]\s+(?=[A-ZÁÉÍÓÚ*])", antes)), 0)
+        marcas = list(MARCA_T.finditer(antes[corte:]))
+        return chave_tratado(marcas[-1].group(1)) if marcas else None
+
     def link(self, lei: str, num: str, unid: str, rotulo: str) -> str:
         num = num.replace(".", "")
         if lei not in self.leis or num not in self.leis[lei]["arts"]:
@@ -110,6 +133,10 @@ class Linkador:
             if antes:
                 ini -= len(antes.group(0))
             trocas.append((ini, m.end(), self.link(lei, m.group(2) + (m.group(3) or ""), m.group(4), par[ini:m.end()])))
+        for m in CIT_T.finditer(par):
+            lei = self.tratado_para(par, m.start(), m.end())
+            if lei:
+                trocas.append((m.start(), m.end(), self.link(lei, m.group(2), "", m.group(0))))
         for a, b, h in sorted(trocas, reverse=True):
             par = par[:a] + h + par[b:]
         return par
