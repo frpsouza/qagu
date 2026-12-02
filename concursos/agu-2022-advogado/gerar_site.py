@@ -44,10 +44,7 @@ MENU_DOS_MODULOS = "direito-constitucional.html"
 
 CSS = """
 :root{color-scheme:light;--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
-:root[data-tema=ardosia]{color-scheme:dark;--bg:#1e222a;--fg:#e5e9f0;--mut:#a7b0bf;--ac:#f2b880;--line:#39404c;--card:#252a33;--code:#2d333d;--enun:#93c5e6;--enunbar:#3d5a73;--nota:#7a8494}
-:root[data-tema=floresta]{color-scheme:dark;--bg:#141a17;--fg:#e1e8e2;--mut:#9fb0a6;--ac:#e6c06a;--line:#2c3832;--card:#1a221e;--code:#222c27;--enun:#8fd0b0;--enunbar:#2f5a47;--nota:#6f8379}
-:root[data-tema=grafite]{color-scheme:dark;--bg:#16181c;--fg:#e6e6e6;--mut:#a0a7b4;--ac:#f0a46e;--line:#2c3038;--card:#1d2026;--code:#262a31;--enun:#9cc0f0;--enunbar:#3a5578;--nota:#6e7787}
-:root[data-tema=ameixa]{color-scheme:dark;--bg:#1a1519;--fg:#ece3ea;--mut:#b2a2af;--ac:#f09a8a;--line:#382d36;--card:#221b21;--code:#2b232a;--enun:#c8a8f0;--enunbar:#54406e;--nota:#85768a}
+:root[data-tema=intermediario]{color-scheme:dark;--bg:#2b3038;--fg:#e4e6eb;--mut:#b0b6c2;--ac:#f2b07a;--line:#434a55;--card:#353b45;--code:#3a414c;--enun:#a9cdf2;--enunbar:#4a6586;--nota:#8a93a1}
 :root[data-tema=escuro]{color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}
 :root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
 @media (prefers-color-scheme:dark){:root:not([data-tema]){color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}}
@@ -114,7 +111,7 @@ footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 
 # alternância de tema: lê a escolha salva antes de desenhar a página; o botão troca e salva
 TEMA_HEAD = ("<script>(function(){try{var t=localStorage.getItem('tema');"
              "if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script>")
-TEMA_JS = ("<script>var TEMAS=['claro','sepia','ardosia','floresta','grafite','ameixa','escuro'];"
+TEMA_JS = ("<script>var TEMAS=['claro','sepia','intermediario','escuro'];"
            "function temaAtual(){var t=document.documentElement.dataset.tema;"
            "return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}"
            "function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}"
@@ -129,10 +126,7 @@ BOTAO_TEMA = ('<span class="controles">'
               '<select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)">'
               '<option value="claro">☀ Claro</option>'
               '<option value="sepia">◐ Sépia</option>'
-              '<option value="ardosia">Ardósia</option>'
-              '<option value="floresta">Floresta</option>'
-              '<option value="grafite">Grafite</option>'
-              '<option value="ameixa">Ameixa</option>'
+              '<option value="intermediario">◑ Intermediário</option>'
               '<option value="escuro">☾ Escuro</option>'
               '</select>'
               '</span>')
