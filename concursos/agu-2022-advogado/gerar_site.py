@@ -99,6 +99,7 @@ details.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;pad
 details.qlista>summary{cursor:pointer}
 details.qlista[open]>summary{margin-bottom:.6rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
 div.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+div.qlista>.qprova{margin:-.4rem 0 .6rem;color:var(--mut);font-size:.9rem}
 div.qlista>.qtitulo{margin:.2rem 0 .6rem;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:.4rem}
 hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
 a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
@@ -192,9 +193,26 @@ _TOPICO = re.compile(r"^\*\*[^*].*[^*]\*\*$")
 _BLOCO = re.compile(r"^\*\*(Q\d{5,8})\*\* \(")
 
 
-def blocos_questoes() -> dict[str, str]:
-    """Código -> bloco markdown da questão transcrita (enunciado, gabarito e comentário) nos módulos."""
-    res: dict[str, str] = {}
+_SLUG = re.compile(r"questoes/provas/([\w-]+)/gabarito\.md")
+_CABECALHO = re.compile(r"\A\*\*Q\d{5,8}\*\* \([^\n]*\)\n*")
+
+
+def _prova_do_bloco(corpo: str) -> str:
+    """Título da prova de onde a questão foi extraída (ano e banca), lido do caderno (primeira linha do prova.md)."""
+    m = _SLUG.search(corpo)
+    if not m:
+        return ""
+    try:
+        titulo = (AQUI / "questoes" / "provas" / m.group(1) / "prova.md").read_text(encoding="utf-8").split("\n", 1)[0]
+    except OSError:
+        return ""
+    return re.sub(r"^#\s*|\s*–\s*prova objetiva\s*$", "", titulo).strip()
+
+
+def blocos_questoes() -> dict[str, tuple[str, str]]:
+    """Código -> (prova de onde foi extraída, bloco markdown com enunciado, gabarito e comentário).
+    O cabeçalho "**Qxxx** (...)" sai do corpo, porque o código já aparece no título do bloco."""
+    res: dict[str, tuple[str, str]] = {}
     for f in sorted((AQUI / "plano").glob("constitucional-m*.md")):
         linhas = f.read_text(encoding="utf-8").split("\n")
         i = 0
@@ -207,12 +225,13 @@ def blocos_questoes() -> dict[str, str]:
             while j < len(linhas) and not (_BLOCO.match(linhas[j]) or _TOPICO.match(linhas[j].strip())
                                            or linhas[j].startswith(("**Questões", "**Súmulas", "**Jurisprudência", "---"))):
                 j += 1
-            res.setdefault(m.group(1), "\n".join(linhas[i + 1:j]).strip())
+            corpo = _CABECALHO.sub("", "\n".join(linhas[i + 1:j]).strip())
+            res.setdefault(m.group(1), (_prova_do_bloco(corpo), corpo))
             i = j
     return res
 
 
-def expandir_lista(texto: str, blocos: dict[str, str]) -> str:
+def expandir_lista(texto: str, blocos: dict[str, tuple[str, str]]) -> str:
     """Na lista final "Questões" de cada módulo, cada linha "Q... (ano) – tema" vira um bloco
     recolhível (<details>) com a questão transcrita: enunciado oficial, gabarito e comentário."""
     linhas = texto.split("\n")
@@ -231,13 +250,16 @@ def expandir_lista(texto: str, blocos: dict[str, str]) -> str:
                 out.append(ln)
                 for c in cods:
                     # bloco sempre aberto e sem controle para recolher
+                    prova, corpo = blocos[c]
                     out += ['<div class="qlista aberta">', f'<p class="qtitulo">{c}</p>',
-                            "", blocos[c], "", "</div>"]
+                            f'<p class="qprova">Prova: {prova}</p>' if prova else "", "", corpo, "", "</div>"]
                 continue
         m = re.match(r"^(Q\d{5,8}) \(", ln) if na_lista else None
         if m and m.group(1) in blocos:
             resumo = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", ln)
-            out += ['<div class="qlista aberta">', f'<p class="qtitulo">{resumo}</p>', "", blocos[m.group(1)], "", "</div>"]
+            prova, corpo = blocos[m.group(1)]
+            out += ['<div class="qlista aberta">', f'<p class="qtitulo">{resumo}</p>',
+                    f'<p class="qprova">Prova: {prova}</p>' if prova else "", "", corpo, "", "</div>"]
         else:
             out.append(ln)
     return "\n".join(out)
