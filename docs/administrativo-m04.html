@@ -1,0 +1,1407 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>M4
+– Atos administrativos – AGU</title>
+<style>
+:root{color-scheme:light;--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=intermediario]{color-scheme:dark;--bg:#2b3038;--fg:#e4e6eb;--mut:#b0b6c2;--ac:#f2b07a;--line:#434a55;--card:#353b45;--code:#3a414c;--enun:#a9cdf2;--enunbar:#4a6586;--nota:#8a93a1}
+:root[data-tema=escuro]{color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
+@media (prefers-color-scheme:dark){:root:not([data-tema]){color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}}
+.tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+.tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+.fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
+.passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
+.passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.passo a:hover{color:var(--ac)}
+.passo .prox{margin-left:auto;text-align:right}
+.tema{background:var(--card);margin-left:.4rem;padding:.15rem .4rem}
+.tema option{background:var(--card);color:var(--fg)}
+.controles{display:inline-flex;align-items:center;gap:.3rem}
+html{transition:font-size .3s ease}
+@media (prefers-reduced-motion:reduce){html{transition:none}}
+.barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
+header.site a.ativo{color:var(--ac);font-weight:600}
+header.site .marca{font-weight:700;margin-right:auto}
+.atualizado{max-width:1180px;margin:.6rem auto 0;padding:0 1.2rem;color:var(--mut);font-size:.85rem}
+.wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
+#TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
+#TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
+#TOC>ul{padding-left:0}
+#TOC a{color:var(--mut);text-decoration:none;display:block;padding:.15rem 0}
+#TOC a:hover{color:var(--ac)}
+main{min-width:0}
+h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 1rem}
+h2{font-size:1.4rem;margin-top:2.6rem;padding-top:.6rem;border-top:2px solid var(--line)}
+h3{font-size:1.15rem;margin-top:2.2rem;color:var(--ac)}
+a{color:var(--ac)}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--ac);background:var(--card);border-radius:0 6px 6px 0}
+blockquote p{margin:.2rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--code)}
+tbody tr:nth-child(even){background:var(--card)}
+code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+.enunciado{color:var(--enun);border-left:3px solid var(--enunbar);padding:.1rem 0 .1rem .9rem;margin:.8rem 0}
+.enunciado p{margin:.4rem 0}
+.gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
+.gabarito a{color:inherit}
+details.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+details.qlista>summary{cursor:pointer}
+details.qlista[open]>summary{margin-bottom:.6rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+div.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+div.qlista>.qprova{margin:-.4rem 0 .6rem;color:var(--mut);font-size:.9rem}
+div.qlista>.qtitulo{margin:.2rem 0 .6rem;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
+a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
+a.q::after{content:" ↗";font-size:.75em}
+li strong:first-child{color:var(--fg)}
+footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
+@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+
+a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
+#pop-lei .tit{font-weight:600;color:var(--ac);margin-bottom:.4rem}
+#pop-lei p{margin:.25rem 0}
+#pop-lei p.inc{padding-left:1rem}
+#pop-lei p.ali{padding-left:2rem}
+#pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}
+
+a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei .sub{color:var(--mut);font-size:.8rem;margin:-.25rem 0 .45rem}
+#pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
+#pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+#pop-lei .resumo p{margin:.3rem 0}
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+<nav id="TOC"><ul>
+<li><a href="#m4--atos-administrativos"
+id="toc-m4--atos-administrativos">M4 – Atos administrativos</a></li>
+</ul></nav><main><h1 id="m4--atos-administrativos">M4 – Atos
+administrativos</h1><nav class="passo"><a class="ant" href="administrativo-m03.html" title="Módulo anterior: M3 – Administração indireta e terceiro setor">← Módulo anterior: M3 – Administração indireta e terceiro setor</a><a class="prox" href="administrativo-m05.html" title="Próximo módulo: M5 – Poderes administrativos: polícia e poder regulamentar">Próximo módulo: M5 – Poderes administrativos: polícia e poder regulamentar →</a></nav>
+<p class="nota">Módulo do <a href="direito-administrativo.html">Plano de estudos –
+Direito Administrativo</a> (Advogado da União). Cronograma, incidência
+da banca e lista de módulos estão no plano.</p>
+<p class="nota">Convenções: <strong>CF</strong> = Constituição de 1988;
+<strong>SV</strong> = súmula vinculante; <strong>Súm.</strong> = súmula
+do STF; <strong>Tema</strong> = tese de repercussão geral do STF;
+<strong>LPA</strong> = Lei 9.784/1999. Para as questões: código do
+Qconcursos, ano e o tema cobrado em uma linha; as questões do caderno de
+Procurador Federal 2023 (mesmo edital e mesma banca) vêm identificadas
+pelo número no caderno. Cadernos originais e gabaritos oficiais
+definitivos baixados do Cebraspe ficam em <a
+href="provas.html">questoes/provas</a>.</p>
+<p><strong>Itens:</strong> 16 (fatos da Administração: atos da
+Administração e fatos administrativos), 17 (formação do ato: elementos;
+procedimento), 18 (validade, eficácia e autoexecutoriedade; atos
+simples, complexos e compostos), 19 (unilaterais, bilaterais e
+multilaterais), 20 (gerais e individuais), 21 (vinculados e
+discricionários; mérito), 22 (ato inexistente; teoria das nulidades), 23
+(nulos e anuláveis; vícios; motivos determinantes), 24 (revogação,
+anulação e convalidação).</p>
+<p><strong>Legislação:</strong> LPA, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art50" data-k="cf:50" data-u="">50</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art53" data-k="cf:53" data-u="">53</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art55" data-k="cf:55" data-u="">55</a>;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l4717.htm#art2" data-k="l4717:2" data-u="">Lei
+4.717/1965, art. 2º</a> (vícios dos elementos); LINDB, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art20" data-k="lindb:20" data-u="">20</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art24" data-k="lindb:24" data-u="">24</a>
+(ver <a href="administrativo-m01.html">M1</a>).</p>
+<p><strong>Fatos e atos da Administração</strong></p>
+<ul>
+<li><strong>Atos da Administração</strong>: todo ato praticado pela
+Administração, inclusive os regidos pelo direito privado (locação em que
+figura como locatária), os atos materiais e os atos políticos ou de
+governo.</li>
+<li><strong>Ato administrativo</strong>: declaração do Estado (ou de
+quem lhe faça as vezes) no exercício de prerrogativas públicas, sob
+regime de direito público, sujeita a controle judicial (Di Pietro).</li>
+<li><strong>Fato administrativo</strong>: para Hely, a realização
+material da Administração (construir uma ponte, demolir); para Di
+Pietro, o evento sem manifestação de vontade que produz efeitos no
+Direito Administrativo (a morte do servidor, que gera vacância). Os
+voluntários se materializam por atos ou por condutas administrativas; os
+naturais decorrem de fenômenos da natureza.</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/13e6b49e-3e" target="_blank" rel="noopener">Q277682</a></strong>
+(2004, item 3, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Acerca do conceito de administração pública, da teoria do órgão da
+pessoa jurídica aplicada ao direito administrativo, da concentração e da
+desconcentração e dos fatos administrativos, julgue os itens a
+seguir.</p>
+<p><strong>3</strong> Os fatos administrativos voluntários se
+materializam ou por meio de atos administrativos que exprimam a
+manifestação da vontade do administrador ou por meio de condutas
+administrativas, as quais não são obrigatoriamente precedidas de um ato
+administrativo formal; por sua vez, os fatos administrativos naturais
+originam-se de fenômenos da natureza com reflexos na órbita
+administrativa.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo, é a classificação de José
+dos Santos Carvalho Filho: fatos administrativos
+<strong>voluntários</strong> (decorrem de atos administrativos ou de
+condutas administrativas, como a apreensão de mercadorias ou a dispersão
+de uma manifestação, que nem sempre têm ato formal prévio) e
+<strong>naturais</strong> (enchente que destrói um bem público). O fato
+administrativo não é declaração de vontade, por isso não se fala em
+anulação ou revogação de fato administrativo, e ele não goza de
+presunção de legitimidade como o ato.</p>
+<p><strong>Elementos (requisitos) do ato</strong></p>
+<p>Pela
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l4717.htm#art2" data-k="l4717:2" data-u="">Lei
+4.717/1965, art. 2º</a>: <strong>competência, finalidade, forma, motivo
+e objeto</strong>. Competência, finalidade e forma são, em regra,
+<strong>vinculados</strong>; motivo e objeto podem ser
+<strong>discricionários</strong> e formam o <strong>mérito</strong>
+administrativo. Vícios típicos: <strong>excesso de poder</strong> e
+<strong>usurpação</strong> (competência); <strong>desvio de
+finalidade</strong> ou de poder (finalidade); omissão de formalidade
+essencial (forma); <strong>inexistência ou falsidade do motivo</strong>
+(motivo); objeto ilícito, impossível ou indeterminado.</p>
+<ul>
+<li><strong>Motivo × motivação</strong>: motivo é o pressuposto de fato
+e de direito que autoriza o ato; motivação é a
+<strong>exposição</strong> desses motivos, que integra a forma.</li>
+<li><strong>Teoria dos motivos determinantes</strong>: os motivos
+declarados vinculam a validade do ato, mesmo quando a motivação não era
+obrigatória (exoneração <em>ad nutum</em> motivada em fato falso é
+nula).</li>
+<li><strong>Motivação <em>aliunde</em></strong>: a motivação pode
+consistir em concordância com pareceres, informações ou decisões
+anteriores, que passam a integrar o ato (LPA,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art50" data-k="cf:50" data-u="§ 1º">art.
+50, § 1º</a>).</li>
+</ul>
+<p>LPA,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art50" data-k="cf:50" data-u="">art.
+50</a>, <em>caput</em>, I, e § 1º</p>
+<blockquote>
+<p>Art. 50. Os atos administrativos deverão ser motivados, com indicação
+dos fatos e dos fundamentos jurídicos, quando:</p>
+<p>I - neguem, limitem ou afetem direitos ou interesses;</p>
+<p>§ 1º A motivação deve ser explícita, clara e congruente, podendo
+consistir em declaração de concordância com fundamentos de anteriores
+pareceres, informações, decisões ou propostas, que, neste caso, serão
+parte integrante do ato.</p>
+</blockquote>
+<p><strong>Forma: espécies de atos</strong></p>
+<p>Classificação de Hely quanto ao conteúdo e à forma:
+<strong>normativos</strong> (decretos, regulamentos, regimentos,
+<strong>resoluções</strong>, deliberações),
+<strong>ordinatórios</strong> (instruções, circulares, avisos,
+<strong>portarias</strong>, ordens de serviço, ofícios,
+<strong>despachos</strong>), <strong>negociais</strong> (licença,
+autorização, permissão, aprovação, visto, homologação, dispensa),
+<strong>enunciativos</strong> (certidões, atestados, pareceres,
+apostilas) e <strong>punitivos</strong>. <strong>Despacho</strong> é a
+decisão da autoridade em processo ou requerimento submetido à sua
+apreciação; <strong>resolução</strong> é ato normativo ou decisório de
+órgão colegiado ou de altas autoridades (ministros, para disciplinar
+matéria de sua competência).</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8a9f7f3-72" target="_blank" rel="noopener">Q563824</a></strong>
+(2015, item 5, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>O titular do Ministério da Ciência, Tecnologia e Inovação redigiu e
+submeteu à análise de sua consultoria jurídica minuta de despacho pelo
+indeferimento de pedido da empresa Salus à habilitação em dada política
+pública governamental. A despeito de não apresentar os fundamentos de
+fato e de direito para o indeferimento, o despacho em questão invoca
+como fundamento da negativa uma nota técnica produzida no referido
+ministério, cuja conclusão exaure matéria coincidente com aquela objeto
+do pedido da empresa Salus.</p>
+<p>A propósito dessa situação hipotética, julgue os itens que se seguem,
+relativos à forma dos atos administrativos.</p>
+<p><strong>5</strong> O ato em questão — indeferimento de pedido — deve
+ser prolatado sob a forma de resolução e não de despacho.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A decisão de uma autoridade singular
+sobre um requerimento concreto submetido à sua apreciação toma a forma
+de <strong>despacho</strong>. <strong>Resolução</strong> é forma típica
+de atos normativos ou de decisões de órgãos colegiados. Não há vício de
+forma na escolha do despacho para indeferir o pedido.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8aeced7-72" target="_blank" rel="noopener">Q563825</a></strong>
+(2015, item 6, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>O titular do Ministério da Ciência, Tecnologia e Inovação redigiu e
+submeteu à análise de sua consultoria jurídica minuta de despacho pelo
+indeferimento de pedido da empresa Salus à habilitação em dada política
+pública governamental. A despeito de não apresentar os fundamentos de
+fato e de direito para o indeferimento, o despacho em questão invoca
+como fundamento da negativa uma nota técnica produzida no referido
+ministério, cuja conclusão exaure matéria coincidente com aquela objeto
+do pedido da empresa Salus.</p>
+<p>A propósito dessa situação hipotética, julgue os itens que se seguem,
+relativos à forma dos atos administrativos.</p>
+<p><strong>6</strong> Na hipótese considerada, a minuta do ato do
+ministro apresenta vício de forma em razão da obrigatoriedade de
+motivação dos atos administrativos que neguem direitos aos
+interessados.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O ato que nega direito precisa ser
+motivado (LPA,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art50" data-k="cf:50" data-u="I">art.
+50, I</a>), mas a motivação pode ser <strong>aliunde</strong>: a
+declaração de concordância com os fundamentos de nota técnica, parecer
+ou informação anterior satisfaz o dever de motivar, e o documento passa
+a integrar o ato
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art50" data-k="cf:50" data-u="§ 1º">art.
+50, § 1º</a>). Como a nota técnica exaure a matéria do pedido, não há
+vício de forma. A pegadinha é concluir que a ausência de fundamentos
+<strong>no corpo</strong> do despacho equivale à ausência de
+motivação.</p>
+<p><strong>Atributos: presunção de legitimidade, imperatividade,
+autoexecutoriedade, tipicidade</strong></p>
+<ul>
+<li><strong>Presunção de legitimidade e veracidade</strong>: relativa
+(<em>juris tantum</em>); inverte o ônus da prova para o administrado.
+Presente em todos os atos.</li>
+<li><strong>Imperatividade</strong>: impõe obrigações independentemente
+da concordância do destinatário. Não existe nos atos negociais e
+enunciativos.</li>
+<li><strong>Autoexecutoriedade</strong>: execução direta pela
+Administração, sem ordem judicial, quando a lei autoriza ou em situação
+de urgência. Divide-se em exigibilidade (meios indiretos, como a multa)
+e executoriedade (meios diretos, como a demolição). Não há
+autoexecutoriedade na cobrança de multa (execução fiscal). Não afasta o
+controle judicial, inclusive liminar: o item 5 da prova de 2004 dizia o
+contrário e não entrou na base.</li>
+<li><strong>Tipicidade</strong> (Di Pietro): o ato deve corresponder a
+figura definida em lei.</li>
+</ul>
+<p><strong>Validade, perfeição e eficácia</strong>: perfeito é o ato que
+completou seu ciclo de formação; válido, o conforme a lei; eficaz, o
+apto a produzir efeitos (pode estar pendente de termo ou condição). Um
+ato pode ser perfeito, inválido e eficaz (produz efeitos até ser
+anulado).</p>
+<p><strong>Classificações: simples, complexo e composto; vinculado e
+discricionário</strong></p>
+<ul>
+<li><strong>Simples</strong>: uma manifestação de vontade de um órgão,
+singular ou <strong>colegiado</strong> (simples coletivo).</li>
+<li><strong>Complexo</strong>: conjugação de vontades de <strong>órgãos
+diferentes</strong> para formar <strong>um único ato</strong> (decreto
+assinado pelo Presidente e referendado pelo ministro; aposentadoria,
+para o STF até o Tema 445).</li>
+<li><strong>Composto</strong>: vontade de um órgão, dependente de outro
+ato que a aprova ou ratifica (ato principal + ato acessório: nomeação de
+dirigente que depende de aprovação do Senado, atos sujeitos a visto ou
+homologação).</li>
+<li><strong>Unilaterais, bilaterais, multilaterais</strong>: segundo o
+número de vontades necessárias (contrato é bilateral; consórcio,
+multilateral).</li>
+<li><strong>Gerais e individuais</strong>: gerais (abstratos,
+destinatários indeterminados, prevalecem sobre os individuais e só valem
+com publicação; não cabe recurso administrativo direto contra eles) e
+individuais (destinatário determinado, podem gerar direito
+adquirido).</li>
+<li><strong>Vinculados e discricionários</strong>: no discricionário, a
+lei deixa margem de escolha quanto ao <strong>motivo</strong> e ao
+<strong>objeto</strong> (oportunidade e conveniência). O Judiciário
+controla a legalidade do ato discricionário (inclusive pela
+razoabilidade, proporcionalidade e motivos determinantes), mas não
+substitui o mérito.</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/1a008359-3e" target="_blank" rel="noopener">Q277684</a></strong>
+(2004, item 7, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Com relação aos atos administrativos, julgue os itens seguintes.</p>
+<p><strong>7</strong> Os atos emanados de órgãos colegiados são atos
+complexos, porque, para a sua formação, concorrem vontades autônomas dos
+membros do colegiado.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O ato de órgão colegiado é
+<strong>simples coletivo</strong>: há várias vontades individuais, mas
+elas se fundem numa só manifestação de <strong>um único órgão</strong>.
+Ato <strong>complexo</strong> exige a conjugação de vontades de
+<strong>órgãos diferentes</strong> e independentes para formar um único
+ato. O que conta é o número de órgãos, e não o número de pessoas que
+votam.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/1cafcf00-3e" target="_blank" rel="noopener">Q277685</a></strong>
+(2004, item 6, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Com relação aos atos administrativos, julgue os itens seguintes.</p>
+<p><strong>6</strong> Nos atos discricionários, cabe à administração
+pública a valoração dos motivos e do objeto quanto à sua oportunidade,
+conveniência, eficiência e justiça.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo: o <strong>mérito</strong>
+administrativo é a valoração dos <strong>motivos</strong> e a escolha do
+<strong>objeto</strong>, nos limites da lei, segundo critérios de
+oportunidade e conveniência (Hely acrescenta "eficiência e justiça").
+Competência, finalidade e forma não entram no mérito. A banca costuma
+errar o item incluindo a finalidade ou a competência entre os elementos
+discricionários.</p>
+<p><strong>Teoria das nulidades; ato inexistente</strong></p>
+<ul>
+<li><strong>Teoria monista</strong> (Hely): no Direito Administrativo,
+todo ato ilegal é <strong>nulo</strong>; não haveria atos anuláveis,
+porque o interesse público na legalidade não admite que um ato ilegal se
+mantenha por vontade de quem foi prejudicado.</li>
+<li><strong>Teoria dualista</strong> (Celso Antônio, Di Pietro, adotada
+pela LPA ao prever a convalidação): há atos <strong>nulos</strong>
+(vícios insanáveis) e <strong>anuláveis</strong> (vícios sanáveis, que
+admitem convalidação). Celso Antônio acrescenta os
+<strong>inexistentes</strong> (crimes, como a ordem de tortura) e os
+<strong>irregulares</strong> (vícios formais irrelevantes).</li>
+<li><strong>Ato inexistente</strong>: falta-lhe um elemento essencial de
+existência (praticado por usurpador de função, ou com objeto
+juridicamente impossível). Não produz efeitos, não se convalida e não se
+sujeita a prazo para impugnação.</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/1f5f536a-3e" target="_blank" rel="noopener">Q277686</a></strong>
+(2004, item 8, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Com relação aos atos administrativos, julgue os itens seguintes.</p>
+<p><strong>8</strong> Segundo os defensores da teoria monista das
+nulidades dos atos administrativos, todo ato administrativo ilegal é
+nulo, não existindo a hipótese, no âmbito do direito administrativo, de
+o ato administrativo ser anulável, uma vez que isso implicaria, no caso
+de sua não-anulação, a manutenção da validade de atos ilegais.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo: é a posição monista de Hely
+Lopes Meirelles, para quem a categoria do ato anulável, própria do
+direito privado, não se transpõe ao Direito Administrativo. O item
+pergunta o que defendem os <strong>monistas</strong>, e não qual teoria
+o direito positivo adotou. No plano federal prevalece a teoria
+<strong>dualista</strong>, já que a LPA,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art55" data-k="cf:55" data-u="">art.
+55</a>, admite convalidar atos com defeitos sanáveis.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/220ef80d-3e" target="_blank" rel="noopener">Q277687</a></strong>
+(2004, item 9, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Com relação aos atos administrativos, julgue os itens seguintes.</p>
+<p><strong>9</strong> No plano federal, a lei admite a convalidação de
+atos inexistentes, desde que se evidencie que não acarretam lesão a
+interesse público nem prejuízo a terceiros.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A LPA,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art55" data-k="cf:55" data-u="">art.
+55</a>, admite a convalidação de atos que apresentem <strong>defeitos
+sanáveis</strong> (atos anuláveis), desde que não acarretem lesão ao
+interesse público nem prejuízo a terceiros. Ato
+<strong>inexistente</strong> não se convalida: não há o que sanar. A
+condição do item (sem lesão nem prejuízo) é a do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art55" data-k="cf:55" data-u="">art.
+55</a>, mas aplicada ao objeto errado.</p>
+<p><strong>Extinção: anulação, revogação, convalidação</strong></p>
+<p>LPA, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art53" data-k="cf:53" data-u="">53</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art55" data-k="cf:55" data-u="">55</a></p>
+<blockquote>
+<p>Art. 53. A Administração deve anular seus próprios atos, quando
+eivados de vício de legalidade, e pode revogá-los por motivo de
+conveniência ou oportunidade, respeitados os direitos adquiridos.</p>
+<p>Art. 54. O direito da Administração de anular os atos administrativos
+de que decorram efeitos favoráveis para os destinatários decai em cinco
+anos, contados da data em que foram praticados, salvo comprovada
+má-fé.</p>
+<p>§ 1º No caso de efeitos patrimoniais contínuos, o prazo de decadência
+contar-se-á da percepção do primeiro pagamento.</p>
+<p>§ 2º Considera-se exercício do direito de anular qualquer medida de
+autoridade administrativa que importe impugnação à validade do ato.</p>
+<p>Art. 55. Em decisão na qual se evidencie não acarretarem lesão ao
+interesse público nem prejuízo a terceiros, os atos que apresentarem
+defeitos sanáveis poderão ser convalidados pela própria
+Administração.</p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Anulação</th>
+<th>Revogação</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Motivo</td>
+<td>ilegalidade</td>
+<td>conveniência e oportunidade</td>
+</tr>
+<tr class="even">
+<td>Quem</td>
+<td>Administração (autotutela) e Judiciário</td>
+<td>só a Administração que praticou o ato (o Judiciário só revoga os
+próprios atos administrativos)</td>
+</tr>
+<tr class="odd">
+<td>Efeitos</td>
+<td><em>ex tunc</em> (ressalvados terceiros de boa-fé)</td>
+<td><em>ex nunc</em></td>
+</tr>
+<tr class="even">
+<td>Limite temporal</td>
+<td>5 anos para atos favoráveis, salvo má-fé (LPA,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art54" data-k="cf:54" data-u="">art.
+54</a>)</td>
+<td>não há prazo, mas há limites materiais</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Atos irrevogáveis</strong>: vinculados, que já exauriram seus
+efeitos, que geraram direitos adquiridos, os meros atos administrativos
+(certidões, atestados, pareceres), os que integram um procedimento (pela
+preclusão) e os de controle. <strong>Convalidação</strong>: em regra, só
+para vícios de <strong>competência</strong> (não exclusiva) e de
+<strong>forma</strong> (não essencial); não cabe para vícios de motivo,
+objeto e finalidade. <strong>Conversão</strong>: transforma o ato
+inválido em outro válido, de categoria diferente.</p>
+<p><strong>Autotutela e contraditório</strong>: Súm. 346 e 473 do STF.
+Quando a anulação ou revogação atinge interesses individuais, exige-se
+prévio contraditório (<strong>Tema 138</strong>, RE 594.296). O controle
+de registro de aposentadorias pelo TCU tem prazo de 5 anos contados da
+chegada do processo à Corte (<strong>Tema 445</strong>, RE 636.553): ver
+<a href="administrativo-m10.html">M10</a>.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8a1e26ba-dc" target="_blank" rel="noopener">Q248539</a></strong>
+(2012, item 8, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Acerca dos atos administrativos e do poder de polícia, julgue os
+itens subsequentes.</p>
+<p><strong>8</strong> Embora a revogação seja ato administrativo
+discricionário da administração, são insuscetíveis de revogação, entre
+outros, os atos vinculados, os que exaurirem os seus efeitos, os que
+gerarem direitos adquiridos e os chamados meros atos administrativos,
+como certidões e atestados.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo, é a lista de Di Pietro dos
+atos irrevogáveis. A lógica: o <strong>vinculado</strong> não tem mérito
+a reavaliar; o <strong>exaurido</strong> não tem efeitos futuros a fazer
+cessar (a revogação opera <em>ex nunc</em>); o que gerou <strong>direito
+adquirido</strong> está protegido pelo
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="XXXVI">art.
+5º, XXXVI</a>, da CF e pelo art. 53 da LPA; e os <strong>meros
+atos</strong> (enunciativos) têm efeitos fixados em lei, sem margem de
+escolha. Acrescente-se: os atos que integram procedimento e os de
+controle.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/908b03ba-dc" target="_blank" rel="noopener">Q248546</a></strong>
+(2012, item 15, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Determinado município deferiu a um empreendedor alvará para a
+construção de um hotel de vinte andares. Entretanto, antes do início da
+obra, sobrevieram normas de caráter geral, limitando a apenas quinze
+andares as construções no local. Foi solicitado, então, parecer jurídico
+sobre a legalidade de se revogar o primeiro alvará, para o devido
+cumprimento das novas regras urbanísticas.</p>
+<p>Com base nessa situação hipotética e na jurisprudência do STF acerca
+do tema, julgue os itens que se seguem.</p>
+<p><strong>15</strong> O parecer deve orientar o governo municipal a não
+revogar o alvará concedido ao empreendedor, visto que o seu deferimento
+gerou direito adquirido ao particular.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Para o STF, <strong>antes de iniciada a
+obra</strong>, a licença para construir pode ser revogada por
+conveniência da Administração (aqui, para cumprir as novas normas
+urbanísticas), sem que valha o argumento de direito adquirido,
+assegurada ao particular a <strong>indenização</strong> pelos prejuízos
+comprovados (RE 105.634, entre outros). O direito de construir conforme
+a licença só se consolida com o início da obra. Por isso o parecer não
+deve afirmar a impossibilidade de revogar. Doutrina critica o uso da
+palavra "revogação" para ato vinculado como a licença (seria mais
+propriamente uma desapropriação do direito de construir), mas o Cebraspe
+seguiu a jurisprudência.</p>
+<p><strong>PF 2023, questão 20</strong> (Procurador Federal 2023,
+múltipla escolha)</p>
+<div class="enunciado">
+
+<p>No que se refere à declaração de nulidade de atos da administração
+pública, assinale a opção correta à luz do entendimento jurisprudencial
+do Supremo Tribunal Federal (STF).</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> À administração pública é permitido declarar a
+nulidade dos seus próprios atos.</p>
+</div>
+
+<p><strong>Correta.</strong> É a Súm. 346 do STF ("A administração
+pública pode declarar a nulidade dos seus próprios atos"), complementada
+pela Súm. 473.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> A administração não poderá anular seus próprios
+atos, ainda que o interessado, no caso concreto, invoque os princípios
+da confiança e da boa-fé.</p>
+</div>
+
+<p><strong>Errada.</strong> A Administração pode (e deve) anular seus
+atos ilegais. A boa-fé e a confiança do interessado podem
+<strong>limitar</strong> a anulação (decadência, modulação de efeitos),
+e não a proíbem em termos absolutos. A frase também é mal construída:
+"não poderá anular... ainda que invoque a boa-fé" inverte a lógica.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> A administração poderá anular seus próprios atos
+diante de indícios de ilegalidade, desde que isso não implique violação
+ao princípio da segurança jurídica.</p>
+</div>
+
+<p><strong>Errada.</strong> A anulação exige
+<strong>ilegalidade</strong> apurada, com contraditório quando atingir
+interesses (Tema 138), e não meros "indícios".</p>
+<div class="enunciado">
+
+<p><strong>D</strong> A administração pode revogar seus próprios atos
+por motivo de conveniência ou oportunidade, inclusive nos casos em que
+haja apreciação judicial transitada em julgado.</p>
+</div>
+
+<p><strong>Errada.</strong> A Súm. 473 ressalva "em todos os casos, a
+apreciação judicial". A revogação não atinge o que foi decidido com
+trânsito em julgado.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> Ao Estado é facultada a revogação de atos que
+sejam ilegalmente praticados, sem necessidade de regular processo
+administrativo, mesmo que de tais atos tenham decorrido efeitos
+concretos.</p>
+</div>
+
+<p><strong>Errada.</strong> Duplamente: ato ilegal se
+<strong>anula</strong> (não se revoga), e, havendo efeitos concretos na
+esfera do administrado, a invalidação exige <strong>prévio processo
+administrativo</strong> com contraditório e ampla defesa (Tema 138).</p>
+<div class="gabarito">
+
+<p>Gabarito: A (<a
+href="provas/agu-2023-procurador-federal-gabarito.html">gabarito
+definitivo</a>, <a
+href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>PF 2023, questão 25</strong> (Procurador Federal 2023,
+múltipla escolha)</p>
+<div class="enunciado">
+
+<p>Assinale a opção correta acerca da anulação, revogação e convalidação
+dos atos da administração pública.</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> Os atos que apresentarem defeitos sanáveis poderão
+ser convalidados pela própria administração em decisão na qual se
+evidencie que eles não acarretam lesão ao interesse público nem prejuízo
+a terceiros.</p>
+</div>
+
+<p><strong>Correta.</strong> Texto do art. 55 da LPA.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> O direito da administração de anular os atos
+administrativos de que decorram efeitos favoráveis para os destinatários
+prescreve em cinco anos, contados da data em que tais atos tenham sido
+praticados, salvo comprovada má-fé.</p>
+</div>
+
+<p><strong>Errada.</strong> O prazo do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art54" data-k="cf:54" data-u="">art.
+54</a> é de <strong>decadência</strong> ("decai"), e não de
+prescrição.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> Considera-se exercício do direito de anular
+qualquer medida de autoridade administrativa, desde que tal medida não
+importe impugnação à validade do ato.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art54" data-k="cf:54" data-u="§ 2º">art.
+54, § 2º</a>, diz o oposto: é exercício do direito de anular a medida de
+autoridade <strong>que importe</strong> impugnação à validade do
+ato.</p>
+<div class="enunciado">
+
+<p><strong>D</strong> Na hipótese de existência de efeitos patrimoniais
+contínuos, o prazo de prescrição contar-se-á da percepção do primeiro
+pagamento.</p>
+</div>
+
+<p><strong>Errada.</strong> O termo inicial está certo
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art54" data-k="cf:54" data-u="§ 1º">art.
+54, § 1º</a>), mas o prazo é de <strong>decadência</strong>.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> O direito da administração de anular os atos
+administrativos de que decorram efeitos favoráveis para os destinatários
+decai em cinco anos, contados da data da publicação do ato em meio
+oficial, salvo comprovada má-fé.</p>
+</div>
+
+<p><strong>Errada.</strong> O prazo conta da data em que os atos
+<strong>foram praticados</strong>, e não da publicação.</p>
+<div class="gabarito">
+
+<p>Gabarito: A (<a
+href="provas/agu-2023-procurador-federal-gabarito.html">gabarito
+definitivo</a>, <a
+href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Pareceres e responsabilidade do parecerista</strong></p>
+<p>O parecer é ato <strong>enunciativo</strong> (opinião técnica), e não
+ato decisório. O STF (MS 24.631, 2007) distingue três situações:
+consulta <strong>facultativa</strong> (a autoridade não se vincula ao
+parecer), <strong>obrigatória</strong> (a autoridade é obrigada a
+consultar e, se quiser decidir de forma diversa da submetida, deve pedir
+novo parecer) e <strong>vinculante</strong> (a lei obriga a decidir
+conforme o parecer; o parecerista partilha a responsabilidade pela
+decisão). O advogado público só responde pelo parecer opinativo em caso
+de <strong>dolo, erro grosseiro ou culpa grave</strong>, ou quando se
+comprova que participou da ilegalidade
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art28" data-k="lindb:28" data-u="">LINDB,
+art. 28</a>;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art184" data-k="cpc:184" data-u="">CPC,
+art. 184</a>;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art53" data-k="l14133:53" data-u="">Lei
+14.133/2021, art. 53</a> e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art10" data-k="l14133:10" data-u="">art.
+10</a>, sobre a defesa do parecerista pela advocacia pública).</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/5c68e650-3f" target="_blank" rel="noopener">Q32862</a></strong>
+(2009, item 25, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Acerca da advocacia pública consultiva, julgue o item a seguir.</p>
+<p><strong>25</strong> No que tange às repercussões da natureza
+jurídico-administrativa do parecer jurídico, o STF entende que: quando a
+consulta é facultativa, a autoridade não se vincula ao parecer
+proferido, de modo que seu poder de decisão não se altera pela
+manifestação do órgão consultivo; por outro lado, quando a consulta é
+obrigatória, a autoridade administrativa se vincula a emitir o ato tal
+como submetido à consultoria, com parecer favorável ou contrário, e, se
+pretender praticar ato de forma diversa da apresentada à consultoria,
+deverá submetê-lo a novo parecer; por fim, quando a lei estabelece a
+obrigação de decidir à luz de parecer vinculante, essa manifestação de
+teor jurídico deixa de ser meramente opinativa, não podendo a decisão do
+administrador ir de encontro à conclusão do parecer.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo, é a transcrição da tríade do
+<strong>MS 24.631</strong> (rel. Joaquim Barbosa, 2007), que o STF
+construiu a partir da doutrina francesa (René Chapus). O ponto mais
+cobrado é o da consulta <strong>obrigatória</strong>: a autoridade não
+fica obrigada a seguir o parecer, mas fica vinculada a praticar o ato
+<strong>tal como submetido</strong> à consultoria; se mudar o ato,
+precisa de novo parecer. Só no parecer <strong>vinculante</strong> a
+autoridade não pode decidir contra a conclusão.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e927067c-72" target="_blank" rel="noopener">Q563845</a></strong>
+(2015, item 26, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>No que se refere à responsabilidade do parecerista pelas
+manifestações exaradas, julgue o próximo item.</p>
+<p><strong>26</strong> Situação hipotética: Determinado ministério, com
+base em parecer opinativo emitido pela sua consultoria jurídica, decidiu
+adquirir alguns equipamentos de informática. No entanto, durante o
+processo de compra dos equipamentos, foi constatada, após correição,
+ilegalidade consistente em superfaturamento dos preços dos referidos
+equipamentos. Assertiva: Nessa situação, de acordo com o entendimento do
+STF, ainda que não seja comprovada a má-fé do advogado da União, ele
+será solidariamente responsável com a autoridade que produziu o ato
+final.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O parecer era
+<strong>opinativo</strong>: não é ato administrativo decisório, e o
+parecerista não responde solidariamente com a autoridade que praticou o
+ato, salvo se demonstrados <strong>dolo, erro grosseiro ou culpa
+grave</strong> (MS 24.073 e MS 24.631). Além disso, superfaturamento de
+preços é matéria técnica e de gestão, alheia ao exame jurídico.
+Responsabilizar o advogado sem prova de má-fé ou erro grosseiro violaria
+a inviolabilidade profissional (Estatuto da OAB,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="§ 3º">art.
+2º, § 3º</a>, e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art32" data-k="cf:32" data-u="">art.
+32</a>). Hoje o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art28" data-k="lindb:28" data-u="">art.
+28</a> da LINDB reforça: o agente responde pessoalmente por suas
+opiniões técnicas só em caso de dolo ou erro grosseiro.</p>
+<p><strong>Súmulas e teses:</strong></p>
+<p><strong>Súm. 346</strong> (a Administração pode declarar a nulidade
+dos seus próprios atos). <strong>Súm. 473</strong> (anula os ilegais,
+revoga por conveniência, ressalvada a apreciação judicial). <strong>Súm.
+510</strong> (MS contra a autoridade delegada). <strong>Tema
+138</strong> (RE 594.296): contraditório prévio para anular ato que
+repercute na esfera individual. <strong>Tema 445</strong> (RE 636.553):
+5 anos para o TCU registrar aposentadoria, a partir da chegada do
+processo. <strong>MS 24.631</strong> e <strong>MS 24.073</strong>:
+pareceres e responsabilidade do parecerista. <strong>RE
+105.634</strong>: revogação de licença de construir antes do início da
+obra.</p>
+<p><strong>Questões</strong> (enunciado oficial e comentário junto aos
+tópicos acima):</p>
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/13e6b49e-3e" target="_blank" rel="noopener">Q277682</a> (2004) – fatos administrativos voluntários e naturais.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<div class="enunciado">
+
+<p>Acerca do conceito de administração pública, da teoria do órgão da
+pessoa jurídica aplicada ao direito administrativo, da concentração e da
+desconcentração e dos fatos administrativos, julgue os itens a
+seguir.</p>
+<p><strong>3</strong> Os fatos administrativos voluntários se
+materializam ou por meio de atos administrativos que exprimam a
+manifestação da vontade do administrador ou por meio de condutas
+administrativas, as quais não são obrigatoriamente precedidas de um ato
+administrativo formal; por sua vez, os fatos administrativos naturais
+originam-se de fenômenos da natureza com reflexos na órbita
+administrativa.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo, é a classificação de José
+dos Santos Carvalho Filho: fatos administrativos
+<strong>voluntários</strong> (decorrem de atos administrativos ou de
+condutas administrativas, como a apreensão de mercadorias ou a dispersão
+de uma manifestação, que nem sempre têm ato formal prévio) e
+<strong>naturais</strong> (enchente que destrói um bem público). O fato
+administrativo não é declaração de vontade, por isso não se fala em
+anulação ou revogação de fato administrativo, e ele não goza de
+presunção de legitimidade como o ato.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8a9f7f3-72" target="_blank" rel="noopener">Q563824</a> (2015) – forma: despacho × resolução.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<div class="enunciado">
+
+<p>O titular do Ministério da Ciência, Tecnologia e Inovação redigiu e
+submeteu à análise de sua consultoria jurídica minuta de despacho pelo
+indeferimento de pedido da empresa Salus à habilitação em dada política
+pública governamental. A despeito de não apresentar os fundamentos de
+fato e de direito para o indeferimento, o despacho em questão invoca
+como fundamento da negativa uma nota técnica produzida no referido
+ministério, cuja conclusão exaure matéria coincidente com aquela objeto
+do pedido da empresa Salus.</p>
+<p>A propósito dessa situação hipotética, julgue os itens que se seguem,
+relativos à forma dos atos administrativos.</p>
+<p><strong>5</strong> O ato em questão — indeferimento de pedido — deve
+ser prolatado sob a forma de resolução e não de despacho.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A decisão de uma autoridade singular
+sobre um requerimento concreto submetido à sua apreciação toma a forma
+de <strong>despacho</strong>. <strong>Resolução</strong> é forma típica
+de atos normativos ou de decisões de órgãos colegiados. Não há vício de
+forma na escolha do despacho para indeferir o pedido.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8aeced7-72" target="_blank" rel="noopener">Q563825</a> (2015) – motivação *aliunde* por nota técnica.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<div class="enunciado">
+
+<p>O titular do Ministério da Ciência, Tecnologia e Inovação redigiu e
+submeteu à análise de sua consultoria jurídica minuta de despacho pelo
+indeferimento de pedido da empresa Salus à habilitação em dada política
+pública governamental. A despeito de não apresentar os fundamentos de
+fato e de direito para o indeferimento, o despacho em questão invoca
+como fundamento da negativa uma nota técnica produzida no referido
+ministério, cuja conclusão exaure matéria coincidente com aquela objeto
+do pedido da empresa Salus.</p>
+<p>A propósito dessa situação hipotética, julgue os itens que se seguem,
+relativos à forma dos atos administrativos.</p>
+<p><strong>6</strong> Na hipótese considerada, a minuta do ato do
+ministro apresenta vício de forma em razão da obrigatoriedade de
+motivação dos atos administrativos que neguem direitos aos
+interessados.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O ato que nega direito precisa ser
+motivado (LPA,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art50" data-k="cf:50" data-u="I">art.
+50, I</a>), mas a motivação pode ser <strong>aliunde</strong>: a
+declaração de concordância com os fundamentos de nota técnica, parecer
+ou informação anterior satisfaz o dever de motivar, e o documento passa
+a integrar o ato
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art50" data-k="cf:50" data-u="§ 1º">art.
+50, § 1º</a>). Como a nota técnica exaure a matéria do pedido, não há
+vício de forma. A pegadinha é concluir que a ausência de fundamentos
+<strong>no corpo</strong> do despacho equivale à ausência de
+motivação.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/1a008359-3e" target="_blank" rel="noopener">Q277684</a> (2004) – ato de órgão colegiado: simples coletivo, e não complexo.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<div class="enunciado">
+
+<p>Com relação aos atos administrativos, julgue os itens seguintes.</p>
+<p><strong>7</strong> Os atos emanados de órgãos colegiados são atos
+complexos, porque, para a sua formação, concorrem vontades autônomas dos
+membros do colegiado.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O ato de órgão colegiado é
+<strong>simples coletivo</strong>: há várias vontades individuais, mas
+elas se fundem numa só manifestação de <strong>um único órgão</strong>.
+Ato <strong>complexo</strong> exige a conjugação de vontades de
+<strong>órgãos diferentes</strong> e independentes para formar um único
+ato. O que conta é o número de órgãos, e não o número de pessoas que
+votam.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/1cafcf00-3e" target="_blank" rel="noopener">Q277685</a> (2004) – mérito: motivo e objeto.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<div class="enunciado">
+
+<p>Com relação aos atos administrativos, julgue os itens seguintes.</p>
+<p><strong>6</strong> Nos atos discricionários, cabe à administração
+pública a valoração dos motivos e do objeto quanto à sua oportunidade,
+conveniência, eficiência e justiça.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo: o <strong>mérito</strong>
+administrativo é a valoração dos <strong>motivos</strong> e a escolha do
+<strong>objeto</strong>, nos limites da lei, segundo critérios de
+oportunidade e conveniência (Hely acrescenta "eficiência e justiça").
+Competência, finalidade e forma não entram no mérito. A banca costuma
+errar o item incluindo a finalidade ou a competência entre os elementos
+discricionários.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/1f5f536a-3e" target="_blank" rel="noopener">Q277686</a> (2004) – teoria monista das nulidades.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<div class="enunciado">
+
+<p>Com relação aos atos administrativos, julgue os itens seguintes.</p>
+<p><strong>8</strong> Segundo os defensores da teoria monista das
+nulidades dos atos administrativos, todo ato administrativo ilegal é
+nulo, não existindo a hipótese, no âmbito do direito administrativo, de
+o ato administrativo ser anulável, uma vez que isso implicaria, no caso
+de sua não-anulação, a manutenção da validade de atos ilegais.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo: é a posição monista de Hely
+Lopes Meirelles, para quem a categoria do ato anulável, própria do
+direito privado, não se transpõe ao Direito Administrativo. O item
+pergunta o que defendem os <strong>monistas</strong>, e não qual teoria
+o direito positivo adotou. No plano federal prevalece a teoria
+<strong>dualista</strong>, já que a LPA,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art55" data-k="cf:55" data-u="">art.
+55</a>, admite convalidar atos com defeitos sanáveis.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/220ef80d-3e" target="_blank" rel="noopener">Q277687</a> (2004) – não se convalida ato inexistente.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<div class="enunciado">
+
+<p>Com relação aos atos administrativos, julgue os itens seguintes.</p>
+<p><strong>9</strong> No plano federal, a lei admite a convalidação de
+atos inexistentes, desde que se evidencie que não acarretam lesão a
+interesse público nem prejuízo a terceiros.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A LPA,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art55" data-k="cf:55" data-u="">art.
+55</a>, admite a convalidação de atos que apresentem <strong>defeitos
+sanáveis</strong> (atos anuláveis), desde que não acarretem lesão ao
+interesse público nem prejuízo a terceiros. Ato
+<strong>inexistente</strong> não se convalida: não há o que sanar. A
+condição do item (sem lesão nem prejuízo) é a do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art55" data-k="cf:55" data-u="">art.
+55</a>, mas aplicada ao objeto errado.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8a1e26ba-dc" target="_blank" rel="noopener">Q248539</a> (2012) – atos irrevogáveis.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<div class="enunciado">
+
+<p>Acerca dos atos administrativos e do poder de polícia, julgue os
+itens subsequentes.</p>
+<p><strong>8</strong> Embora a revogação seja ato administrativo
+discricionário da administração, são insuscetíveis de revogação, entre
+outros, os atos vinculados, os que exaurirem os seus efeitos, os que
+gerarem direitos adquiridos e os chamados meros atos administrativos,
+como certidões e atestados.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo, é a lista de Di Pietro dos
+atos irrevogáveis. A lógica: o <strong>vinculado</strong> não tem mérito
+a reavaliar; o <strong>exaurido</strong> não tem efeitos futuros a fazer
+cessar (a revogação opera <em>ex nunc</em>); o que gerou <strong>direito
+adquirido</strong> está protegido pelo
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="XXXVI">art.
+5º, XXXVI</a>, da CF e pelo art. 53 da LPA; e os <strong>meros
+atos</strong> (enunciativos) têm efeitos fixados em lei, sem margem de
+escolha. Acrescente-se: os atos que integram procedimento e os de
+controle.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/908b03ba-dc" target="_blank" rel="noopener">Q248546</a> (2012) – revogação de alvará de construção antes da obra.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<div class="enunciado">
+
+<p>Determinado município deferiu a um empreendedor alvará para a
+construção de um hotel de vinte andares. Entretanto, antes do início da
+obra, sobrevieram normas de caráter geral, limitando a apenas quinze
+andares as construções no local. Foi solicitado, então, parecer jurídico
+sobre a legalidade de se revogar o primeiro alvará, para o devido
+cumprimento das novas regras urbanísticas.</p>
+<p>Com base nessa situação hipotética e na jurisprudência do STF acerca
+do tema, julgue os itens que se seguem.</p>
+<p><strong>15</strong> O parecer deve orientar o governo municipal a não
+revogar o alvará concedido ao empreendedor, visto que o seu deferimento
+gerou direito adquirido ao particular.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Para o STF, <strong>antes de iniciada a
+obra</strong>, a licença para construir pode ser revogada por
+conveniência da Administração (aqui, para cumprir as novas normas
+urbanísticas), sem que valha o argumento de direito adquirido,
+assegurada ao particular a <strong>indenização</strong> pelos prejuízos
+comprovados (RE 105.634, entre outros). O direito de construir conforme
+a licença só se consolida com o início da obra. Por isso o parecer não
+deve afirmar a impossibilidade de revogar. Doutrina critica o uso da
+palavra "revogação" para ato vinculado como a licença (seria mais
+propriamente uma desapropriação do direito de construir), mas o Cebraspe
+seguiu a jurisprudência.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/5c68e650-3f" target="_blank" rel="noopener">Q32862</a> (2009) – parecer facultativo, obrigatório e vinculante (MS 24.631).</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<div class="enunciado">
+
+<p>Acerca da advocacia pública consultiva, julgue o item a seguir.</p>
+<p><strong>25</strong> No que tange às repercussões da natureza
+jurídico-administrativa do parecer jurídico, o STF entende que: quando a
+consulta é facultativa, a autoridade não se vincula ao parecer
+proferido, de modo que seu poder de decisão não se altera pela
+manifestação do órgão consultivo; por outro lado, quando a consulta é
+obrigatória, a autoridade administrativa se vincula a emitir o ato tal
+como submetido à consultoria, com parecer favorável ou contrário, e, se
+pretender praticar ato de forma diversa da apresentada à consultoria,
+deverá submetê-lo a novo parecer; por fim, quando a lei estabelece a
+obrigação de decidir à luz de parecer vinculante, essa manifestação de
+teor jurídico deixa de ser meramente opinativa, não podendo a decisão do
+administrador ir de encontro à conclusão do parecer.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo, é a transcrição da tríade do
+<strong>MS 24.631</strong> (rel. Joaquim Barbosa, 2007), que o STF
+construiu a partir da doutrina francesa (René Chapus). O ponto mais
+cobrado é o da consulta <strong>obrigatória</strong>: a autoridade não
+fica obrigada a seguir o parecer, mas fica vinculada a praticar o ato
+<strong>tal como submetido</strong> à consultoria; se mudar o ato,
+precisa de novo parecer. Só no parecer <strong>vinculante</strong> a
+autoridade não pode decidir contra a conclusão.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e927067c-72" target="_blank" rel="noopener">Q563845</a> (2015) – responsabilidade do parecerista sem má-fé.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<div class="enunciado">
+
+<p>No que se refere à responsabilidade do parecerista pelas
+manifestações exaradas, julgue o próximo item.</p>
+<p><strong>26</strong> Situação hipotética: Determinado ministério, com
+base em parecer opinativo emitido pela sua consultoria jurídica, decidiu
+adquirir alguns equipamentos de informática. No entanto, durante o
+processo de compra dos equipamentos, foi constatada, após correição,
+ilegalidade consistente em superfaturamento dos preços dos referidos
+equipamentos. Assertiva: Nessa situação, de acordo com o entendimento do
+STF, ainda que não seja comprovada a má-fé do advogado da União, ele
+será solidariamente responsável com a autoridade que produziu o ato
+final.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O parecer era
+<strong>opinativo</strong>: não é ato administrativo decisório, e o
+parecerista não responde solidariamente com a autoridade que praticou o
+ato, salvo se demonstrados <strong>dolo, erro grosseiro ou culpa
+grave</strong> (MS 24.073 e MS 24.631). Além disso, superfaturamento de
+preços é matéria técnica e de gestão, alheia ao exame jurídico.
+Responsabilizar o advogado sem prova de má-fé ou erro grosseiro violaria
+a inviolabilidade profissional (Estatuto da OAB,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="§ 3º">art.
+2º, § 3º</a>, e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art32" data-k="cf:32" data-u="">art.
+32</a>). Hoje o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art28" data-k="lindb:28" data-u="">art.
+28</a> da LINDB reforça: o agente responde pessoalmente por suas
+opiniões técnicas só em caso de dolo ou erro grosseiro.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo">PF 2023, questão 20 – autotutela e anulação (Súm. 346 e 473). <strong>Gabarito: A</strong></p>
+<p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<div class="enunciado">
+
+<p>No que se refere à declaração de nulidade de atos da administração
+pública, assinale a opção correta à luz do entendimento jurisprudencial
+do Supremo Tribunal Federal (STF).</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> À administração pública é permitido declarar a
+nulidade dos seus próprios atos.</p>
+</div>
+
+<p><strong>Correta.</strong> É a Súm. 346 do STF ("A administração
+pública pode declarar a nulidade dos seus próprios atos"), complementada
+pela Súm. 473.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> A administração não poderá anular seus próprios
+atos, ainda que o interessado, no caso concreto, invoque os princípios
+da confiança e da boa-fé.</p>
+</div>
+
+<p><strong>Errada.</strong> A Administração pode (e deve) anular seus
+atos ilegais. A boa-fé e a confiança do interessado podem
+<strong>limitar</strong> a anulação (decadência, modulação de efeitos),
+e não a proíbem em termos absolutos. A frase também é mal construída:
+"não poderá anular... ainda que invoque a boa-fé" inverte a lógica.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> A administração poderá anular seus próprios atos
+diante de indícios de ilegalidade, desde que isso não implique violação
+ao princípio da segurança jurídica.</p>
+</div>
+
+<p><strong>Errada.</strong> A anulação exige
+<strong>ilegalidade</strong> apurada, com contraditório quando atingir
+interesses (Tema 138), e não meros "indícios".</p>
+<div class="enunciado">
+
+<p><strong>D</strong> A administração pode revogar seus próprios atos
+por motivo de conveniência ou oportunidade, inclusive nos casos em que
+haja apreciação judicial transitada em julgado.</p>
+</div>
+
+<p><strong>Errada.</strong> A Súm. 473 ressalva "em todos os casos, a
+apreciação judicial". A revogação não atinge o que foi decidido com
+trânsito em julgado.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> Ao Estado é facultada a revogação de atos que
+sejam ilegalmente praticados, sem necessidade de regular processo
+administrativo, mesmo que de tais atos tenham decorrido efeitos
+concretos.</p>
+</div>
+
+<p><strong>Errada.</strong> Duplamente: ato ilegal se
+<strong>anula</strong> (não se revoga), e, havendo efeitos concretos na
+esfera do administrado, a invalidação exige <strong>prévio processo
+administrativo</strong> com contraditório e ampla defesa (Tema 138).</p>
+<div class="gabarito">
+
+<p>Gabarito: A (<a
+href="provas/agu-2023-procurador-federal-gabarito.html">gabarito
+definitivo</a>, <a
+href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
+</div>
+
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo">PF 2023, questão 25 – anulação, decadência e convalidação (LPA, arts. 54 e 55). <strong>Gabarito: A</strong></p>
+<p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<div class="enunciado">
+
+<p>Assinale a opção correta acerca da anulação, revogação e convalidação
+dos atos da administração pública.</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> Os atos que apresentarem defeitos sanáveis poderão
+ser convalidados pela própria administração em decisão na qual se
+evidencie que eles não acarretam lesão ao interesse público nem prejuízo
+a terceiros.</p>
+</div>
+
+<p><strong>Correta.</strong> Texto do art. 55 da LPA.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> O direito da administração de anular os atos
+administrativos de que decorram efeitos favoráveis para os destinatários
+prescreve em cinco anos, contados da data em que tais atos tenham sido
+praticados, salvo comprovada má-fé.</p>
+</div>
+
+<p><strong>Errada.</strong> O prazo do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art54" data-k="cf:54" data-u="">art.
+54</a> é de <strong>decadência</strong> ("decai"), e não de
+prescrição.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> Considera-se exercício do direito de anular
+qualquer medida de autoridade administrativa, desde que tal medida não
+importe impugnação à validade do ato.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art54" data-k="cf:54" data-u="§ 2º">art.
+54, § 2º</a>, diz o oposto: é exercício do direito de anular a medida de
+autoridade <strong>que importe</strong> impugnação à validade do
+ato.</p>
+<div class="enunciado">
+
+<p><strong>D</strong> Na hipótese de existência de efeitos patrimoniais
+contínuos, o prazo de prescrição contar-se-á da percepção do primeiro
+pagamento.</p>
+</div>
+
+<p><strong>Errada.</strong> O termo inicial está certo
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art54" data-k="cf:54" data-u="§ 1º">art.
+54, § 1º</a>), mas o prazo é de <strong>decadência</strong>.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> O direito da administração de anular os atos
+administrativos de que decorram efeitos favoráveis para os destinatários
+decai em cinco anos, contados da data da publicação do ato em meio
+oficial, salvo comprovada má-fé.</p>
+</div>
+
+<p><strong>Errada.</strong> O prazo conta da data em que os atos
+<strong>foram praticados</strong>, e não da publicação.</p>
+<div class="gabarito">
+
+<p>Gabarito: A (<a
+href="provas/agu-2023-procurador-federal-gabarito.html">gabarito
+definitivo</a>, <a
+href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
+</div>
+
+</div>
+
+<hr />
+<p>Anterior: <a href="administrativo-m03.html">M3 – Administração
+indireta e terceiro setor</a></p>
+<p>Próximo: <a href="administrativo-m05.html">M5 – Poderes
+administrativos: polícia e poder
+regulamentar</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+(function(){
+var pop=document.getElementById('pop-lei'),tm=null,atual=null;
+function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function classe(l){return /^[IVXLC]+ ?[-–]/.test(l)?'inc':(/^[a-z]\)/.test(l)?'ali':'')}
+function alvos(ls,u){if(!u)return[];var partes=u.split(/\s*,\s*/),i=0,res=[];
+ partes.forEach(function(p){var re=p==='parágrafo único'?/^Parágrafo único/i:(p[0]==='§'?new RegExp('^§\\s*'+p.replace(/\D/g,'')+'\\s*º?\\b'):(/^[IVXLC]+$/.test(p)?new RegExp('^'+p+' ?[-–]'):new RegExp('^'+p+'\\)')));
+  for(var j=i;j<ls.length;j++){if(re.test(ls[j])){i=j;res=[j];return}}});return res}
+function jur(a){var d=(window.JURIS||{})[a.dataset.j];if(!d)return null;var h='<div class="tit">'+esc(d.t)+'</div>'+(d.s?'<div class="sub">'+esc(d.s)+'</div>':'');if(d.m)h+='<div class="resumo"><div class="rt">Em resumo</div><p><b>O que se discutia:</b> '+esc(d.m.q)+'</p><p><b>O que se decidiu:</b> '+esc(d.m.d)+'</p><p><b>Por quê:</b> '+esc(d.m.f)+'</p></div>';d.x.forEach(function(l){h+='<p>'+esc(l)+'</p>'});return h+'<div class="rod">'+esc(d.r)+' <a href="'+d.u+'" target="_blank" rel="noopener">Abrir no STF ↗</a></div>'}
+function mostrar(a){if(a.classList.contains('jur')){var hj=jur(a);if(!hj)return;atual=a;pop.innerHTML=hj;pop.style.display='block';posicionar(a);pop.scrollTop=0;return}
+ var d=(window.LEIS||{})[a.dataset.k];if(!d)return;atual=a;
+ var al=alvos(d.l,a.dataset.u),h='<div class="tit">'+esc(d.n)+'</div>';
+ d.l.forEach(function(l,i){h+='<p class="'+classe(l)+(al.indexOf(i)>=0?' alvo':'')+'">'+esc(l)+'</p>'});
+ h+='<div class="rod">Texto compilado do Planalto, sem trechos revogados. <a href="'+a.href+'" target="_blank" rel="noopener">Abrir no Planalto ↗</a></div>';
+ pop.innerHTML=h;pop.style.display='block';posicionar(a);
+ var t=pop.querySelector('.alvo');pop.scrollTop=t?t.offsetTop-40:0}
+function posicionar(a){
+ var r=a.getBoundingClientRect(),w=pop.offsetWidth,x=Math.max(8,Math.min(r.left+scrollX,scrollX+document.documentElement.clientWidth-w-8));
+ var y=r.bottom+scrollY+6;if(r.bottom+pop.offsetHeight>innerHeight&&r.top>pop.offsetHeight)y=r.top+scrollY-pop.offsetHeight-6;
+ pop.style.left=x+'px';pop.style.top=y+'px'}
+function fechar(){pop.style.display='none';atual=null}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){clearTimeout(tm);if(a!==atual)tm=setTimeout(function(){mostrar(a)},180)}
+ else if(e.target.closest&&e.target.closest('#pop-lei')){clearTimeout(tm)}
+ else if(atual){clearTimeout(tm);tm=setTimeout(fechar,300)}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){e.preventDefault();clearTimeout(tm);a===atual&&pop.style.display==='block'?fechar():mostrar(a)}
+ else if(!(e.target.closest&&e.target.closest('#pop-lei')))fechar()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
+})();
+</script></div><footer>Plano de estudos pessoal. Questões: enunciado do caderno oficial do Cebraspe, gabarito definitivo e comentário próprio; o código leva à questão no Qconcursos.</footer></body></html>

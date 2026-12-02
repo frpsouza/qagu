@@ -24,23 +24,36 @@ QC = "https://www.qconcursos.com/questoes-de-concursos/questoes/"
 # (arquivo .md, nome do .html, título curto para o menu)
 PAGINAS = [
     ("plano/direito-constitucional.md", "direito-constitucional.html", "Direito Constitucional"),
+    ("plano/direito-administrativo.md", "direito-administrativo.html", "Direito Administrativo"),
     ("edital/conteudo-programatico.md", "conteudo-programatico.html", "Conteúdo programático"),
     ("banca.md", "banca.html", "Banca"),
     ("questoes/provas/README.md", "provas.html", "Provas oficiais"),
 ]
 
 
+# prefixo dos módulos de cada disciplina -> página do plano no menu (destacada quando se está num módulo)
+DISCIPLINAS = {
+    "constitucional-m": "direito-constitucional.html",
+    "administrativo-m": "direito-administrativo.html",
+}
+
+
+def disciplina(html: str) -> str | None:
+    """Prefixo da disciplina se a página for um módulo (constitucional-m01.html etc.), senão None."""
+    return next((p for p in DISCIPLINAS if html.startswith(p)), None)
+
+
+def arquivos_modulos() -> list[Path]:
+    return [f for p in DISCIPLINAS for f in sorted((AQUI / "plano").glob(f"{p}*.md"))]
+
+
 def modulos() -> list[tuple[str, str, str]]:
-    """Módulos do plano (plano/constitucional-mNN.md): páginas próprias, fora do menu de cima."""
+    """Módulos dos planos (plano/<disciplina>-mNN.md): páginas próprias, fora do menu de cima."""
     res = []
-    for f in sorted((AQUI / "plano").glob("constitucional-m*.md")):
+    for f in arquivos_modulos():
         tit = f.read_text(encoding="utf-8").split("\n", 1)[0].lstrip("# ").strip()
         res.append((f"plano/{f.name}", f.stem + ".html", tit))
     return res
-
-
-# página do menu que fica destacada quando se está num módulo
-MENU_DOS_MODULOS = "direito-constitucional.html"
 
 CSS = """
 :root{color-scheme:light;--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
@@ -184,11 +197,12 @@ def links_qc() -> dict[str, str]:
 
 
 _TOPICO = re.compile(r"^\*\*[^*].*[^*]\*\*$")
-_BLOCO = re.compile(r"^\*\*(Q\d{5,8})\*\* \(")
+# questão transcrita: "**Q123456** (...)" ou, no caderno de Procurador Federal 2023, "**PF 2023, questão 27** (...)"
+_BLOCO = re.compile(r"^\*\*(Q\d{5,8}|PF 2023, questão \d+)\*\* \(")
 
 
 _SLUG = re.compile(r"questoes/provas/([\w-]+)/gabarito\.md")
-_CABECALHO = re.compile(r"\A\*\*Q\d{5,8}\*\* \([^\n]*\)\n*")
+_CABECALHO = re.compile(r"\A\*\*(?:Q\d{5,8}|PF 2023, questão \d+)\*\* \([^\n]*\)\n*")
 
 
 def _prova_do_bloco(corpo: str) -> str:
@@ -207,7 +221,7 @@ def blocos_questoes() -> dict[str, tuple[str, str]]:
     """Código -> (prova de onde foi extraída, bloco markdown com enunciado, gabarito e comentário).
     O cabeçalho "**Qxxx** (...)" sai do corpo, porque o código já aparece no título do bloco."""
     res: dict[str, tuple[str, str]] = {}
-    for f in sorted((AQUI / "plano").glob("constitucional-m*.md")):
+    for f in arquivos_modulos():
         linhas = f.read_text(encoding="utf-8").split("\n")
         i = 0
         while i < len(linhas):
@@ -217,7 +231,8 @@ def blocos_questoes() -> dict[str, tuple[str, str]]:
                 continue
             j = i + 1
             while j < len(linhas) and not (_BLOCO.match(linhas[j]) or _TOPICO.match(linhas[j].strip())
-                                           or linhas[j].startswith(("**Questões", "**Súmulas", "**Jurisprudência", "---"))):
+                                           or linhas[j].startswith(("**Questões", "**Súmulas", "**Jurisprudência",
+                                                                  "**PF 2023", "**2023, questão", "---"))):
                 j += 1
             corpo = _CABECALHO.sub("", "\n".join(linhas[i + 1:j]).strip())
             res.setdefault(m.group(1), (_prova_do_bloco(corpo), corpo))
@@ -248,10 +263,11 @@ def expandir_lista(texto: str, blocos: dict[str, tuple[str, str]]) -> str:
                     out += ['<div class="qlista aberta">', f'<p class="qtitulo">{c}</p>',
                             f'<p class="qprova">Prova: {prova}</p>' if prova else "", "", corpo, "", "</div>"]
                 continue
-        m = re.match(r"^(Q\d{5,8}) \(", ln) if na_lista else None
-        if m and m.group(1) in blocos:
+        m = re.match(r"^(Q\d{5,8}) \(|^(PF 2023, questão \d+) –", ln) if na_lista else None
+        cod = m and (m.group(1) or m.group(2))
+        if cod and cod in blocos:
             resumo = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", ln)
-            prova, corpo = blocos[m.group(1)]
+            prova, corpo = blocos[cod]
             out += ['<div class="qlista aberta">', f'<p class="qtitulo">{resumo}</p>',
                     f'<p class="qprova">Prova: {prova}</p>' if prova else "", "", corpo, "", "</div>"]
         else:
@@ -272,7 +288,8 @@ def main() -> None:
     jk = juris_popup.Linkador()
     for md, html, titulo in todas:
         texto = (AQUI / md).read_text(encoding="utf-8")
-        if html.startswith("constitucional-m"):
+        disc = disciplina(html)
+        if disc:
             texto = expandir_lista(texto, blocos)
 
         texto = jk.texto(lk.texto(texto))
@@ -289,7 +306,7 @@ def main() -> None:
                        lambda m: f"](provas/{m.group(1)}-{m.group(2)}.html{m.group(3) or ''})", texto)
         texto = re.sub(r"\]\((?:\.\./)?(?:[\w-]+/)*([\w-]+\.md)(#[^)]*)?\)",
                        lambda m: f"]({md_para_html.get(m.group(1), m.group(1))}{m.group(2) or ''})", texto)
-        ativa = MENU_DOS_MODULOS if html.startswith("constitucional-m") else html
+        ativa = DISCIPLINAS[disc] if disc else html
         menu = "".join(f'<a href="{h}"{" class=ativo" if h == ativa else ""}>{t}</a>' for _, h, t in PAGINAS)
         antes = (f'<header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a>{menu}{BOTAO_TEMA}</nav></header>'
                  f'{atualizado}<div class="wrap">')
@@ -309,13 +326,13 @@ $if(toc)$<nav id="TOC">$table-of-contents$</nav>$endif$<main>$body$</main>$inclu
                         "-o", str(SAIDA / html)], input=texto.encode("utf-8"), check=True)
         for f in ("_tpl.html", "_antes.html", "_depois.html"):
             (AQUI / f).unlink()
-        mods = [m for m in todas if m[1].startswith("constitucional-m")]
+        mods = [m for m in todas if disc and m[1].startswith(disc)]
         k = next((i for i, m in enumerate(mods) if m[1] == html), None)
         ant = (mods[k - 1][1], mods[k - 1][2]) if k else None
         prox = (mods[k + 1][1], mods[k + 1][2]) if k is not None and k + 1 < len(mods) else None
         saida = SAIDA / html
         texto_pag = navegacao(saida.read_text(encoding="utf-8"), ant, prox)
-        if html.startswith("constitucional-m"):
+        if disc:
             texto_pag = re.sub(r"<p>(?=Módulo do <a|Convenções:)", '<p class="nota">', texto_pag, count=2)
         saida.write_text(texto_pag, encoding="utf-8")
         print("gerado:", SAIDA / html)

@@ -1,0 +1,522 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>M11
+– Responsabilidade civil do Estado – AGU</title>
+<style>
+:root{color-scheme:light;--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=intermediario]{color-scheme:dark;--bg:#2b3038;--fg:#e4e6eb;--mut:#b0b6c2;--ac:#f2b07a;--line:#434a55;--card:#353b45;--code:#3a414c;--enun:#a9cdf2;--enunbar:#4a6586;--nota:#8a93a1}
+:root[data-tema=escuro]{color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
+@media (prefers-color-scheme:dark){:root:not([data-tema]){color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}}
+.tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+.tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+.fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
+.passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
+.passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.passo a:hover{color:var(--ac)}
+.passo .prox{margin-left:auto;text-align:right}
+.tema{background:var(--card);margin-left:.4rem;padding:.15rem .4rem}
+.tema option{background:var(--card);color:var(--fg)}
+.controles{display:inline-flex;align-items:center;gap:.3rem}
+html{transition:font-size .3s ease}
+@media (prefers-reduced-motion:reduce){html{transition:none}}
+.barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
+header.site a.ativo{color:var(--ac);font-weight:600}
+header.site .marca{font-weight:700;margin-right:auto}
+.atualizado{max-width:1180px;margin:.6rem auto 0;padding:0 1.2rem;color:var(--mut);font-size:.85rem}
+.wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
+#TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
+#TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
+#TOC>ul{padding-left:0}
+#TOC a{color:var(--mut);text-decoration:none;display:block;padding:.15rem 0}
+#TOC a:hover{color:var(--ac)}
+main{min-width:0}
+h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 1rem}
+h2{font-size:1.4rem;margin-top:2.6rem;padding-top:.6rem;border-top:2px solid var(--line)}
+h3{font-size:1.15rem;margin-top:2.2rem;color:var(--ac)}
+a{color:var(--ac)}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--ac);background:var(--card);border-radius:0 6px 6px 0}
+blockquote p{margin:.2rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--code)}
+tbody tr:nth-child(even){background:var(--card)}
+code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+.enunciado{color:var(--enun);border-left:3px solid var(--enunbar);padding:.1rem 0 .1rem .9rem;margin:.8rem 0}
+.enunciado p{margin:.4rem 0}
+.gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
+.gabarito a{color:inherit}
+details.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+details.qlista>summary{cursor:pointer}
+details.qlista[open]>summary{margin-bottom:.6rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+div.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+div.qlista>.qprova{margin:-.4rem 0 .6rem;color:var(--mut);font-size:.9rem}
+div.qlista>.qtitulo{margin:.2rem 0 .6rem;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
+a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
+a.q::after{content:" ↗";font-size:.75em}
+li strong:first-child{color:var(--fg)}
+footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
+@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+
+a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
+#pop-lei .tit{font-weight:600;color:var(--ac);margin-bottom:.4rem}
+#pop-lei p{margin:.25rem 0}
+#pop-lei p.inc{padding-left:1rem}
+#pop-lei p.ali{padding-left:2rem}
+#pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}
+
+a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei .sub{color:var(--mut);font-size:.8rem;margin:-.25rem 0 .45rem}
+#pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
+#pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+#pop-lei .resumo p{margin:.3rem 0}
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+<nav id="TOC"><ul>
+<li><a href="#m11--responsabilidade-civil-do-estado"
+id="toc-m11--responsabilidade-civil-do-estado">M11 – Responsabilidade
+civil do Estado</a></li>
+</ul></nav><main><h1 id="m11--responsabilidade-civil-do-estado">M11 –
+Responsabilidade civil do Estado</h1><nav class="passo"><a class="ant" href="administrativo-m10.html" title="Módulo anterior: M10 – Controle da Administração e Tribunal de Contas da União">← Módulo anterior: M10 – Controle da Administração e Tribunal de Contas da União</a><a class="prox" href="administrativo-m12.html" title="Próximo módulo: M12 – Agentes públicos e Lei 8.112/1990">Próximo módulo: M12 – Agentes públicos e Lei 8.112/1990 →</a></nav>
+<p class="nota">Módulo do <a href="direito-administrativo.html">Plano de estudos –
+Direito Administrativo</a> (Advogado da União). Cronograma, incidência
+da banca e lista de módulos estão no plano.</p>
+<p class="nota">Convenções: <strong>CF</strong> = Constituição de 1988;
+<strong>CC</strong> = Código Civil; <strong>Súm.</strong> = súmula do
+STF ou do STJ, conforme indicado; <strong>Tema</strong> = tese de
+repercussão geral do STF ou de recurso repetitivo do STJ, conforme
+indicado. Para as questões: código do Qconcursos, ano e o tema cobrado
+em uma linha. Cadernos originais e gabaritos oficiais definitivos
+baixados do Cebraspe ficam em <a
+href="provas.html">questoes/provas</a>.</p>
+<p><strong>Itens:</strong> 52 (responsabilidade patrimonial do Estado:
+evolução histórica e fundamentos; teorias subjetivas e objetivas), 53
+(responsabilidade patrimonial do Estado no direito brasileiro).</p>
+<p><strong>Legislação:</strong> CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="§ 6º">art.
+37, § 6º</a>, e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="LXXV">art.
+5º, LXXV</a>; CC, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art43" data-k="cf:43" data-u="">43</a>
+e 927, parágrafo único; Decreto 20.910/1932 (prescrição quinquenal); Lei
+9.494/1997, art. 1º-C.</p>
+<p><strong>Evolução histórica</strong></p>
+<ol type="1">
+<li><strong>Irresponsabilidade</strong> (Estados absolutistas: <em>the
+king can do no wrong</em>).</li>
+<li><strong>Teorias civilistas</strong>: a dos <strong>atos de império e
+atos de gestão</strong> (o Estado não responde pelos atos de império,
+praticados com soberania; responde pelos atos de gestão, equiparados aos
+de um particular, mediante prova de culpa do agente) e a da
+<strong>culpa civil</strong> (o Estado responde como um patrão pelos
+atos culposos de seus prepostos; CC/1916,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art15" data-k="cf:15" data-u="">art.
+15</a>).</li>
+<li><strong>Teorias publicistas</strong>: <strong>culpa
+administrativa</strong> ou <strong>culpa do serviço</strong> (<em>faute
+du service</em>: o serviço não funcionou, funcionou mal ou atrasou; a
+vítima prova a falha do serviço, e não a culpa individual do agente);
+<strong>risco administrativo</strong> (responsabilidade
+<strong>objetiva</strong>: basta conduta, dano e nexo causal; admite
+excludentes); <strong>risco integral</strong> (objetiva sem
+excludentes).</li>
+</ol>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4d175a40-3e" target="_blank" rel="noopener">Q277701</a></strong>
+(2004, item 23, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Com relação a responsabilidade patrimonial do Estado por atos da
+administração pública, a procedimento administrativo e ao Tribunal de
+Contas da União (TCU), julgue os itens seguintes.</p>
+<p><strong>23</strong> De acordo com a teoria da responsabilidade com
+culpa, cabe ao Estado o ônus de demonstrar a sua não-culpa quanto a atos
+de gestão e, aos particulares, o ônus de fazer prova da culpa estatal
+quanto a atos de império.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O item inventa uma distribuição do ônus
+da prova que nenhuma teoria adotou. Na teoria civilista dos atos de
+império e de gestão, o Estado <strong>não respondia</strong> pelos
+<strong>atos de império</strong> (expressão da soberania) e respondia
+pelos <strong>atos de gestão</strong>, cabendo à <strong>vítima</strong>
+provar a <strong>culpa</strong> do agente, como em qualquer relação
+privada. Não havia presunção de culpa contra o Estado nos atos de
+gestão, nem responsabilidade, com ou sem prova, nos atos de império.</p>
+<p><strong>Responsabilidade objetiva no direito brasileiro: CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="§ 6º">art.
+37, § 6º</a></strong></p>
+<blockquote>
+<p>§ 6º As pessoas jurídicas de direito público e as de direito privado
+prestadoras de serviços públicos responderão pelos danos que seus
+agentes, nessa qualidade, causarem a terceiros, assegurado o direito de
+regresso contra o responsável nos casos de dolo ou culpa.</p>
+</blockquote>
+<ul>
+<li><strong>Sujeitos</strong>: pessoas de direito público e
+<strong>pessoas de direito privado prestadoras de serviço
+público</strong> (concessionárias, permissionárias, estatais
+prestadoras), estas também perante <strong>não usuários</strong>
+(<strong>Tema 130</strong>, RE 591.874). Estatais que exploram atividade
+econômica respondem pelo direito privado.</li>
+<li><strong>"Nessa qualidade"</strong>: o agente deve agir no exercício
+da função ou a pretexto dela (o policial de folga que usa a arma da
+corporação).</li>
+<li><strong>Teoria do risco administrativo</strong>: objetiva, com
+<strong>excludentes</strong>: culpa exclusiva da vítima, caso fortuito
+ou força maior, fato exclusivo de terceiro. A <strong>culpa
+concorrente</strong> da vítima <strong>atenua</strong> a indenização
+(proporcionalidade; CC, art. 945).</li>
+<li><strong>Risco integral</strong> (sem excludentes): dano nuclear
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="XXIII">art.
+21, XXIII</a>, <em>d</em>), dano ambiental (Tema repetitivo 681 do STJ),
+atentados terroristas e atos de guerra contra aeronaves brasileiras
+(Leis 10.309/2001 e 10.744/2003).</li>
+<li><strong>Dupla garantia</strong>: a vítima aciona a <strong>pessoa
+jurídica</strong>, e não diretamente o agente, que só responde em
+<strong>regresso</strong>, por dolo ou culpa
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=940" target="_blank" rel="noopener" data-j="Tema 940">Tema
+940</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur416502/false" target="_blank" rel="noopener" data-j="RE 1027633">RE
+1.027.633</a>). A denunciação da lide ao agente é facultativa e, para o
+STJ, não obrigatória.</li>
+<li><strong>Atos lícitos</strong>: geram dever de indenizar quando
+causam dano <strong>anormal e específico</strong> (repartição dos
+encargos sociais), como na construção de viaduto que desvaloriza um
+imóvel.</li>
+<li><strong>Atos legislativos e judiciais</strong>: em regra não geram
+responsabilidade, salvo lei declarada inconstitucional que cause dano
+concreto, leis de efeitos concretos e erro judiciário ou prisão além do
+tempo da sentença
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="LXXV">art.
+5º, LXXV</a>). Os tabeliães e registradores: o <strong>Estado responde
+objetivamente</strong>, com regresso contra o titular por dolo ou culpa
+(<strong>Tema 777</strong>, RE 842.846).</li>
+<li><strong>Prescrição</strong>: <strong>5 anos</strong> contra a
+Fazenda Pública (Decreto 20.910/1932), e não 3 anos do CC (Tema
+repetitivo 553 do STJ). O regresso contra o agente prescreve em 5 anos,
+salvo ato doloso de improbidade (<strong>Tema 897</strong>).</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e902ddab-72" target="_blank" rel="noopener">Q563839</a></strong>
+(2015, item 20, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Com relação ao controle da administração pública e à responsabilidade
+patrimonial do Estado, julgue os seguintes itens.</p>
+<p><strong>20</strong> Situação hipotética: Um veículo oficial da AGU,
+conduzido por servidor desse órgão público, passou por um semáforo com
+sinal vermelho e colidiu com um veículo particular que trafegava pela
+contramão. Assertiva: Nessa situação, como o Brasil adota a teoria da
+responsabilidade objetiva, existirá a responsabilização indenizatória
+integral do Estado, visto que, na esfera administrativa, a culpa
+concorrente elide apenas parcialmente a responsabilização do
+servidor.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Há <strong>culpa concorrente</strong>: o
+servidor avançou o sinal e o particular trafegava na contramão. A teoria
+do <strong>risco administrativo</strong> admite que a culpa da vítima
+exclua (se exclusiva) ou <strong>atenue</strong> (se concorrente) a
+responsabilidade do Estado: a indenização é reduzida na proporção da
+contribuição da vítima para o dano (CC, art. 945). Não há
+responsabilização <strong>integral</strong>, que só existiria no risco
+integral. A justificativa final do item também é impertinente: a culpa
+concorrente atenua a responsabilidade do <strong>Estado</strong> perante
+a vítima, e não a do servidor na esfera administrativa.</p>
+<p><strong>Omissão do Estado</strong></p>
+<ul>
+<li><strong>Posição tradicional</strong> (Celso Antônio, STJ por muito
+tempo): na omissão, a responsabilidade é <strong>subjetiva</strong>,
+pela teoria da <em>faute du service</em> (a vítima prova que o serviço
+deveria ter funcionado e não funcionou).</li>
+<li><strong>Posição atual do STF</strong>: a responsabilidade é
+<strong>objetiva também na omissão</strong>, quando há <strong>omissão
+específica</strong>, isto é, quando o Estado tinha o dever específico de
+agir para impedir o dano (custódia de presos, alunos em escola pública,
+fiscalização de atividade perigosa). Exemplos: morte de detento
+(<strong>Tema 592</strong>, RE 841.526: o Estado responde, salvo se
+provar que não podia evitar a morte); explosão de fábrica de fogos com
+licença irregular (<strong>Tema 366</strong>, RE 136.861: há
+responsabilidade se houver violação de dever específico de
+fiscalização). Na <strong>omissão genérica</strong> (falta de
+policiamento em geral), não há responsabilidade sem nexo causal direto:
+o dano causado por foragido não gera responsabilidade se não houver nexo
+direto com a fuga (<strong>Tema 362</strong>, RE 608.880).</li>
+<li>O STJ passou a decidir, em vários julgados, que a responsabilidade
+por omissão é subjetiva, mas com culpa presumida ou com a prova da falha
+do serviço; o tema é divergente, o que explica o gabarito da questão
+abaixo.</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/9a20fb8e-74" target="_blank" rel="noopener">Q565644</a></strong>
+(2015, item 102, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>No tocante à responsabilidade civil, julgue os itens que se
+seguem.</p>
+<p><strong>102</strong> Conforme jurisprudência pacificada no STJ, em
+caso de conduta omissiva, a responsabilidade do Estado enseja a presença
+da culpa, consistente no descumprimento do dever de impedir o evento
+danoso.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O item afirma uma jurisprudência
+<strong>pacificada</strong> que não existe. A natureza da
+responsabilidade por omissão é um dos temas mais controvertidos: a
+doutrina clássica e parte dos julgados do STJ exigem culpa (<em>faute du
+service</em>), enquanto o STF e outros julgados do STJ aplicam a
+responsabilidade <strong>objetiva</strong> às omissões
+<strong>específicas</strong> (ver Tema 592 e Tema 366). Diante da
+divergência, a afirmação de que o STJ pacificou a exigência de culpa
+está errada. Para a prova: omissão específica = objetiva; omissão
+genérica = exige demonstrar a falha do serviço e o nexo causal.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/f86c603d-3e" target="_blank" rel="noopener">Q277834</a></strong>
+(2004, item 159, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Acerca da responsabilidade civil, julgue os itens a seguir.</p>
+<p><strong>159</strong> Na hipótese de dano causado ao imóvel vizinho
+por construção feita com a licença e a permissão da autoridade
+administrativa para o exercício da atividade comercial denominada
+lavajato de veículos, responderá o poder público pelos danos causados
+pelo empreendimento, pois presume-se que o comerciante não tem
+necessariamente conhecimento técnico dos riscos que tal construção e o
+desenvolvimento de tais atividades comerciais possam causar.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A licença de construção e de
+funcionamento é ato de polícia que apenas verifica requisitos legais;
+ela <strong>não transfere ao Poder Público</strong> os riscos da obra
+nem da atividade. O dano ao imóvel vizinho é responsabilidade do
+<strong>proprietário e do construtor</strong> (CC, arts. 937 e 1.299 e
+seguintes; direito de vizinhança), e não há presunção de que o
+comerciante ignore os riscos do próprio empreendimento. O Estado só
+responderia se houvesse nexo causal direto com uma conduta sua (licença
+manifestamente ilegal que causasse o dano, por exemplo). A questão
+estava na parte de Direito Civil da prova, mas o tema é de
+responsabilidade estatal.</p>
+<p><strong>Súmulas e teses:</strong></p>
+<p><strong>Tema 130</strong> (RE 591.874): concessionária responde
+objetivamente perante não usuários.
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=940" target="_blank" rel="noopener" data-j="Tema 940">Tema
+940</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur416502/false" target="_blank" rel="noopener" data-j="RE 1027633">RE
+1.027.633</a>): dupla garantia. <strong>Tema 592</strong> (RE 841.526):
+morte de detento. <strong>Tema 366</strong> (RE 136.861): omissão no
+dever específico de fiscalização. <strong>Tema 362</strong> (RE
+608.880): dano causado por foragido e nexo causal. <strong>Tema
+777</strong> (RE 842.846): responsabilidade do Estado por atos de
+tabeliães e registradores. <strong>Tema 365</strong> (RE 580.252):
+indenização a preso em condições degradantes. <strong>Tema repetitivo
+553 do STJ</strong>: prescrição quinquenal contra a Fazenda.
+<strong>Súm. 37 do STJ</strong> (dano moral e material cumuláveis).</p>
+<p><strong>Questões</strong> (enunciado oficial e comentário junto aos
+tópicos acima):</p>
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4d175a40-3e" target="_blank" rel="noopener">Q277701</a> (2004) – teoria dos atos de império e de gestão.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<div class="enunciado">
+
+<p>Com relação a responsabilidade patrimonial do Estado por atos da
+administração pública, a procedimento administrativo e ao Tribunal de
+Contas da União (TCU), julgue os itens seguintes.</p>
+<p><strong>23</strong> De acordo com a teoria da responsabilidade com
+culpa, cabe ao Estado o ônus de demonstrar a sua não-culpa quanto a atos
+de gestão e, aos particulares, o ônus de fazer prova da culpa estatal
+quanto a atos de império.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O item inventa uma distribuição do ônus
+da prova que nenhuma teoria adotou. Na teoria civilista dos atos de
+império e de gestão, o Estado <strong>não respondia</strong> pelos
+<strong>atos de império</strong> (expressão da soberania) e respondia
+pelos <strong>atos de gestão</strong>, cabendo à <strong>vítima</strong>
+provar a <strong>culpa</strong> do agente, como em qualquer relação
+privada. Não havia presunção de culpa contra o Estado nos atos de
+gestão, nem responsabilidade, com ou sem prova, nos atos de império.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e902ddab-72" target="_blank" rel="noopener">Q563839</a> (2015) – culpa concorrente atenua a responsabilidade do Estado.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<div class="enunciado">
+
+<p>Com relação ao controle da administração pública e à responsabilidade
+patrimonial do Estado, julgue os seguintes itens.</p>
+<p><strong>20</strong> Situação hipotética: Um veículo oficial da AGU,
+conduzido por servidor desse órgão público, passou por um semáforo com
+sinal vermelho e colidiu com um veículo particular que trafegava pela
+contramão. Assertiva: Nessa situação, como o Brasil adota a teoria da
+responsabilidade objetiva, existirá a responsabilização indenizatória
+integral do Estado, visto que, na esfera administrativa, a culpa
+concorrente elide apenas parcialmente a responsabilização do
+servidor.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Há <strong>culpa concorrente</strong>: o
+servidor avançou o sinal e o particular trafegava na contramão. A teoria
+do <strong>risco administrativo</strong> admite que a culpa da vítima
+exclua (se exclusiva) ou <strong>atenue</strong> (se concorrente) a
+responsabilidade do Estado: a indenização é reduzida na proporção da
+contribuição da vítima para o dano (CC, art. 945). Não há
+responsabilização <strong>integral</strong>, que só existiria no risco
+integral. A justificativa final do item também é impertinente: a culpa
+concorrente atenua a responsabilidade do <strong>Estado</strong> perante
+a vítima, e não a do servidor na esfera administrativa.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/9a20fb8e-74" target="_blank" rel="noopener">Q565644</a> (2015) – omissão: não há jurisprudência pacificada exigindo culpa.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<div class="enunciado">
+
+<p>No tocante à responsabilidade civil, julgue os itens que se
+seguem.</p>
+<p><strong>102</strong> Conforme jurisprudência pacificada no STJ, em
+caso de conduta omissiva, a responsabilidade do Estado enseja a presença
+da culpa, consistente no descumprimento do dever de impedir o evento
+danoso.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O item afirma uma jurisprudência
+<strong>pacificada</strong> que não existe. A natureza da
+responsabilidade por omissão é um dos temas mais controvertidos: a
+doutrina clássica e parte dos julgados do STJ exigem culpa (<em>faute du
+service</em>), enquanto o STF e outros julgados do STJ aplicam a
+responsabilidade <strong>objetiva</strong> às omissões
+<strong>específicas</strong> (ver Tema 592 e Tema 366). Diante da
+divergência, a afirmação de que o STJ pacificou a exigência de culpa
+está errada. Para a prova: omissão específica = objetiva; omissão
+genérica = exige demonstrar a falha do serviço e o nexo causal.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/f86c603d-3e" target="_blank" rel="noopener">Q277834</a> (2004) – licença de construção não transfere ao Estado o dano ao vizinho.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<div class="enunciado">
+
+<p>Acerca da responsabilidade civil, julgue os itens a seguir.</p>
+<p><strong>159</strong> Na hipótese de dano causado ao imóvel vizinho
+por construção feita com a licença e a permissão da autoridade
+administrativa para o exercício da atividade comercial denominada
+lavajato de veículos, responderá o poder público pelos danos causados
+pelo empreendimento, pois presume-se que o comerciante não tem
+necessariamente conhecimento técnico dos riscos que tal construção e o
+desenvolvimento de tais atividades comerciais possam causar.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A licença de construção e de
+funcionamento é ato de polícia que apenas verifica requisitos legais;
+ela <strong>não transfere ao Poder Público</strong> os riscos da obra
+nem da atividade. O dano ao imóvel vizinho é responsabilidade do
+<strong>proprietário e do construtor</strong> (CC, arts. 937 e 1.299 e
+seguintes; direito de vizinhança), e não há presunção de que o
+comerciante ignore os riscos do próprio empreendimento. O Estado só
+responderia se houvesse nexo causal direto com uma conduta sua (licença
+manifestamente ilegal que causasse o dano, por exemplo). A questão
+estava na parte de Direito Civil da prova, mas o tema é de
+responsabilidade estatal.</p>
+</div>
+
+<hr />
+<p>Anterior: <a href="administrativo-m10.html">M10 – Controle da
+Administração e Tribunal de Contas da União</a></p>
+<p>Próximo: <a href="administrativo-m12.html">M12 – Agentes públicos e
+Lei
+8.112/1990</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+(function(){
+var pop=document.getElementById('pop-lei'),tm=null,atual=null;
+function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function classe(l){return /^[IVXLC]+ ?[-–]/.test(l)?'inc':(/^[a-z]\)/.test(l)?'ali':'')}
+function alvos(ls,u){if(!u)return[];var partes=u.split(/\s*,\s*/),i=0,res=[];
+ partes.forEach(function(p){var re=p==='parágrafo único'?/^Parágrafo único/i:(p[0]==='§'?new RegExp('^§\\s*'+p.replace(/\D/g,'')+'\\s*º?\\b'):(/^[IVXLC]+$/.test(p)?new RegExp('^'+p+' ?[-–]'):new RegExp('^'+p+'\\)')));
+  for(var j=i;j<ls.length;j++){if(re.test(ls[j])){i=j;res=[j];return}}});return res}
+function jur(a){var d=(window.JURIS||{})[a.dataset.j];if(!d)return null;var h='<div class="tit">'+esc(d.t)+'</div>'+(d.s?'<div class="sub">'+esc(d.s)+'</div>':'');if(d.m)h+='<div class="resumo"><div class="rt">Em resumo</div><p><b>O que se discutia:</b> '+esc(d.m.q)+'</p><p><b>O que se decidiu:</b> '+esc(d.m.d)+'</p><p><b>Por quê:</b> '+esc(d.m.f)+'</p></div>';d.x.forEach(function(l){h+='<p>'+esc(l)+'</p>'});return h+'<div class="rod">'+esc(d.r)+' <a href="'+d.u+'" target="_blank" rel="noopener">Abrir no STF ↗</a></div>'}
+function mostrar(a){if(a.classList.contains('jur')){var hj=jur(a);if(!hj)return;atual=a;pop.innerHTML=hj;pop.style.display='block';posicionar(a);pop.scrollTop=0;return}
+ var d=(window.LEIS||{})[a.dataset.k];if(!d)return;atual=a;
+ var al=alvos(d.l,a.dataset.u),h='<div class="tit">'+esc(d.n)+'</div>';
+ d.l.forEach(function(l,i){h+='<p class="'+classe(l)+(al.indexOf(i)>=0?' alvo':'')+'">'+esc(l)+'</p>'});
+ h+='<div class="rod">Texto compilado do Planalto, sem trechos revogados. <a href="'+a.href+'" target="_blank" rel="noopener">Abrir no Planalto ↗</a></div>';
+ pop.innerHTML=h;pop.style.display='block';posicionar(a);
+ var t=pop.querySelector('.alvo');pop.scrollTop=t?t.offsetTop-40:0}
+function posicionar(a){
+ var r=a.getBoundingClientRect(),w=pop.offsetWidth,x=Math.max(8,Math.min(r.left+scrollX,scrollX+document.documentElement.clientWidth-w-8));
+ var y=r.bottom+scrollY+6;if(r.bottom+pop.offsetHeight>innerHeight&&r.top>pop.offsetHeight)y=r.top+scrollY-pop.offsetHeight-6;
+ pop.style.left=x+'px';pop.style.top=y+'px'}
+function fechar(){pop.style.display='none';atual=null}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){clearTimeout(tm);if(a!==atual)tm=setTimeout(function(){mostrar(a)},180)}
+ else if(e.target.closest&&e.target.closest('#pop-lei')){clearTimeout(tm)}
+ else if(atual){clearTimeout(tm);tm=setTimeout(fechar,300)}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){e.preventDefault();clearTimeout(tm);a===atual&&pop.style.display==='block'?fechar():mostrar(a)}
+ else if(!(e.target.closest&&e.target.closest('#pop-lei')))fechar()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
+})();
+</script></div><footer>Plano de estudos pessoal. Questões: enunciado do caderno oficial do Cebraspe, gabarito definitivo e comentário próprio; o código leva à questão no Qconcursos.</footer></body></html>

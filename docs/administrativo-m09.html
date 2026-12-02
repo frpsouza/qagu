@@ -1,0 +1,1195 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>M9
+– Intervenção do Estado na propriedade – AGU</title>
+<style>
+:root{color-scheme:light;--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=intermediario]{color-scheme:dark;--bg:#2b3038;--fg:#e4e6eb;--mut:#b0b6c2;--ac:#f2b07a;--line:#434a55;--card:#353b45;--code:#3a414c;--enun:#a9cdf2;--enunbar:#4a6586;--nota:#8a93a1}
+:root[data-tema=escuro]{color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
+@media (prefers-color-scheme:dark){:root:not([data-tema]){color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}}
+.tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+.tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+.fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
+.passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
+.passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.passo a:hover{color:var(--ac)}
+.passo .prox{margin-left:auto;text-align:right}
+.tema{background:var(--card);margin-left:.4rem;padding:.15rem .4rem}
+.tema option{background:var(--card);color:var(--fg)}
+.controles{display:inline-flex;align-items:center;gap:.3rem}
+html{transition:font-size .3s ease}
+@media (prefers-reduced-motion:reduce){html{transition:none}}
+.barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
+header.site a.ativo{color:var(--ac);font-weight:600}
+header.site .marca{font-weight:700;margin-right:auto}
+.atualizado{max-width:1180px;margin:.6rem auto 0;padding:0 1.2rem;color:var(--mut);font-size:.85rem}
+.wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
+#TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
+#TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
+#TOC>ul{padding-left:0}
+#TOC a{color:var(--mut);text-decoration:none;display:block;padding:.15rem 0}
+#TOC a:hover{color:var(--ac)}
+main{min-width:0}
+h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 1rem}
+h2{font-size:1.4rem;margin-top:2.6rem;padding-top:.6rem;border-top:2px solid var(--line)}
+h3{font-size:1.15rem;margin-top:2.2rem;color:var(--ac)}
+a{color:var(--ac)}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--ac);background:var(--card);border-radius:0 6px 6px 0}
+blockquote p{margin:.2rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--code)}
+tbody tr:nth-child(even){background:var(--card)}
+code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+.enunciado{color:var(--enun);border-left:3px solid var(--enunbar);padding:.1rem 0 .1rem .9rem;margin:.8rem 0}
+.enunciado p{margin:.4rem 0}
+.gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
+.gabarito a{color:inherit}
+details.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+details.qlista>summary{cursor:pointer}
+details.qlista[open]>summary{margin-bottom:.6rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+div.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+div.qlista>.qprova{margin:-.4rem 0 .6rem;color:var(--mut);font-size:.9rem}
+div.qlista>.qtitulo{margin:.2rem 0 .6rem;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
+a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
+a.q::after{content:" ↗";font-size:.75em}
+li strong:first-child{color:var(--fg)}
+footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
+@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+
+a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
+#pop-lei .tit{font-weight:600;color:var(--ac);margin-bottom:.4rem}
+#pop-lei p{margin:.25rem 0}
+#pop-lei p.inc{padding-left:1rem}
+#pop-lei p.ali{padding-left:2rem}
+#pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}
+
+a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei .sub{color:var(--mut);font-size:.8rem;margin:-.25rem 0 .45rem}
+#pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
+#pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+#pop-lei .resumo p{margin:.3rem 0}
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+<nav id="TOC"><ul>
+<li><a href="#m9--intervenção-do-estado-na-propriedade"
+id="toc-m9--intervenção-do-estado-na-propriedade">M9 – Intervenção do
+Estado na propriedade</a></li>
+</ul></nav><main><h1 id="m9--intervenção-do-estado-na-propriedade">M9 –
+Intervenção do Estado na propriedade</h1><nav class="passo"><a class="ant" href="administrativo-m08.html" title="Módulo anterior: M8 – Bens públicos">← Módulo anterior: M8 – Bens públicos</a><a class="prox" href="administrativo-m10.html" title="Próximo módulo: M10 – Controle da Administração e Tribunal de Contas da União">Próximo módulo: M10 – Controle da Administração e Tribunal de Contas da União →</a></nav>
+<p class="nota">Módulo do <a href="direito-administrativo.html">Plano de estudos –
+Direito Administrativo</a> (Advogado da União). Cronograma, incidência
+da banca e lista de módulos estão no plano.</p>
+<p class="nota">Convenções: <strong>CF</strong> = Constituição de 1988;
+<strong>Súm.</strong> = súmula do STF ou do STJ, conforme indicado;
+<strong>DL 3.365</strong> = Decreto-Lei 3.365/1941 (desapropriação por
+utilidade pública); <strong>DL 25</strong> = Decreto-Lei 25/1937
+(tombamento). Para as questões: código do Qconcursos, ano e o tema
+cobrado em uma linha. Cadernos originais e gabaritos oficiais
+definitivos baixados do Cebraspe ficam em <a
+href="provas.html">questoes/provas</a>.</p>
+<p><strong>Itens:</strong> 40 (limitações administrativas; zoneamento;
+polícia edilícia; zonas fortificadas e de fronteira; florestas;
+tombamento), 41 (servidões administrativas), 42 (requisição; ocupação
+temporária), 43 (desapropriação por utilidade pública: conceito,
+fundamento, objeto, competência, procedimentos, indenização), 44
+(desapropriação por zona; direito de extensão; retrocessão;
+desapropriação indireta), 45 (desapropriação por interesse social;
+função social do imóvel rural).</p>
+<p><strong>Legislação:</strong> CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="XXII">art.
+5º, XXII</a> a XXV; arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art182" data-k="cf:182" data-u="">182</a>,
+§ 4º, 184 a 186 e 243; DL 3.365/1941; Lei 4.132/1962; Lei 8.629/1993; LC
+76/1993; DL 25/1937; Lei 10.257/2001 (Estatuto da Cidade).</p>
+<p><strong>Estratégia.</strong> É o tema com mais questões de
+Administrativo na base da AGU (12), quase todas das provas de 2004 a
+2015. O Cebraspe gosta de trocar as figuras entre si (servidão ×
+limitação × ocupação) e as espécies de desapropriação (utilidade pública
+× interesse social × sanção).</p>
+<p><strong>Quadro das intervenções restritivas</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Figura</th>
+<th>Alcance</th>
+<th>Indenização</th>
+<th>Instrumento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Limitação administrativa</strong></td>
+<td>geral e abstrata (todos os proprietários numa situação)</td>
+<td>em regra, <strong>não</strong></td>
+<td>lei ou ato normativo</td>
+</tr>
+<tr class="even">
+<td><strong>Servidão administrativa</strong></td>
+<td>bem <strong>determinado</strong>; direito real público</td>
+<td>só se houver dano efetivo</td>
+<td>lei, acordo ou sentença, após declaração</td>
+</tr>
+<tr class="odd">
+<td><strong>Requisição</strong></td>
+<td>bens e serviços, em <strong>iminente perigo público</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="XXV">art.
+5º, XXV</a>)</td>
+<td>ulterior, se houver dano</td>
+<td>ato autoexecutório</td>
+</tr>
+<tr class="even">
+<td><strong>Ocupação temporária</strong></td>
+<td>uso transitório de imóvel não edificado vizinho a obras (DL 3.365,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art36" data-k="cf:36" data-u="">art.
+36</a>)</td>
+<td>em regra, sim</td>
+<td>ato administrativo</td>
+</tr>
+<tr class="odd">
+<td><strong>Tombamento</strong></td>
+<td>bem de valor histórico, artístico, cultural</td>
+<td>em regra, não; sim se esvaziar o conteúdo econômico</td>
+<td>ato administrativo após processo</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Limitações administrativas</strong></p>
+<p>Restrições gerais, gratuitas e de caráter <strong>geral</strong>,
+impostas pelo poder de polícia: recuos, gabarito de altura, zoneamento,
+normas edilícias, restrições em zonas fortificadas e na faixa de
+fronteira, áreas de preservação permanente e reserva legal (florestas).
+Impõem obrigações de não fazer (e às vezes de fazer). Não geram
+indenização, salvo se, no caso concreto, aniquilarem o direito (aí
+haverá desapropriação indireta).</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8ead47fc-dc" target="_blank" rel="noopener">Q248544</a></strong>
+(2012, item 13, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Determinado município deferiu a um empreendedor alvará para a
+construção de um hotel de vinte andares. Entretanto, antes do início da
+obra, sobrevieram normas de caráter geral, limitando a apenas quinze
+andares as construções no local. Foi solicitado, então, parecer jurídico
+sobre a legalidade de se revogar o primeiro alvará, para o devido
+cumprimento das novas regras urbanísticas.</p>
+<p>Com base nessa situação hipotética e na jurisprudência do STF acerca
+do tema, julgue os itens que se seguem.</p>
+<p><strong>13</strong> A norma que limitou a quinze o número de andares
+dos prédios a serem construídos na localidade constitui limitação
+administrativa que, dotada de caráter geral, se distingue das demais
+formas de intervenção estatal na propriedade, não caracterizando, via de
+regra, situação passível de indenização.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. A limitação de gabarito é a
+<strong>limitação administrativa</strong> típica: atinge indistintamente
+todos os imóveis da zona, decorre do poder de polícia urbanístico e, por
+ser <strong>geral</strong>, não gera indenização em regra. É o caráter
+geral que a distingue da servidão (que recai sobre bem determinado) e da
+desapropriação. A indenização devida ao empreendedor no caso decorre da
+<strong>revogação da licença</strong> já concedida (ver o item 15 em <a
+href="administrativo-m04.html">M4</a>), e não da limitação em si.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8fa0ee22-dc" target="_blank" rel="noopener">Q248545</a></strong>
+(2012, item 14, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Determinado município deferiu a um empreendedor alvará para a
+construção de um hotel de vinte andares. Entretanto, antes do início da
+obra, sobrevieram normas de caráter geral, limitando a apenas quinze
+andares as construções no local. Foi solicitado, então, parecer jurídico
+sobre a legalidade de se revogar o primeiro alvará, para o devido
+cumprimento das novas regras urbanísticas.</p>
+<p>Com base nessa situação hipotética e na jurisprudência do STF acerca
+do tema, julgue os itens que se seguem.</p>
+<p><strong>14</strong> As normas de ordem pública que impõem altura
+máxima aos prédios podem gerar obrigações e direitos subjetivos entre os
+vizinhos, interessados na sua fiel observância por parte de todos os
+proprietários sujeitos às suas exigências.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. Para Hely Lopes Meirelles e
+a jurisprudência do STF, as limitações urbanísticas, embora de ordem
+pública, criam também <strong>direitos subjetivos entre os
+vizinhos</strong>: cada proprietário tem interesse em que os demais as
+observem (a violação do gabarito desvaloriza os imóveis vizinhos e afeta
+insolação, ventilação e paisagem). Por isso o vizinho prejudicado tem
+legitimidade para exigir judicialmente a observância da norma (ação
+demolitória ou de nunciação, hoje pelo procedimento comum), sem depender
+da atuação do município.</p>
+<p><strong>Servidão administrativa</strong></p>
+<p>Direito real público que onera <strong>imóvel determinado</strong>
+para permitir a execução de obras ou serviços públicos (passagem de
+linhas de transmissão, aquedutos, placas de rua). Instituída por
+<strong>lei</strong>, por <strong>acordo</strong> ou por
+<strong>sentença judicial</strong>, precedidos de declaração de
+utilidade pública (DL 3.365,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art40" data-k="cf:40" data-u="">art.
+40</a>). Caráter <strong>perpétuo</strong> enquanto houver a utilidade;
+extingue-se com a perda da coisa gravada, a desafetação do bem dominante
+ou a incorporação do imóvel serviente ao patrimônio público. Indenização
+só se houver <strong>prejuízo efetivo</strong>; a servidão por acordo ou
+sentença é, em regra, indenizada. Pode recair sobre bem público,
+observada a <strong>hierarquia federativa</strong> (a União sobre bens
+de estados e municípios; o estado sobre bens dos municípios), por
+analogia ao art. 2º, § 2º, do DL 3.365.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/43539e10-3e" target="_blank" rel="noopener">Q277698</a></strong>
+(2004, item 21, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Com referência a servidões administrativas e desapropriação, julgue
+os itens a seguir.</p>
+<p><strong>21</strong> A servidão administrativa tem por fundamento a
+supremacia do interesse público e pode incidir sobre bens públicos e
+privados.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. Toda intervenção na
+propriedade se funda na <strong>supremacia do interesse público</strong>
+e na função social da propriedade. A servidão pode recair sobre
+<strong>bens públicos</strong>, desde que respeitada a hierarquia
+federativa: a União pode instituí-la sobre bens estaduais e municipais,
+e o estado sobre bens municipais, mas não o inverso.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/44b905d0-3f" target="_blank" rel="noopener">Q32850</a></strong>
+(2009, item 13, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Acerca das servidões administrativas e das desapropriações, julgue os
+itens a seguir.</p>
+<p><strong>13</strong> Servidão administrativa é um direito real de gozo
+que independe de autorização legal, recaindo sobre imóvel de propriedade
+alheia. Sejam públicas ou privadas, as servidões se caracterizam pela
+perpetuidade, podendo, entretanto, ser extintas no caso de perda da
+coisa gravada ou de desafetação da coisa dominante. Em regra, não cabe
+indenização quando a servidão, incidente sobre imóvel determinado,
+decorrer de decisão judicial.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O item tem dois erros. Primeiro, a
+servidão administrativa <strong>depende de autorização legal</strong> (é
+instituída por lei, ou por acordo ou sentença com base em lei e em
+declaração de utilidade pública), como toda restrição ao direito de
+propriedade. Segundo, a servidão que recai sobre <strong>imóvel
+determinado</strong> por acordo ou <strong>decisão judicial</strong> é,
+em regra, <strong>indenizável</strong> (DL 3.365,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art40" data-k="cf:40" data-u="">art.
+40</a>), porque impõe sacrifício individualizado. A ausência de
+indenização é a regra da servidão instituída diretamente por lei, de
+modo geral, que se aproxima da limitação administrativa. A parte do meio
+(perpetuidade e causas de extinção) está certa.</p>
+<p><strong>Tombamento</strong></p>
+<p>Proteção do patrimônio histórico, artístico e cultural (CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art216" data-k="cf:216" data-u="§ 1º">art.
+216, § 1º</a>; DL 25/1937). Pode ser voluntário ou compulsório,
+provisório ou definitivo, de bens móveis ou imóveis, públicos ou
+privados (respeitada a hierarquia, segundo a doutrina; o STJ e o STF
+admitiram tombamento de bem da União por estado em casos específicos).
+Efeitos: o proprietário conserva o bem e não pode destruí-lo, demoli-lo
+ou mutilá-lo; obras dependem de autorização do órgão de proteção;
+restrições à vizinhança (não se pode construir obra que impeça a
+visibilidade do bem tombado: DL 25,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">art.
+18</a>). O direito de preferência do art. 22 do DL 25 foi revogado pelo
+CPC/2015
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art1072" data-k="cpc:1072" data-u="I">art.
+1.072, I</a>). O tombamento é ato do <strong>Executivo</strong>; o STF
+admite tombamento por lei como ato de efeitos concretos em alguns casos,
+mas a regra é o procedimento administrativo.</p>
+<p>DL 25/1937, art. 10</p>
+<blockquote>
+<p>Art. 10. O tombamento dos bens, a que se refere o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="">art.
+6º</a> desta lei, será considerado provisório ou definitivo, conforme
+esteja o respectivo processo iniciado pela notificação ou concluído pela
+inscrição dos referidos bens no competente Livro do Tombo.</p>
+<p>Parágrafo único. Para todas os efeitos, salvo a disposição do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art13" data-k="cf:13" data-u="">art.
+13</a> desta lei, o tombamento provisório se equiparará ao
+definitivo.</p>
+</blockquote>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/53a749e4-3f" target="_blank" rel="noopener">Q32856</a></strong>
+(2009, item 19, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Com base na jurisprudência do STJ, julgue os itens a seguir.</p>
+<p><strong>19</strong> O instituto do tombamento provisório não é uma
+fase procedimental antecedente do tombamento definitivo, mas uma medida
+assecuratória da eficácia que este último poderá, ao final, produzir. A
+caducidade do tombamento provisório, por excesso de prazo, não é
+prejudicial ao tombamento definitivo.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo, é o entendimento do STJ
+(REsp 753.534/MT). O tombamento provisório, que começa com a notificação
+do proprietário, tem <strong>natureza cautelar</strong>: antecipa os
+efeitos de proteção para que o bem não seja destruído durante o processo
+(por isso se equipara ao definitivo,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="parágrafo único">art.
+10, parágrafo único</a>). Se o processo ultrapassa o prazo e o
+provisório caduca, isso não impede que o tombamento definitivo seja
+concluído validamente: a caducidade atinge só a medida cautelar.</p>
+<p><strong>Requisição e ocupação temporária</strong></p>
+<p><strong>Requisição</strong> (CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="XXV">art.
+5º, XXV</a>): no caso de <strong>iminente perigo público</strong>, a
+autoridade pode usar propriedade particular (bens móveis, imóveis e
+serviços), assegurada <strong>indenização ulterior</strong>, se houver
+dano. É autoexecutória, transitória e de competência legislativa
+privativa da União
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="III">art.
+22, III</a>). Na pandemia, o STF decidiu que a União não pode requisitar
+bens já requisitados ou contratados por estados e municípios (ACO 3.393
+e 3.463). <strong>Ocupação temporária</strong>: uso transitório de
+terrenos não edificados vizinhos a obras públicas, para depósito de
+materiais e instalações (DL 3.365,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art36" data-k="cf:36" data-u="">art.
+36</a>), com indenização; também usada na pesquisa arqueológica e na
+intervenção em concessões.</p>
+<p><strong>Desapropriação: espécies e competência</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Espécie</th>
+<th>Fundamento</th>
+<th>Indenização</th>
+<th>Competência para desapropriar</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Utilidade ou necessidade pública</td>
+<td>DL 3.365/1941;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="XXIV">art.
+5º, XXIV</a></td>
+<td><strong>prévia, justa e em dinheiro</strong></td>
+<td>todos os entes (e delegatários autorizados, para a execução)</td>
+</tr>
+<tr class="even">
+<td>Interesse social genérico</td>
+<td>Lei 4.132/1962;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="XXIV">art.
+5º, XXIV</a></td>
+<td>prévia, justa e em dinheiro</td>
+<td>todos os entes</td>
+</tr>
+<tr class="odd">
+<td>Urbanística sancionatória</td>
+<td><a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art182" data-k="cf:182" data-u="§ 4º, III">art.
+182, § 4º, III</a>; Estatuto da Cidade</td>
+<td><strong>títulos da dívida pública</strong>, resgate em até 10
+anos</td>
+<td><strong>município</strong></td>
+</tr>
+<tr class="even">
+<td>Reforma agrária (interesse social)</td>
+<td><a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art184" data-k="cf:184" data-u="">art.
+184</a>; Lei 8.629/1993; LC 76/1993</td>
+<td><strong>TDA</strong>, resgatáveis em até 20 anos (benfeitorias úteis
+e necessárias em dinheiro)</td>
+<td><strong>União</strong></td>
+</tr>
+<tr class="odd">
+<td>Confisco (expropriação)</td>
+<td>art. 243</td>
+<td><strong>nenhuma</strong></td>
+<td>União</td>
+</tr>
+</tbody>
+</table>
+<p>Não podem ser desapropriadas para reforma agrária a <strong>pequena e
+a média propriedade rural</strong>, desde que o proprietário não possua
+outra, e a <strong>propriedade produtiva</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art185" data-k="cf:185" data-u="">art.
+185</a>). A <strong>função social</strong> do imóvel rural exige,
+simultaneamente, aproveitamento racional e adequado, utilização adequada
+dos recursos naturais e preservação do meio ambiente, observância das
+normas trabalhistas e exploração que favoreça o bem-estar de
+proprietários e trabalhadores
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art186" data-k="cf:186" data-u="">art.
+186</a>). Na expropriação do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art243" data-k="cf:243" data-u="">art.
+243</a> (culturas ilegais de psicotrópicos e trabalho escravo), o STF
+entende que a responsabilidade do proprietário é subjetiva, mas com
+culpa presumida
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=399" target="_blank" rel="noopener" data-j="Tema 399">Tema
+399</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur373545/false" target="_blank" rel="noopener" data-j="RE 635336">RE
+635.336</a>).</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/971c5f4d-dc" target="_blank" rel="noopener">Q248553</a></strong>
+(2012, item 22, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Julgue os itens seguintes, que versam sobre desapropriação.</p>
+<p><strong>22</strong> O ato de a União desapropriar, mediante prévia e
+justa indenização, para fins de reforma agrária, imóvel rural que não
+esteja cumprindo a sua função social configura desapropriação por
+utilidade pública.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A desapropriação de imóvel rural que
+descumpre a função social, para reforma agrária, é desapropriação
+<strong>por interesse social</strong> (CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art184" data-k="cf:184" data-u="">art.
+184</a>), de competência exclusiva da <strong>União</strong>, com
+indenização em <strong>títulos da dívida agrária</strong>. Utilidade
+pública é a do DL 3.365/1941, para obras e serviços, com indenização em
+dinheiro. A troca entre as duas espécies é o erro do item.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/953cd284-dc" target="_blank" rel="noopener">Q248551</a></strong>
+(2012, item 20, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Julgue os itens seguintes, que versam sobre desapropriação.</p>
+<p><strong>20</strong> Sujeitam-se à desapropriação o espaço aéreo, o
+subsolo, a posse, bem como direitos e ações, entre outros bens, desde
+que sejam privados e se tornem objeto de declaração de utilidade pública
+ou de interesse social.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> "<strong>Todos os bens</strong> poderão
+ser desapropriados" (DL 3.365,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="">art.
+2º</a>): móveis, imóveis, corpóreos, incorpóreos, espaço aéreo, subsolo,
+posse, direitos e ações. O erro é a restrição "desde que sejam
+privados": <strong>bens públicos</strong> também podem ser
+desapropriados, respeitada a hierarquia federativa (a União desapropria
+bens de estados, DF e municípios, e os estados, bens dos municípios),
+sempre com <strong>autorização legislativa</strong> do ente expropriante
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="§ 2º">art.
+2º, § 2º</a>). Não podem ser desapropriados, por exemplo, dinheiro
+(moeda corrente), direitos personalíssimos e margens de rios navegáveis
+(Súm. 479).</p>
+<p><strong>Procedimento: fases declaratória e executória</strong></p>
+<ul>
+<li><strong>Fase declaratória</strong>: decreto do chefe do Executivo
+(ou lei do Legislativo, DL 3.365,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+8º</a>; leis específicas autorizam algumas autarquias, como a ANEEL e o
+DNIT, a expedir a declaração). Efeitos: fixa o estado do bem
+(benfeitorias posteriores só são indenizadas se necessárias, ou úteis
+autorizadas:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art26" data-k="cf:26" data-u="§ 1º">art.
+26, § 1º</a>), autoriza as autoridades a penetrar no imóvel
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art7" data-k="cf:7" data-u="">art.
+7º</a>) e inicia o prazo de <strong>caducidade</strong>: <strong>5
+anos</strong> na utilidade pública
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="">art.
+10</a>), <strong>2 anos</strong> no interesse social
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l4132.htm#art3" data-k="l4132:3" data-u="">Lei
+4.132, art. 3º</a>).</li>
+<li><strong>Fase executória</strong>: por <strong>acordo</strong>
+(desapropriação amigável, inclusive por mediação ou arbitragem: art.
+10-B, incluído em 2019) ou <strong>judicial</strong>. Na ação, a
+contestação só pode versar sobre <strong>vício do processo judicial ou
+impugnação do preço</strong>; qualquer outra questão vai para ação
+direta
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="">art.
+20</a>). O Judiciário não decide se há ou não utilidade pública
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art9" data-k="cf:9" data-u="">art.
+9º</a>), mas controla a legalidade (desvio de finalidade).</li>
+<li><strong>Imissão provisória na posse</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art15" data-k="cf:15" data-u="">art.
+15</a>): mediante alegação de <strong>urgência</strong> e
+<strong>depósito</strong> do valor arbitrado; deve ser requerida em até
+120 dias da alegação de urgência, que não pode ser renovada. Cabe na
+utilidade pública e também na reforma agrária (LC 76/1993, art. 6º). O
+expropriado pode levantar 80% do depósito
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art33" data-k="cf:33" data-u="§ 2º">art.
+33, § 2º</a>).</li>
+<li><strong>Indenização</strong>: valor do bem, lucros cessantes, danos
+emergentes, <strong>juros compensatórios</strong> (até <strong>6% ao
+ano</strong> sobre a diferença entre o preço ofertado e o fixado na
+sentença, desde a imissão na posse: art. 15-A; o STF, na ADI 2.332, de
+2018, validou o limite de 6% e cancelou a base de cálculo de 80%,
+superando a Súm. 618 de 12%), <strong>juros moratórios</strong> (6% ao
+ano a partir de 1º de janeiro do exercício seguinte ao em que o
+pagamento deveria ser feito: art. 15-B), correção monetária e honorários
+(0,5% a 5% sobre a diferença:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art27" data-k="cf:27" data-u="§ 1º">art.
+27, § 1º</a>).</li>
+<li><strong>Incorporação</strong>: os bens incorporados à Fazenda não
+podem ser reivindicados, ainda que fundada em nulidade do processo;
+procedente a ação, resolve-se em perdas e danos
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art35" data-k="cf:35" data-u="">art.
+35</a>).</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8f95e58-72" target="_blank" rel="noopener">Q563837</a></strong>
+(2015, item 18, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Julgue os próximos itens, referentes à utilização dos bens públicos e
+à desapropriação.</p>
+<p><strong>18</strong> De acordo com o STJ, ao contrário do que ocorre
+nos casos de desapropriação para fins de reforma agrária, é vedada a
+imissão provisória na posse de terreno pelo poder público em casos de
+desapropriação para utilidade pública.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A imissão provisória na posse <strong>é
+admitida</strong> na desapropriação por utilidade pública: é justamente
+a hipótese do art. 15 do DL 3.365 (urgência declarada e depósito
+prévio). Também é admitida na reforma agrária (LC 76/1993, art. 6º). O
+STF considerou constitucional a imissão com depósito do valor arbitrado,
+sem exigir pagamento integral prévio (Súm. 652 do STF).</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4711b1a6-3f" target="_blank" rel="noopener">Q32851</a></strong>
+(2009, item 14, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Acerca das servidões administrativas e das desapropriações, julgue os
+itens a seguir.</p>
+<p><strong>14</strong> Segundo reiterados julgados do STF, na
+desapropriação, direta ou indireta, a taxa dos juros compensatórios é de
+12% ao ano. A referida Corte, ainda em matéria de desapropriação,
+entende que a área de terreno reservado é suscetível de indenização.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Em 2009, a primeira parte estava de
+acordo com a Súm. 618 do STF (12% ao ano). O erro estava na segunda: as
+margens dos rios navegáveis (<strong>terrenos reservados</strong>) são
+de domínio público, <strong>insuscetíveis de expropriação e excluídas da
+indenização</strong> (Súm. 479 do STF). <strong>Atualização:</strong>
+hoje a primeira parte também está errada. Desde a ADI 2.332 (2018), os
+juros compensatórios são de <strong>até 6% ao ano</strong> (DL 3.365,
+art. 15-A), incidentes sobre a diferença entre o valor ofertado e o
+fixado na sentença, e só compensam lucros cessantes comprovados (§
+1º).</p>
+<p><strong>Desapropriação por zona, direito de extensão, retrocessão e
+desapropriação indireta</strong></p>
+<ul>
+<li><strong>Por zona</strong> (DL 3.365,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">art.
+4º</a>): abrange a área contígua necessária ao desenvolvimento da obra e
+as <strong>zonas que se valorizarem extraordinariamente</strong> em
+consequência da obra, que serão <strong>revendidas</strong>. A
+declaração deve indicar quais áreas são para a obra e quais para
+revenda. A alternativa à desapropriação por zona é a cobrança de
+<strong>contribuição de melhoria</strong> (CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art145" data-k="cf:145" data-u="III">art.
+145, III</a>).</li>
+<li><strong>Direito de extensão</strong>: o expropriado pode exigir que
+a desapropriação inclua a parte remanescente do bem que se tornou inútil
+ou de difícil aproveitamento (LC 76/1993, art. 4º; Decreto 4.956/1903,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="">art.
+12</a>).</li>
+<li><strong>Retrocessão</strong>: se o bem desapropriado não tiver o
+destino para o qual foi desapropriado, nem for usado em obras ou
+serviços públicos (<strong>tredestinação ilícita</strong> ou
+<strong>adestinação</strong>), o ex-proprietário tem direito de
+<strong>preferência</strong> na recompra pelo preço atual (CC, art.
+519), que se aplica às desapropriações por utilidade pública <strong>e
+por interesse social</strong>. A jurisprudência majoritária lhe dá
+natureza de direito pessoal, resolvendo-se em perdas e danos se o bem já
+tiver sido alienado (art. 35 do DL 3.365). A <strong>tredestinação
+lícita</strong> (outra finalidade pública) não gera retrocessão.</li>
+<li><strong>Desapropriação indireta</strong>: apossamento administrativo
+sem o devido processo; o proprietário só pode pleitear
+<strong>indenização</strong> (não pode reivindicar,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art35" data-k="cf:35" data-u="">art.
+35</a>). Prazo: <strong>10 anos</strong> em regra, quando o Poder
+Público realizou obras ou serviços no imóvel (Tema repetitivo 1.019 do
+STJ, com base no CC, art. 1.238, parágrafo único). O art. 10, parágrafo
+único, do DL 3.365 (5 anos) vale para ações por restrições ao direito de
+propriedade, como limitações e servidões.</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/96249b4a-dc" target="_blank" rel="noopener">Q248552</a></strong>
+(2012, item 21, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Julgue os itens seguintes, que versam sobre desapropriação.</p>
+<p><strong>21</strong> Tratando-se de desapropriação por zona, o domínio
+do expropriante sobre as áreas que sofrem valorização extraordinária é
+provisório, ficando, por isso, os novos adquirentes sujeitos ao
+pagamento da contribuição de melhoria, conforme dispõe a CF.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Na desapropriação por zona, o
+expropriante adquire <strong>definitivamente</strong> o domínio das
+áreas valorizadas e as <strong>revende</strong>, captando a valorização
+causada pela obra. Desapropriação por zona e contribuição de melhoria
+são <strong>alternativas</strong> para o mesmo fim (recuperar a
+mais-valia gerada pela obra pública): o Poder Público escolhe uma ou
+outra. Os novos adquirentes compram pelo preço já valorizado e não pagam
+contribuição de melhoria por aquela obra.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4690836c-3e" target="_blank" rel="noopener">Q277699</a></strong>
+(2004, item 20, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Com referência a servidões administrativas e desapropriação, julgue
+os itens a seguir.</p>
+<p><strong>20</strong> A retrocessão decorre do desinteresse
+superveniente do poder público pelo bem desapropriado e tem cabimento em
+todos os tipos de desapropriação, salvo nas desapropriações por
+interesse social.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O CC, art. 519 (e o art. 1.150 do
+CC/1916, vigente em 2004), prevê o direito de preferência do expropriado
+quando a coisa desapropriada "para fins de necessidade ou utilidade
+pública, <strong>ou por interesse social</strong>" não tiver o destino
+para que se desapropriou. Não há a exceção do item. A retrocessão
+decorre da <strong>tredestinação ilícita</strong> ou da
+<strong>adestinação</strong> (o bem não é usado em nenhuma finalidade
+pública), e não de mero desinteresse que leve a outro uso público, que
+seria tredestinação lícita.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e2059402-3e" target="_blank" rel="noopener">Q277746</a></strong>
+(2004, item 69, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Em relação à política agrícola e fundiária, julgue os seguintes
+itens.</p>
+<p><strong>69</strong> A desapropriação de um imóvel para efeito de
+reforma agrária, por meio de decreto, dá ao Estado o direito de ação de
+desapropriação.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. O <strong>decreto</strong>
+que declara o imóvel de interesse social para fins de reforma agrária
+(CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art184" data-k="cf:184" data-u="§ 2º">art.
+184, § 2º</a>) autoriza a União a propor a <strong>ação de
+desapropriação</strong> (LC 76/1993, art. 2º), que deve ser ajuizada em
+até <strong>2 anos</strong> da publicação do decreto (art. 3º). O
+decreto, por si, não transfere a propriedade: ele abre a fase
+executória. O procedimento judicial segue o rito sumário da LC 76/1993,
+com imissão na posse e contraditório limitado.</p>
+<p><strong>Súmulas e teses:</strong></p>
+<p><strong>Súm. 479 do STF</strong> (margens de rios navegáveis).
+<strong>Súm. 652 do STF</strong> (imissão provisória com depósito:
+constitucional). <strong>Súm. 618 do STF</strong> (12%: superada pela
+ADI 2.332). <strong>ADI 2.332</strong> (2018): juros compensatórios de
+6% sobre a diferença. <strong>Súm. 56 do STJ</strong> (na desapropriação
+para instituir servidão administrativa são devidos juros compensatórios
+pela limitação de uso). <strong>Súm. 119 do STJ</strong> (ação de
+desapropriação indireta: 20 anos, superada pelo CC/2002: hoje 10 anos,
+Tema repetitivo 1.019).
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=399" target="_blank" rel="noopener" data-j="Tema 399">Tema
+399</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur373545/false" target="_blank" rel="noopener" data-j="RE 635336">RE
+635.336</a>): expropriação do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art243" data-k="cf:243" data-u="">art.
+243</a>, responsabilidade subjetiva com culpa presumida. <strong>REsp
+753.534</strong> (tombamento provisório como medida cautelar).</p>
+<p><strong>Questões</strong> (enunciado oficial e comentário junto aos
+tópicos acima):</p>
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8ead47fc-dc" target="_blank" rel="noopener">Q248544</a> (2012) – limitação de gabarito: geral e não indenizável.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<div class="enunciado">
+
+<p>Determinado município deferiu a um empreendedor alvará para a
+construção de um hotel de vinte andares. Entretanto, antes do início da
+obra, sobrevieram normas de caráter geral, limitando a apenas quinze
+andares as construções no local. Foi solicitado, então, parecer jurídico
+sobre a legalidade de se revogar o primeiro alvará, para o devido
+cumprimento das novas regras urbanísticas.</p>
+<p>Com base nessa situação hipotética e na jurisprudência do STF acerca
+do tema, julgue os itens que se seguem.</p>
+<p><strong>13</strong> A norma que limitou a quinze o número de andares
+dos prédios a serem construídos na localidade constitui limitação
+administrativa que, dotada de caráter geral, se distingue das demais
+formas de intervenção estatal na propriedade, não caracterizando, via de
+regra, situação passível de indenização.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. A limitação de gabarito é a
+<strong>limitação administrativa</strong> típica: atinge indistintamente
+todos os imóveis da zona, decorre do poder de polícia urbanístico e, por
+ser <strong>geral</strong>, não gera indenização em regra. É o caráter
+geral que a distingue da servidão (que recai sobre bem determinado) e da
+desapropriação. A indenização devida ao empreendedor no caso decorre da
+<strong>revogação da licença</strong> já concedida (ver o item 15 em <a
+href="administrativo-m04.html">M4</a>), e não da limitação em si.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8fa0ee22-dc" target="_blank" rel="noopener">Q248545</a> (2012) – limitações urbanísticas e direitos entre vizinhos.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<div class="enunciado">
+
+<p>Determinado município deferiu a um empreendedor alvará para a
+construção de um hotel de vinte andares. Entretanto, antes do início da
+obra, sobrevieram normas de caráter geral, limitando a apenas quinze
+andares as construções no local. Foi solicitado, então, parecer jurídico
+sobre a legalidade de se revogar o primeiro alvará, para o devido
+cumprimento das novas regras urbanísticas.</p>
+<p>Com base nessa situação hipotética e na jurisprudência do STF acerca
+do tema, julgue os itens que se seguem.</p>
+<p><strong>14</strong> As normas de ordem pública que impõem altura
+máxima aos prédios podem gerar obrigações e direitos subjetivos entre os
+vizinhos, interessados na sua fiel observância por parte de todos os
+proprietários sujeitos às suas exigências.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. Para Hely Lopes Meirelles e
+a jurisprudência do STF, as limitações urbanísticas, embora de ordem
+pública, criam também <strong>direitos subjetivos entre os
+vizinhos</strong>: cada proprietário tem interesse em que os demais as
+observem (a violação do gabarito desvaloriza os imóveis vizinhos e afeta
+insolação, ventilação e paisagem). Por isso o vizinho prejudicado tem
+legitimidade para exigir judicialmente a observância da norma (ação
+demolitória ou de nunciação, hoje pelo procedimento comum), sem depender
+da atuação do município.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/43539e10-3e" target="_blank" rel="noopener">Q277698</a> (2004) – servidão: supremacia do interesse público, bens públicos e privados.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<div class="enunciado">
+
+<p>Com referência a servidões administrativas e desapropriação, julgue
+os itens a seguir.</p>
+<p><strong>21</strong> A servidão administrativa tem por fundamento a
+supremacia do interesse público e pode incidir sobre bens públicos e
+privados.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. Toda intervenção na
+propriedade se funda na <strong>supremacia do interesse público</strong>
+e na função social da propriedade. A servidão pode recair sobre
+<strong>bens públicos</strong>, desde que respeitada a hierarquia
+federativa: a União pode instituí-la sobre bens estaduais e municipais,
+e o estado sobre bens municipais, mas não o inverso.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/44b905d0-3f" target="_blank" rel="noopener">Q32850</a> (2009) – servidão: lei e indenização na servidão judicial.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<div class="enunciado">
+
+<p>Acerca das servidões administrativas e das desapropriações, julgue os
+itens a seguir.</p>
+<p><strong>13</strong> Servidão administrativa é um direito real de gozo
+que independe de autorização legal, recaindo sobre imóvel de propriedade
+alheia. Sejam públicas ou privadas, as servidões se caracterizam pela
+perpetuidade, podendo, entretanto, ser extintas no caso de perda da
+coisa gravada ou de desafetação da coisa dominante. Em regra, não cabe
+indenização quando a servidão, incidente sobre imóvel determinado,
+decorrer de decisão judicial.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O item tem dois erros. Primeiro, a
+servidão administrativa <strong>depende de autorização legal</strong> (é
+instituída por lei, ou por acordo ou sentença com base em lei e em
+declaração de utilidade pública), como toda restrição ao direito de
+propriedade. Segundo, a servidão que recai sobre <strong>imóvel
+determinado</strong> por acordo ou <strong>decisão judicial</strong> é,
+em regra, <strong>indenizável</strong> (DL 3.365,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art40" data-k="cf:40" data-u="">art.
+40</a>), porque impõe sacrifício individualizado. A ausência de
+indenização é a regra da servidão instituída diretamente por lei, de
+modo geral, que se aproxima da limitação administrativa. A parte do meio
+(perpetuidade e causas de extinção) está certa.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/53a749e4-3f" target="_blank" rel="noopener">Q32856</a> (2009) – tombamento provisório como medida assecuratória.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<div class="enunciado">
+
+<p>Com base na jurisprudência do STJ, julgue os itens a seguir.</p>
+<p><strong>19</strong> O instituto do tombamento provisório não é uma
+fase procedimental antecedente do tombamento definitivo, mas uma medida
+assecuratória da eficácia que este último poderá, ao final, produzir. A
+caducidade do tombamento provisório, por excesso de prazo, não é
+prejudicial ao tombamento definitivo.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo, é o entendimento do STJ
+(REsp 753.534/MT). O tombamento provisório, que começa com a notificação
+do proprietário, tem <strong>natureza cautelar</strong>: antecipa os
+efeitos de proteção para que o bem não seja destruído durante o processo
+(por isso se equipara ao definitivo,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="parágrafo único">art.
+10, parágrafo único</a>). Se o processo ultrapassa o prazo e o
+provisório caduca, isso não impede que o tombamento definitivo seja
+concluído validamente: a caducidade atinge só a medida cautelar.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/971c5f4d-dc" target="_blank" rel="noopener">Q248553</a> (2012) – reforma agrária é interesse social, não utilidade pública.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<div class="enunciado">
+
+<p>Julgue os itens seguintes, que versam sobre desapropriação.</p>
+<p><strong>22</strong> O ato de a União desapropriar, mediante prévia e
+justa indenização, para fins de reforma agrária, imóvel rural que não
+esteja cumprindo a sua função social configura desapropriação por
+utilidade pública.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A desapropriação de imóvel rural que
+descumpre a função social, para reforma agrária, é desapropriação
+<strong>por interesse social</strong> (CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art184" data-k="cf:184" data-u="">art.
+184</a>), de competência exclusiva da <strong>União</strong>, com
+indenização em <strong>títulos da dívida agrária</strong>. Utilidade
+pública é a do DL 3.365/1941, para obras e serviços, com indenização em
+dinheiro. A troca entre as duas espécies é o erro do item.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/953cd284-dc" target="_blank" rel="noopener">Q248551</a> (2012) – objeto da desapropriação: inclusive bens públicos.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<div class="enunciado">
+
+<p>Julgue os itens seguintes, que versam sobre desapropriação.</p>
+<p><strong>20</strong> Sujeitam-se à desapropriação o espaço aéreo, o
+subsolo, a posse, bem como direitos e ações, entre outros bens, desde
+que sejam privados e se tornem objeto de declaração de utilidade pública
+ou de interesse social.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> "<strong>Todos os bens</strong> poderão
+ser desapropriados" (DL 3.365,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="">art.
+2º</a>): móveis, imóveis, corpóreos, incorpóreos, espaço aéreo, subsolo,
+posse, direitos e ações. O erro é a restrição "desde que sejam
+privados": <strong>bens públicos</strong> também podem ser
+desapropriados, respeitada a hierarquia federativa (a União desapropria
+bens de estados, DF e municípios, e os estados, bens dos municípios),
+sempre com <strong>autorização legislativa</strong> do ente expropriante
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="§ 2º">art.
+2º, § 2º</a>). Não podem ser desapropriados, por exemplo, dinheiro
+(moeda corrente), direitos personalíssimos e margens de rios navegáveis
+(Súm. 479).</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8f95e58-72" target="_blank" rel="noopener">Q563837</a> (2015) – imissão provisória na utilidade pública.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<div class="enunciado">
+
+<p>Julgue os próximos itens, referentes à utilização dos bens públicos e
+à desapropriação.</p>
+<p><strong>18</strong> De acordo com o STJ, ao contrário do que ocorre
+nos casos de desapropriação para fins de reforma agrária, é vedada a
+imissão provisória na posse de terreno pelo poder público em casos de
+desapropriação para utilidade pública.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A imissão provisória na posse <strong>é
+admitida</strong> na desapropriação por utilidade pública: é justamente
+a hipótese do art. 15 do DL 3.365 (urgência declarada e depósito
+prévio). Também é admitida na reforma agrária (LC 76/1993, art. 6º). O
+STF considerou constitucional a imissão com depósito do valor arbitrado,
+sem exigir pagamento integral prévio (Súm. 652 do STF).</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4711b1a6-3f" target="_blank" rel="noopener">Q32851</a> (2009) – juros compensatórios e terrenos reservados.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<div class="enunciado">
+
+<p>Acerca das servidões administrativas e das desapropriações, julgue os
+itens a seguir.</p>
+<p><strong>14</strong> Segundo reiterados julgados do STF, na
+desapropriação, direta ou indireta, a taxa dos juros compensatórios é de
+12% ao ano. A referida Corte, ainda em matéria de desapropriação,
+entende que a área de terreno reservado é suscetível de indenização.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Em 2009, a primeira parte estava de
+acordo com a Súm. 618 do STF (12% ao ano). O erro estava na segunda: as
+margens dos rios navegáveis (<strong>terrenos reservados</strong>) são
+de domínio público, <strong>insuscetíveis de expropriação e excluídas da
+indenização</strong> (Súm. 479 do STF). <strong>Atualização:</strong>
+hoje a primeira parte também está errada. Desde a ADI 2.332 (2018), os
+juros compensatórios são de <strong>até 6% ao ano</strong> (DL 3.365,
+art. 15-A), incidentes sobre a diferença entre o valor ofertado e o
+fixado na sentença, e só compensam lucros cessantes comprovados (§
+1º).</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/96249b4a-dc" target="_blank" rel="noopener">Q248552</a> (2012) – desapropriação por zona × contribuição de melhoria.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<div class="enunciado">
+
+<p>Julgue os itens seguintes, que versam sobre desapropriação.</p>
+<p><strong>21</strong> Tratando-se de desapropriação por zona, o domínio
+do expropriante sobre as áreas que sofrem valorização extraordinária é
+provisório, ficando, por isso, os novos adquirentes sujeitos ao
+pagamento da contribuição de melhoria, conforme dispõe a CF.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Na desapropriação por zona, o
+expropriante adquire <strong>definitivamente</strong> o domínio das
+áreas valorizadas e as <strong>revende</strong>, captando a valorização
+causada pela obra. Desapropriação por zona e contribuição de melhoria
+são <strong>alternativas</strong> para o mesmo fim (recuperar a
+mais-valia gerada pela obra pública): o Poder Público escolhe uma ou
+outra. Os novos adquirentes compram pelo preço já valorizado e não pagam
+contribuição de melhoria por aquela obra.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4690836c-3e" target="_blank" rel="noopener">Q277699</a> (2004) – retrocessão também no interesse social.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<div class="enunciado">
+
+<p>Com referência a servidões administrativas e desapropriação, julgue
+os itens a seguir.</p>
+<p><strong>20</strong> A retrocessão decorre do desinteresse
+superveniente do poder público pelo bem desapropriado e tem cabimento em
+todos os tipos de desapropriação, salvo nas desapropriações por
+interesse social.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O CC, art. 519 (e o art. 1.150 do
+CC/1916, vigente em 2004), prevê o direito de preferência do expropriado
+quando a coisa desapropriada "para fins de necessidade ou utilidade
+pública, <strong>ou por interesse social</strong>" não tiver o destino
+para que se desapropriou. Não há a exceção do item. A retrocessão
+decorre da <strong>tredestinação ilícita</strong> ou da
+<strong>adestinação</strong> (o bem não é usado em nenhuma finalidade
+pública), e não de mero desinteresse que leve a outro uso público, que
+seria tredestinação lícita.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e2059402-3e" target="_blank" rel="noopener">Q277746</a> (2004) – decreto de reforma agrária e ação de desapropriação.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<div class="enunciado">
+
+<p>Em relação à política agrícola e fundiária, julgue os seguintes
+itens.</p>
+<p><strong>69</strong> A desapropriação de um imóvel para efeito de
+reforma agrária, por meio de decreto, dá ao Estado o direito de ação de
+desapropriação.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. O <strong>decreto</strong>
+que declara o imóvel de interesse social para fins de reforma agrária
+(CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art184" data-k="cf:184" data-u="§ 2º">art.
+184, § 2º</a>) autoriza a União a propor a <strong>ação de
+desapropriação</strong> (LC 76/1993, art. 2º), que deve ser ajuizada em
+até <strong>2 anos</strong> da publicação do decreto (art. 3º). O
+decreto, por si, não transfere a propriedade: ele abre a fase
+executória. O procedimento judicial segue o rito sumário da LC 76/1993,
+com imissão na posse e contraditório limitado.</p>
+</div>
+
+<hr />
+<p>Anterior: <a href="administrativo-m08.html">M8 – Bens
+públicos</a></p>
+<p>Próximo: <a href="administrativo-m10.html">M10 – Controle da
+Administração e Tribunal de Contas da
+União</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+(function(){
+var pop=document.getElementById('pop-lei'),tm=null,atual=null;
+function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function classe(l){return /^[IVXLC]+ ?[-–]/.test(l)?'inc':(/^[a-z]\)/.test(l)?'ali':'')}
+function alvos(ls,u){if(!u)return[];var partes=u.split(/\s*,\s*/),i=0,res=[];
+ partes.forEach(function(p){var re=p==='parágrafo único'?/^Parágrafo único/i:(p[0]==='§'?new RegExp('^§\\s*'+p.replace(/\D/g,'')+'\\s*º?\\b'):(/^[IVXLC]+$/.test(p)?new RegExp('^'+p+' ?[-–]'):new RegExp('^'+p+'\\)')));
+  for(var j=i;j<ls.length;j++){if(re.test(ls[j])){i=j;res=[j];return}}});return res}
+function jur(a){var d=(window.JURIS||{})[a.dataset.j];if(!d)return null;var h='<div class="tit">'+esc(d.t)+'</div>'+(d.s?'<div class="sub">'+esc(d.s)+'</div>':'');if(d.m)h+='<div class="resumo"><div class="rt">Em resumo</div><p><b>O que se discutia:</b> '+esc(d.m.q)+'</p><p><b>O que se decidiu:</b> '+esc(d.m.d)+'</p><p><b>Por quê:</b> '+esc(d.m.f)+'</p></div>';d.x.forEach(function(l){h+='<p>'+esc(l)+'</p>'});return h+'<div class="rod">'+esc(d.r)+' <a href="'+d.u+'" target="_blank" rel="noopener">Abrir no STF ↗</a></div>'}
+function mostrar(a){if(a.classList.contains('jur')){var hj=jur(a);if(!hj)return;atual=a;pop.innerHTML=hj;pop.style.display='block';posicionar(a);pop.scrollTop=0;return}
+ var d=(window.LEIS||{})[a.dataset.k];if(!d)return;atual=a;
+ var al=alvos(d.l,a.dataset.u),h='<div class="tit">'+esc(d.n)+'</div>';
+ d.l.forEach(function(l,i){h+='<p class="'+classe(l)+(al.indexOf(i)>=0?' alvo':'')+'">'+esc(l)+'</p>'});
+ h+='<div class="rod">Texto compilado do Planalto, sem trechos revogados. <a href="'+a.href+'" target="_blank" rel="noopener">Abrir no Planalto ↗</a></div>';
+ pop.innerHTML=h;pop.style.display='block';posicionar(a);
+ var t=pop.querySelector('.alvo');pop.scrollTop=t?t.offsetTop-40:0}
+function posicionar(a){
+ var r=a.getBoundingClientRect(),w=pop.offsetWidth,x=Math.max(8,Math.min(r.left+scrollX,scrollX+document.documentElement.clientWidth-w-8));
+ var y=r.bottom+scrollY+6;if(r.bottom+pop.offsetHeight>innerHeight&&r.top>pop.offsetHeight)y=r.top+scrollY-pop.offsetHeight-6;
+ pop.style.left=x+'px';pop.style.top=y+'px'}
+function fechar(){pop.style.display='none';atual=null}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){clearTimeout(tm);if(a!==atual)tm=setTimeout(function(){mostrar(a)},180)}
+ else if(e.target.closest&&e.target.closest('#pop-lei')){clearTimeout(tm)}
+ else if(atual){clearTimeout(tm);tm=setTimeout(fechar,300)}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){e.preventDefault();clearTimeout(tm);a===atual&&pop.style.display==='block'?fechar():mostrar(a)}
+ else if(!(e.target.closest&&e.target.closest('#pop-lei')))fechar()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
+})();
+</script></div><footer>Plano de estudos pessoal. Questões: enunciado do caderno oficial do Cebraspe, gabarito definitivo e comentário próprio; o código leva à questão no Qconcursos.</footer></body></html>

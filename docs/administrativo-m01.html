@@ -1,0 +1,825 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>M1
+– Conceito, fontes, regime jurídico-administrativo e LINDB – AGU</title>
+<style>
+:root{color-scheme:light;--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=intermediario]{color-scheme:dark;--bg:#2b3038;--fg:#e4e6eb;--mut:#b0b6c2;--ac:#f2b07a;--line:#434a55;--card:#353b45;--code:#3a414c;--enun:#a9cdf2;--enunbar:#4a6586;--nota:#8a93a1}
+:root[data-tema=escuro]{color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
+@media (prefers-color-scheme:dark){:root:not([data-tema]){color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}}
+.tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+.tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+.fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
+.passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
+.passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.passo a:hover{color:var(--ac)}
+.passo .prox{margin-left:auto;text-align:right}
+.tema{background:var(--card);margin-left:.4rem;padding:.15rem .4rem}
+.tema option{background:var(--card);color:var(--fg)}
+.controles{display:inline-flex;align-items:center;gap:.3rem}
+html{transition:font-size .3s ease}
+@media (prefers-reduced-motion:reduce){html{transition:none}}
+.barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
+header.site a.ativo{color:var(--ac);font-weight:600}
+header.site .marca{font-weight:700;margin-right:auto}
+.atualizado{max-width:1180px;margin:.6rem auto 0;padding:0 1.2rem;color:var(--mut);font-size:.85rem}
+.wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
+#TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
+#TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
+#TOC>ul{padding-left:0}
+#TOC a{color:var(--mut);text-decoration:none;display:block;padding:.15rem 0}
+#TOC a:hover{color:var(--ac)}
+main{min-width:0}
+h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 1rem}
+h2{font-size:1.4rem;margin-top:2.6rem;padding-top:.6rem;border-top:2px solid var(--line)}
+h3{font-size:1.15rem;margin-top:2.2rem;color:var(--ac)}
+a{color:var(--ac)}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--ac);background:var(--card);border-radius:0 6px 6px 0}
+blockquote p{margin:.2rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--code)}
+tbody tr:nth-child(even){background:var(--card)}
+code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+.enunciado{color:var(--enun);border-left:3px solid var(--enunbar);padding:.1rem 0 .1rem .9rem;margin:.8rem 0}
+.enunciado p{margin:.4rem 0}
+.gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
+.gabarito a{color:inherit}
+details.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+details.qlista>summary{cursor:pointer}
+details.qlista[open]>summary{margin-bottom:.6rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+div.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+div.qlista>.qprova{margin:-.4rem 0 .6rem;color:var(--mut);font-size:.9rem}
+div.qlista>.qtitulo{margin:.2rem 0 .6rem;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
+a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
+a.q::after{content:" ↗";font-size:.75em}
+li strong:first-child{color:var(--fg)}
+footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
+@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+
+a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
+#pop-lei .tit{font-weight:600;color:var(--ac);margin-bottom:.4rem}
+#pop-lei p{margin:.25rem 0}
+#pop-lei p.inc{padding-left:1rem}
+#pop-lei p.ali{padding-left:2rem}
+#pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}
+
+a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei .sub{color:var(--mut);font-size:.8rem;margin:-.25rem 0 .45rem}
+#pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
+#pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+#pop-lei .resumo p{margin:.3rem 0}
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+<nav id="TOC"><ul>
+<li><a
+href="#m1--conceito-fontes-regime-jurídico-administrativo-e-lindb"
+id="toc-m1--conceito-fontes-regime-jurídico-administrativo-e-lindb">M1 –
+Conceito, fontes, regime jurídico-administrativo e LINDB</a></li>
+</ul></nav><main><h1
+id="m1--conceito-fontes-regime-jurídico-administrativo-e-lindb">M1 –
+Conceito, fontes, regime jurídico-administrativo e LINDB</h1><nav class="passo"><a class="prox" href="administrativo-m02.html" title="Próximo módulo: M2 – Organização administrativa: órgãos, competência, hierarquia, desconcentração e descentralização">Próximo módulo: M2 – Organização administrativa: órgãos, competência, hierarquia, desconcentração e descentralização →</a></nav>
+<p class="nota">Módulo do <a href="direito-administrativo.html">Plano de estudos –
+Direito Administrativo</a> (Advogado da União). Cronograma, incidência
+da banca e lista de módulos estão no plano.</p>
+<p class="nota">Convenções: <strong>CF</strong> = Constituição de 1988;
+<strong>SV</strong> = súmula vinculante; <strong>Súm.</strong> = súmula
+do STF (ou do STJ, quando indicado); <strong>Tema</strong> = tese de
+repercussão geral do STF ou de recurso repetitivo do STJ, conforme
+indicado; <strong>LINDB</strong> = Decreto-Lei 4.657/1942. Para as
+questões: código do Qconcursos, ano e o tema cobrado em uma linha.
+Cadernos originais e gabaritos oficiais definitivos baixados do Cebraspe
+ficam em <a href="provas.html">questoes/provas</a>; o gabarito citado
+vem deles.</p>
+<p><strong>Itens:</strong> 1 (critérios de conceituação, objeto,
+Administração Pública em sentido orgânico, formal e material), 2
+(fontes), 3 (relação jurídico-administrativa, personalidade de direito
+público, pessoa administrativa), 65 (LINDB e seu regulamento no Direito
+Administrativo).</p>
+<p><strong>Legislação:</strong> CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="">art.
+37</a>, <em>caput</em>; LINDB, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art20" data-k="lindb:20" data-u="">20</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art30" data-k="lindb:30" data-u="">30</a>
+(incluídos pela Lei 13.655/2018); Decreto 9.830/2019 (regulamento dos
+arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="">20</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art30" data-k="cf:30" data-u="">30</a>).</p>
+<p><strong>Critérios de conceituação do Direito
+Administrativo</strong></p>
+<p>A doutrina registra vários critérios, e o Cebraspe cobra a
+correspondência entre o nome do critério e o seu conteúdo:</p>
+<ul>
+<li><strong>Legalista (exegético)</strong>: o Direito Administrativo
+seria o conjunto das leis administrativas de um país. Superado, porque
+ignora princípios e doutrina.</li>
+<li><strong>Poder Executivo</strong>: o ramo que estuda os atos do
+Executivo. Falha porque os outros Poderes também administram (função
+atípica) e o Executivo também pratica atos de governo.</li>
+<li><strong>Serviço público (Escola do Serviço Público,
+França)</strong>: Duguit e Jèze. O Direito Administrativo seria o
+direito dos serviços públicos; a competência da jurisdição
+administrativa passou a ser fixada pela presença de um serviço público
+(<em>arrêt Blanco</em>, 1873, Tribunal de Conflitos). Entrou em crise
+quando o Estado passou a prestar serviços sob regime privado e a delegar
+serviços a particulares.</li>
+<li><strong>Relações jurídicas</strong>: o conjunto de normas que regem
+as relações entre a Administração e os administrados. Falha porque
+outros ramos (tributário, penal, processual) também regem relações entre
+Estado e particular.</li>
+<li><strong>Teleológico (finalístico)</strong>: o sistema de princípios
+que regula a atividade do Estado para o cumprimento de seus fins (Oreste
+Ranelletti).</li>
+<li><strong>Negativista (residual)</strong>: o Direito Administrativo é
+o que sobra da atividade estatal depois de excluídas a legislação e a
+jurisdição.</li>
+<li><strong>Administração Pública</strong>: o conjunto de princípios que
+regem a Administração Pública, seus órgãos, agentes e atividades (Hely
+Lopes Meirelles). É o critério que prevalece na doutrina
+brasileira.</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4f0f6574-3f" target="_blank" rel="noopener">Q32854</a></strong>
+(2009, item 17, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Relativamente aos critérios de delimitação do âmbito do Direito
+Administrativo, julgue os itens a seguir.</p>
+<p><strong>17</strong> Na França, formou-se a denominada Escola do
+Serviço Público, inspirada na jurisprudência do Conselho de Estado,
+segundo a qual a competência dos tribunais administrativos passou a ser
+fixada em função da execução de serviços públicos.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. A <strong>Escola do Serviço
+Público</strong> (Léon Duguit, Gaston Jèze, Roger Bonnard) nasceu da
+jurisprudência francesa de fins do século XIX, a partir do <em>arrêt
+Blanco</em> (1873): a responsabilidade do Estado pelo acidente de uma
+menina atropelada por vagonete de empresa estatal foi julgada pela
+jurisdição administrativa porque o dano decorreu de um <strong>serviço
+público</strong>. Daí a regra de que a competência dos tribunais
+administrativos (o contencioso administrativo francês) se fixa pela
+presença de serviço público. O critério entrou em crise quando o Estado
+passou a atuar em atividades econômicas sob regime privado e a delegar
+serviços a particulares.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/513bb974-3f" target="_blank" rel="noopener">Q32855</a></strong>
+(2009, item 18, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Relativamente aos critérios de delimitação do âmbito do Direito
+Administrativo, julgue os itens a seguir.</p>
+<p><strong>18</strong> Pelo critério teleológico, o Direito
+Administrativo é considerado como o conjunto de normas que regem as
+relações entre a administração e os administrados. Tal critério leva em
+conta, necessariamente, o caráter residual ou negativo do Direito
+Administrativo.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O item mistura três critérios. A
+definição dada ("conjunto de normas que regem as relações entre a
+administração e os administrados") é a do <strong>critério das relações
+jurídicas</strong>. O <strong>critério teleológico</strong> vê o Direito
+Administrativo como o sistema de princípios que regulam a atividade do
+Estado para o <strong>cumprimento de seus fins</strong>. E o
+<strong>caráter residual ou negativo</strong> é a marca de um terceiro
+critério, o <strong>negativista</strong>, segundo o qual o Direito
+Administrativo é o que resta da atividade estatal depois de excluídas a
+legislação e a jurisdição. A pegadinha típica do Cebraspe é trocar o
+nome do critério pela definição de outro.</p>
+<p><strong>Administração Pública: sentidos subjetivo, formal e
+material</strong></p>
+<ul>
+<li><strong>Sentido subjetivo, orgânico ou formal</strong>: o conjunto
+de <strong>pessoas jurídicas, órgãos e agentes</strong> a que a lei
+atribui o exercício da função administrativa. É <em>quem</em>
+administra. Inclui a administração direta e a indireta.</li>
+<li><strong>Sentido objetivo, material ou funcional</strong>: a
+<strong>atividade</strong> administrativa em si: serviço público,
+polícia administrativa, fomento e intervenção (Di Pietro). É <em>o
+que</em> se faz.</li>
+<li>Convenção de grafia que a doutrina usa e a banca às vezes explora:
+<strong>Administração Pública</strong> (maiúsculas) para o sentido
+subjetivo, <strong>administração pública</strong> (minúsculas) para a
+atividade.</li>
+<li><strong>Governo × Administração</strong>: governo é a atividade
+política, de direção e fixação de objetivos (atos de governo);
+Administração é o aparelhamento que executa essas opções, com atividade
+neutra, normalmente vinculada à lei. Hely Lopes Meirelles define a
+Administração, em sentido formal, como o conjunto de órgãos instituídos
+para a consecução dos objetivos do governo.</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/0b6b4468-3e" target="_blank" rel="noopener">Q277679</a></strong>
+(2004, item 2, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Acerca do conceito de administração pública, da teoria do órgão da
+pessoa jurídica aplicada ao direito administrativo, da concentração e da
+desconcentração e dos fatos administrativos, julgue os itens a
+seguir.</p>
+<p><strong>2</strong> A administração pública, em seu sentido formal, é
+o conjunto de órgãos instituídos com a finalidade de realizar as opções
+políticas e os objetivos do governo e, em seu sentido material, é o
+conjunto de funções necessárias ao serviço público em geral.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo, é a definição de Hely Lopes
+Meirelles quase literal: em <strong>sentido formal</strong>, a
+Administração é o conjunto de órgãos instituídos para a consecução dos
+objetivos do governo; em <strong>sentido material</strong>, é o conjunto
+das funções necessárias aos serviços públicos em geral; em
+<strong>sentido operacional</strong>, é o desempenho perene e
+sistemático, legal e técnico, dos serviços próprios do Estado. Note que,
+para o Cebraspe, "formal" = "subjetivo" = "orgânico", e "material" =
+"objetivo" = "funcional". O erro clássico em outros itens é inverter os
+dois sentidos.</p>
+<p><strong>Fontes do Direito Administrativo</strong></p>
+<ul>
+<li><strong>Lei</strong> (em sentido amplo, CF e atos normativos
+primários): fonte primária e principal. A Administração só age conforme
+a lei (legalidade estrita,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="">art.
+37</a>, <em>caput</em>).</li>
+<li><strong>Regulamentos, estatutos, regimentos e instruções</strong>:
+fontes secundárias, que detalham a lei (poder regulamentar, ver <a
+href="administrativo-m05.html">M5</a>). Os decretos autônomos do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art84" data-k="cf:84" data-u="VI">art.
+84, VI</a>, da CF são a exceção em que o ato infralegal inova
+diretamente a partir da Constituição.</li>
+<li><strong>Jurisprudência</strong>: fonte secundária na tradição
+romano-germânica, mas com peso crescente: súmulas vinculantes
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art103a" data-k="cf:103-A" data-u="">art.
+103-A</a> da CF) e precedentes obrigatórios
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art927" data-k="cpc:927" data-u="">CPC,
+art. 927</a>) vinculam a Administração. Teve papel decisivo na formação
+do Direito Administrativo francês (Conselho de Estado).</li>
+<li><strong>Doutrina</strong>: fonte secundária; orienta a interpretação
+e a construção de institutos não legislados.</li>
+<li><strong>Costume</strong>: fonte secundária e limitada; não pode
+criar obrigação contra a lei (não há costume <em>contra legem</em> na
+Administração), mas a <strong>praxe administrativa</strong> reiterada
+influi na interpretação (a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art24" data-k="lindb:24" data-u="parágrafo único">LINDB,
+art. 24, parágrafo único</a>, considera "orientações gerais" a prática
+administrativa reiterada e de amplo conhecimento público).</li>
+<li><strong>Princípios gerais</strong> e <strong>tratados
+internacionais</strong> (estes, incorporados, valem conforme o status
+que tiverem: supralegal ou constitucional quando de direitos
+humanos).</li>
+</ul>
+<p><strong>Regime jurídico-administrativo e personalidade de direito
+público</strong></p>
+<p>O regime jurídico-administrativo assenta em duas "pedras de toque"
+(Celso Antônio Bandeira de Mello): <strong>supremacia do interesse
+público</strong> sobre o privado, que justifica as prerrogativas
+(presunção de legitimidade, autoexecutoriedade, cláusulas exorbitantes,
+poder de polícia), e <strong>indisponibilidade do interesse
+público</strong>, que impõe as sujeições (concurso, licitação,
+legalidade estrita, vedação à renúncia de receitas). A doutrina recente
+relativiza a "supremacia" em favor da ponderação de interesses e da
+proporcionalidade, e o Cebraspe aceita os dois discursos conforme o
+enunciado.</p>
+<p><strong>Pessoa administrativa</strong> é a pessoa jurídica que exerce
+função administrativa: as <strong>pessoas políticas</strong> (União,
+estados, DF e municípios, que têm autonomia política e legislam) e as
+<strong>pessoas administrativas em sentido estrito</strong>, da
+administração indireta, que só têm capacidade de autoadministração
+(autarquias, fundações, empresas estatais). As de direito público (entes
+federados, autarquias, fundações autárquicas, associações públicas)
+gozam das prerrogativas do regime público (bens públicos, prazos
+processuais, precatórios); as estatais de direito privado têm regime
+híbrido.</p>
+<p><strong>Princípios da Administração (visão de
+Administrativo)</strong></p>
+<p>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="">art.
+37</a>, <em>caput</em></p>
+<blockquote>
+<p>Art. 37. A administração pública direta e indireta de qualquer dos
+Poderes da União, dos Estados, do Distrito Federal e dos Municípios
+obedecerá aos princípios de legalidade, impessoalidade, moralidade,
+publicidade e eficiência e, também, ao seguinte:</p>
+</blockquote>
+<p>Os princípios do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="">art.
+37</a> já estão em <a href="constitucional-m12.html">M12 de
+Constitucional</a>. Aqui, os pontos de interesse administrativo: a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9784.htm#art2" data-k="l9784:2" data-u="">Lei
+9.784/1999, art. 2º</a>, lista também finalidade, motivação,
+razoabilidade, proporcionalidade, ampla defesa, contraditório, segurança
+jurídica e interesse público (ver <a
+href="administrativo-m14.html">M14</a>); e o princípio da
+<strong>autotutela</strong> (Súm. 346 e 473 do STF), cobrado em <a
+href="administrativo-m04.html">M4</a>.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/36f601d2-3f" target="_blank" rel="noopener">Q32843</a></strong>
+(2009, item 6, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Considerando o texto acima e com base nos princípios que regem a
+administração pública, julgue os próximos itens.</p>
+<p><strong>6</strong> Com base no princípio da eficiência e em outros
+fundamentos constitucionais, o STF entende que viola a Constituição a
+nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou
+por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou
+de servidor da mesma pessoa jurídica investido em cargo de direção,
+chefia ou assessoramento, para o exercício de cargo em comissão ou de
+confiança ou, ainda, de função gratificada na administração pública
+direta e indireta em qualquer dos poderes da União, dos estados, do
+Distrito Federal e dos municípios, compreendido o ajuste mediante
+designações recíprocas.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo: é o texto da
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula761/false" target="_blank" rel="noopener" data-j="SV 13">SV
+13</a></strong>, editada em 2008 com base nos princípios da
+impessoalidade, da moralidade, da eficiência e da igualdade (o
+texto-base do item, de Diogo de Figueiredo, fala de eficiência). A
+súmula alcança os três Poderes e todos os entes, inclusive a
+administração indireta, e o <strong>nepotismo cruzado</strong> ("ajuste
+mediante designações recíprocas"). Limites cobrados com frequência: a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula761/false" target="_blank" rel="noopener" data-j="SV 13">SV
+13</a> <strong>não se aplica, em regra, a cargos de natureza
+política</strong> (secretários de estado e ministros), salvo fraude ou
+inequívoca falta de qualificação; e a vedação dispensa lei formal. O
+item 8 da mesma prova (nomeação do irmão do governador para secretário
+de obras, com qualificação técnica) teve gabarito
+<strong>Certo</strong>, justamente por essa exceção.</p>
+<p><strong>LINDB e o Direito Administrativo (Lei
+13.655/2018)</strong></p>
+<p>A Lei 13.655/2018 acrescentou à LINDB os arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art20" data-k="lindb:20" data-u="">20</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art30" data-k="lindb:30" data-u="">30</a>,
+que tratam de segurança jurídica e eficiência na criação e aplicação do
+direito público. Os pontos mais cobrados:</p>
+<p>LINDB, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art20" data-k="lindb:20" data-u="">20</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art21" data-k="lindb:21" data-u="">21</a></p>
+<blockquote>
+<p>Art. 20. Nas esferas administrativa, controladora e judicial, não se
+decidirá com base em valores jurídicos abstratos sem que sejam
+consideradas as consequências práticas da decisão.</p>
+<p>Parágrafo único. A motivação demonstrará a necessidade e a adequação
+da medida imposta ou da invalidação de ato, contrato, ajuste, processo
+ou norma administrativa, inclusive em face das possíveis
+alternativas.</p>
+<p>Art. 21. A decisão que, nas esferas administrativa, controladora ou
+judicial, decretar a invalidação de ato, contrato, ajuste, processo ou
+norma administrativa deverá indicar de modo expresso suas consequências
+jurídicas e administrativas.</p>
+<p>Parágrafo único. A decisão a que se refere o caput deste artigo
+deverá, quando for o caso, indicar as condições para que a regularização
+ocorra de modo proporcional e equânime e sem prejuízo aos interesses
+gerais, não se podendo impor aos sujeitos atingidos ônus ou perdas que,
+em função das peculiaridades do caso, sejam anormais ou excessivos.</p>
+</blockquote>
+<p>LINDB, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art22" data-k="lindb:22" data-u="">22</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art24" data-k="lindb:24" data-u="">24</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art28" data-k="lindb:28" data-u="">28</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art30" data-k="lindb:30" data-u="">30</a></p>
+<blockquote>
+<p>Art. 22. Na interpretação de normas sobre gestão pública, serão
+considerados os obstáculos e as dificuldades reais do gestor e as
+exigências das políticas públicas a seu cargo, sem prejuízo dos direitos
+dos administrados.</p>
+<p>Art. 23. A decisão administrativa, controladora ou judicial que
+estabelecer interpretação ou orientação nova sobre norma de conteúdo
+indeterminado, impondo novo dever ou novo condicionamento de direito,
+deverá prever regime de transição quando indispensável para que o novo
+dever ou condicionamento de direito seja cumprido de modo proporcional,
+equânime e eficiente e sem prejuízo aos interesses gerais.</p>
+<p>Art. 24. A revisão, nas esferas administrativa, controladora ou
+judicial, quanto à validade de ato, contrato, ajuste, processo ou norma
+administrativa cuja produção já se houver completado levará em conta as
+orientações gerais da época, sendo vedado que, com base em mudança
+posterior de orientação geral, se declarem inválidas situações
+plenamente constituídas.</p>
+<p>Art. 28. O agente público responderá pessoalmente por suas decisões
+ou opiniões técnicas em caso de dolo ou erro grosseiro.</p>
+<p>Art. 30. As autoridades públicas devem atuar para aumentar a
+segurança jurídica na aplicação das normas, inclusive por meio de
+regulamentos, súmulas administrativas e respostas a consultas.</p>
+</blockquote>
+<p>Resumo para a prova: consequencialismo
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="">art.
+20</a>); invalidação com consequências expressas e condições de
+regularização sem perdas excessivas
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="">art.
+21</a>); primazia da realidade do gestor
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="">art.
+22</a>); regime de transição para nova interpretação
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="">art.
+23</a>); vedação de invalidar situação constituída com base em mudança
+posterior de orientação
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+24</a>); compromisso para eliminar incerteza
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art26" data-k="cf:26" data-u="">art.
+26</a>); compensação por benefícios indevidos ou prejuízos anormais
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art27" data-k="cf:27" data-u="">art.
+27</a>); responsabilidade pessoal do agente só por <strong>dolo ou erro
+grosseiro</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art28" data-k="cf:28" data-u="">art.
+28</a>; o Decreto 9.830/2019,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="">art.
+12</a>, define erro grosseiro como o manifesto, evidente e inescusável,
+praticado com culpa grave); consulta pública prévia para atos normativos
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art29" data-k="cf:29" data-u="">art.
+29</a>); instrumentos de segurança jurídica vinculantes para o próprio
+órgão
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art30" data-k="cf:30" data-u="">art.
+30</a>).</p>
+<p>O STF, nas ADIs 6.421 e outras (2020, MP 966/2020), afirmou que o
+"erro grosseiro" deve ser interpretado à luz dos critérios científicos e
+técnicos e dos princípios da precaução e da prevenção; e o TCU entende
+que o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art28" data-k="cf:28" data-u="">art.
+28</a> não afasta a responsabilidade <strong>financeira</strong> de
+ressarcir o dano ao erário, que segue o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="§ 5º">art.
+37, § 5º</a> e § 6º, da CF (tema ainda discutido).</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/826f1e78-e7" target="_blank" rel="noopener">Q2134187</a></strong>
+(2023, questão 21, múltipla escolha)</p>
+<div class="enunciado">
+
+<p>Com base nas disposições da Lei de Introdução às Normas do Direito
+Brasileiro (LINDB) e seu regulamento no direito administrativo, assinale
+a opção correta.</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> Não se considera obstáculo para a decisão que
+decretar a invalidação de ato administrativo a imposição de perdas
+excessivas ao sujeito atingido, não havendo necessidade de indicação das
+condições para a sua regularização, quando for o caso.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="parágrafo único">art.
+21, parágrafo único</a>, veda impor ao atingido ônus ou perdas
+<strong>anormais ou excessivos</strong> e manda indicar, quando for o
+caso, as condições de regularização.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> A decisão que invalida o ato administrativo será
+legítima ainda que não haja indicação expressa das consequências
+jurídicas e administrativas advindas dessa invalidação.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="">art.
+21</a>, <em>caput</em>, exige que a decisão invalidadora indique
+<strong>de modo expresso</strong> suas consequências jurídicas e
+administrativas.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> A invalidação de ato administrativo independe da
+imposição de perdas excessivas ao sujeito atingido, sendo desnecessária,
+em qualquer caso, a indicação das condições para a sua
+regularização.</p>
+</div>
+
+<p><strong>Errada.</strong> Repete o erro da A com outra redação. "Em
+qualquer caso" é a palavra que denuncia: a indicação das condições é
+obrigatória "quando for o caso".</p>
+<div class="enunciado">
+
+<p><strong>D</strong> Exige-se, para a invalidação de ato
+administrativo, que essa decisão não imponha perdas excessivas ao
+sujeito atingido, bem como não se omita, quando for o caso, a indicação
+das condições para a sua regularização.</p>
+</div>
+
+<p><strong>Correta.</strong> É a síntese do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art21" data-k="lindb:21" data-u="parágrafo único">art.
+21, parágrafo único</a>, da LINDB (e do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art4" data-k="lindb:4" data-u="§ 4º">art.
+4º, § 4º</a> e seguintes, do Decreto 9.830/2019).</p>
+<div class="enunciado">
+
+<p><strong>E</strong> A indicação de formas de regularização de ato
+administrativo não é um direito do sujeito atingido pela invalidação do
+ato, sendo mera liberalidade da esfera controladora indicar, conforme a
+lei, as consequências jurídicas e administrativas do referido ato.</p>
+</div>
+
+<p><strong>Errada.</strong> A lei usa "deverá": indicar as consequências
+e as condições de regularização é <strong>dever</strong> do órgão que
+invalida, e não liberalidade.</p>
+<div class="gabarito">
+
+<p>Gabarito: D (<a
+href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Súmulas e teses:</strong></p>
+<p><strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula761/false" target="_blank" rel="noopener" data-j="SV 13">SV
+13</a></strong> (nepotismo). <strong>Súm. 346 e 473</strong>
+(autotutela). <strong>ADI 6.421</strong> (2020): erro grosseiro e
+critérios técnicos e científicos (MP 966/2020).</p>
+<p><strong>Questões</strong> (enunciado oficial e comentário junto aos
+tópicos acima):</p>
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4f0f6574-3f" target="_blank" rel="noopener">Q32854</a> (2009) – Escola do Serviço Público e competência dos tribunais administrativos.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<div class="enunciado">
+
+<p>Relativamente aos critérios de delimitação do âmbito do Direito
+Administrativo, julgue os itens a seguir.</p>
+<p><strong>17</strong> Na França, formou-se a denominada Escola do
+Serviço Público, inspirada na jurisprudência do Conselho de Estado,
+segundo a qual a competência dos tribunais administrativos passou a ser
+fixada em função da execução de serviços públicos.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. A <strong>Escola do Serviço
+Público</strong> (Léon Duguit, Gaston Jèze, Roger Bonnard) nasceu da
+jurisprudência francesa de fins do século XIX, a partir do <em>arrêt
+Blanco</em> (1873): a responsabilidade do Estado pelo acidente de uma
+menina atropelada por vagonete de empresa estatal foi julgada pela
+jurisdição administrativa porque o dano decorreu de um <strong>serviço
+público</strong>. Daí a regra de que a competência dos tribunais
+administrativos (o contencioso administrativo francês) se fixa pela
+presença de serviço público. O critério entrou em crise quando o Estado
+passou a atuar em atividades econômicas sob regime privado e a delegar
+serviços a particulares.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/513bb974-3f" target="_blank" rel="noopener">Q32855</a> (2009) – critério teleológico × relações jurídicas × negativista.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<div class="enunciado">
+
+<p>Relativamente aos critérios de delimitação do âmbito do Direito
+Administrativo, julgue os itens a seguir.</p>
+<p><strong>18</strong> Pelo critério teleológico, o Direito
+Administrativo é considerado como o conjunto de normas que regem as
+relações entre a administração e os administrados. Tal critério leva em
+conta, necessariamente, o caráter residual ou negativo do Direito
+Administrativo.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O item mistura três critérios. A
+definição dada ("conjunto de normas que regem as relações entre a
+administração e os administrados") é a do <strong>critério das relações
+jurídicas</strong>. O <strong>critério teleológico</strong> vê o Direito
+Administrativo como o sistema de princípios que regulam a atividade do
+Estado para o <strong>cumprimento de seus fins</strong>. E o
+<strong>caráter residual ou negativo</strong> é a marca de um terceiro
+critério, o <strong>negativista</strong>, segundo o qual o Direito
+Administrativo é o que resta da atividade estatal depois de excluídas a
+legislação e a jurisdição. A pegadinha típica do Cebraspe é trocar o
+nome do critério pela definição de outro.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/0b6b4468-3e" target="_blank" rel="noopener">Q277679</a> (2004) – Administração em sentido formal e material.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<div class="enunciado">
+
+<p>Acerca do conceito de administração pública, da teoria do órgão da
+pessoa jurídica aplicada ao direito administrativo, da concentração e da
+desconcentração e dos fatos administrativos, julgue os itens a
+seguir.</p>
+<p><strong>2</strong> A administração pública, em seu sentido formal, é
+o conjunto de órgãos instituídos com a finalidade de realizar as opções
+políticas e os objetivos do governo e, em seu sentido material, é o
+conjunto de funções necessárias ao serviço público em geral.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo, é a definição de Hely Lopes
+Meirelles quase literal: em <strong>sentido formal</strong>, a
+Administração é o conjunto de órgãos instituídos para a consecução dos
+objetivos do governo; em <strong>sentido material</strong>, é o conjunto
+das funções necessárias aos serviços públicos em geral; em
+<strong>sentido operacional</strong>, é o desempenho perene e
+sistemático, legal e técnico, dos serviços próprios do Estado. Note que,
+para o Cebraspe, "formal" = "subjetivo" = "orgânico", e "material" =
+"objetivo" = "funcional". O erro clássico em outros itens é inverter os
+dois sentidos.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/36f601d2-3f" target="_blank" rel="noopener">Q32843</a> (2009) – nepotismo (<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula761/false" target="_blank" rel="noopener" data-j="SV 13">SV 13</a>).</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<div class="enunciado">
+
+<p>Considerando o texto acima e com base nos princípios que regem a
+administração pública, julgue os próximos itens.</p>
+<p><strong>6</strong> Com base no princípio da eficiência e em outros
+fundamentos constitucionais, o STF entende que viola a Constituição a
+nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou
+por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou
+de servidor da mesma pessoa jurídica investido em cargo de direção,
+chefia ou assessoramento, para o exercício de cargo em comissão ou de
+confiança ou, ainda, de função gratificada na administração pública
+direta e indireta em qualquer dos poderes da União, dos estados, do
+Distrito Federal e dos municípios, compreendido o ajuste mediante
+designações recíprocas.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo: é o texto da
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula761/false" target="_blank" rel="noopener" data-j="SV 13">SV
+13</a></strong>, editada em 2008 com base nos princípios da
+impessoalidade, da moralidade, da eficiência e da igualdade (o
+texto-base do item, de Diogo de Figueiredo, fala de eficiência). A
+súmula alcança os três Poderes e todos os entes, inclusive a
+administração indireta, e o <strong>nepotismo cruzado</strong> ("ajuste
+mediante designações recíprocas"). Limites cobrados com frequência: a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula761/false" target="_blank" rel="noopener" data-j="SV 13">SV
+13</a> <strong>não se aplica, em regra, a cargos de natureza
+política</strong> (secretários de estado e ministros), salvo fraude ou
+inequívoca falta de qualificação; e a vedação dispensa lei formal. O
+item 8 da mesma prova (nomeação do irmão do governador para secretário
+de obras, com qualificação técnica) teve gabarito
+<strong>Certo</strong>, justamente por essa exceção.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/826f1e78-e7" target="_blank" rel="noopener">Q2134187</a> (2023) – LINDB, art. 21: invalidação, consequências e regularização.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<div class="enunciado">
+
+<p>Com base nas disposições da Lei de Introdução às Normas do Direito
+Brasileiro (LINDB) e seu regulamento no direito administrativo, assinale
+a opção correta.</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> Não se considera obstáculo para a decisão que
+decretar a invalidação de ato administrativo a imposição de perdas
+excessivas ao sujeito atingido, não havendo necessidade de indicação das
+condições para a sua regularização, quando for o caso.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="parágrafo único">art.
+21, parágrafo único</a>, veda impor ao atingido ônus ou perdas
+<strong>anormais ou excessivos</strong> e manda indicar, quando for o
+caso, as condições de regularização.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> A decisão que invalida o ato administrativo será
+legítima ainda que não haja indicação expressa das consequências
+jurídicas e administrativas advindas dessa invalidação.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="">art.
+21</a>, <em>caput</em>, exige que a decisão invalidadora indique
+<strong>de modo expresso</strong> suas consequências jurídicas e
+administrativas.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> A invalidação de ato administrativo independe da
+imposição de perdas excessivas ao sujeito atingido, sendo desnecessária,
+em qualquer caso, a indicação das condições para a sua
+regularização.</p>
+</div>
+
+<p><strong>Errada.</strong> Repete o erro da A com outra redação. "Em
+qualquer caso" é a palavra que denuncia: a indicação das condições é
+obrigatória "quando for o caso".</p>
+<div class="enunciado">
+
+<p><strong>D</strong> Exige-se, para a invalidação de ato
+administrativo, que essa decisão não imponha perdas excessivas ao
+sujeito atingido, bem como não se omita, quando for o caso, a indicação
+das condições para a sua regularização.</p>
+</div>
+
+<p><strong>Correta.</strong> É a síntese do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art21" data-k="lindb:21" data-u="parágrafo único">art.
+21, parágrafo único</a>, da LINDB (e do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art4" data-k="lindb:4" data-u="§ 4º">art.
+4º, § 4º</a> e seguintes, do Decreto 9.830/2019).</p>
+<div class="enunciado">
+
+<p><strong>E</strong> A indicação de formas de regularização de ato
+administrativo não é um direito do sujeito atingido pela invalidação do
+ato, sendo mera liberalidade da esfera controladora indicar, conforme a
+lei, as consequências jurídicas e administrativas do referido ato.</p>
+</div>
+
+<p><strong>Errada.</strong> A lei usa "deverá": indicar as consequências
+e as condições de regularização é <strong>dever</strong> do órgão que
+invalida, e não liberalidade.</p>
+<div class="gabarito">
+
+<p>Gabarito: D (<a
+href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
+</div>
+
+</div>
+
+<hr />
+<p>Próximo: <a href="administrativo-m02.html">M2 – Organização
+administrativa: órgãos, competência, hierarquia, desconcentração e
+descentralização</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+(function(){
+var pop=document.getElementById('pop-lei'),tm=null,atual=null;
+function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function classe(l){return /^[IVXLC]+ ?[-–]/.test(l)?'inc':(/^[a-z]\)/.test(l)?'ali':'')}
+function alvos(ls,u){if(!u)return[];var partes=u.split(/\s*,\s*/),i=0,res=[];
+ partes.forEach(function(p){var re=p==='parágrafo único'?/^Parágrafo único/i:(p[0]==='§'?new RegExp('^§\\s*'+p.replace(/\D/g,'')+'\\s*º?\\b'):(/^[IVXLC]+$/.test(p)?new RegExp('^'+p+' ?[-–]'):new RegExp('^'+p+'\\)')));
+  for(var j=i;j<ls.length;j++){if(re.test(ls[j])){i=j;res=[j];return}}});return res}
+function jur(a){var d=(window.JURIS||{})[a.dataset.j];if(!d)return null;var h='<div class="tit">'+esc(d.t)+'</div>'+(d.s?'<div class="sub">'+esc(d.s)+'</div>':'');if(d.m)h+='<div class="resumo"><div class="rt">Em resumo</div><p><b>O que se discutia:</b> '+esc(d.m.q)+'</p><p><b>O que se decidiu:</b> '+esc(d.m.d)+'</p><p><b>Por quê:</b> '+esc(d.m.f)+'</p></div>';d.x.forEach(function(l){h+='<p>'+esc(l)+'</p>'});return h+'<div class="rod">'+esc(d.r)+' <a href="'+d.u+'" target="_blank" rel="noopener">Abrir no STF ↗</a></div>'}
+function mostrar(a){if(a.classList.contains('jur')){var hj=jur(a);if(!hj)return;atual=a;pop.innerHTML=hj;pop.style.display='block';posicionar(a);pop.scrollTop=0;return}
+ var d=(window.LEIS||{})[a.dataset.k];if(!d)return;atual=a;
+ var al=alvos(d.l,a.dataset.u),h='<div class="tit">'+esc(d.n)+'</div>';
+ d.l.forEach(function(l,i){h+='<p class="'+classe(l)+(al.indexOf(i)>=0?' alvo':'')+'">'+esc(l)+'</p>'});
+ h+='<div class="rod">Texto compilado do Planalto, sem trechos revogados. <a href="'+a.href+'" target="_blank" rel="noopener">Abrir no Planalto ↗</a></div>';
+ pop.innerHTML=h;pop.style.display='block';posicionar(a);
+ var t=pop.querySelector('.alvo');pop.scrollTop=t?t.offsetTop-40:0}
+function posicionar(a){
+ var r=a.getBoundingClientRect(),w=pop.offsetWidth,x=Math.max(8,Math.min(r.left+scrollX,scrollX+document.documentElement.clientWidth-w-8));
+ var y=r.bottom+scrollY+6;if(r.bottom+pop.offsetHeight>innerHeight&&r.top>pop.offsetHeight)y=r.top+scrollY-pop.offsetHeight-6;
+ pop.style.left=x+'px';pop.style.top=y+'px'}
+function fechar(){pop.style.display='none';atual=null}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){clearTimeout(tm);if(a!==atual)tm=setTimeout(function(){mostrar(a)},180)}
+ else if(e.target.closest&&e.target.closest('#pop-lei')){clearTimeout(tm)}
+ else if(atual){clearTimeout(tm);tm=setTimeout(fechar,300)}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){e.preventDefault();clearTimeout(tm);a===atual&&pop.style.display==='block'?fechar():mostrar(a)}
+ else if(!(e.target.closest&&e.target.closest('#pop-lei')))fechar()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
+})();
+</script></div><footer>Plano de estudos pessoal. Questões: enunciado do caderno oficial do Cebraspe, gabarito definitivo e comentário próprio; o código leva à questão no Qconcursos.</footer></body></html>

@@ -1,0 +1,787 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>M14
+– Processo administrativo, prescrição, acesso à informação e proteção de
+dados – AGU</title>
+<style>
+:root{color-scheme:light;--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=intermediario]{color-scheme:dark;--bg:#2b3038;--fg:#e4e6eb;--mut:#b0b6c2;--ac:#f2b07a;--line:#434a55;--card:#353b45;--code:#3a414c;--enun:#a9cdf2;--enunbar:#4a6586;--nota:#8a93a1}
+:root[data-tema=escuro]{color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
+@media (prefers-color-scheme:dark){:root:not([data-tema]){color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}}
+.tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+.tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+.fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
+.passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
+.passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.passo a:hover{color:var(--ac)}
+.passo .prox{margin-left:auto;text-align:right}
+.tema{background:var(--card);margin-left:.4rem;padding:.15rem .4rem}
+.tema option{background:var(--card);color:var(--fg)}
+.controles{display:inline-flex;align-items:center;gap:.3rem}
+html{transition:font-size .3s ease}
+@media (prefers-reduced-motion:reduce){html{transition:none}}
+.barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
+header.site a.ativo{color:var(--ac);font-weight:600}
+header.site .marca{font-weight:700;margin-right:auto}
+.atualizado{max-width:1180px;margin:.6rem auto 0;padding:0 1.2rem;color:var(--mut);font-size:.85rem}
+.wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
+#TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
+#TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
+#TOC>ul{padding-left:0}
+#TOC a{color:var(--mut);text-decoration:none;display:block;padding:.15rem 0}
+#TOC a:hover{color:var(--ac)}
+main{min-width:0}
+h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 1rem}
+h2{font-size:1.4rem;margin-top:2.6rem;padding-top:.6rem;border-top:2px solid var(--line)}
+h3{font-size:1.15rem;margin-top:2.2rem;color:var(--ac)}
+a{color:var(--ac)}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--ac);background:var(--card);border-radius:0 6px 6px 0}
+blockquote p{margin:.2rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--code)}
+tbody tr:nth-child(even){background:var(--card)}
+code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+.enunciado{color:var(--enun);border-left:3px solid var(--enunbar);padding:.1rem 0 .1rem .9rem;margin:.8rem 0}
+.enunciado p{margin:.4rem 0}
+.gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
+.gabarito a{color:inherit}
+details.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+details.qlista>summary{cursor:pointer}
+details.qlista[open]>summary{margin-bottom:.6rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+div.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+div.qlista>.qprova{margin:-.4rem 0 .6rem;color:var(--mut);font-size:.9rem}
+div.qlista>.qtitulo{margin:.2rem 0 .6rem;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
+a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
+a.q::after{content:" ↗";font-size:.75em}
+li strong:first-child{color:var(--fg)}
+footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
+@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+
+a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
+#pop-lei .tit{font-weight:600;color:var(--ac);margin-bottom:.4rem}
+#pop-lei p{margin:.25rem 0}
+#pop-lei p.inc{padding-left:1rem}
+#pop-lei p.ali{padding-left:2rem}
+#pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}
+
+a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei .sub{color:var(--mut);font-size:.8rem;margin:-.25rem 0 .45rem}
+#pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
+#pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+#pop-lei .resumo p{margin:.3rem 0}
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+<nav id="TOC"><ul>
+<li><a
+href="#m14--processo-administrativo-prescrição-acesso-à-informação-e-proteção-de-dados"
+id="toc-m14--processo-administrativo-prescrição-acesso-à-informação-e-proteção-de-dados">M14
+– Processo administrativo, prescrição, acesso à informação e proteção de
+dados</a></li>
+</ul></nav><main><h1
+id="m14--processo-administrativo-prescrição-acesso-à-informação-e-proteção-de-dados">M14
+– Processo administrativo, prescrição, acesso à informação e proteção de
+dados</h1><nav class="passo"><a class="ant" href="administrativo-m13.html" title="Módulo anterior: M13 – Improbidade administrativa e Lei Anticorrupção">← Módulo anterior: M13 – Improbidade administrativa e Lei Anticorrupção</a></nav>
+<p class="nota">Módulo do <a href="direito-administrativo.html">Plano de estudos –
+Direito Administrativo</a> (Advogado da União). Cronograma, incidência
+da banca e lista de módulos estão no plano.</p>
+<p class="nota">Convenções: <strong>LPA</strong> = Lei 9.784/1999 (processo
+administrativo federal); <strong>LAI</strong> = Lei 12.527/2011 (acesso
+à informação); <strong>LGPD</strong> = Lei 13.709/2018 (proteção de
+dados); <strong>SV</strong> = súmula vinculante; <strong>Súm.</strong> =
+súmula do STF ou do STJ, conforme indicado; <strong>Tema</strong> = tese
+de repercussão geral do STF. Para as questões: código do Qconcursos, ano
+e o tema cobrado em uma linha; as questões do caderno de Procurador
+Federal 2023 (mesmo edital e mesma banca) vêm identificadas pelo número
+no caderno. Cadernos originais e gabaritos oficiais definitivos baixados
+do Cebraspe ficam em <a href="provas.html">questoes/provas</a>.</p>
+<p><strong>Itens:</strong> 62 (procedimento administrativo; instância
+administrativa; representação e reclamação administrativas), 63 (pedido
+de reconsideração; recurso hierárquico próprio e impróprio; prescrição
+administrativa), 64 (direito de acesso à informação; LAI; e, no item
+repetido com o mesmo número, LGPD), 66 (processo administrativo: Lei
+9.784/1999). O item 65 (LINDB) está no <a
+href="administrativo-m01.html">M1</a>; a anulação, a revogação e a
+convalidação (LPA, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art53" data-k="cf:53" data-u="">53</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art55" data-k="cf:55" data-u="">55</a>),
+no <a href="administrativo-m04.html">M4</a>.</p>
+<p><strong>Legislação:</strong> Lei 9.784/1999; Lei 9.873/1999
+(prescrição da ação punitiva federal); Decreto 20.910/1932; Lei
+12.527/2011 e Decreto 7.724/2012; Lei 13.709/2018, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm#art23" data-k="l13709:23" data-u="">23</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm#art32" data-k="l13709:32" data-u="">32</a>
+(tratamento de dados pelo Poder Público).</p>
+<p><strong>Processo administrativo: conceito e princípios
+(LPA)</strong></p>
+<ul>
+<li><strong>Processo × procedimento</strong>: processo é a relação
+jurídica que se desenvolve por uma sequência de atos para chegar a uma
+decisão; procedimento é o rito, o modo como os atos se encadeiam. A CF
+assegura o contraditório e a ampla defesa "aos litigantes, em processo
+judicial ou administrativo, e aos acusados em geral"
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="LV">art.
+5º, LV</a>).</li>
+<li><strong>Características do processo administrativo</strong>: a
+Administração é <strong>parte e julgadora</strong> ao mesmo tempo
+(relação <strong>bilateral</strong>, sem terceiro imparcial); pode ser
+instaurado <strong>de ofício</strong> ou a pedido
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+5º</a>); vale a <strong>oficialidade</strong> (impulso de ofício), o
+<strong>informalismo</strong> a favor do administrado
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="">art.
+22</a>), a <strong>verdade material</strong> e a
+<strong>gratuidade</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="parágrafo único, XI">art.
+2º, parágrafo único, XI</a>). As decisões não fazem coisa julgada em
+sentido próprio: há só a "coisa julgada administrativa" (preclusão na
+via administrativa), sempre sujeita ao controle judicial.</li>
+<li><strong>Princípios</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="">art.
+2º</a>): legalidade, finalidade, motivação, razoabilidade,
+proporcionalidade, moralidade, ampla defesa, contraditório, segurança
+jurídica, interesse público e eficiência. Vedada a aplicação retroativa
+de nova interpretação
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="parágrafo único, XIII">art.
+2º, parágrafo único, XIII</a>).</li>
+<li><strong>Aplicação subsidiária</strong>: processos específicos (PAD,
+processo fiscal, licitação) seguem lei própria, aplicando-se a LPA só
+subsidiariamente
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art69" data-k="cf:69" data-u="">art.
+69</a>). O STJ admite aplicar a LPA aos estados e municípios que não
+tenham lei própria (Súm. 633 do STJ).</li>
+<li><strong>Prazos</strong>: instrução e decisão em 30 dias após
+concluída a instrução, prorrogáveis por mais 30
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art49" data-k="cf:49" data-u="">art.
+49</a>); intimação com 3 dias úteis de antecedência
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art41" data-k="cf:41" data-u="">art.
+41</a>); alegações finais em 10 dias
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art44" data-k="cf:44" data-u="">art.
+44</a>). Prioridade para idosos, pessoas com deficiência e doentes
+graves (art. 69-A).</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8275599d-e7" target="_blank" rel="noopener">Q2134189</a></strong>
+(2023, questão 23, múltipla escolha)</p>
+<div class="enunciado">
+
+<p>De acordo com o disposto na Lei n.º 9.784/1999, o processo
+administrativo</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> define-se como uma relação trilateral, onerosa,
+que se desenvolve em órgão administrativo ou jurisdicional e cujo
+objetivo é a resolução de um litígio.</p>
+</div>
+
+<p><strong>Errada.</strong> A relação é <strong>bilateral</strong> (não
+há terceiro imparcial), o processo é em regra <strong>gratuito</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="parágrafo único, XI">art.
+2º, parágrafo único, XI</a>) e se desenvolve na Administração, e não em
+órgão jurisdicional.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> é instaurado por provocação ou ex officio; nele, a
+relação é bilateral e a administração age como parte e como interessada,
+daí a ausência de coisa julgada como preclusão máxima das decisões.</p>
+</div>
+
+<p><strong>Correta.</strong> Instauração de ofício ou a pedido
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+5º</a>); a Administração é parte e decide; por isso suas decisões não
+fazem coisa julgada material e se sujeitam ao controle judicial.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> consiste em um conjunto de papéis exclusivamente
+organizados em pasta física, com o objetivo de restringir direitos por
+meio de uma decisão final autoexecutória e revisível pelo Poder
+Judiciário.</p>
+</div>
+
+<p><strong>Errada.</strong> Confunde processo com autos; o processo pode
+ser eletrônico, e não tem por objetivo restringir direitos (pode
+ampliá-los, como na concessão de um benefício).</p>
+<div class="enunciado">
+
+<p><strong>D</strong> é um rito formal, unilateral, inquisitório e
+preparatório de uma decisão final, não adversarial, que pode ter caráter
+cogente ou não, salvo nos processos administrativos disciplinares.</p>
+</div>
+
+<p><strong>Errada.</strong> A LPA é regida pelo
+<strong>informalismo</strong> em favor do administrado e assegura o
+contraditório; não é unilateral nem inquisitória.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> equivale ao processo judicial exceto no que diz
+respeito à ausência de terceiro imparcial, que é o juiz.</p>
+</div>
+
+<p><strong>Errada.</strong> As diferenças não se resumem à ausência do
+juiz: há oficialidade, informalismo, verdade material, gratuidade e
+ausência de coisa julgada.</p>
+<div class="gabarito">
+
+<p>Gabarito: B (<a
+href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Impedimento e suspeição (LPA, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">18</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="">21</a>)</strong></p>
+<p>Lei 9.784/1999, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9784.htm#art18" data-k="l9784:18" data-u="">18</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9784.htm#art21" data-k="l9784:21" data-u="">21</a></p>
+<blockquote>
+<p>Art. 18. É impedido de atuar em processo administrativo o servidor ou
+autoridade que:</p>
+<p>I - tenha interesse direto ou indireto na matéria;</p>
+<p>II - tenha participado ou venha a participar como perito, testemunha
+ou representante, ou se tais situações ocorrem quanto ao cônjuge,
+companheiro ou parente e afins até o terceiro grau;</p>
+<p>III - esteja litigando judicial ou administrativamente com o
+interessado ou respectivo cônjuge ou companheiro.</p>
+<p>Art. 19. A autoridade ou servidor que incorrer em impedimento deve
+comunicar o fato à autoridade competente, abstendo-se de atuar.</p>
+<p>Parágrafo único. A omissão do dever de comunicar o impedimento
+constitui falta grave, para efeitos disciplinares.</p>
+<p>Art. 20. Pode ser argüida a suspeição de autoridade ou servidor que
+tenha amizade íntima ou inimizade notória com algum dos interessados ou
+com os respectivos cônjuges, companheiros, parentes e afins até o
+terceiro grau.</p>
+<p>Art. 21. O indeferimento de alegação de suspeição poderá ser objeto
+de recurso, sem efeito suspensivo.</p>
+</blockquote>
+<p>O <strong>impedimento</strong> é objetivo (interesse, participação,
+litígio) e gera dever de abstenção; a <strong>suspeição</strong> é
+subjetiva (amizade íntima, inimizade notória) e depende de arguição.</p>
+<p><strong>PF 2023, questão 24</strong> (Procurador Federal 2023,
+múltipla escolha)</p>
+<div class="enunciado">
+
+<p>Considerando o disposto na Lei n.º 9.784/1999, que regula o processo
+administrativo no âmbito da administração pública federal, assinale a
+opção correta.</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> É impedido de atuar em processo administrativo o
+servidor ou autoridade que tenha amizade íntima ou inimizade notória com
+algum dos interessados ou com os respectivos cônjuges.</p>
+</div>
+
+<p><strong>Errada.</strong> Amizade íntima e inimizade notória são
+hipóteses de <strong>suspeição</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="">art.
+20</a>), e não de impedimento.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> É impedido de atuar em processo administrativo o
+servidor que tenha participado como perito, testemunha ou representante,
+ou se em tais situações participar parente até o segundo grau,
+excluindo-se o parentesco por afinidade.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="II">art.
+18, II</a>, alcança o cônjuge, o companheiro e os parentes <strong>e
+afins até o terceiro grau</strong>.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> O servidor que incorrer em impedimento deve
+comunicar o fato à autoridade competente e abster-se de atuar no
+processo administrativo, constituindo falta média, para efeitos
+disciplinares, a omissão do dever de comunicar o impedimento.</p>
+</div>
+
+<p><strong>Errada.</strong> A omissão constitui <strong>falta
+grave</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art19" data-k="cf:19" data-u="parágrafo único">art.
+19, parágrafo único</a>).</p>
+<div class="enunciado">
+
+<p><strong>D</strong> O indeferimento de alegação de suspeição poderá
+ser objeto de recurso, o qual não terá efeito suspensivo.</p>
+</div>
+
+<p><strong>Correta.</strong> Reprodução do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="">art.
+21</a>.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> Pode ser arguida a suspeição da autoridade que
+esteja litigando judicial ou administrativamente com o interessado no
+processo administrativo ou com cônjuge ou companheiro deste.</p>
+</div>
+
+<p><strong>Errada.</strong> O litígio com o interessado é hipótese de
+<strong>impedimento</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="III">art.
+18, III</a>).</p>
+<div class="gabarito">
+
+<p>Gabarito: D (<a
+href="provas/agu-2023-procurador-federal-gabarito.html">gabarito
+definitivo</a>, <a
+href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Instância administrativa, representação, reclamação,
+reconsideração e recursos</strong></p>
+<ul>
+<li><strong>Representação</strong>: denúncia formal de irregularidade,
+ilegalidade ou abuso, feita por <strong>qualquer pessoa</strong>, mesmo
+sem interesse pessoal (direito de petição, CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="XXXIV">art.
+5º, XXXIV</a>, <em>a</em>; para o servidor, é dever:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art116" data-k="l8112:116" data-u="XII">Lei
+8.112, art. 116, XII</a>).</li>
+<li><strong>Reclamação administrativa</strong>: oposição formal do
+<strong>interessado</strong> a ato que afete <strong>seus</strong>
+direitos ou interesses. O Decreto 20.910/1932
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="">art.
+6º</a>) fixa o prazo de <strong>1 ano</strong> para a reclamação quando
+a lei não fixar outro; a reclamação suspende a prescrição
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">art.
+4º</a>).</li>
+<li><strong>Pedido de reconsideração</strong>: dirigido à <strong>mesma
+autoridade</strong> que decidiu. Na LPA, o recurso é dirigido à
+autoridade que proferiu a decisão, que pode <strong>reconsiderar em 5
+dias</strong> antes de encaminhá-lo ao superior
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art56" data-k="cf:56" data-u="§ 1º">art.
+56, § 1º</a>).</li>
+<li><strong>Recurso hierárquico próprio</strong>: dirigido à autoridade
+superior <strong>dentro da mesma pessoa jurídica</strong>; decorre da
+hierarquia e independe de previsão legal.</li>
+<li><strong>Recurso hierárquico impróprio</strong>: dirigido a
+autoridade de <strong>outra pessoa jurídica</strong> (do ministério
+supervisor contra decisão de autarquia); não há hierarquia, só
+vinculação, e por isso só cabe <strong>se a lei o previr</strong>. Para
+as agências reguladoras, o Parecer AGU AC-051/2006 admitiu o recurso ao
+ministério quando a decisão da agência ultrapassar os limites de suas
+competências ou violar políticas públicas do setor.</li>
+<li><strong>Regras da LPA</strong>: recurso por razões de legalidade e
+de <strong>mérito</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art56" data-k="cf:56" data-u="">art.
+56</a>); até <strong>3 instâncias</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art57" data-k="cf:57" data-u="">art.
+57</a>); prazo de <strong>10 dias</strong> e decisão em
+<strong>30</strong>, prorrogáveis
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art59" data-k="cf:59" data-u="">art.
+59</a>); em regra <strong>sem efeito suspensivo</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art61" data-k="cf:61" data-u="">art.
+61</a>); independe de <strong>caução</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art56" data-k="cf:56" data-u="§ 2º">art.
+56, § 2º</a>; exigir depósito ou arrolamento prévio é inconstitucional:
+<strong>SV 21</strong>); pode haver <em><strong>reformatio in
+pejus</strong></em> no recurso, com prévia ciência do recorrente
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art64" data-k="cf:64" data-u="parágrafo único">art.
+64, parágrafo único</a>), mas <strong>não na revisão</strong> de
+processo sancionador
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art65" data-k="cf:65" data-u="parágrafo único">art.
+65, parágrafo único</a>).</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/5b4066f6-3e" target="_blank" rel="noopener">Q277702</a></strong>
+(2004, item 25, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Com relação a responsabilidade patrimonial do Estado por atos da
+administração pública, a procedimento administrativo e ao Tribunal de
+Contas da União (TCU), julgue os itens seguintes.</p>
+<p><strong>25</strong> A reclamação é o recurso administrativo pelo qual
+qualquer pessoa, mesmo que não atingida por um ato irregular, denuncia
+condutas abusivas e ilegais praticadas por agentes da administração.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O item descreve a
+<strong>representação</strong>, que pode ser feita por qualquer pessoa,
+mesmo sem interesse próprio. A <strong>reclamação
+administrativa</strong> pressupõe que o reclamante tenha <strong>direito
+ou interesse</strong> afetado pelo ato: é a oposição do próprio
+interessado (Decreto 20.910/1932,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="">art.
+6º</a>).</p>
+<p><strong>Prescrição administrativa</strong></p>
+<p>A expressão designa coisas diferentes, e a banca explora a
+confusão:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Situação</th>
+<th>Prazo</th>
+<th>Fonte</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Anulação de ato favorável ao destinatário</td>
+<td><strong>5 anos (decadência)</strong>, do ato ou do primeiro
+pagamento; salvo má-fé</td>
+<td>LPA,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art54" data-k="cf:54" data-u="">art.
+54</a></td>
+</tr>
+<tr class="even">
+<td>Ação punitiva federal no poder de polícia</td>
+<td><strong>5 anos</strong> do ato ou da cessação da infração
+permanente; <strong>intercorrente de 3 anos</strong> com o processo
+parado; se também crime, prazo penal</td>
+<td><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9873.htm#art1" data-k="l9873:1" data-u="">Lei
+9.873/1999, art. 1º</a></td>
+</tr>
+<tr class="odd">
+<td>Execução da multa, após a constituição definitiva</td>
+<td><strong>5 anos</strong></td>
+<td><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9873.htm#art1a" data-k="l9873:1-A" data-u="">Lei
+9.873/1999, art. 1º-A</a>; Súm. 467 do STJ</td>
+</tr>
+<tr class="even">
+<td>Pretensão punitiva disciplinar</td>
+<td>5 anos, 2 anos ou 180 dias</td>
+<td><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art142" data-k="l8112:142" data-u="">Lei
+8.112, art. 142</a> (<a href="administrativo-m12.html">M12</a>)</td>
+</tr>
+<tr class="odd">
+<td>Pretensões contra a Fazenda</td>
+<td><strong>5 anos</strong></td>
+<td>Decreto 20.910/1932 (<a href="administrativo-m11.html">M11</a>)</td>
+</tr>
+<tr class="even">
+<td>Perda do prazo de recurso</td>
+<td><strong>preclusão</strong> (não é prescrição nem decadência)</td>
+<td>LPA,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art63" data-k="l8112:63" data-u="I">art.
+63, I</a></td>
+</tr>
+</tbody>
+</table>
+<p>A Lei 9.873 é federal: para multas de estados e municípios aplica-se,
+por analogia, o Decreto 20.910 (prazo quinquenal), e o STJ não estende a
+eles a prescrição intercorrente da Lei 9.873.</p>
+<p><strong>2023, questão 25 (anulada).</strong> Tratava da prescrição
+administrativa; foi anulada no gabarito definitivo e não está na base do
+Qconcursos (<a
+href="provas/agu-2023-advogado-gabarito.html">gabarito</a>, <a
+href="provas/agu-2023-advogado-prova.html">caderno</a>). Use-a como
+exercício: a alternativa B reproduz o art. 54 da LPA, e a A trata a
+perda do prazo recursal como decadência, quando é preclusão.</p>
+<p><strong>Acesso à informação (LAI)</strong></p>
+<ul>
+<li><strong>Alcance</strong>: os três Poderes, de todos os entes, a
+administração indireta e as entidades privadas sem fins lucrativos que
+recebam recursos públicos, quanto a esses recursos (arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="">1º</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="">2º</a>).</li>
+<li><strong>Publicidade como regra e sigilo como exceção</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="I">art.
+3º, I</a>). <strong>Transparência ativa</strong> (divulgação de ofício
+na internet,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+8º</a>) e <strong>passiva</strong> (atendimento a pedidos).</li>
+<li><strong>Pedido</strong>: qualquer interessado, com identificação,
+<strong>sem motivação</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="§ 3º">art.
+10, § 3º</a>). Acesso imediato ou em até <strong>20 dias, prorrogáveis
+por 10</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">art.
+11</a>). Serviço gratuito, salvo custo de reprodução. Recurso em 10
+dias; no Executivo federal, até a CGU e a Comissão Mista de Reavaliação
+de Informações.</li>
+<li><strong>Classificação</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+24</a>): <strong>ultrassecreta 25 anos</strong>, <strong>secreta
+15</strong>, <strong>reservada 5</strong>, contados da produção; a
+ultrassecreta pode ser prorrogada uma vez. Ao fim, acesso público
+automático.</li>
+<li><strong>Informações pessoais</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art31" data-k="cf:31" data-u="">art.
+31</a>): acesso restrito por até <strong>100 anos</strong>, salvo
+consentimento ou previsão legal; a restrição não pode ser invocada para
+prejudicar apuração de irregularidades.</li>
+<li><strong>Jurisprudência</strong>: é legítima a divulgação da
+<strong>remuneração nominal</strong> dos servidores em sítio oficial
+(<strong>Tema 483</strong>, ARE 652.777).</li>
+</ul>
+<p><strong>Proteção de dados pessoais (LGPD) no Poder
+Público</strong></p>
+<ul>
+<li>O tratamento pelo Poder Público deve atender à sua
+<strong>finalidade pública</strong>, na persecução do <strong>interesse
+público</strong>, para executar competências legais
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="">art.
+23</a>). Base legal típica: <strong>execução de políticas
+públicas</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art7" data-k="cf:7" data-u="III">art.
+7º, III</a>) e cumprimento de obrigação legal
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art7" data-k="cf:7" data-u="II">art.
+7º, II</a>), sem necessidade de consentimento.</li>
+<li><strong>Compartilhamento</strong> de dados entre órgãos é permitido
+para finalidades específicas de políticas públicas
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art26" data-k="cf:26" data-u="">art.
+26</a>), com limites; o STF suspendeu o compartilhamento genérico de
+dados de usuários de telefonia com o IBGE (ADI 6.387) e fixou condições
+para o Cadastro Base do Cidadão (ADIs 6.649 e 6.651).</li>
+<li>A proteção de dados é <strong>direito fundamental</strong> (CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="LXXIX">art.
+5º, LXXIX</a>, EC 115/2022), com competência privativa da União para
+legislar
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="XXX">art.
+22, XXX</a>). A <strong>ANPD</strong> é autarquia de natureza especial
+(Lei 14.460/2022).</li>
+<li><strong>LAI × LGPD</strong>: as leis convivem; a LGPD não afasta a
+transparência, e a LAI já protege as informações pessoais
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art31" data-k="cf:31" data-u="">art.
+31</a>).</li>
+</ul>
+<p><strong>Súmulas e teses:</strong></p>
+<p><strong>SV 3</strong> (contraditório nos processos do TCU).
+<strong>SV 5</strong> (defesa técnica no PAD). <strong>SV 21</strong>
+(depósito prévio para recurso administrativo). <strong>Súm. 373 do
+STJ</strong> (idem). <strong>Súm. 633 do STJ</strong> (aplicação
+subsidiária da LPA a estados e municípios sem lei própria). <strong>Súm.
+467 do STJ</strong> (prescrição da execução da multa ambiental).
+<strong>Súm. 473 do STF</strong> (autotutela). <strong>Tema 483</strong>
+(ARE 652.777): divulgação da remuneração dos servidores. <strong>ADI
+6.387</strong>: compartilhamento de dados com o IBGE.</p>
+<p><strong>Questões</strong> (enunciado oficial e comentário junto aos
+tópicos acima):</p>
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8275599d-e7" target="_blank" rel="noopener">Q2134189</a> (2023) – características do processo administrativo na Lei 9.784/1999. <strong>Gabarito: B</strong></p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<div class="enunciado">
+
+<p>De acordo com o disposto na Lei n.º 9.784/1999, o processo
+administrativo</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> define-se como uma relação trilateral, onerosa,
+que se desenvolve em órgão administrativo ou jurisdicional e cujo
+objetivo é a resolução de um litígio.</p>
+</div>
+
+<p><strong>Errada.</strong> A relação é <strong>bilateral</strong> (não
+há terceiro imparcial), o processo é em regra <strong>gratuito</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="parágrafo único, XI">art.
+2º, parágrafo único, XI</a>) e se desenvolve na Administração, e não em
+órgão jurisdicional.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> é instaurado por provocação ou ex officio; nele, a
+relação é bilateral e a administração age como parte e como interessada,
+daí a ausência de coisa julgada como preclusão máxima das decisões.</p>
+</div>
+
+<p><strong>Correta.</strong> Instauração de ofício ou a pedido
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+5º</a>); a Administração é parte e decide; por isso suas decisões não
+fazem coisa julgada material e se sujeitam ao controle judicial.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> consiste em um conjunto de papéis exclusivamente
+organizados em pasta física, com o objetivo de restringir direitos por
+meio de uma decisão final autoexecutória e revisível pelo Poder
+Judiciário.</p>
+</div>
+
+<p><strong>Errada.</strong> Confunde processo com autos; o processo pode
+ser eletrônico, e não tem por objetivo restringir direitos (pode
+ampliá-los, como na concessão de um benefício).</p>
+<div class="enunciado">
+
+<p><strong>D</strong> é um rito formal, unilateral, inquisitório e
+preparatório de uma decisão final, não adversarial, que pode ter caráter
+cogente ou não, salvo nos processos administrativos disciplinares.</p>
+</div>
+
+<p><strong>Errada.</strong> A LPA é regida pelo
+<strong>informalismo</strong> em favor do administrado e assegura o
+contraditório; não é unilateral nem inquisitória.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> equivale ao processo judicial exceto no que diz
+respeito à ausência de terceiro imparcial, que é o juiz.</p>
+</div>
+
+<p><strong>Errada.</strong> As diferenças não se resumem à ausência do
+juiz: há oficialidade, informalismo, verdade material, gratuidade e
+ausência de coisa julgada.</p>
+<div class="gabarito">
+
+<p>Gabarito: B (<a
+href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
+</div>
+
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/5b4066f6-3e" target="_blank" rel="noopener">Q277702</a> (2004) – reclamação × representação.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<div class="enunciado">
+
+<p>Com relação a responsabilidade patrimonial do Estado por atos da
+administração pública, a procedimento administrativo e ao Tribunal de
+Contas da União (TCU), julgue os itens seguintes.</p>
+<p><strong>25</strong> A reclamação é o recurso administrativo pelo qual
+qualquer pessoa, mesmo que não atingida por um ato irregular, denuncia
+condutas abusivas e ilegais praticadas por agentes da administração.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O item descreve a
+<strong>representação</strong>, que pode ser feita por qualquer pessoa,
+mesmo sem interesse próprio. A <strong>reclamação
+administrativa</strong> pressupõe que o reclamante tenha <strong>direito
+ou interesse</strong> afetado pelo ato: é a oposição do próprio
+interessado (Decreto 20.910/1932,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="">art.
+6º</a>).</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo">PF 2023, questão 24 – impedimento e suspeição na Lei 9.784/1999. <strong>Gabarito: D</strong></p>
+<p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<div class="enunciado">
+
+<p>Considerando o disposto na Lei n.º 9.784/1999, que regula o processo
+administrativo no âmbito da administração pública federal, assinale a
+opção correta.</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> É impedido de atuar em processo administrativo o
+servidor ou autoridade que tenha amizade íntima ou inimizade notória com
+algum dos interessados ou com os respectivos cônjuges.</p>
+</div>
+
+<p><strong>Errada.</strong> Amizade íntima e inimizade notória são
+hipóteses de <strong>suspeição</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="">art.
+20</a>), e não de impedimento.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> É impedido de atuar em processo administrativo o
+servidor que tenha participado como perito, testemunha ou representante,
+ou se em tais situações participar parente até o segundo grau,
+excluindo-se o parentesco por afinidade.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="II">art.
+18, II</a>, alcança o cônjuge, o companheiro e os parentes <strong>e
+afins até o terceiro grau</strong>.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> O servidor que incorrer em impedimento deve
+comunicar o fato à autoridade competente e abster-se de atuar no
+processo administrativo, constituindo falta média, para efeitos
+disciplinares, a omissão do dever de comunicar o impedimento.</p>
+</div>
+
+<p><strong>Errada.</strong> A omissão constitui <strong>falta
+grave</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art19" data-k="cf:19" data-u="parágrafo único">art.
+19, parágrafo único</a>).</p>
+<div class="enunciado">
+
+<p><strong>D</strong> O indeferimento de alegação de suspeição poderá
+ser objeto de recurso, o qual não terá efeito suspensivo.</p>
+</div>
+
+<p><strong>Correta.</strong> Reprodução do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="">art.
+21</a>.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> Pode ser arguida a suspeição da autoridade que
+esteja litigando judicial ou administrativamente com o interessado no
+processo administrativo ou com cônjuge ou companheiro deste.</p>
+</div>
+
+<p><strong>Errada.</strong> O litígio com o interessado é hipótese de
+<strong>impedimento</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="III">art.
+18, III</a>).</p>
+<div class="gabarito">
+
+<p>Gabarito: D (<a
+href="provas/agu-2023-procurador-federal-gabarito.html">gabarito
+definitivo</a>, <a
+href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
+</div>
+
+</div>
+
+<p>2023, questão 25 – prescrição administrativa (anulada).</p>
+<hr />
+<p>Anterior: <a href="administrativo-m13.html">M13 – Improbidade
+administrativa e Lei Anticorrupção</a></p>
+<p>Volta ao plano: <a href="direito-administrativo.html">Plano de
+estudos – Direito
+Administrativo</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+(function(){
+var pop=document.getElementById('pop-lei'),tm=null,atual=null;
+function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function classe(l){return /^[IVXLC]+ ?[-–]/.test(l)?'inc':(/^[a-z]\)/.test(l)?'ali':'')}
+function alvos(ls,u){if(!u)return[];var partes=u.split(/\s*,\s*/),i=0,res=[];
+ partes.forEach(function(p){var re=p==='parágrafo único'?/^Parágrafo único/i:(p[0]==='§'?new RegExp('^§\\s*'+p.replace(/\D/g,'')+'\\s*º?\\b'):(/^[IVXLC]+$/.test(p)?new RegExp('^'+p+' ?[-–]'):new RegExp('^'+p+'\\)')));
+  for(var j=i;j<ls.length;j++){if(re.test(ls[j])){i=j;res=[j];return}}});return res}
+function jur(a){var d=(window.JURIS||{})[a.dataset.j];if(!d)return null;var h='<div class="tit">'+esc(d.t)+'</div>'+(d.s?'<div class="sub">'+esc(d.s)+'</div>':'');if(d.m)h+='<div class="resumo"><div class="rt">Em resumo</div><p><b>O que se discutia:</b> '+esc(d.m.q)+'</p><p><b>O que se decidiu:</b> '+esc(d.m.d)+'</p><p><b>Por quê:</b> '+esc(d.m.f)+'</p></div>';d.x.forEach(function(l){h+='<p>'+esc(l)+'</p>'});return h+'<div class="rod">'+esc(d.r)+' <a href="'+d.u+'" target="_blank" rel="noopener">Abrir no STF ↗</a></div>'}
+function mostrar(a){if(a.classList.contains('jur')){var hj=jur(a);if(!hj)return;atual=a;pop.innerHTML=hj;pop.style.display='block';posicionar(a);pop.scrollTop=0;return}
+ var d=(window.LEIS||{})[a.dataset.k];if(!d)return;atual=a;
+ var al=alvos(d.l,a.dataset.u),h='<div class="tit">'+esc(d.n)+'</div>';
+ d.l.forEach(function(l,i){h+='<p class="'+classe(l)+(al.indexOf(i)>=0?' alvo':'')+'">'+esc(l)+'</p>'});
+ h+='<div class="rod">Texto compilado do Planalto, sem trechos revogados. <a href="'+a.href+'" target="_blank" rel="noopener">Abrir no Planalto ↗</a></div>';
+ pop.innerHTML=h;pop.style.display='block';posicionar(a);
+ var t=pop.querySelector('.alvo');pop.scrollTop=t?t.offsetTop-40:0}
+function posicionar(a){
+ var r=a.getBoundingClientRect(),w=pop.offsetWidth,x=Math.max(8,Math.min(r.left+scrollX,scrollX+document.documentElement.clientWidth-w-8));
+ var y=r.bottom+scrollY+6;if(r.bottom+pop.offsetHeight>innerHeight&&r.top>pop.offsetHeight)y=r.top+scrollY-pop.offsetHeight-6;
+ pop.style.left=x+'px';pop.style.top=y+'px'}
+function fechar(){pop.style.display='none';atual=null}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){clearTimeout(tm);if(a!==atual)tm=setTimeout(function(){mostrar(a)},180)}
+ else if(e.target.closest&&e.target.closest('#pop-lei')){clearTimeout(tm)}
+ else if(atual){clearTimeout(tm);tm=setTimeout(fechar,300)}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){e.preventDefault();clearTimeout(tm);a===atual&&pop.style.display==='block'?fechar():mostrar(a)}
+ else if(!(e.target.closest&&e.target.closest('#pop-lei')))fechar()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
+})();
+</script></div><footer>Plano de estudos pessoal. Questões: enunciado do caderno oficial do Cebraspe, gabarito definitivo e comentário próprio; o código leva à questão no Qconcursos.</footer></body></html>

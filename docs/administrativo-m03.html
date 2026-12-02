@@ -1,0 +1,1709 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>M3
+– Administração indireta e terceiro setor – AGU</title>
+<style>
+:root{color-scheme:light;--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=intermediario]{color-scheme:dark;--bg:#2b3038;--fg:#e4e6eb;--mut:#b0b6c2;--ac:#f2b07a;--line:#434a55;--card:#353b45;--code:#3a414c;--enun:#a9cdf2;--enunbar:#4a6586;--nota:#8a93a1}
+:root[data-tema=escuro]{color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
+@media (prefers-color-scheme:dark){:root:not([data-tema]){color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}}
+.tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+.tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+.fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
+.passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
+.passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.passo a:hover{color:var(--ac)}
+.passo .prox{margin-left:auto;text-align:right}
+.tema{background:var(--card);margin-left:.4rem;padding:.15rem .4rem}
+.tema option{background:var(--card);color:var(--fg)}
+.controles{display:inline-flex;align-items:center;gap:.3rem}
+html{transition:font-size .3s ease}
+@media (prefers-reduced-motion:reduce){html{transition:none}}
+.barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
+header.site a.ativo{color:var(--ac);font-weight:600}
+header.site .marca{font-weight:700;margin-right:auto}
+.atualizado{max-width:1180px;margin:.6rem auto 0;padding:0 1.2rem;color:var(--mut);font-size:.85rem}
+.wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
+#TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
+#TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
+#TOC>ul{padding-left:0}
+#TOC a{color:var(--mut);text-decoration:none;display:block;padding:.15rem 0}
+#TOC a:hover{color:var(--ac)}
+main{min-width:0}
+h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 1rem}
+h2{font-size:1.4rem;margin-top:2.6rem;padding-top:.6rem;border-top:2px solid var(--line)}
+h3{font-size:1.15rem;margin-top:2.2rem;color:var(--ac)}
+a{color:var(--ac)}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--ac);background:var(--card);border-radius:0 6px 6px 0}
+blockquote p{margin:.2rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--code)}
+tbody tr:nth-child(even){background:var(--card)}
+code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+.enunciado{color:var(--enun);border-left:3px solid var(--enunbar);padding:.1rem 0 .1rem .9rem;margin:.8rem 0}
+.enunciado p{margin:.4rem 0}
+.gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
+.gabarito a{color:inherit}
+details.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+details.qlista>summary{cursor:pointer}
+details.qlista[open]>summary{margin-bottom:.6rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+div.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+div.qlista>.qprova{margin:-.4rem 0 .6rem;color:var(--mut);font-size:.9rem}
+div.qlista>.qtitulo{margin:.2rem 0 .6rem;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
+a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
+a.q::after{content:" ↗";font-size:.75em}
+li strong:first-child{color:var(--fg)}
+footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
+@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+
+a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
+#pop-lei .tit{font-weight:600;color:var(--ac);margin-bottom:.4rem}
+#pop-lei p{margin:.25rem 0}
+#pop-lei p.inc{padding-left:1rem}
+#pop-lei p.ali{padding-left:2rem}
+#pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}
+
+a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei .sub{color:var(--mut);font-size:.8rem;margin:-.25rem 0 .45rem}
+#pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
+#pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+#pop-lei .resumo p{margin:.3rem 0}
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+<nav id="TOC"><ul>
+<li><a href="#m3--administração-indireta-e-terceiro-setor"
+id="toc-m3--administração-indireta-e-terceiro-setor">M3 – Administração
+indireta e terceiro setor</a></li>
+</ul></nav><main><h1 id="m3--administração-indireta-e-terceiro-setor">M3
+– Administração indireta e terceiro setor</h1><nav class="passo"><a class="ant" href="administrativo-m02.html" title="Módulo anterior: M2 – Organização administrativa: órgãos, competência, hierarquia, desconcentração e descentralização">← Módulo anterior: M2 – Organização administrativa: órgãos, competência, hierarquia, desconcentração e descentralização</a><a class="prox" href="administrativo-m04.html" title="Próximo módulo: M4 – Atos administrativos">Próximo módulo: M4 – Atos administrativos →</a></nav>
+<p class="nota">Módulo do <a href="direito-administrativo.html">Plano de estudos –
+Direito Administrativo</a> (Advogado da União). Cronograma, incidência
+da banca e lista de módulos estão no plano.</p>
+<p class="nota">Convenções: <strong>CF</strong> = Constituição de 1988;
+<strong>SV</strong> = súmula vinculante; <strong>Súm.</strong> = súmula
+do STF; <strong>Tema</strong> = tese de repercussão geral do STF;
+<strong>DL 200</strong> = Decreto-Lei 200/1967. Para as questões: código
+do Qconcursos, ano e o tema cobrado em uma linha; as questões do caderno
+de Procurador Federal 2023 (mesmo edital e mesma banca) vêm
+identificadas pelo número no caderno. Cadernos originais e gabaritos
+oficiais definitivos baixados do Cebraspe ficam em <a
+href="provas.html">questoes/provas</a>.</p>
+<p><strong>Itens:</strong> 11 (autarquias; agências reguladoras e
+executivas; Lei 13.848/2019), 12 (fundações públicas; empresas públicas
+e sociedades de economia mista; Lei 13.303/2016), 14 (consórcios
+públicos), 15 (terceiro setor; Leis 13.019/2014, 9.790/1999 e
+9.637/1998).</p>
+<p><strong>Legislação:</strong> CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="XIX">art.
+37, XIX</a> e XX, e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art173" data-k="cf:173" data-u="§ 1º">art.
+173, § 1º</a>; DL 200,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+5º</a>; Lei 13.848/2019; Lei 13.303/2016, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art1" data-k="l13303:1" data-u="">1º</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art27" data-k="l13303:27" data-u="">27</a>;
+Lei 11.107/2005; Lei 9.637/1998 (OS); Lei 9.790/1999 (OSCIP); Lei
+13.019/2014 (MROSC).</p>
+<p><strong>Criação das entidades: CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="XIX">art.
+37, XIX</a> e XX</strong></p>
+<blockquote>
+<p>XIX - somente por lei específica poderá ser criada autarquia e
+autorizada a instituição de empresa pública, de sociedade de economia
+mista e de fundação, cabendo à lei complementar, neste último caso,
+definir as áreas de sua atuação;</p>
+<p>XX - depende de autorização legislativa, em cada caso, a criação de
+subsidiárias das entidades mencionadas no inciso anterior, assim como a
+participação de qualquer delas em empresa privada;</p>
+</blockquote>
+<p>A <strong>autarquia</strong> nasce da própria lei; as demais
+entidades têm a criação <strong>autorizada</strong> por lei e adquirem
+personalidade com o registro dos atos constitutivos. A <strong>fundação
+pública</strong> pode ser de direito público (fundação autárquica,
+criada por lei, com regime de autarquia) ou de direito privado
+(autorizada por lei); a lei complementar do inciso XIX define só as
+<strong>áreas de atuação</strong> das fundações. Para as subsidiárias, o
+STF admite <strong>autorização legislativa genérica</strong> na lei que
+criou a estatal (ADI 1.649) e decidiu que a <strong>alienação do
+controle</strong> acionário de estatais exige lei, mas a venda de
+subsidiárias e controladas não exige lei nem licitação, bastando
+procedimento competitivo (ADI 5.624 MC-Ref, 2019).</p>
+<p><strong>PF 2023, questão 19</strong> (Procurador Federal 2023,
+múltipla escolha)</p>
+<div class="enunciado">
+
+<p>Julgue os seguintes itens, concernentes às autarquias, fundações,
+empresas públicas e sociedades de economia mista.</p>
+<p>I Somente por lei específica poderá ser criada autarquia e autorizada
+a instituição de empresa pública, de sociedade de economia mista e de
+fundação, cabendo a decreto legislativo, neste último caso, a definição
+das áreas de sua atuação.</p>
+<p>II A criação de subsidiárias de autarquias, empresas públicas,
+sociedade de economia mista e fundação, bem como a participação de
+qualquer delas em empresa privada, independe de autorização
+legislativa.</p>
+<p>III É vedada a acumulação remunerada de cargos públicos, exceto,
+quando houver compatibilidade de horários, a de dois cargos de
+professor; a de um cargo de professor com outro técnico ou científico; a
+de dois cargos ou empregos privativos de profissionais de saúde, com
+profissões regulamentadas.</p>
+<p>IV A proibição da acumulação de cargos públicos estende-se a empregos
+e funções e abrange autarquias, fundações, empresas públicas, sociedades
+de economia mista, suas subsidiárias, e sociedades controladas, direta
+ou indiretamente, pelo poder público.</p>
+<p>V As pessoas jurídicas de direito público e as de direito privado
+prestadoras de serviços públicos responderão pelos danos que seus
+agentes, nessa qualidade, causarem a terceiros, assegurando-se o direito
+de regresso contra o responsável apenas nos casos de dolo.</p>
+<p>Estão certos apenas os itens</p>
+<p><strong>A</strong> I e II. <strong>B</strong> III e IV.
+<strong>C</strong> IV e V. <strong>D</strong> I, II e III.
+<strong>E</strong> III, IV e V.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: B (<a
+href="provas/agu-2023-procurador-federal-gabarito.html">gabarito
+definitivo</a>, <a
+href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> <strong>I errado</strong>: as áreas de
+atuação das fundações são definidas por <strong>lei
+complementar</strong>, e não por decreto legislativo
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="XIX">art.
+37, XIX</a>). <strong>II errado</strong>: a criação de subsidiárias e a
+participação em empresa privada <strong>dependem</strong> de autorização
+legislativa
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="XX">art.
+37, XX</a>), ainda que genérica. <strong>III certo</strong>:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="XVI">art.
+37, XVI</a>, <em>a</em> a <em>c</em>. <strong>IV certo</strong>:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="XVII">art.
+37, XVII</a>. <strong>V errado</strong>: o regresso contra o agente cabe
+nos casos de <strong>dolo ou culpa</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="§ 6º">art.
+37, § 6º</a>). A questão mistura organização administrativa com
+servidores e responsabilidade civil, como é comum nas provas de múltipla
+escolha do Cebraspe.</p>
+<p><strong>Autarquias e agências</strong></p>
+<p>Autarquia é pessoa jurídica <strong>de direito público</strong>,
+criada por lei, para atividades típicas de Estado, com gestão
+descentralizada (DL 200,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="I">art.
+5º, I</a>). Tem as prerrogativas da Fazenda Pública: bens públicos
+(impenhoráveis), imunidade recíproca
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art150" data-k="cf:150" data-u="§ 2º">art.
+150, § 2º</a>), prazos processuais diferenciados, execução por
+precatório, responsabilidade objetiva. Os conselhos de fiscalização
+profissional são autarquias (ADI 1.717), com exceção da OAB (ADI 3.026),
+e o STF admitiu o regime celetista para seus empregados (ADC 36 e ADI
+5.367, 2020).</p>
+<p><strong>Agências reguladoras</strong> são autarquias <strong>em
+regime especial</strong>: o "regime especial" é o conjunto de garantias
+de autonomia reforçada que a lei lhes dá.</p>
+<p><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art3" data-k="l13848:3" data-u="">Lei
+13.848/2019, art. 3º</a>, <em>caput</em></p>
+<blockquote>
+<p>Art. 3º A natureza especial conferida à agência reguladora é
+caracterizada pela ausência de tutela ou de subordinação hierárquica,
+pela autonomia funcional, decisória, administrativa e financeira e pela
+investidura a termo de seus dirigentes e estabilidade durante os
+mandatos, bem como pelas demais disposições constantes desta Lei ou de
+leis específicas voltadas à sua implementação.</p>
+</blockquote>
+<p>Pontos da Lei 13.848/2019 que caem: decisões
+<strong>colegiadas</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art7" data-k="l13848:7" data-u="">art.
+7º</a>); reuniões deliberativas <strong>públicas e gravadas</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+8º</a>); <strong>análise de impacto regulatório</strong> antes de atos
+normativos de interesse geral
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="">art.
+6º</a>); <strong>consulta pública</strong> obrigatória para minutas de
+atos normativos
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art9" data-k="cf:9" data-u="">art.
+9º</a>) e audiência pública facultativa
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="">art.
+10</a>); outros meios de participação definidos <strong>em regimento
+interno</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">art.
+11</a>); <strong>controle externo pelo Congresso com auxílio do
+TCU</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="">art.
+14</a>); <strong>plano estratégico</strong> e <strong>plano de gestão
+anual</strong> (arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art17" data-k="cf:17" data-u="">17</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art19" data-k="cf:19" data-u="">19</a>);
+um <strong>ouvidor</strong> por agência (arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="">22</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="">23</a>);
+articulação com os órgãos de defesa da concorrência e do consumidor
+(arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art25" data-k="cf:25" data-u="">25</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art33" data-k="cf:33" data-u="">33</a>).
+Pela Lei 9.986/2000 (alterada pela Lei 13.848), os dirigentes têm
+<strong>mandato de 5 anos, vedada a recondução</strong>, com nomeação
+pelo Presidente após aprovação do Senado e quarentena de 6 meses.</p>
+<p>A <strong>agência executiva</strong> não é uma nova entidade: é uma
+<strong>qualificação</strong> dada por <strong>decreto</strong> do
+Presidente à autarquia ou fundação que tenha plano estratégico de
+reestruturação e celebre <strong>contrato de gestão</strong> com o
+ministério supervisor (Lei 9.649/1998, arts. 51 e 52). O vínculo com o
+ministério é de <strong>vinculação</strong> (supervisão), e não de
+subordinação.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/825f9826-e7" target="_blank" rel="noopener">Q2134182</a></strong>
+(2023, questão 16, múltipla escolha)</p>
+<div class="enunciado">
+
+<p>Considerando o que dispõe a Lei n.º 13.848/2019, assinale a opção
+correta acerca da ouvidoria nas agências reguladoras.</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> Haverá, em cada agência reguladora, três
+ouvidores, que atuarão sem subordinação hierárquica e exercerão suas
+atribuições sem acumulação com outras funções.</p>
+</div>
+
+<p><strong>Errada.</strong> Há <strong>um</strong> ouvidor em cada
+agência
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="">art.
+22</a>, <em>caput</em>). O resto da frase (sem subordinação, sem
+acumulação) é texto da lei, o que torna a alternativa traiçoeira.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> O ouvidor terá mandato de dois anos.</p>
+</div>
+
+<p><strong>Errada.</strong> O mandato é de <strong>3 anos</strong>,
+vedada a recondução
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="§ 1º">art.
+23, § 1º</a>).</p>
+<div class="enunciado">
+
+<p><strong>C</strong> O ouvidor poderá ser exonerado ad nutum.</p>
+</div>
+
+<p><strong>Errada.</strong> Durante o mandato, o ouvidor só perde o
+cargo por <strong>renúncia, condenação judicial transitada em julgado ou
+condenação em PAD</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="§ 1º">art.
+23, § 1º</a>).</p>
+<div class="enunciado">
+
+<p><strong>D</strong> O processo administrativo contra o ouvidor somente
+poderá ser instaurado pelo dirigente máximo ou pelo órgão colegiado da
+agência.</p>
+</div>
+
+<p><strong>Errada.</strong> A instauração cabe ao <strong>titular do
+ministério</strong> a que a agência está vinculada, por iniciativa do
+ministro ou do ministro da CGU, em decorrência de representação do
+colegiado da agência
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="§ 3º">art.
+23, § 3º</a>). O colegiado só representa.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> Os relatórios do ouvidor deverão ser encaminhados
+ao conselho diretor ou à diretoria colegiada da agência reguladora, que
+poderá manifestar-se no prazo de vinte dias úteis.</p>
+</div>
+
+<p><strong>Correta.</strong> Art. 22, § 4º. Depois do prazo, o ouvidor
+encaminha o relatório ao ministério, às duas Casas do Congresso e ao
+TCU, e o divulga na internet (§ 6º); os relatórios não têm caráter
+impositivo (§ 5º).</p>
+<div class="gabarito">
+
+<p>Gabarito: E (<a
+href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>PF 2023, questão 32</strong> (Procurador Federal 2023,
+múltipla escolha)</p>
+<div class="enunciado">
+
+<p>No que se refere à gestão, à organização, ao processo decisório e ao
+controle social das agências reguladoras, assinale a opção correta.</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> A autonomia administrativa da agência reguladora é
+caracterizada, entre outras competências, pela possibilidade de
+solicitar diretamente ao ministério em cuja área de competência estiver
+enquadrada sua principal atividade a autorização para a realização de
+concursos públicos.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="§ 2º, I">art.
+3º, § 2º, I</a>, <em>a</em>, manda solicitar diretamente ao ministério
+responsável pela gestão de pessoal (na redação, "Ministério da
+Economia"), e não ao ministério setorial de vinculação. A autonomia
+consiste justamente em não depender do ministério supervisor.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> A natureza especial conferida à agência reguladora
+é caracterizada, entre outras disposições, pela ausência de tutela ou de
+subordinação hierárquica, pela autonomia funcional, decisória,
+administrativa e financeira e pela investidura a termo de seus
+dirigentes e estabilidade durante os mandatos.</p>
+</div>
+
+<p><strong>Correta.</strong> Texto do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+3º</a>, <em>caput</em>.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> As reuniões deliberativas do conselho diretor ou
+da diretoria colegiada da agência reguladora têm natureza reservada, por
+isso a sua gravação em meio eletrônico só poderá ser disponibilizada aos
+próprios membros do conselho na sede da agência e no respectivo sítio na
+Internet em até 15 dias úteis após o encerramento da reunião.</p>
+</div>
+
+<p><strong>Errada.</strong> As reuniões são <strong>públicas</strong> e
+gravadas, e a gravação fica à disposição dos
+<strong>interessados</strong> em até 15 dias úteis
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+8º</a>, <em>caput</em> e § 3º). O sigilo é exceção (§ 6º).</p>
+<div class="enunciado">
+
+<p><strong>D</strong> A agência reguladora poderá estabelecer, por meio
+de portaria, outros meios de participação de interessados em suas
+decisões, diretamente ou por meio de organizações e associações
+legalmente reconhecidas.</p>
+</div>
+
+<p><strong>Errada.</strong> O instrumento é o <strong>regimento
+interno</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">art.
+11</a>), e não portaria.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> O controle externo das agências reguladoras será
+exercido exclusivamente pelo Tribunal de Contas da União (TCU).</p>
+</div>
+
+<p><strong>Errada.</strong> O controle externo é do <strong>Congresso
+Nacional, com auxílio do TCU</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="">art.
+14</a>). "Exclusivamente" é o erro.</p>
+<div class="gabarito">
+
+<p>Gabarito: B (<a
+href="provas/agu-2023-procurador-federal-gabarito.html">gabarito
+definitivo</a>, <a
+href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/5a22336a-3f" target="_blank" rel="noopener">Q32861</a></strong>
+(2009, item 24, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Relativamente à administração indireta, julgue o item seguinte.</p>
+<p><strong>24</strong> As agências reguladoras são autarquias sob regime
+especial, as quais têm, regra geral, a função de regular e fiscalizar os
+assuntos relativos às suas respectivas áreas de atuação. Não se
+confundem os conceitos de agência reguladora e de agência executiva,
+caracterizando-se esta última como a autarquia ou fundação que celebra
+contrato de gestão com o órgão da administração direta a que se acha
+hierarquicamente subordinada, para melhoria da eficiência e redução de
+custos.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Quase tudo está certo: agência
+reguladora é autarquia em regime especial, com função de regular e
+fiscalizar, e agência executiva é a autarquia ou fundação qualificada
+que celebra contrato de gestão para melhorar a eficiência. O erro está
+em "<strong>hierarquicamente subordinada</strong>": entre a entidade da
+administração indireta e o ministério há <strong>vinculação</strong> e
+controle finalístico (supervisão ministerial), e nunca hierarquia. É a
+mesma confusão entre vinculação e subordinação do item de
+desconcentração em <a href="administrativo-m02.html">M2</a>.</p>
+<p><strong>Empresas estatais: Lei 13.303/2016</strong></p>
+<p>Lei 13.303/2016, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art3" data-k="l13303:3" data-u="">3º</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art4" data-k="l13303:4" data-u="">4º</a>,
+<em>caput</em></p>
+<blockquote>
+<p>Art. 3º Empresa pública é a entidade dotada de personalidade jurídica
+de direito privado, com criação autorizada por lei e com patrimônio
+próprio, cujo capital social é integralmente detido pela União, pelos
+Estados, pelo Distrito Federal ou pelos Municípios.</p>
+<p>Parágrafo único. Desde que a maioria do capital votante permaneça em
+propriedade da União, do Estado, do Distrito Federal ou do Município,
+será admitida, no capital da empresa pública, a participação de outras
+pessoas jurídicas de direito público interno, bem como de entidades da
+administração indireta da União, dos Estados, do Distrito Federal e dos
+Municípios.</p>
+<p>Art. 4º Sociedade de economia mista é a entidade dotada de
+personalidade jurídica de direito privado, com criação autorizada por
+lei, sob a forma de sociedade anônima, cujas ações com direito a voto
+pertençam em sua maioria à União, aos Estados, ao Distrito Federal, aos
+Municípios ou a entidade da administração indireta.</p>
+</blockquote>
+<p>Diferenças a decorar: <strong>capital</strong> (EP: 100% público,
+admitida a participação de outros entes e entidades da indireta; SEM:
+maioria do capital <strong>votante</strong> público, com capital
+privado); <strong>forma</strong> (EP: qualquer forma admitida; SEM:
+sempre <strong>S.A.</strong>); <strong>foro</strong> (EP federal:
+Justiça Federal,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art109" data-k="cf:109" data-u="I">art.
+109, I</a>; SEM federal: Justiça Estadual, Súm. 556 e 517 do STF).
+Ambas: regime de direito privado com derrogações (concurso, licitação
+pela própria Lei 13.303, controle do TCU, teto remuneratório se recebem
+recursos para custeio), <strong>não se sujeitam à falência</strong> (Lei
+11.101/2005, art. 2º, I). Governança: Conselho de Administração
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">art.
+18</a>), <strong>Comitê de Auditoria Estatutário</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+24</a>), requisitos e vedações para administradores
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art17" data-k="cf:17" data-u="">art.
+17</a>; o STF, na ADI 7.331, de 2024, validou as vedações de indicação
+de dirigentes partidários e ministros).</p>
+<p>Competências do Comitê de Auditoria Estatutário
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="§ 1º">art.
+24, § 1º</a>): opinar sobre a contratação e destituição de auditor
+independente; supervisionar os auditores independentes e as áreas de
+controle interno, auditoria interna e demonstrações financeiras;
+monitorar a qualidade dos controles internos; avaliar exposições de
+risco; avaliar as transações com partes relacionadas; elaborar relatório
+anual; avaliar parâmetros atuariais do fundo de pensão patrocinado.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8262b362-e7" target="_blank" rel="noopener">Q2134183</a></strong>
+(2023, questão 17, múltipla escolha)</p>
+<div class="enunciado">
+
+<p>De acordo com o disposto na Lei n.º 13.303/2016, compete ao comitê de
+auditoria estatutário das empresas estatais</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> discutir, aprovar e monitorar decisões que
+envolvam práticas de governança corporativa, relacionamento com partes
+interessadas, política de gestão de pessoas e código de conduta dos
+agentes.</p>
+</div>
+
+<p><strong>Errada.</strong> É competência do <strong>Conselho de
+Administração</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="I">art.
+18, I</a>).</p>
+<div class="enunciado">
+
+<p><strong>B</strong> preservar a independência do conselho de
+administração no exercício de suas funções.</p>
+</div>
+
+<p><strong>Errada.</strong> Não está entre as competências do comitê
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="§ 1º">art.
+24, § 1º</a>). O comitê é órgão <strong>auxiliar</strong> do Conselho de
+Administração, a quem se reporta diretamente
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+24</a>, <em>caput</em>).</p>
+<div class="enunciado">
+
+<p><strong>C</strong> opinar sobre a contratação e destituição de
+auditor independente.</p>
+</div>
+
+<p><strong>Correta.</strong> Art. 24, § 1º, I.</p>
+<div class="enunciado">
+
+<p><strong>D</strong> implementar e supervisionar os sistemas de gestão
+de riscos e de controle interno estabelecidos para a prevenção e
+mitigação dos principais riscos a que está exposta a empresa pública ou
+a sociedade de economia mista.</p>
+</div>
+
+<p><strong>Errada.</strong> Competência do <strong>Conselho de
+Administração</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="II">art.
+18, II</a>). O comitê <strong>avalia e monitora</strong> riscos
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="§ 1º, V">art.
+24, § 1º, V</a>), mas não implementa os sistemas.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> estabelecer política de porta-vozes com vistas a
+eliminar o risco de contradição entre informações de diversas áreas e as
+dos executivos da empresa pública ou da sociedade de economia mista.</p>
+</div>
+
+<p><strong>Errada.</strong> Também é do <strong>Conselho de
+Administração</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="III">art.
+18, III</a>). A questão usou os incisos do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">art.
+18</a> como distratores: memorize a lista curta do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">art.
+18</a> (governança, riscos, porta-vozes, avaliação de diretores) para
+separar do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+24</a>.</p>
+<div class="gabarito">
+
+<p>Gabarito: C (<a
+href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>PF 2023, questão 26</strong> (Procurador Federal 2023,
+múltipla escolha)</p>
+<div class="enunciado">
+
+<p>Assinale a opção correta no que se refere às características e
+constituição das empresas públicas e sociedades de economia mista,
+previstas na Lei n.º 13.303/2016.</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> Sociedade de economia mista é a entidade dotada de
+personalidade jurídica de direito privado, com criação autorizada por
+lei, sob a forma de sociedade anônima, cujas ações com direito a voto
+pertençam em sua maioria à União, aos estados, ao Distrito Federal, aos
+municípios ou a entidade da administração indireta.</p>
+</div>
+
+<p><strong>Correta.</strong> Texto do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">art.
+4º</a>, <em>caput</em>.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> Empresa pública é a entidade dotada de
+personalidade jurídica de direito público ou privado, com criação
+autorizada por lei e com patrimônio próprio e cujo capital social seja
+integralmente detido pela União, pelos estados, pelo Distrito Federal ou
+pelos municípios.</p>
+</div>
+
+<p><strong>Errada.</strong> A empresa pública tem personalidade
+<strong>de direito privado</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+3º</a>). "De direito público ou privado" é o erro.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> Aplicam-se às empresas públicas as regras
+previstas na Lei de Sociedade por Ações, ao passo que às sociedades de
+economia mista de capital fechado e às suas subsidiárias são aplicadas
+as normas da Comissão de Valores Mobiliários.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art7" data-k="cf:7" data-u="">art.
+7º</a> manda aplicar <strong>a todas</strong> (EP, SEM de capital
+fechado e subsidiárias) a Lei 6.404/1976 <strong>e</strong> as normas da
+CVM sobre escrituração e demonstrações financeiras. A alternativa separa
+o que a lei junta.</p>
+<div class="enunciado">
+
+<p><strong>D</strong> A maioria do capital votante da empresa pública
+deve permanecer em propriedade da União, do estado, do Distrito Federal
+ou do município, não se admitindo no capital a participação de outras
+pessoas jurídicas de direito público interno.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="parágrafo único">art.
+3º, parágrafo único</a>, <strong>admite</strong> a participação de
+outras pessoas de direito público interno e de entidades da indireta,
+desde que a maioria do capital votante fique com o ente controlador.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> A criação de subsidiárias de empresa pública e de
+sociedade de economia mista depende de autorização legislativa, mas é
+livre a participação de qualquer delas em empresa privada, cujo objeto
+social deve estar relacionado ao da investidora.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="§ 2º">art.
+2º, § 2º</a>, exige autorização legislativa <strong>também</strong> para
+a participação em empresa privada (salvo as exceções do § 3º, como
+operações de tesouraria).</p>
+<div class="gabarito">
+
+<p>Gabarito: A (<a
+href="provas/agu-2023-procurador-federal-gabarito.html">gabarito
+definitivo</a>, <a
+href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/873f2a0f-dc" target="_blank" rel="noopener">Q248536</a></strong>
+(2012, item 5, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Julgue os itens que se seguem, a respeito da administração indireta e
+do terceiro setor.</p>
+<p><strong>5</strong> As empresas públicas e as sociedades de economia
+mista não se sujeitam à falência e, ao contrário destas, aquelas podem
+obter do Estado imunidade tributária e de impostos sobre patrimônio,
+renda e serviços vinculados às suas finalidades essenciais ou delas
+decorrentes.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A primeira parte está certa (Lei
+11.101/2005, art. 2º, I, exclui ambas da falência). O erro é a distinção
+na imunidade: a imunidade recíproca não depende de a estatal ser empresa
+pública ou sociedade de economia mista, e sim da
+<strong>atividade</strong>. O STF estende a imunidade do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art150" data-k="cf:150" data-u="VI">art.
+150, VI</a>, <em>a</em>, às estatais <strong>prestadoras de serviço
+público</strong> em regime de exclusividade ou não concorrencial, sejam
+EP (ECT, Infraero) ou SEM (Companhia Docas, RE 253.472). E nega a
+imunidade a quem explora atividade econômica em concorrência ou tem
+capital aberto com distribuição de lucros a particulares (<strong>Tema
+508</strong>, RE 600.867, Sabesp). Para a imunidade, a forma societária
+é irrelevante.</p>
+<p><strong>Fundações públicas</strong></p>
+<p>A fundação pública é patrimônio personalizado afetado a um fim
+social. Se de <strong>direito público</strong> (fundação autárquica),
+segue o regime das autarquias: criada por lei, bens públicos, servidores
+estatutários. Se de <strong>direito privado</strong>, tem a criação
+autorizada por lei e personalidade adquirida com o registro (DL 200,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="§ 3º">art.
+5º, § 3º</a>), regime híbrido. O STF fixou que a fundação pública com
+personalidade de direito privado pode ter regime celetista para seus
+empregados, desde que não exerça atividade estatal típica (<strong>Tema
+545</strong>, RE 716.378, 2019).</p>
+<p><strong>Consórcios públicos (Lei 11.107/2005)</strong></p>
+<p><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art6" data-k="l11107:6" data-u="">Lei
+11.107/2005, art. 6º</a></p>
+<blockquote>
+<p>Art. 6º O consórcio público adquirirá personalidade jurídica:</p>
+<p>I – de direito público, no caso de constituir associação pública,
+mediante a vigência das leis de ratificação do protocolo de
+intenções;</p>
+<p>II – de direito privado, mediante o atendimento dos requisitos da
+legislação civil.</p>
+<p>§ 1º O consórcio público com personalidade jurídica de direito
+público integra a administração indireta de todos os entes da Federação
+consorciados.</p>
+<p>§ 2º O consórcio público, com personalidade jurídica de direito
+público ou privado, observará as normas de direito público no que
+concerne à realização de licitação, à celebração de contratos, à
+prestação de contas e à admissão de pessoal, que será regido pela
+Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº
+5.452, de 1º de maio de 1943.</p>
+</blockquote>
+<p>O roteiro de constituição: <strong>protocolo de intenções</strong>
+(cláusulas necessárias no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">art.
+4º</a>; <strong>publicado na imprensa oficial</strong>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="§ 5º">art.
+4º, § 5º</a>) → <strong>ratificação por lei</strong> de cada ente
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+5º</a>; dispensada para o ente que já disciplinou por lei sua
+participação, § 4º) → <strong>contrato de consórcio</strong>. Recursos
+dos entes entram por <strong>contrato de rateio</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+8º</a>); obrigações de prestação de serviço entre entes, por
+<strong>contrato de programa</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art13" data-k="cf:13" data-u="">art.
+13</a>). A <strong>União só participa</strong> se também participarem
+todos os estados em cujos territórios estejam os municípios consorciados
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="§ 2º">art.
+1º, § 2º</a>). Os consórcios de saúde obedecem às normas do SUS
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="§ 3º">art.
+1º, § 3º</a>). A União pode celebrar <strong>convênios</strong> com
+consórcios
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="">art.
+14</a>), e a regularidade exigida é a do próprio consórcio. A Lei
+14.026/2020 vedou novos contratos de programa para saneamento (art. 13,
+§ 8º).</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/498b6efe-3f" target="_blank" rel="noopener">Q32852</a></strong>
+(2009, item 15, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Relativamente aos consórcios públicos, julgue o item seguinte.</p>
+<p><strong>15</strong> No caso de constituir associação pública, o
+consórcio público adquirirá personalidade jurídica de direito público,
+mediante a vigência das leis de ratificação do protocolo de intenções.
+Nesse caso, a associação pública integrará a administração indireta de
+todos os entes da Federação consorciados. A União somente participará de
+consórcios públicos de que também façam parte todos os estados em cujos
+territórios estejam situados os municípios consorciados.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo: reúne o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="I">art.
+6º, I</a> e § 1º, e o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art1" data-k="l11107:1" data-u="§ 2º">art.
+1º, § 2º</a>, da Lei 11.107/2005. Três dados para não errar: a
+personalidade de direito público surge com a <strong>vigência das leis
+de ratificação</strong> (e não com a assinatura do contrato ou com
+registro); a associação pública integra a indireta de
+<strong>todos</strong> os consorciados (por isso é chamada de autarquia
+interfederativa ou multifederada); e a União não pode se consorciar
+diretamente com municípios sem o estado respectivo.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8933c682-dc" target="_blank" rel="noopener">Q248538</a></strong>
+(2012, item 7, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Julgue os itens que se seguem, a respeito da administração indireta e
+do terceiro setor.</p>
+<p><strong>7</strong> O consórcio público com personalidade jurídica de
+direito público integra a administração indireta dos entes da Federação
+consorciados.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo, é o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="§ 1º">art.
+6º, § 1º</a>. Atenção ao consórcio de <strong>direito privado</strong>:
+a lei não diz que integra a administração indireta, e a doutrina diverge
+(a maioria entende que integra, por ser criado pelos entes para
+atividade administrativa). Num item, se a banca disser que o consórcio
+de direito privado "não se submete a normas de direito público", está
+errado: o § 2º manda observar as normas de licitação, contratos,
+prestação de contas e admissão de pessoal (regime da
+<strong>CLT</strong>, para ambos).</p>
+<p><strong>PF 2023, questão 21</strong> (Procurador Federal 2023,
+múltipla escolha)</p>
+<div class="enunciado">
+
+<p>Assinale a opção correta com base na Lei n.º 11.107/2005, que
+estabelece as normas gerais de contratação de consórcios públicos.</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> Para a celebração do contrato de consórcio
+público, o protocolo de intenções deve ser ratificado por decreto
+legislativo.</p>
+</div>
+
+<p><strong>Errada.</strong> A ratificação é <strong>mediante
+lei</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+5º</a>, <em>caput</em>).</p>
+<div class="enunciado">
+
+<p><strong>B</strong> A referida lei não autoriza a celebração de
+convênios entre a União e os consórcios públicos com o objetivo de
+viabilizar a descentralização e a prestação de políticas públicas.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="">art.
+14</a> autoriza expressamente esses convênios.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> O consórcio público com personalidade jurídica de
+direito público não integra a administração indireta dos entes da
+Federação consorciados.</p>
+</div>
+
+<p><strong>Errada.</strong> Integra a de <strong>todos</strong> os
+consorciados
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="§ 1º">art.
+6º, § 1º</a>).</p>
+<div class="enunciado">
+
+<p><strong>D</strong> Os consórcios públicos na área de saúde deverão
+obedecer aos princípios, diretrizes e normas que regulam o Sistema Único
+de Saúde (SUS).</p>
+</div>
+
+<p><strong>Correta.</strong> Art. 1º, § 3º.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> O consórcio público será constituído por contrato
+cuja celebração dependerá da prévia subscrição de protocolo de
+intenções, dispensando-se a publicação deste na imprensa oficial.</p>
+</div>
+
+<p><strong>Errada.</strong> A primeira parte é o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+3º</a>, mas o protocolo <strong>deve ser publicado</strong> na imprensa
+oficial
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="§ 5º">art.
+4º, § 5º</a>).</p>
+<div class="gabarito">
+
+<p>Gabarito: D (<a
+href="provas/agu-2023-procurador-federal-gabarito.html">gabarito
+definitivo</a>, <a
+href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Terceiro setor</strong></p>
+<p>Entidades privadas, sem fins lucrativos, que prestam atividades de
+interesse público e recebem fomento estatal (paraestatais, entes de
+cooperação):</p>
+<ul>
+<li><strong>Serviços sociais autônomos</strong> (Sistema S: SESI, SENAI,
+SESC, SENAC etc.): pessoas de direito privado criadas por
+<strong>autorização legal</strong>, mantidas por contribuições
+parafiscais; prestam atividade privada de interesse público (serviço
+social não exclusivo do Estado), e <strong>não</strong> serviço público
+delegado. Não precisam de concurso (o STF dispensou: <strong>Tema
+569</strong>, RE 789.874) nem seguem a lei geral de licitações (têm
+regulamentos próprios), mas prestam contas ao <strong>TCU</strong> (ver
+<a href="administrativo-m10.html">M10</a>).</li>
+<li><strong>Organizações sociais (OS, Lei 9.637/1998)</strong>:
+qualificação <strong>discricionária</strong> do Executivo, vínculo por
+<strong>contrato de gestão</strong>; áreas de ensino, pesquisa,
+desenvolvimento tecnológico, meio ambiente, cultura e saúde. Podem
+receber bens, recursos e servidores cedidos; contratação por dispensa (o
+STF validou o modelo na <strong>ADI 1.923</strong>, exigindo
+procedimento objetivo e impessoal na qualificação, na seleção e nas
+contratações).</li>
+<li><strong>OSCIP (Lei 9.790/1999)</strong>: qualificação
+<strong>vinculada</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9790.htm#art1" data-k="l9790:1" data-u="§ 2º">art.
+1º, § 2º</a>), pelo Ministério da Justiça, para entidades com pelo menos
+<strong>3 anos</strong> de funcionamento; vínculo por <strong>termo de
+parceria</strong>. O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="">art.
+2º</a> lista quem <strong>não</strong> pode se qualificar: sociedades
+comerciais, sindicatos, instituições religiosas, partidos, entidades de
+benefício mútuo, planos de saúde, hospitais e escolas privadas não
+gratuitos, <strong>OS</strong>, <strong>cooperativas</strong>, fundações
+públicas, entre outros.</li>
+<li><strong>Organizações da sociedade civil (OSC, Lei 13.019/2014,
+MROSC)</strong>: parcerias por <strong>termo de colaboração</strong>
+(proposta da Administração), <strong>termo de fomento</strong> (proposta
+da OSC) ou <strong>acordo de cooperação</strong> (sem transferência de
+recursos), em regra precedidas de <strong>chamamento público</strong>.
+As cooperativas sociais e as que atuam em programas de combate à pobreza
+podem ser OSC
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="I">art.
+2º, I</a>, <em>c</em>).</li>
+<li><strong>Entidades de apoio</strong>: fundações, associações ou
+cooperativas privadas que atuam junto a universidades e hospitais
+públicos, em regra por convênio (Lei 8.958/1994 para as fundações de
+apoio às instituições federais de ensino).</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8847f906-dc" target="_blank" rel="noopener">Q248537</a></strong>
+(2012, item 6, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Julgue os itens que se seguem, a respeito da administração indireta e
+do terceiro setor.</p>
+<p><strong>6</strong> Para que sociedades comerciais e cooperativas
+obtenham a qualificação de organizações da sociedade civil de interesse
+público, é preciso que elas não possuam fins lucrativos e que tenham em
+seus objetivos sociais a finalidade de promoção da assistência
+social.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> <strong>Sociedades comerciais e
+cooperativas não podem</strong> ser qualificadas como OSCIP, ainda que
+se dediquem às atividades da lei
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9790.htm#art2" data-k="l9790:2" data-u="I">Lei
+9.790/1999, art. 2º, I</a> e X). Além disso, a assistência social é
+apenas <strong>uma</strong> das finalidades admitidas no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+3º</a> (que inclui cultura, educação, saúde, meio ambiente,
+voluntariado, combate à pobreza, direitos humanos, entre outras); não é
+requisito obrigatório. O item erra no sujeito e no requisito.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/58e5cf7a-3f" target="_blank" rel="noopener">Q32860</a></strong>
+(2009, item 23, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Acerca do denominado terceiro setor, julgue o item que se segue.</p>
+<p><strong>23</strong> As entidades de apoio são pessoas jurídicas de
+direito privado sem fins lucrativos, que podem ser instituídas sob a
+forma de fundação, associação ou cooperativa, tendo por objeto a
+prestação, em caráter privado, de serviços sociais não exclusivos do
+Estado. Tais entidades mantêm vínculo jurídico com a administração
+pública direta ou indireta, em regra, por meio de convênio. Por sua vez,
+os serviços sociais autônomos são entes paraestatais, de cooperação com
+o poder público, prestando serviço público delegado pelo Estado.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> As duas primeiras frases são a definição
+de entidades de apoio de Maria Sylvia Di Pietro, e estão certas. O erro
+está na última: os serviços sociais autônomos são de fato paraestatais e
+entes de cooperação, mas <strong>não prestam serviço público
+delegado</strong>. Exercem atividade privada de interesse público, que o
+Estado <strong>fomenta</strong> (com as contribuições do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art240" data-k="cf:240" data-u="">art.
+240</a> da CF), sem transferir-lhes a titularidade ou a execução de
+serviço público. "Serviço público delegado" descreve concessionárias e
+permissionárias.</p>
+<p><strong>Súmulas e teses:</strong></p>
+<p><strong>Súm. 556 do STF</strong> (competência da Justiça comum para
+causas de sociedade de economia mista) e <strong>Súm. 517</strong> (SEM
+federal só vai à Justiça Federal se a União intervier). <strong>Tema
+508</strong> (RE 600.867): SEM com ações em bolsa e lucro distribuído
+não tem imunidade recíproca. <strong>Tema 545</strong> (RE 716.378):
+regime celetista em fundação pública de direito privado. <strong>Tema
+569</strong> (RE 789.874): serviços sociais autônomos não precisam de
+concurso. <strong>ADI 1.923</strong> (OS). <strong>ADI 1.649</strong> e
+<strong>ADI 5.624</strong> (subsidiárias e alienação de controle).
+<strong>ADI 1.717</strong> e <strong>ADC 36</strong> (conselhos
+profissionais). <strong>ADI 7.331</strong> (2024, vedações da Lei 13.303
+para dirigentes de estatais).</p>
+<p><strong>Questões</strong> (enunciado oficial e comentário junto aos
+tópicos acima):</p>
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/825f9826-e7" target="_blank" rel="noopener">Q2134182</a> (2023) – ouvidor das agências reguladoras (Lei 13.848/2019).</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<div class="enunciado">
+
+<p>Considerando o que dispõe a Lei n.º 13.848/2019, assinale a opção
+correta acerca da ouvidoria nas agências reguladoras.</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> Haverá, em cada agência reguladora, três
+ouvidores, que atuarão sem subordinação hierárquica e exercerão suas
+atribuições sem acumulação com outras funções.</p>
+</div>
+
+<p><strong>Errada.</strong> Há <strong>um</strong> ouvidor em cada
+agência
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="">art.
+22</a>, <em>caput</em>). O resto da frase (sem subordinação, sem
+acumulação) é texto da lei, o que torna a alternativa traiçoeira.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> O ouvidor terá mandato de dois anos.</p>
+</div>
+
+<p><strong>Errada.</strong> O mandato é de <strong>3 anos</strong>,
+vedada a recondução
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="§ 1º">art.
+23, § 1º</a>).</p>
+<div class="enunciado">
+
+<p><strong>C</strong> O ouvidor poderá ser exonerado ad nutum.</p>
+</div>
+
+<p><strong>Errada.</strong> Durante o mandato, o ouvidor só perde o
+cargo por <strong>renúncia, condenação judicial transitada em julgado ou
+condenação em PAD</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="§ 1º">art.
+23, § 1º</a>).</p>
+<div class="enunciado">
+
+<p><strong>D</strong> O processo administrativo contra o ouvidor somente
+poderá ser instaurado pelo dirigente máximo ou pelo órgão colegiado da
+agência.</p>
+</div>
+
+<p><strong>Errada.</strong> A instauração cabe ao <strong>titular do
+ministério</strong> a que a agência está vinculada, por iniciativa do
+ministro ou do ministro da CGU, em decorrência de representação do
+colegiado da agência
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="§ 3º">art.
+23, § 3º</a>). O colegiado só representa.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> Os relatórios do ouvidor deverão ser encaminhados
+ao conselho diretor ou à diretoria colegiada da agência reguladora, que
+poderá manifestar-se no prazo de vinte dias úteis.</p>
+</div>
+
+<p><strong>Correta.</strong> Art. 22, § 4º. Depois do prazo, o ouvidor
+encaminha o relatório ao ministério, às duas Casas do Congresso e ao
+TCU, e o divulga na internet (§ 6º); os relatórios não têm caráter
+impositivo (§ 5º).</p>
+<div class="gabarito">
+
+<p>Gabarito: E (<a
+href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
+</div>
+
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8262b362-e7" target="_blank" rel="noopener">Q2134183</a> (2023) – comitê de auditoria estatutário (Lei 13.303/2016).</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<div class="enunciado">
+
+<p>De acordo com o disposto na Lei n.º 13.303/2016, compete ao comitê de
+auditoria estatutário das empresas estatais</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> discutir, aprovar e monitorar decisões que
+envolvam práticas de governança corporativa, relacionamento com partes
+interessadas, política de gestão de pessoas e código de conduta dos
+agentes.</p>
+</div>
+
+<p><strong>Errada.</strong> É competência do <strong>Conselho de
+Administração</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="I">art.
+18, I</a>).</p>
+<div class="enunciado">
+
+<p><strong>B</strong> preservar a independência do conselho de
+administração no exercício de suas funções.</p>
+</div>
+
+<p><strong>Errada.</strong> Não está entre as competências do comitê
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="§ 1º">art.
+24, § 1º</a>). O comitê é órgão <strong>auxiliar</strong> do Conselho de
+Administração, a quem se reporta diretamente
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+24</a>, <em>caput</em>).</p>
+<div class="enunciado">
+
+<p><strong>C</strong> opinar sobre a contratação e destituição de
+auditor independente.</p>
+</div>
+
+<p><strong>Correta.</strong> Art. 24, § 1º, I.</p>
+<div class="enunciado">
+
+<p><strong>D</strong> implementar e supervisionar os sistemas de gestão
+de riscos e de controle interno estabelecidos para a prevenção e
+mitigação dos principais riscos a que está exposta a empresa pública ou
+a sociedade de economia mista.</p>
+</div>
+
+<p><strong>Errada.</strong> Competência do <strong>Conselho de
+Administração</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="II">art.
+18, II</a>). O comitê <strong>avalia e monitora</strong> riscos
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="§ 1º, V">art.
+24, § 1º, V</a>), mas não implementa os sistemas.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> estabelecer política de porta-vozes com vistas a
+eliminar o risco de contradição entre informações de diversas áreas e as
+dos executivos da empresa pública ou da sociedade de economia mista.</p>
+</div>
+
+<p><strong>Errada.</strong> Também é do <strong>Conselho de
+Administração</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="III">art.
+18, III</a>). A questão usou os incisos do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">art.
+18</a> como distratores: memorize a lista curta do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">art.
+18</a> (governança, riscos, porta-vozes, avaliação de diretores) para
+separar do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+24</a>.</p>
+<div class="gabarito">
+
+<p>Gabarito: C (<a
+href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
+</div>
+
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/873f2a0f-dc" target="_blank" rel="noopener">Q248536</a> (2012) – falência e imunidade das estatais.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<div class="enunciado">
+
+<p>Julgue os itens que se seguem, a respeito da administração indireta e
+do terceiro setor.</p>
+<p><strong>5</strong> As empresas públicas e as sociedades de economia
+mista não se sujeitam à falência e, ao contrário destas, aquelas podem
+obter do Estado imunidade tributária e de impostos sobre patrimônio,
+renda e serviços vinculados às suas finalidades essenciais ou delas
+decorrentes.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A primeira parte está certa (Lei
+11.101/2005, art. 2º, I, exclui ambas da falência). O erro é a distinção
+na imunidade: a imunidade recíproca não depende de a estatal ser empresa
+pública ou sociedade de economia mista, e sim da
+<strong>atividade</strong>. O STF estende a imunidade do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art150" data-k="cf:150" data-u="VI">art.
+150, VI</a>, <em>a</em>, às estatais <strong>prestadoras de serviço
+público</strong> em regime de exclusividade ou não concorrencial, sejam
+EP (ECT, Infraero) ou SEM (Companhia Docas, RE 253.472). E nega a
+imunidade a quem explora atividade econômica em concorrência ou tem
+capital aberto com distribuição de lucros a particulares (<strong>Tema
+508</strong>, RE 600.867, Sabesp). Para a imunidade, a forma societária
+é irrelevante.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8847f906-dc" target="_blank" rel="noopener">Q248537</a> (2012) – OSCIP: sociedades comerciais e cooperativas.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<div class="enunciado">
+
+<p>Julgue os itens que se seguem, a respeito da administração indireta e
+do terceiro setor.</p>
+<p><strong>6</strong> Para que sociedades comerciais e cooperativas
+obtenham a qualificação de organizações da sociedade civil de interesse
+público, é preciso que elas não possuam fins lucrativos e que tenham em
+seus objetivos sociais a finalidade de promoção da assistência
+social.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> <strong>Sociedades comerciais e
+cooperativas não podem</strong> ser qualificadas como OSCIP, ainda que
+se dediquem às atividades da lei
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9790.htm#art2" data-k="l9790:2" data-u="I">Lei
+9.790/1999, art. 2º, I</a> e X). Além disso, a assistência social é
+apenas <strong>uma</strong> das finalidades admitidas no
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+3º</a> (que inclui cultura, educação, saúde, meio ambiente,
+voluntariado, combate à pobreza, direitos humanos, entre outras); não é
+requisito obrigatório. O item erra no sujeito e no requisito.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8933c682-dc" target="_blank" rel="noopener">Q248538</a> (2012) – consórcio público de direito público na administração indireta.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<div class="enunciado">
+
+<p>Julgue os itens que se seguem, a respeito da administração indireta e
+do terceiro setor.</p>
+<p><strong>7</strong> O consórcio público com personalidade jurídica de
+direito público integra a administração indireta dos entes da Federação
+consorciados.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo, é o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="§ 1º">art.
+6º, § 1º</a>. Atenção ao consórcio de <strong>direito privado</strong>:
+a lei não diz que integra a administração indireta, e a doutrina diverge
+(a maioria entende que integra, por ser criado pelos entes para
+atividade administrativa). Num item, se a banca disser que o consórcio
+de direito privado "não se submete a normas de direito público", está
+errado: o § 2º manda observar as normas de licitação, contratos,
+prestação de contas e admissão de pessoal (regime da
+<strong>CLT</strong>, para ambos).</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/498b6efe-3f" target="_blank" rel="noopener">Q32852</a> (2009) – consórcio: personalidade, administração indireta e participação da União.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<div class="enunciado">
+
+<p>Relativamente aos consórcios públicos, julgue o item seguinte.</p>
+<p><strong>15</strong> No caso de constituir associação pública, o
+consórcio público adquirirá personalidade jurídica de direito público,
+mediante a vigência das leis de ratificação do protocolo de intenções.
+Nesse caso, a associação pública integrará a administração indireta de
+todos os entes da Federação consorciados. A União somente participará de
+consórcios públicos de que também façam parte todos os estados em cujos
+territórios estejam situados os municípios consorciados.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo: reúne o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="I">art.
+6º, I</a> e § 1º, e o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art1" data-k="l11107:1" data-u="§ 2º">art.
+1º, § 2º</a>, da Lei 11.107/2005. Três dados para não errar: a
+personalidade de direito público surge com a <strong>vigência das leis
+de ratificação</strong> (e não com a assinatura do contrato ou com
+registro); a associação pública integra a indireta de
+<strong>todos</strong> os consorciados (por isso é chamada de autarquia
+interfederativa ou multifederada); e a União não pode se consorciar
+diretamente com municípios sem o estado respectivo.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/58e5cf7a-3f" target="_blank" rel="noopener">Q32860</a> (2009) – entidades de apoio e serviços sociais autônomos.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<div class="enunciado">
+
+<p>Acerca do denominado terceiro setor, julgue o item que se segue.</p>
+<p><strong>23</strong> As entidades de apoio são pessoas jurídicas de
+direito privado sem fins lucrativos, que podem ser instituídas sob a
+forma de fundação, associação ou cooperativa, tendo por objeto a
+prestação, em caráter privado, de serviços sociais não exclusivos do
+Estado. Tais entidades mantêm vínculo jurídico com a administração
+pública direta ou indireta, em regra, por meio de convênio. Por sua vez,
+os serviços sociais autônomos são entes paraestatais, de cooperação com
+o poder público, prestando serviço público delegado pelo Estado.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> As duas primeiras frases são a definição
+de entidades de apoio de Maria Sylvia Di Pietro, e estão certas. O erro
+está na última: os serviços sociais autônomos são de fato paraestatais e
+entes de cooperação, mas <strong>não prestam serviço público
+delegado</strong>. Exercem atividade privada de interesse público, que o
+Estado <strong>fomenta</strong> (com as contribuições do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art240" data-k="cf:240" data-u="">art.
+240</a> da CF), sem transferir-lhes a titularidade ou a execução de
+serviço público. "Serviço público delegado" descreve concessionárias e
+permissionárias.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/5a22336a-3f" target="_blank" rel="noopener">Q32861</a> (2009) – agência executiva e "subordinação hierárquica".</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<div class="enunciado">
+
+<p>Relativamente à administração indireta, julgue o item seguinte.</p>
+<p><strong>24</strong> As agências reguladoras são autarquias sob regime
+especial, as quais têm, regra geral, a função de regular e fiscalizar os
+assuntos relativos às suas respectivas áreas de atuação. Não se
+confundem os conceitos de agência reguladora e de agência executiva,
+caracterizando-se esta última como a autarquia ou fundação que celebra
+contrato de gestão com o órgão da administração direta a que se acha
+hierarquicamente subordinada, para melhoria da eficiência e redução de
+custos.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Quase tudo está certo: agência
+reguladora é autarquia em regime especial, com função de regular e
+fiscalizar, e agência executiva é a autarquia ou fundação qualificada
+que celebra contrato de gestão para melhorar a eficiência. O erro está
+em "<strong>hierarquicamente subordinada</strong>": entre a entidade da
+administração indireta e o ministério há <strong>vinculação</strong> e
+controle finalístico (supervisão ministerial), e nunca hierarquia. É a
+mesma confusão entre vinculação e subordinação do item de
+desconcentração em <a href="administrativo-m02.html">M2</a>.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo">PF 2023, questão 19 – criação de entidades, acumulação e responsabilidade. <strong>Gabarito: B</strong></p>
+<p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<div class="enunciado">
+
+<p>Julgue os seguintes itens, concernentes às autarquias, fundações,
+empresas públicas e sociedades de economia mista.</p>
+<p>I Somente por lei específica poderá ser criada autarquia e autorizada
+a instituição de empresa pública, de sociedade de economia mista e de
+fundação, cabendo a decreto legislativo, neste último caso, a definição
+das áreas de sua atuação.</p>
+<p>II A criação de subsidiárias de autarquias, empresas públicas,
+sociedade de economia mista e fundação, bem como a participação de
+qualquer delas em empresa privada, independe de autorização
+legislativa.</p>
+<p>III É vedada a acumulação remunerada de cargos públicos, exceto,
+quando houver compatibilidade de horários, a de dois cargos de
+professor; a de um cargo de professor com outro técnico ou científico; a
+de dois cargos ou empregos privativos de profissionais de saúde, com
+profissões regulamentadas.</p>
+<p>IV A proibição da acumulação de cargos públicos estende-se a empregos
+e funções e abrange autarquias, fundações, empresas públicas, sociedades
+de economia mista, suas subsidiárias, e sociedades controladas, direta
+ou indiretamente, pelo poder público.</p>
+<p>V As pessoas jurídicas de direito público e as de direito privado
+prestadoras de serviços públicos responderão pelos danos que seus
+agentes, nessa qualidade, causarem a terceiros, assegurando-se o direito
+de regresso contra o responsável apenas nos casos de dolo.</p>
+<p>Estão certos apenas os itens</p>
+<p><strong>A</strong> I e II. <strong>B</strong> III e IV.
+<strong>C</strong> IV e V. <strong>D</strong> I, II e III.
+<strong>E</strong> III, IV e V.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: B (<a
+href="provas/agu-2023-procurador-federal-gabarito.html">gabarito
+definitivo</a>, <a
+href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> <strong>I errado</strong>: as áreas de
+atuação das fundações são definidas por <strong>lei
+complementar</strong>, e não por decreto legislativo
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="XIX">art.
+37, XIX</a>). <strong>II errado</strong>: a criação de subsidiárias e a
+participação em empresa privada <strong>dependem</strong> de autorização
+legislativa
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="XX">art.
+37, XX</a>), ainda que genérica. <strong>III certo</strong>:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="XVI">art.
+37, XVI</a>, <em>a</em> a <em>c</em>. <strong>IV certo</strong>:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="XVII">art.
+37, XVII</a>. <strong>V errado</strong>: o regresso contra o agente cabe
+nos casos de <strong>dolo ou culpa</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="§ 6º">art.
+37, § 6º</a>). A questão mistura organização administrativa com
+servidores e responsabilidade civil, como é comum nas provas de múltipla
+escolha do Cebraspe.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo">PF 2023, questão 21 – consórcios públicos (Lei 11.107/2005). <strong>Gabarito: D</strong></p>
+<p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<div class="enunciado">
+
+<p>Assinale a opção correta com base na Lei n.º 11.107/2005, que
+estabelece as normas gerais de contratação de consórcios públicos.</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> Para a celebração do contrato de consórcio
+público, o protocolo de intenções deve ser ratificado por decreto
+legislativo.</p>
+</div>
+
+<p><strong>Errada.</strong> A ratificação é <strong>mediante
+lei</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+5º</a>, <em>caput</em>).</p>
+<div class="enunciado">
+
+<p><strong>B</strong> A referida lei não autoriza a celebração de
+convênios entre a União e os consórcios públicos com o objetivo de
+viabilizar a descentralização e a prestação de políticas públicas.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="">art.
+14</a> autoriza expressamente esses convênios.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> O consórcio público com personalidade jurídica de
+direito público não integra a administração indireta dos entes da
+Federação consorciados.</p>
+</div>
+
+<p><strong>Errada.</strong> Integra a de <strong>todos</strong> os
+consorciados
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="§ 1º">art.
+6º, § 1º</a>).</p>
+<div class="enunciado">
+
+<p><strong>D</strong> Os consórcios públicos na área de saúde deverão
+obedecer aos princípios, diretrizes e normas que regulam o Sistema Único
+de Saúde (SUS).</p>
+</div>
+
+<p><strong>Correta.</strong> Art. 1º, § 3º.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> O consórcio público será constituído por contrato
+cuja celebração dependerá da prévia subscrição de protocolo de
+intenções, dispensando-se a publicação deste na imprensa oficial.</p>
+</div>
+
+<p><strong>Errada.</strong> A primeira parte é o
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+3º</a>, mas o protocolo <strong>deve ser publicado</strong> na imprensa
+oficial
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="§ 5º">art.
+4º, § 5º</a>).</p>
+<div class="gabarito">
+
+<p>Gabarito: D (<a
+href="provas/agu-2023-procurador-federal-gabarito.html">gabarito
+definitivo</a>, <a
+href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
+</div>
+
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo">PF 2023, questão 26 – empresa pública e sociedade de economia mista (Lei 13.303/2016). <strong>Gabarito: A</strong></p>
+<p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<div class="enunciado">
+
+<p>Assinale a opção correta no que se refere às características e
+constituição das empresas públicas e sociedades de economia mista,
+previstas na Lei n.º 13.303/2016.</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> Sociedade de economia mista é a entidade dotada de
+personalidade jurídica de direito privado, com criação autorizada por
+lei, sob a forma de sociedade anônima, cujas ações com direito a voto
+pertençam em sua maioria à União, aos estados, ao Distrito Federal, aos
+municípios ou a entidade da administração indireta.</p>
+</div>
+
+<p><strong>Correta.</strong> Texto do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">art.
+4º</a>, <em>caput</em>.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> Empresa pública é a entidade dotada de
+personalidade jurídica de direito público ou privado, com criação
+autorizada por lei e com patrimônio próprio e cujo capital social seja
+integralmente detido pela União, pelos estados, pelo Distrito Federal ou
+pelos municípios.</p>
+</div>
+
+<p><strong>Errada.</strong> A empresa pública tem personalidade
+<strong>de direito privado</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+3º</a>). "De direito público ou privado" é o erro.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> Aplicam-se às empresas públicas as regras
+previstas na Lei de Sociedade por Ações, ao passo que às sociedades de
+economia mista de capital fechado e às suas subsidiárias são aplicadas
+as normas da Comissão de Valores Mobiliários.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art7" data-k="cf:7" data-u="">art.
+7º</a> manda aplicar <strong>a todas</strong> (EP, SEM de capital
+fechado e subsidiárias) a Lei 6.404/1976 <strong>e</strong> as normas da
+CVM sobre escrituração e demonstrações financeiras. A alternativa separa
+o que a lei junta.</p>
+<div class="enunciado">
+
+<p><strong>D</strong> A maioria do capital votante da empresa pública
+deve permanecer em propriedade da União, do estado, do Distrito Federal
+ou do município, não se admitindo no capital a participação de outras
+pessoas jurídicas de direito público interno.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="parágrafo único">art.
+3º, parágrafo único</a>, <strong>admite</strong> a participação de
+outras pessoas de direito público interno e de entidades da indireta,
+desde que a maioria do capital votante fique com o ente controlador.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> A criação de subsidiárias de empresa pública e de
+sociedade de economia mista depende de autorização legislativa, mas é
+livre a participação de qualquer delas em empresa privada, cujo objeto
+social deve estar relacionado ao da investidora.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="§ 2º">art.
+2º, § 2º</a>, exige autorização legislativa <strong>também</strong> para
+a participação em empresa privada (salvo as exceções do § 3º, como
+operações de tesouraria).</p>
+<div class="gabarito">
+
+<p>Gabarito: A (<a
+href="provas/agu-2023-procurador-federal-gabarito.html">gabarito
+definitivo</a>, <a
+href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
+</div>
+
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo">PF 2023, questão 32 – agências reguladoras (Lei 13.848/2019). <strong>Gabarito: B</strong></p>
+<p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<div class="enunciado">
+
+<p>No que se refere à gestão, à organização, ao processo decisório e ao
+controle social das agências reguladoras, assinale a opção correta.</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> A autonomia administrativa da agência reguladora é
+caracterizada, entre outras competências, pela possibilidade de
+solicitar diretamente ao ministério em cuja área de competência estiver
+enquadrada sua principal atividade a autorização para a realização de
+concursos públicos.</p>
+</div>
+
+<p><strong>Errada.</strong> O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="§ 2º, I">art.
+3º, § 2º, I</a>, <em>a</em>, manda solicitar diretamente ao ministério
+responsável pela gestão de pessoal (na redação, "Ministério da
+Economia"), e não ao ministério setorial de vinculação. A autonomia
+consiste justamente em não depender do ministério supervisor.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> A natureza especial conferida à agência reguladora
+é caracterizada, entre outras disposições, pela ausência de tutela ou de
+subordinação hierárquica, pela autonomia funcional, decisória,
+administrativa e financeira e pela investidura a termo de seus
+dirigentes e estabilidade durante os mandatos.</p>
+</div>
+
+<p><strong>Correta.</strong> Texto do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+3º</a>, <em>caput</em>.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> As reuniões deliberativas do conselho diretor ou
+da diretoria colegiada da agência reguladora têm natureza reservada, por
+isso a sua gravação em meio eletrônico só poderá ser disponibilizada aos
+próprios membros do conselho na sede da agência e no respectivo sítio na
+Internet em até 15 dias úteis após o encerramento da reunião.</p>
+</div>
+
+<p><strong>Errada.</strong> As reuniões são <strong>públicas</strong> e
+gravadas, e a gravação fica à disposição dos
+<strong>interessados</strong> em até 15 dias úteis
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+8º</a>, <em>caput</em> e § 3º). O sigilo é exceção (§ 6º).</p>
+<div class="enunciado">
+
+<p><strong>D</strong> A agência reguladora poderá estabelecer, por meio
+de portaria, outros meios de participação de interessados em suas
+decisões, diretamente ou por meio de organizações e associações
+legalmente reconhecidas.</p>
+</div>
+
+<p><strong>Errada.</strong> O instrumento é o <strong>regimento
+interno</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">art.
+11</a>), e não portaria.</p>
+<div class="enunciado">
+
+<p><strong>E</strong> O controle externo das agências reguladoras será
+exercido exclusivamente pelo Tribunal de Contas da União (TCU).</p>
+</div>
+
+<p><strong>Errada.</strong> O controle externo é do <strong>Congresso
+Nacional, com auxílio do TCU</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="">art.
+14</a>). "Exclusivamente" é o erro.</p>
+<div class="gabarito">
+
+<p>Gabarito: B (<a
+href="provas/agu-2023-procurador-federal-gabarito.html">gabarito
+definitivo</a>, <a
+href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
+</div>
+
+</div>
+
+<hr />
+<p>Anterior: <a href="administrativo-m02.html">M2 – Organização
+administrativa: órgãos, competência, hierarquia, desconcentração e
+descentralização</a></p>
+<p>Próximo: <a href="administrativo-m04.html">M4 – Atos
+administrativos</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+(function(){
+var pop=document.getElementById('pop-lei'),tm=null,atual=null;
+function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function classe(l){return /^[IVXLC]+ ?[-–]/.test(l)?'inc':(/^[a-z]\)/.test(l)?'ali':'')}
+function alvos(ls,u){if(!u)return[];var partes=u.split(/\s*,\s*/),i=0,res=[];
+ partes.forEach(function(p){var re=p==='parágrafo único'?/^Parágrafo único/i:(p[0]==='§'?new RegExp('^§\\s*'+p.replace(/\D/g,'')+'\\s*º?\\b'):(/^[IVXLC]+$/.test(p)?new RegExp('^'+p+' ?[-–]'):new RegExp('^'+p+'\\)')));
+  for(var j=i;j<ls.length;j++){if(re.test(ls[j])){i=j;res=[j];return}}});return res}
+function jur(a){var d=(window.JURIS||{})[a.dataset.j];if(!d)return null;var h='<div class="tit">'+esc(d.t)+'</div>'+(d.s?'<div class="sub">'+esc(d.s)+'</div>':'');if(d.m)h+='<div class="resumo"><div class="rt">Em resumo</div><p><b>O que se discutia:</b> '+esc(d.m.q)+'</p><p><b>O que se decidiu:</b> '+esc(d.m.d)+'</p><p><b>Por quê:</b> '+esc(d.m.f)+'</p></div>';d.x.forEach(function(l){h+='<p>'+esc(l)+'</p>'});return h+'<div class="rod">'+esc(d.r)+' <a href="'+d.u+'" target="_blank" rel="noopener">Abrir no STF ↗</a></div>'}
+function mostrar(a){if(a.classList.contains('jur')){var hj=jur(a);if(!hj)return;atual=a;pop.innerHTML=hj;pop.style.display='block';posicionar(a);pop.scrollTop=0;return}
+ var d=(window.LEIS||{})[a.dataset.k];if(!d)return;atual=a;
+ var al=alvos(d.l,a.dataset.u),h='<div class="tit">'+esc(d.n)+'</div>';
+ d.l.forEach(function(l,i){h+='<p class="'+classe(l)+(al.indexOf(i)>=0?' alvo':'')+'">'+esc(l)+'</p>'});
+ h+='<div class="rod">Texto compilado do Planalto, sem trechos revogados. <a href="'+a.href+'" target="_blank" rel="noopener">Abrir no Planalto ↗</a></div>';
+ pop.innerHTML=h;pop.style.display='block';posicionar(a);
+ var t=pop.querySelector('.alvo');pop.scrollTop=t?t.offsetTop-40:0}
+function posicionar(a){
+ var r=a.getBoundingClientRect(),w=pop.offsetWidth,x=Math.max(8,Math.min(r.left+scrollX,scrollX+document.documentElement.clientWidth-w-8));
+ var y=r.bottom+scrollY+6;if(r.bottom+pop.offsetHeight>innerHeight&&r.top>pop.offsetHeight)y=r.top+scrollY-pop.offsetHeight-6;
+ pop.style.left=x+'px';pop.style.top=y+'px'}
+function fechar(){pop.style.display='none';atual=null}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){clearTimeout(tm);if(a!==atual)tm=setTimeout(function(){mostrar(a)},180)}
+ else if(e.target.closest&&e.target.closest('#pop-lei')){clearTimeout(tm)}
+ else if(atual){clearTimeout(tm);tm=setTimeout(fechar,300)}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){e.preventDefault();clearTimeout(tm);a===atual&&pop.style.display==='block'?fechar():mostrar(a)}
+ else if(!(e.target.closest&&e.target.closest('#pop-lei')))fechar()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
+})();
+</script></div><footer>Plano de estudos pessoal. Questões: enunciado do caderno oficial do Cebraspe, gabarito definitivo e comentário próprio; o código leva à questão no Qconcursos.</footer></body></html>

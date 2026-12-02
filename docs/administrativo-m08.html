@@ -1,0 +1,777 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>M8
+– Bens públicos – AGU</title>
+<style>
+:root{color-scheme:light;--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=intermediario]{color-scheme:dark;--bg:#2b3038;--fg:#e4e6eb;--mut:#b0b6c2;--ac:#f2b07a;--line:#434a55;--card:#353b45;--code:#3a414c;--enun:#a9cdf2;--enunbar:#4a6586;--nota:#8a93a1}
+:root[data-tema=escuro]{color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
+@media (prefers-color-scheme:dark){:root:not([data-tema]){color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}}
+.tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+.tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+.fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
+.passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
+.passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.passo a:hover{color:var(--ac)}
+.passo .prox{margin-left:auto;text-align:right}
+.tema{background:var(--card);margin-left:.4rem;padding:.15rem .4rem}
+.tema option{background:var(--card);color:var(--fg)}
+.controles{display:inline-flex;align-items:center;gap:.3rem}
+html{transition:font-size .3s ease}
+@media (prefers-reduced-motion:reduce){html{transition:none}}
+.barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
+header.site a.ativo{color:var(--ac);font-weight:600}
+header.site .marca{font-weight:700;margin-right:auto}
+.atualizado{max-width:1180px;margin:.6rem auto 0;padding:0 1.2rem;color:var(--mut);font-size:.85rem}
+.wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
+#TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
+#TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
+#TOC>ul{padding-left:0}
+#TOC a{color:var(--mut);text-decoration:none;display:block;padding:.15rem 0}
+#TOC a:hover{color:var(--ac)}
+main{min-width:0}
+h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 1rem}
+h2{font-size:1.4rem;margin-top:2.6rem;padding-top:.6rem;border-top:2px solid var(--line)}
+h3{font-size:1.15rem;margin-top:2.2rem;color:var(--ac)}
+a{color:var(--ac)}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--ac);background:var(--card);border-radius:0 6px 6px 0}
+blockquote p{margin:.2rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--code)}
+tbody tr:nth-child(even){background:var(--card)}
+code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+.enunciado{color:var(--enun);border-left:3px solid var(--enunbar);padding:.1rem 0 .1rem .9rem;margin:.8rem 0}
+.enunciado p{margin:.4rem 0}
+.gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
+.gabarito a{color:inherit}
+details.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+details.qlista>summary{cursor:pointer}
+details.qlista[open]>summary{margin-bottom:.6rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+div.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+div.qlista>.qprova{margin:-.4rem 0 .6rem;color:var(--mut);font-size:.9rem}
+div.qlista>.qtitulo{margin:.2rem 0 .6rem;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
+a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
+a.q::after{content:" ↗";font-size:.75em}
+li strong:first-child{color:var(--fg)}
+footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
+@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+
+a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
+#pop-lei .tit{font-weight:600;color:var(--ac);margin-bottom:.4rem}
+#pop-lei p{margin:.25rem 0}
+#pop-lei p.inc{padding-left:1rem}
+#pop-lei p.ali{padding-left:2rem}
+#pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}
+
+a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei .sub{color:var(--mut);font-size:.8rem;margin:-.25rem 0 .45rem}
+#pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
+#pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+#pop-lei .resumo p{margin:.3rem 0}
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+<nav id="TOC"><ul>
+<li><a href="#m8--bens-públicos" id="toc-m8--bens-públicos">M8 – Bens
+públicos</a></li>
+</ul></nav><main><h1 id="m8--bens-públicos">M8 – Bens públicos</h1><nav class="passo"><a class="ant" href="administrativo-m07.html" title="Módulo anterior: M7 – Serviços públicos, concessões, permissões e PPP">← Módulo anterior: M7 – Serviços públicos, concessões, permissões e PPP</a><a class="prox" href="administrativo-m09.html" title="Próximo módulo: M9 – Intervenção do Estado na propriedade">Próximo módulo: M9 – Intervenção do Estado na propriedade →</a></nav>
+<p class="nota">Módulo do <a href="direito-administrativo.html">Plano de estudos –
+Direito Administrativo</a> (Advogado da União). Cronograma, incidência
+da banca e lista de módulos estão no plano.</p>
+<p class="nota">Convenções: <strong>CF</strong> = Constituição de 1988;
+<strong>CC</strong> = Código Civil; <strong>Súm.</strong> = súmula do
+STF ou do STJ, conforme indicado; <strong>Tema</strong> = tese de
+repercussão geral do STF. Para as questões: código do Qconcursos, ano e
+o tema cobrado em uma linha. Cadernos originais e gabaritos oficiais
+definitivos baixados do Cebraspe ficam em <a
+href="provas.html">questoes/provas</a>.</p>
+<p><strong>Itens:</strong> 33 (classificação e caracteres; natureza do
+domínio público), 34 (bens da União; legislação patrimonial), 35
+(domínio hídrico), 36 (domínio aéreo), 37 (domínio terrestre: terras
+públicas urbanas e rurais, terras devolutas, vias públicas, cemitérios,
+portos), 38 (recursos minerais e potenciais hidráulicos), 39 (uso de
+bens públicos: autorização, permissão e concessão de uso; ocupação;
+aforamento; concessão de domínio pleno; Lei 9.636/1998).</p>
+<p><strong>Legislação:</strong> CC, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art98" data-k="cf:98" data-u="">98</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art103" data-k="cf:103" data-u="">103</a>;
+CF, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="">20</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art26" data-k="cf:26" data-u="">26</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art176" data-k="cf:176" data-u="">176</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art183" data-k="cf:183" data-u="">183</a>,
+§ 3º, 191, parágrafo único, e 225, § 5º; Lei 9.636/1998; Decreto-Lei
+9.760/1946; Lei 6.383/1976 (ação discriminatória); Código de Águas
+(Decreto 24.643/1934) e Lei 9.433/1997; Código de Mineração (Decreto-Lei
+227/1967).</p>
+<p><strong>Conceito, classificação e regime</strong></p>
+<p>CC,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art98" data-k="cf:98" data-u="">art.
+98</a>: são públicos os bens do domínio nacional pertencentes às
+<strong>pessoas jurídicas de direito público interno</strong>; todos os
+outros são particulares. Os bens das estatais são privados, mas os
+<strong>afetados a serviço público</strong> recebem proteção do regime
+público (impenhorabilidade dos bens da ECT e de estatais prestadoras de
+serviço público em regime não concorrencial: RE 220.906).</p>
+<ul>
+<li><strong>Uso comum do povo</strong> (rios, mares, estradas, ruas e
+praças: CC,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art99" data-k="cf:99" data-u="I">art.
+99, I</a>): afetados ao uso coletivo.</li>
+<li><strong>Uso especial</strong> (edifícios ou terrenos destinados a
+serviço ou estabelecimento da Administração, inclusive de autarquias:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art99" data-k="cf:99" data-u="II">art.
+99, II</a>).</li>
+<li><strong>Dominicais</strong> (patrimônio disponível, como objeto de
+direito pessoal ou real:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art99" data-k="cf:99" data-u="III">art.
+99, III</a>; e, salvo disposição em contrário, os bens das pessoas de
+direito público com estrutura de direito privado: parágrafo único). As
+<strong>terras devolutas</strong> são dominicais.</li>
+<li><strong>Afetação e desafetação</strong>: os de uso comum e especial
+são <strong>inalienáveis enquanto conservarem a qualificação</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art100" data-k="cf:100" data-u="">art.
+100</a>); os dominicais podem ser alienados, observadas as exigências da
+lei
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art101" data-k="cf:101" data-u="">art.
+101</a>: interesse público, avaliação, licitação e, para imóveis da
+administração direta, autárquica e fundacional, <strong>autorização
+legislativa</strong>:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art76" data-k="l14133:76" data-u="">Lei
+14.133/2021, art. 76</a>). A desafetação de bem de uso comum se faz por
+<strong>lei</strong> ou por ato administrativo autorizado por lei; o
+fato natural também pode desafetar (destruição).</li>
+<li><strong>Caracteres</strong>: <strong>inalienabilidade</strong>
+(relativa), <strong>impenhorabilidade</strong> (execução por precatório,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art100" data-k="cf:100" data-u="">art.
+100</a> da CF), <strong>imprescritibilidade</strong> (não se adquirem
+por usucapião: CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art183" data-k="cf:183" data-u="§ 3º">art.
+183, § 3º</a>, e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art191" data-k="cf:191" data-u="parágrafo único">art.
+191, parágrafo único</a>; CC,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="">art.
+102</a>; Súm. 340 do STF, que alcança também os dominicais) e
+<strong>não onerabilidade</strong> (não podem ser dados em garantia
+real).</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8f40392-72" target="_blank" rel="noopener">Q563836</a></strong>
+(2015, item 17, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Acerca dos serviços públicos e dos bens públicos, julgue os itens a
+seguir.</p>
+<p><strong>17</strong> Situação hipotética: A União decidiu construir um
+novo prédio para a Procuradoria-Regional da União da 2.ª Região para
+receber os novos advogados da União. No entanto, foi constatado que a
+única área disponível, no centro do Rio de Janeiro, para a realização da
+referida obra estava ocupada por uma praça pública. Assertiva: Nessa
+situação, não há possibilidade de desafetação da área disponível por se
+tratar de um bem de uso comum do povo, razão por que a administração
+deverá procurar por um bem dominical.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Bens de uso comum do povo <strong>podem
+ser desafetados</strong>: são inalienáveis apenas "enquanto conservarem
+a sua qualificação, na forma que a lei determinar" (CC,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art100" data-k="cf:100" data-u="">art.
+100</a>). Por <strong>lei</strong> (ou ato administrativo autorizado por
+lei), a praça pode perder a destinação de uso comum e passar a uso
+especial, para receber o prédio da PRU; aqui nem há alienação, apenas
+mudança de afetação. A inalienabilidade é relativa, e a afetação pode
+mudar.</p>
+<p><strong>Aquisição de bens pelo Poder Público</strong></p>
+<p>Formas: contratos (compra, permuta, doação, dação), desapropriação,
+<strong>usucapião</strong> (o Estado pode usucapir bem particular,
+embora o particular não possa usucapir bem público), herança vacante
+(CC, art. 1.822: passa ao município ou ao DF, ou à União se situada em
+território federal), acessão, arrematação e adjudicação em execução,
+perda de bens em favor do Estado (CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art243" data-k="cf:243" data-u="">art.
+243</a>, e confisco penal), reversão e parcelamento do solo urbano (as
+vias e praças passam ao município com o registro do loteamento).</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8e1b3f2-72" target="_blank" rel="noopener">Q563833</a></strong>
+(2015, item 14, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Acerca dos serviços públicos e dos bens públicos, julgue os itens a
+seguir.</p>
+<p><strong>14</strong> De acordo com a doutrina dominante, caso uma
+universidade tenha sido construída sobre parte de uma propriedade
+particular, a União, assim como ocorre com os particulares, poderá
+adquirir o referido bem imóvel por meio da usucapião, desde que sejam
+obedecidos os requisitos legais.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. A imprescritibilidade
+protege os bens <strong>públicos</strong> contra a usucapião por
+particulares; nada impede que a pessoa jurídica de direito público
+<strong>adquira</strong> bem <strong>particular</strong> por usucapião,
+se preenchidos os requisitos do CC (posse mansa, pacífica, contínua e
+com ânimo de dono pelo prazo legal). É uma das formas de aquisição de
+bens pelo Estado. Se a ocupação fosse ilegítima, o particular poderia,
+alternativamente, pleitear indenização por desapropriação indireta (<a
+href="administrativo-m09.html">M9</a>).</p>
+<p><strong>Bens da União e domínio público terrestre, hídrico e
+aéreo</strong></p>
+<p>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="">art.
+20</a> (bens da União), incisos mais cobrados</p>
+<blockquote>
+<p>II - as terras devolutas indispensáveis à defesa das fronteiras, das
+fortificações e construções militares, das vias federais de comunicação
+e à preservação ambiental, definidas em lei;</p>
+<p>III - os lagos, rios e quaisquer correntes de água em terrenos de seu
+domínio, ou que banhem mais de um Estado, sirvam de limites com outros
+países, ou se estendam a território estrangeiro ou dele provenham, bem
+como os terrenos marginais e as praias fluviais;</p>
+<p>VII - os terrenos de marinha e seus acrescidos;</p>
+<p>VIII - os potenciais de energia hidráulica;</p>
+<p>IX - os recursos minerais, inclusive os do subsolo;</p>
+<p>XI - as terras tradicionalmente ocupadas pelos índios.</p>
+</blockquote>
+<ul>
+<li><strong>Terras devolutas</strong>: terras públicas sem destinação
+pública específica e não incorporadas ao domínio privado (conceito
+residual, a partir da Lei de Terras, Lei 601/1850). São
+<strong>dominicais</strong>. Pertencem aos <strong>estados</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art26" data-k="cf:26" data-u="IV">art.
+26, IV</a>), salvo as do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="II">art.
+20, II</a> (União). São identificadas e arrecadadas por <strong>ação
+discriminatória</strong> (Lei 6.383/1976), administrativa ou judicial.
+São <strong>indisponíveis</strong> apenas as devolutas ou arrecadadas
+pelos estados necessárias à proteção dos ecossistemas naturais
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art225" data-k="cf:225" data-u="§ 5º">art.
+225, § 5º</a>). A faixa de fronteira tem 150 km
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="§ 2º">art.
+20, § 2º</a>).</li>
+<li><strong>Terrenos de marinha</strong>: faixa de 33 metros medidos a
+partir da linha do preamar médio de 1831 (DL 9.760/1946, art. 2º), e
+seus acrescidos; bens da União, utilizados por ocupação ou aforamento.
+Súm. 496 do STJ: os registros de propriedade particular de imóveis
+situados em terrenos de marinha não são oponíveis à União.</li>
+<li><strong>Domínio hídrico</strong>: rios federais
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="III">art.
+20, III</a>) e estaduais
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art26" data-k="cf:26" data-u="I">art.
+26, I</a>: águas superficiais ou subterrâneas, ressalvadas as
+decorrentes de obras da União). A Lei 9.433/1997 declara a água bem de
+domínio público, recurso limitado e de valor econômico (art. 1º). Não
+existem mais águas particulares relevantes, segundo a doutrina
+majoritária. Os <strong>potenciais de energia hidráulica</strong> são da
+União
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="VIII">art.
+20, VIII</a>), mesmo em rio estadual.</li>
+<li><strong>Domínio aéreo</strong>: o espaço aéreo sobre o território é
+de soberania nacional; a União explora a navegação aérea
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="XII">art.
+21, XII</a>, <em>c</em>) e legisla sobre direito aeronáutico
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="I">art.
+22, I</a>). O proprietário do solo tem direito ao espaço aéreo em altura
+útil ao seu exercício (CC, art. 1.229).</li>
+<li><strong>Vias públicas, cemitérios, portos</strong>: vias e praças
+são bens de uso comum; cemitérios públicos são bens de uso especial, com
+sepulturas concedidas por concessão de uso; portos organizados são bens
+da União explorados diretamente ou por concessão, arrendamento ou
+autorização (Lei 12.815/2013).</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/82724b36-e7" target="_blank" rel="noopener">Q2134188</a></strong>
+(2023, questão 22, múltipla escolha)</p>
+<div class="enunciado">
+
+<p>Em relação ao domínio público terrestre, é correto afirmar que a
+terra devoluta</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> é bem indisponível.</p>
+</div>
+
+<p><strong>Errada.</strong> A terra devoluta é
+<strong>dominical</strong>, portanto disponível. Só são indisponíveis as
+devolutas necessárias à proteção dos ecossistemas naturais
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art225" data-k="cf:225" data-u="§ 5º">art.
+225, § 5º</a>): a regra não vale para todas.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> integra a categoria de bens de uso especial.</p>
+</div>
+
+<p><strong>Errada.</strong> É bem <strong>dominical</strong>, justamente
+por não ter destinação pública.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> não é objeto de ação discriminatória.</p>
+</div>
+
+<p><strong>Errada.</strong> A <strong>ação discriminatória</strong> (Lei
+6.383/1976) é o meio próprio para separar as terras devolutas das
+particulares.</p>
+<div class="enunciado">
+
+<p><strong>D</strong> é sempre passível de usucapião.</p>
+</div>
+
+<p><strong>Errada.</strong> Como bem público, a terra devoluta é
+<strong>imprescritível</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art191" data-k="cf:191" data-u="parágrafo único">art.
+191, parágrafo único</a>, e Súm. 340 do STF).</p>
+<div class="enunciado">
+
+<p><strong>E</strong> não possui qualquer destinação pública.</p>
+</div>
+
+<p><strong>Correta.</strong> É o próprio conceito de terra devoluta:
+terra pública sem afetação a uso comum ou especial.</p>
+<div class="gabarito">
+
+<p>Gabarito: E (<a
+href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/56887d04-3f" target="_blank" rel="noopener">Q32858</a></strong>
+(2009, item 21, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Relativamente aos bens públicos, julgue os itens seguintes.</p>
+<p><strong>21</strong> As terras devolutas são espécies de terras
+públicas que, por serem bens de uso comum do povo, não estão
+incorporadas ao domínio privado. São indisponíveis as terras devolutas
+ou arrecadadas pelos estados-membros, por ações discriminatórias,
+necessárias à proteção dos ecossistemas naturais. Constituem bens da
+União as terras devolutas indispensáveis à defesa das fronteiras, das
+fortificações e construções militares, das vias federais de comunicação
+e à preservação ambiental, definidas em lei.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A segunda e a terceira frases são o
+texto dos arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art225" data-k="cf:225" data-u="">225</a>,
+§ 5º, e 20, II, da CF. O erro está na primeira: as terras devolutas não
+são bens de uso comum do povo, e sim bens <strong>dominicais</strong>
+(sem destinação pública). O item pegou o candidato que lê a parte
+constitucional, reconhece o texto e não volta à classificação. A questão
+de 2023 cobrou o mesmo ponto em múltipla escolha.</p>
+<p><strong>Recursos minerais e potenciais de energia
+hidráulica</strong></p>
+<p>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art176" data-k="cf:176" data-u="">art.
+176</a>: jazidas e potenciais hidráulicos constituem <strong>propriedade
+distinta da do solo</strong> e pertencem à União, garantida ao
+concessionário a propriedade do produto da lavra. Pesquisa e lavra só
+por <strong>autorização ou concessão</strong> da União, a brasileiros ou
+empresa constituída sob as leis brasileiras com sede e administração no
+país (§ 1º); o proprietário do solo participa nos resultados da lavra (§
+2º); <strong>não depende de autorização ou concessão o aproveitamento do
+potencial de energia renovável de capacidade reduzida</strong> (§ 4º).
+Monopólio da União sobre petróleo, gás e minérios nucleares
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art177" data-k="cf:177" data-u="">art.
+177</a>). O Código de Mineração (DL 227/1967, art. 2º) prevê os regimes
+de concessão, autorização, licenciamento, permissão de lavra garimpeira
+e <strong>monopolização</strong>.</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/3f0d26b6-3e" target="_blank" rel="noopener">Q277697</a></strong>
+(2004, item 18, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>No que se refere aos serviços públicos e aos recursos minerais e
+potenciais de energia elétrica, julgue os itens subseqüentes.</p>
+<p><strong>18</strong> O aproveitamento dos recursos minerais ocorre sob
+regime de monopolização quando, em virtude de lei especial, o
+aproveitamento desses recursos depender de execução direta ou indireta
+do governo federal.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo, é a definição do
+<strong>regime de monopolização</strong> do Código de Mineração (DL
+227/1967, art. 2º, V): quando, em virtude de lei especial, o
+aproveitamento depende de execução direta ou indireta do Governo Federal
+(caso do petróleo e dos minérios nucleares,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art177" data-k="cf:177" data-u="">art.
+177</a> da CF). Os demais regimes são concessão (ministro de Minas e
+Energia ou ANM), autorização de pesquisa, licenciamento (minerais de
+emprego imediato na construção civil, pelo proprietário do solo ou com
+sua autorização) e permissão de lavra garimpeira.</p>
+<p><strong>Uso de bens públicos por particulares</strong></p>
+<ul>
+<li><strong>Autorização de uso</strong>: ato <strong>unilateral,
+discricionário e precário</strong>, no <strong>interesse predominante do
+particular</strong>, para uso transitório (fechar uma rua para festa,
+instalar circo). Sem licitação, em regra.</li>
+<li><strong>Permissão de uso</strong>: ato unilateral, discricionário e
+precário, mas com <strong>interesse público e privado
+concorrentes</strong> e uso mais estável (bancas de jornal, feiras).
+Pode exigir licitação.</li>
+<li><strong>Concessão de uso</strong>: <strong>contrato</strong>
+administrativo, não precário, por prazo determinado, com licitação
+(restaurante em prédio público, box em mercado municipal). Espécies:
+concessão de <strong>direito real de uso</strong> (DL 271/1967: direito
+real resolúvel para fins de urbanização, regularização fundiária etc.) e
+<strong>concessão de uso especial para fins de moradia</strong> (MP
+2.220/2001).</li>
+<li><strong>Cessão de uso</strong>: transferência gratuita ou onerosa da
+posse entre entes ou a entidades sem fins lucrativos
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9636.htm#art18" data-k="l9636:18" data-u="">Lei
+9.636/1998, art. 18</a>).</li>
+<li><strong>Ocupação</strong> (Lei 9.636/1998, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9636.htm#art7" data-k="l9636:7" data-u="">7º</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9636.htm#art10" data-k="l9636:10" data-u="">10</a>;
+DL 9.760/1946, art. 127): ato precário pelo qual a União tolera o uso de
+seus imóveis, sobretudo terrenos de marinha, mediante <strong>taxa de
+ocupação</strong> anual; não gera direito à manutenção.</li>
+<li><strong>Aforamento ou enfiteuse</strong> (DL 9.760/1946, arts. 99 a
+124; Lei 9.636/1998): a União conserva o domínio direto e transfere o
+domínio útil ao foreiro, que paga <strong>foro</strong> anual e, nas
+transferências onerosas, <strong>laudêmio</strong>. O CC/2002 proibiu
+novas enfiteuses particulares (art. 2.038), mas a dos terrenos de
+marinha segue a lei especial (§ 2º).</li>
+<li><strong>Concessão de domínio pleno</strong>: alienação do domínio a
+quem detém o domínio útil ou a ocupante, nas hipóteses da Lei 9.636/1998
+(remição do foro, venda a ocupante).</li>
+<li><strong>Uso por concessionárias de serviço público</strong>: o STF
+entende que o município não pode cobrar pelo uso de faixas de domínio e
+do subsolo de vias públicas por concessionárias de serviço público de
+outros entes (<strong>Tema 261</strong>, RE 581.947).</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8fe3dc8-72" target="_blank" rel="noopener">Q563838</a></strong>
+(2015, item 19, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Julgue os próximos itens, referentes à utilização dos bens públicos e
+à desapropriação.</p>
+<p><strong>19</strong> Se os membros de uma comunidade desejarem fechar
+uma rua para realizar uma festa comemorativa do aniversário de seu
+bairro, será necessário obter da administração pública uma permissão de
+uso.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O uso é <strong>transitório</strong> e
+no <strong>interesse predominante dos particulares</strong>: o
+instrumento é a <strong>autorização de uso</strong>, ato unilateral,
+discricionário e precário. A permissão de uso pressupõe interesse
+público concorrente e uso mais duradouro (uma banca de revistas, um
+quiosque). O exemplo da festa de rua é o exemplo de manual de
+autorização de uso.</p>
+<p><strong>Súmulas e teses:</strong></p>
+<p><strong>Súm. 340 do STF</strong> (desde o CC de 1916, os bens
+dominicais e os demais bens públicos não podem ser adquiridos por
+usucapião). <strong>Súm. 479 do STF</strong> (margens dos rios
+navegáveis são de domínio público, insuscetíveis de expropriação e
+excluídas de indenização). <strong>Súm. 496 do STJ</strong> (terrenos de
+marinha). <strong>Súm. 619 do STJ</strong> (a ocupação indevida de bem
+público configura mera detenção, sem direito a retenção ou indenização
+por benfeitorias). <strong>Tema 261</strong> (RE 581.947): uso de vias
+públicas por concessionária sem cobrança pelo município. <strong>RE
+220.906</strong>: impenhorabilidade dos bens da ECT.</p>
+<p><strong>Questões</strong> (enunciado oficial e comentário junto aos
+tópicos acima):</p>
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8f40392-72" target="_blank" rel="noopener">Q563836</a> (2015) – desafetação de praça (bem de uso comum).</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<div class="enunciado">
+
+<p>Acerca dos serviços públicos e dos bens públicos, julgue os itens a
+seguir.</p>
+<p><strong>17</strong> Situação hipotética: A União decidiu construir um
+novo prédio para a Procuradoria-Regional da União da 2.ª Região para
+receber os novos advogados da União. No entanto, foi constatado que a
+única área disponível, no centro do Rio de Janeiro, para a realização da
+referida obra estava ocupada por uma praça pública. Assertiva: Nessa
+situação, não há possibilidade de desafetação da área disponível por se
+tratar de um bem de uso comum do povo, razão por que a administração
+deverá procurar por um bem dominical.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Bens de uso comum do povo <strong>podem
+ser desafetados</strong>: são inalienáveis apenas "enquanto conservarem
+a sua qualificação, na forma que a lei determinar" (CC,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art100" data-k="cf:100" data-u="">art.
+100</a>). Por <strong>lei</strong> (ou ato administrativo autorizado por
+lei), a praça pode perder a destinação de uso comum e passar a uso
+especial, para receber o prédio da PRU; aqui nem há alienação, apenas
+mudança de afetação. A inalienabilidade é relativa, e a afetação pode
+mudar.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8e1b3f2-72" target="_blank" rel="noopener">Q563833</a> (2015) – usucapião de bem particular pela União.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<div class="enunciado">
+
+<p>Acerca dos serviços públicos e dos bens públicos, julgue os itens a
+seguir.</p>
+<p><strong>14</strong> De acordo com a doutrina dominante, caso uma
+universidade tenha sido construída sobre parte de uma propriedade
+particular, a União, assim como ocorre com os particulares, poderá
+adquirir o referido bem imóvel por meio da usucapião, desde que sejam
+obedecidos os requisitos legais.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. A imprescritibilidade
+protege os bens <strong>públicos</strong> contra a usucapião por
+particulares; nada impede que a pessoa jurídica de direito público
+<strong>adquira</strong> bem <strong>particular</strong> por usucapião,
+se preenchidos os requisitos do CC (posse mansa, pacífica, contínua e
+com ânimo de dono pelo prazo legal). É uma das formas de aquisição de
+bens pelo Estado. Se a ocupação fosse ilegítima, o particular poderia,
+alternativamente, pleitear indenização por desapropriação indireta (<a
+href="administrativo-m09.html">M9</a>).</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/82724b36-e7" target="_blank" rel="noopener">Q2134188</a> (2023) – terra devoluta: sem destinação pública.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<div class="enunciado">
+
+<p>Em relação ao domínio público terrestre, é correto afirmar que a
+terra devoluta</p>
+</div>
+
+<div class="enunciado">
+
+<p><strong>A</strong> é bem indisponível.</p>
+</div>
+
+<p><strong>Errada.</strong> A terra devoluta é
+<strong>dominical</strong>, portanto disponível. Só são indisponíveis as
+devolutas necessárias à proteção dos ecossistemas naturais
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art225" data-k="cf:225" data-u="§ 5º">art.
+225, § 5º</a>): a regra não vale para todas.</p>
+<div class="enunciado">
+
+<p><strong>B</strong> integra a categoria de bens de uso especial.</p>
+</div>
+
+<p><strong>Errada.</strong> É bem <strong>dominical</strong>, justamente
+por não ter destinação pública.</p>
+<div class="enunciado">
+
+<p><strong>C</strong> não é objeto de ação discriminatória.</p>
+</div>
+
+<p><strong>Errada.</strong> A <strong>ação discriminatória</strong> (Lei
+6.383/1976) é o meio próprio para separar as terras devolutas das
+particulares.</p>
+<div class="enunciado">
+
+<p><strong>D</strong> é sempre passível de usucapião.</p>
+</div>
+
+<p><strong>Errada.</strong> Como bem público, a terra devoluta é
+<strong>imprescritível</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art191" data-k="cf:191" data-u="parágrafo único">art.
+191, parágrafo único</a>, e Súm. 340 do STF).</p>
+<div class="enunciado">
+
+<p><strong>E</strong> não possui qualquer destinação pública.</p>
+</div>
+
+<p><strong>Correta.</strong> É o próprio conceito de terra devoluta:
+terra pública sem afetação a uso comum ou especial.</p>
+<div class="gabarito">
+
+<p>Gabarito: E (<a
+href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
+</div>
+
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/56887d04-3f" target="_blank" rel="noopener">Q32858</a> (2009) – terras devolutas não são de uso comum do povo.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<div class="enunciado">
+
+<p>Relativamente aos bens públicos, julgue os itens seguintes.</p>
+<p><strong>21</strong> As terras devolutas são espécies de terras
+públicas que, por serem bens de uso comum do povo, não estão
+incorporadas ao domínio privado. São indisponíveis as terras devolutas
+ou arrecadadas pelos estados-membros, por ações discriminatórias,
+necessárias à proteção dos ecossistemas naturais. Constituem bens da
+União as terras devolutas indispensáveis à defesa das fronteiras, das
+fortificações e construções militares, das vias federais de comunicação
+e à preservação ambiental, definidas em lei.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A segunda e a terceira frases são o
+texto dos arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art225" data-k="cf:225" data-u="">225</a>,
+§ 5º, e 20, II, da CF. O erro está na primeira: as terras devolutas não
+são bens de uso comum do povo, e sim bens <strong>dominicais</strong>
+(sem destinação pública). O item pegou o candidato que lê a parte
+constitucional, reconhece o texto e não volta à classificação. A questão
+de 2023 cobrou o mesmo ponto em múltipla escolha.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/3f0d26b6-3e" target="_blank" rel="noopener">Q277697</a> (2004) – regime de monopolização dos recursos minerais.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<div class="enunciado">
+
+<p>No que se refere aos serviços públicos e aos recursos minerais e
+potenciais de energia elétrica, julgue os itens subseqüentes.</p>
+<p><strong>18</strong> O aproveitamento dos recursos minerais ocorre sob
+regime de monopolização quando, em virtude de lei especial, o
+aproveitamento desses recursos depender de execução direta ou indireta
+do governo federal.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2004-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo, é a definição do
+<strong>regime de monopolização</strong> do Código de Mineração (DL
+227/1967, art. 2º, V): quando, em virtude de lei especial, o
+aproveitamento depende de execução direta ou indireta do Governo Federal
+(caso do petróleo e dos minérios nucleares,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art177" data-k="cf:177" data-u="">art.
+177</a> da CF). Os demais regimes são concessão (ministro de Minas e
+Energia ou ANM), autorização de pesquisa, licenciamento (minerais de
+emprego imediato na construção civil, pelo proprietário do solo ou com
+sua autorização) e permissão de lavra garimpeira.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8fe3dc8-72" target="_blank" rel="noopener">Q563838</a> (2015) – autorização de uso para festa de rua.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<div class="enunciado">
+
+<p>Julgue os próximos itens, referentes à utilização dos bens públicos e
+à desapropriação.</p>
+<p><strong>19</strong> Se os membros de uma comunidade desejarem fechar
+uma rua para realizar uma festa comemorativa do aniversário de seu
+bairro, será necessário obter da administração pública uma permissão de
+uso.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> O uso é <strong>transitório</strong> e
+no <strong>interesse predominante dos particulares</strong>: o
+instrumento é a <strong>autorização de uso</strong>, ato unilateral,
+discricionário e precário. A permissão de uso pressupõe interesse
+público concorrente e uso mais duradouro (uma banca de revistas, um
+quiosque). O exemplo da festa de rua é o exemplo de manual de
+autorização de uso.</p>
+</div>
+
+<hr />
+<p>Anterior: <a href="administrativo-m07.html">M7 – Serviços públicos,
+concessões, permissões e PPP</a></p>
+<p>Próximo: <a href="administrativo-m09.html">M9 – Intervenção do Estado
+na
+propriedade</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+(function(){
+var pop=document.getElementById('pop-lei'),tm=null,atual=null;
+function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function classe(l){return /^[IVXLC]+ ?[-–]/.test(l)?'inc':(/^[a-z]\)/.test(l)?'ali':'')}
+function alvos(ls,u){if(!u)return[];var partes=u.split(/\s*,\s*/),i=0,res=[];
+ partes.forEach(function(p){var re=p==='parágrafo único'?/^Parágrafo único/i:(p[0]==='§'?new RegExp('^§\\s*'+p.replace(/\D/g,'')+'\\s*º?\\b'):(/^[IVXLC]+$/.test(p)?new RegExp('^'+p+' ?[-–]'):new RegExp('^'+p+'\\)')));
+  for(var j=i;j<ls.length;j++){if(re.test(ls[j])){i=j;res=[j];return}}});return res}
+function jur(a){var d=(window.JURIS||{})[a.dataset.j];if(!d)return null;var h='<div class="tit">'+esc(d.t)+'</div>'+(d.s?'<div class="sub">'+esc(d.s)+'</div>':'');if(d.m)h+='<div class="resumo"><div class="rt">Em resumo</div><p><b>O que se discutia:</b> '+esc(d.m.q)+'</p><p><b>O que se decidiu:</b> '+esc(d.m.d)+'</p><p><b>Por quê:</b> '+esc(d.m.f)+'</p></div>';d.x.forEach(function(l){h+='<p>'+esc(l)+'</p>'});return h+'<div class="rod">'+esc(d.r)+' <a href="'+d.u+'" target="_blank" rel="noopener">Abrir no STF ↗</a></div>'}
+function mostrar(a){if(a.classList.contains('jur')){var hj=jur(a);if(!hj)return;atual=a;pop.innerHTML=hj;pop.style.display='block';posicionar(a);pop.scrollTop=0;return}
+ var d=(window.LEIS||{})[a.dataset.k];if(!d)return;atual=a;
+ var al=alvos(d.l,a.dataset.u),h='<div class="tit">'+esc(d.n)+'</div>';
+ d.l.forEach(function(l,i){h+='<p class="'+classe(l)+(al.indexOf(i)>=0?' alvo':'')+'">'+esc(l)+'</p>'});
+ h+='<div class="rod">Texto compilado do Planalto, sem trechos revogados. <a href="'+a.href+'" target="_blank" rel="noopener">Abrir no Planalto ↗</a></div>';
+ pop.innerHTML=h;pop.style.display='block';posicionar(a);
+ var t=pop.querySelector('.alvo');pop.scrollTop=t?t.offsetTop-40:0}
+function posicionar(a){
+ var r=a.getBoundingClientRect(),w=pop.offsetWidth,x=Math.max(8,Math.min(r.left+scrollX,scrollX+document.documentElement.clientWidth-w-8));
+ var y=r.bottom+scrollY+6;if(r.bottom+pop.offsetHeight>innerHeight&&r.top>pop.offsetHeight)y=r.top+scrollY-pop.offsetHeight-6;
+ pop.style.left=x+'px';pop.style.top=y+'px'}
+function fechar(){pop.style.display='none';atual=null}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){clearTimeout(tm);if(a!==atual)tm=setTimeout(function(){mostrar(a)},180)}
+ else if(e.target.closest&&e.target.closest('#pop-lei')){clearTimeout(tm)}
+ else if(atual){clearTimeout(tm);tm=setTimeout(fechar,300)}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){e.preventDefault();clearTimeout(tm);a===atual&&pop.style.display==='block'?fechar():mostrar(a)}
+ else if(!(e.target.closest&&e.target.closest('#pop-lei')))fechar()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
+})();
+</script></div><footer>Plano de estudos pessoal. Questões: enunciado do caderno oficial do Cebraspe, gabarito definitivo e comentário próprio; o código leva à questão no Qconcursos.</footer></body></html>

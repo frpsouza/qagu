@@ -1,0 +1,491 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>M5
+– Poderes administrativos: polícia e poder regulamentar – AGU</title>
+<style>
+:root{color-scheme:light;--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=intermediario]{color-scheme:dark;--bg:#2b3038;--fg:#e4e6eb;--mut:#b0b6c2;--ac:#f2b07a;--line:#434a55;--card:#353b45;--code:#3a414c;--enun:#a9cdf2;--enunbar:#4a6586;--nota:#8a93a1}
+:root[data-tema=escuro]{color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
+@media (prefers-color-scheme:dark){:root:not([data-tema]){color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}}
+.tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+.tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+.fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
+.passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
+.passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.passo a:hover{color:var(--ac)}
+.passo .prox{margin-left:auto;text-align:right}
+.tema{background:var(--card);margin-left:.4rem;padding:.15rem .4rem}
+.tema option{background:var(--card);color:var(--fg)}
+.controles{display:inline-flex;align-items:center;gap:.3rem}
+html{transition:font-size .3s ease}
+@media (prefers-reduced-motion:reduce){html{transition:none}}
+.barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
+header.site a.ativo{color:var(--ac);font-weight:600}
+header.site .marca{font-weight:700;margin-right:auto}
+.atualizado{max-width:1180px;margin:.6rem auto 0;padding:0 1.2rem;color:var(--mut);font-size:.85rem}
+.wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
+#TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
+#TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
+#TOC>ul{padding-left:0}
+#TOC a{color:var(--mut);text-decoration:none;display:block;padding:.15rem 0}
+#TOC a:hover{color:var(--ac)}
+main{min-width:0}
+h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 1rem}
+h2{font-size:1.4rem;margin-top:2.6rem;padding-top:.6rem;border-top:2px solid var(--line)}
+h3{font-size:1.15rem;margin-top:2.2rem;color:var(--ac)}
+a{color:var(--ac)}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--ac);background:var(--card);border-radius:0 6px 6px 0}
+blockquote p{margin:.2rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--code)}
+tbody tr:nth-child(even){background:var(--card)}
+code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+.enunciado{color:var(--enun);border-left:3px solid var(--enunbar);padding:.1rem 0 .1rem .9rem;margin:.8rem 0}
+.enunciado p{margin:.4rem 0}
+.gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
+.gabarito a{color:inherit}
+details.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+details.qlista>summary{cursor:pointer}
+details.qlista[open]>summary{margin-bottom:.6rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+div.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+div.qlista>.qprova{margin:-.4rem 0 .6rem;color:var(--mut);font-size:.9rem}
+div.qlista>.qtitulo{margin:.2rem 0 .6rem;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
+a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
+a.q::after{content:" ↗";font-size:.75em}
+li strong:first-child{color:var(--fg)}
+footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
+@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+
+a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
+#pop-lei .tit{font-weight:600;color:var(--ac);margin-bottom:.4rem}
+#pop-lei p{margin:.25rem 0}
+#pop-lei p.inc{padding-left:1rem}
+#pop-lei p.ali{padding-left:2rem}
+#pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}
+
+a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei .sub{color:var(--mut);font-size:.8rem;margin:-.25rem 0 .45rem}
+#pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
+#pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+#pop-lei .resumo p{margin:.3rem 0}
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+<nav id="TOC"><ul>
+<li><a href="#m5--poderes-administrativos-polícia-e-poder-regulamentar"
+id="toc-m5--poderes-administrativos-polícia-e-poder-regulamentar">M5 –
+Poderes administrativos: polícia e poder regulamentar</a></li>
+</ul></nav><main><h1
+id="m5--poderes-administrativos-polícia-e-poder-regulamentar">M5 –
+Poderes administrativos: polícia e poder regulamentar</h1><nav class="passo"><a class="ant" href="administrativo-m04.html" title="Módulo anterior: M4 – Atos administrativos">← Módulo anterior: M4 – Atos administrativos</a><a class="prox" href="administrativo-m06.html" title="Próximo módulo: M6 – Licitações, contratos e convênios">Próximo módulo: M6 – Licitações, contratos e convênios →</a></nav>
+<p class="nota">Módulo do <a href="direito-administrativo.html">Plano de estudos –
+Direito Administrativo</a> (Advogado da União). Cronograma, incidência
+da banca e lista de módulos estão no plano.</p>
+<p class="nota">Convenções: <strong>CF</strong> = Constituição de 1988;
+<strong>SV</strong> = súmula vinculante; <strong>Súm.</strong> = súmula
+do STF; <strong>Tema</strong> = tese de repercussão geral do STF. Para
+as questões: código do Qconcursos, ano e o tema cobrado em uma linha.
+Cadernos originais e gabaritos oficiais definitivos baixados do Cebraspe
+ficam em <a href="provas.html">questoes/provas</a>.</p>
+<p><strong>Itens:</strong> 8 (poder hierárquico e suas manifestações, em
+conjunto com <a href="administrativo-m02.html">M2</a>), 26 (poder de
+polícia: conceito; polícia judiciária e administrativa; liberdades
+públicas; limites, extensão e controle; polícia e regulação; Lei
+9.873/1999), 27 (setores da polícia administrativa; poder regulamentar;
+regulamentos de execução e autônomos; poder normativo não legislativo e
+legalidade; regulamentação e regulação;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art84" data-k="cf:84" data-u="">art.
+84</a> da CF e limites do poder regulamentar).</p>
+<p><strong>Legislação:</strong> CTN,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art78" data-k="cf:78" data-u="">art.
+78</a> (conceito legal de poder de polícia); Lei 9.873/1999; CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art84" data-k="cf:84" data-u="IV">art.
+84, IV</a> e VI, e parágrafo único;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art49" data-k="cf:49" data-u="V">art.
+49, V</a>;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art25" data-k="adct:25" data-u="">art.
+25</a> do ADCT.</p>
+<p><strong>Poderes administrativos: quadro geral</strong></p>
+<p>Os poderes são instrumentais (poderes-deveres): existem para cumprir
+o interesse público e são irrenunciáveis. <strong>Vinculado</strong> e
+<strong>discricionário</strong> (a doutrina moderna trata como formas de
+exercício dos demais); <strong>hierárquico</strong> (ordenar, rever,
+delegar, avocar, dentro da mesma pessoa); <strong>disciplinar</strong>
+(apurar e punir faltas de servidores e de quem tem vínculo especial com
+a Administração, como contratados; a aplicação da pena é vinculada, mas
+a gradação tem margem); <strong>regulamentar ou normativo</strong>;
+<strong>de polícia</strong>. O <strong>abuso de poder</strong> se divide
+em excesso de poder (vício de competência) e desvio de poder ou de
+finalidade.</p>
+<p><strong>Poder de polícia</strong></p>
+<p>CTN,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art78" data-k="cf:78" data-u="">art.
+78</a>: atividade da Administração que, limitando ou disciplinando
+direito, interesse ou liberdade, regula a prática de ato ou abstenção de
+fato em razão de interesse público concernente à segurança, higiene,
+ordem, costumes, mercado, exercício de atividades dependentes de
+concessão ou autorização, tranquilidade pública ou respeito à
+propriedade e aos direitos individuais ou coletivos. É fato gerador de
+<strong>taxa</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art145" data-k="cf:145" data-u="II">art.
+145, II</a>, da CF).</p>
+<ul>
+<li><strong>Polícia administrativa × judiciária</strong>: a
+administrativa incide sobre <strong>bens, direitos e
+atividades</strong>, tem caráter preventivo e repressivo, é exercida por
+vários órgãos e regida pelo Direito Administrativo; a judiciária incide
+sobre <strong>pessoas</strong>, prepara a persecução penal (polícias
+civil e federal) e é regida pelo processo penal. A distinção está no
+tipo de ilícito, e não no caráter preventivo ou repressivo.</li>
+<li><strong>Ciclo de polícia</strong> (Diogo de Figueiredo):
+<strong>ordem</strong> (norma), <strong>consentimento</strong> (licença,
+autorização), <strong>fiscalização</strong> e <strong>sanção</strong>.
+Delegação a particulares e a estatais: o STF admitiu a delegação a
+<strong>pessoas jurídicas de direito privado da administração
+indireta</strong>, de capital majoritariamente público, que prestem
+exclusivamente serviço público próprio do Estado em regime não
+concorrencial, inclusive da fase de <strong>sanção</strong>
+(<strong>Tema 532</strong>, RE 633.782, 2020: BHTrans). A
+<strong>ordem</strong> (legislação) continua indelegável.</li>
+<li><strong>Atributos</strong>: discricionariedade (em regra),
+<strong>autoexecutoriedade</strong> e
+<strong>coercibilidade</strong>.</li>
+<li><strong>Consentimento de polícia</strong>: <strong>licença</strong>
+é ato <strong>vinculado</strong> e definitivo (licença para construir,
+para dirigir); <strong>autorização</strong> é ato
+<strong>discricionário</strong> e precário (porte de arma). A extinção
+por descumprimento das condições pelo beneficiário chama-se
+<strong>cassação</strong> e cabe à <strong>própria
+Administração</strong> que expediu o ato.</li>
+<li><strong>Limites</strong>: necessidade, proporcionalidade e eficácia;
+não pode aniquilar o direito (o que configuraria desapropriação
+indireta). Setores: polícia de costumes, sanitária, edilícia, ambiental,
+de trânsito, de pesos e medidas, das profissões.</li>
+<li><strong>Polícia × regulação</strong>: a regulação é mais ampla
+(conformação de setores econômicos e serviços públicos, com normatização
+técnica, fiscalização, composição de conflitos e fomento), e as agências
+reguladoras exercem as duas.</li>
+</ul>
+<p><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9873.htm#art1" data-k="l9873:1" data-u="">Lei
+9.873/1999, art. 1º</a></p>
+<blockquote>
+<p>Art. 1º Prescreve em cinco anos a ação punitiva da Administração
+Pública Federal, direta e indireta, no exercício do poder de polícia,
+objetivando apurar infração à legislação em vigor, contados da data da
+prática do ato ou, no caso de infração permanente ou continuada, do dia
+em que tiver cessado.</p>
+<p>§ 1º Incide a prescrição no procedimento administrativo paralisado
+por mais de três anos, pendente de julgamento ou despacho, cujos autos
+serão arquivados de ofício ou mediante requerimento da parte
+interessada, sem prejuízo da apuração da responsabilidade funcional
+decorrente da paralisação, se for o caso.</p>
+<p>§ 2º Quando o fato objeto da ação punitiva da Administração também
+constituir crime, a prescrição reger-se-á pelo prazo previsto na lei
+penal.</p>
+</blockquote>
+<p>A Lei 9.873/1999 vale só para a <strong>administração
+federal</strong> (o STJ não a aplica a estados e municípios, que seguem
+o Decreto 20.910/1932 por analogia: Súm. 467 do STJ); há prescrição
+<strong>intercorrente</strong> de 3 anos (§ 1º); a execução do crédito
+constituído prescreve em 5 anos (art. 1º-A). Ela não se aplica a
+infrações funcionais nem a processos tributários
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+5º</a>).</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8b06cd81-dc" target="_blank" rel="noopener">Q248540</a></strong>
+(2012, item 9, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Acerca dos atos administrativos e do poder de polícia, julgue os
+itens subsequentes.</p>
+<p><strong>9</strong> Por serem atos de polícia administrativa, a
+licença e a autorização, classificadas, respectivamente, como ato
+vinculado e ato discricionário, são suscetíveis de cassação pela polícia
+judiciária.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A classificação está certa (licença
+vinculada, autorização discricionária), e ambas podem ser
+<strong>cassadas</strong> quando o beneficiário descumpre as condições.
+O erro está em quem cassa: a cassação é ato de <strong>polícia
+administrativa</strong>, da própria autoridade que concedeu o
+consentimento. A polícia judiciária atua na apuração de infrações penais
+e não tem competência para extinguir atos de consentimento
+administrativo. O item explora a confusão entre as duas polícias.</p>
+<p><strong>Poder regulamentar e poder normativo</strong></p>
+<p>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art84" data-k="cf:84" data-u="IV">art.
+84, IV</a> e VI, e parágrafo único</p>
+<blockquote>
+<p>IV - sancionar, promulgar e fazer publicar as leis, bem como expedir
+decretos e regulamentos para sua fiel execução;</p>
+<p>VI - dispor, mediante decreto, sobre:</p>
+<p>a) organização e funcionamento da administração federal, quando não
+implicar aumento de despesa nem criação ou extinção de órgãos
+públicos;</p>
+<p>b) extinção de funções ou cargos públicos, quando vagos;</p>
+<p>Parágrafo único. O Presidente da República poderá delegar as
+atribuições mencionadas nos incisos VI, XII e XXV, primeira parte, aos
+Ministros de Estado, ao Procurador-Geral da República ou ao
+Advogado-Geral da União, que observarão os limites traçados nas
+respectivas delegações.</p>
+</blockquote>
+<ul>
+<li><strong>Regulamento de execução</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art84" data-k="cf:84" data-u="IV">art.
+84, IV</a>): detalha a lei para sua fiel execução; não inova, não cria
+direitos ou obrigações. É <strong>indelegável</strong>. Se exorbitar, o
+Congresso pode <strong>sustá-lo</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art49" data-k="cf:49" data-u="V">art.
+49, V</a>), e o controle judicial é de <strong>legalidade</strong> (o
+STF não admite ADI contra regulamento que apenas desborda da lei: crise
+de legalidade, e não de constitucionalidade).</li>
+<li><strong>Decreto autônomo</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art84" data-k="cf:84" data-u="VI">art.
+84, VI</a>, desde a EC 32/2001): inova a partir da CF, nas duas matérias
+das alíneas <em>a</em> e <em>b</em>. É <strong>delegável</strong>
+(parágrafo único), e por ser ato primário admite ADI.</li>
+<li><strong>Hierarquia dos atos normativos</strong>: a lei regulamentada
+pelo decreto é regulamentação de <strong>primeiro grau</strong>; os atos
+que detalham o decreto (portarias, instruções normativas, resoluções
+ministeriais) são regulamentação de <strong>segundo grau</strong>.</li>
+<li><strong>Deslegalização</strong> (delegificação): a lei rebaixa o
+grau hierárquico de certa matéria, permitindo que seja tratada por ato
+infralegal (técnica usada nas agências reguladoras, a partir de
+<em>standards</em> legais). O poder normativo das agências é
+<strong>técnico</strong> e limitado pela lei (ADI 4.874: a ANVISA pode
+editar normas técnicas, inclusive restritivas, nos limites da lei). O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art25" data-k="adct:25" data-u="">art.
+25</a> do ADCT revogou as delegações de competência normativa do
+Congresso ao Executivo anteriores a 1988.</li>
+<li><strong>Reserva de lei</strong>: remuneração de servidores só por
+<strong>lei específica</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="adct:37" data-u="X">art.
+37, X</a>); criação de obrigações aos particulares só por lei
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="II">art.
+5º, II</a>).</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8ba3bee-72" target="_blank" rel="noopener">Q563827</a></strong>
+(2015, item 8, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Foi editada portaria ministerial que regulamentou, com fundamento
+direto no princípio constitucional da eficiência, a concessão de
+gratificação de desempenho aos servidores de determinado ministério.</p>
+<p>Com referência a essa situação hipotética e ao poder regulamentar,
+julgue os próximos itens.</p>
+<p><strong>8</strong> As portarias são qualificadas como atos de
+regulamentação de segundo grau.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. A lei é complementada pelo
+decreto regulamentar (regulamentação de <strong>primeiro grau</strong>),
+e o decreto, por sua vez, é detalhado por portarias, instruções e
+resoluções de ministros e outras autoridades, que são a regulamentação
+de <strong>segundo grau</strong> (Carvalho Filho). A portaria, portanto,
+não pode contrariar nem a lei nem o decreto. No item 7 da mesma prova, o
+Cebraspe considerou <strong>Certo</strong> que a portaria pode ser
+sustada pelo Congresso se exorbitar do poder regulamentar
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art49" data-k="cf:49" data-u="V">art.
+49, V</a>).</p>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8bf3be1-72" target="_blank" rel="noopener">Q563828</a></strong>
+(2015, item 9, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Foi editada portaria ministerial que regulamentou, com fundamento
+direto no princípio constitucional da eficiência, a concessão de
+gratificação de desempenho aos servidores de determinado ministério.</p>
+<p>Com referência a essa situação hipotética e ao poder regulamentar,
+julgue os próximos itens.</p>
+<p><strong>9</strong> Na hipótese considerada, a portaria não ofendeu o
+princípio da legalidade administrativa, tendo em vista o fenômeno da
+deslegalização com fundamento na CF.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A portaria criou gratificação
+<strong>com fundamento direto em princípio constitucional</strong>, sem
+lei. Viola a legalidade: a remuneração dos servidores só pode ser fixada
+ou alterada por <strong>lei específica</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="X">art.
+37, X</a>), e ato infralegal não pode inovar na ordem jurídica para
+criar vantagem pecuniária. A <strong>deslegalização</strong> pressupõe
+uma <strong>lei</strong> que rebaixe o grau da matéria, e não se aplica
+a matérias sob reserva legal. O princípio da eficiência não é fonte de
+competência normativa autônoma.</p>
+<p><strong>Súmulas e teses:</strong></p>
+<p><strong>Tema 532</strong> (RE 633.782, 2020): delegação do poder de
+polícia, inclusive sanção, a estatal de capital majoritariamente público
+que preste serviço público em regime não concorrencial. <strong>Súm. 467
+do STJ</strong> (prescrição da execução de multa ambiental em 5 anos,
+contados do término do processo). <strong>ADI 4.874</strong> (poder
+normativo técnico da ANVISA).
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula787/false" target="_blank" rel="noopener" data-j="SV 37">SV
+37</a></strong> (o Judiciário não aumenta vencimentos com base na
+isonomia; a mesma lógica veda ao Executivo criar vantagem sem lei).</p>
+<p><strong>Questões</strong> (enunciado oficial e comentário junto aos
+tópicos acima):</p>
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8b06cd81-dc" target="_blank" rel="noopener">Q248540</a> (2012) – cassação de licença e autorização: polícia administrativa, e não judiciária.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<div class="enunciado">
+
+<p>Acerca dos atos administrativos e do poder de polícia, julgue os
+itens subsequentes.</p>
+<p><strong>9</strong> Por serem atos de polícia administrativa, a
+licença e a autorização, classificadas, respectivamente, como ato
+vinculado e ato discricionário, são suscetíveis de cassação pela polícia
+judiciária.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2012-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A classificação está certa (licença
+vinculada, autorização discricionária), e ambas podem ser
+<strong>cassadas</strong> quando o beneficiário descumpre as condições.
+O erro está em quem cassa: a cassação é ato de <strong>polícia
+administrativa</strong>, da própria autoridade que concedeu o
+consentimento. A polícia judiciária atua na apuração de infrações penais
+e não tem competência para extinguir atos de consentimento
+administrativo. O item explora a confusão entre as duas polícias.</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8ba3bee-72" target="_blank" rel="noopener">Q563827</a> (2015) – portarias como regulamentação de segundo grau.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<div class="enunciado">
+
+<p>Foi editada portaria ministerial que regulamentou, com fundamento
+direto no princípio constitucional da eficiência, a concessão de
+gratificação de desempenho aos servidores de determinado ministério.</p>
+<p>Com referência a essa situação hipotética e ao poder regulamentar,
+julgue os próximos itens.</p>
+<p><strong>8</strong> As portarias são qualificadas como atos de
+regulamentação de segundo grau.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. A lei é complementada pelo
+decreto regulamentar (regulamentação de <strong>primeiro grau</strong>),
+e o decreto, por sua vez, é detalhado por portarias, instruções e
+resoluções de ministros e outras autoridades, que são a regulamentação
+de <strong>segundo grau</strong> (Carvalho Filho). A portaria, portanto,
+não pode contrariar nem a lei nem o decreto. No item 7 da mesma prova, o
+Cebraspe considerou <strong>Certo</strong> que a portaria pode ser
+sustada pelo Congresso se exorbitar do poder regulamentar
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art49" data-k="cf:49" data-u="V">art.
+49, V</a>).</p>
+</div>
+
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8bf3be1-72" target="_blank" rel="noopener">Q563828</a> (2015) – gratificação por portaria e deslegalização.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<div class="enunciado">
+
+<p>Foi editada portaria ministerial que regulamentou, com fundamento
+direto no princípio constitucional da eficiência, a concessão de
+gratificação de desempenho aos servidores de determinado ministério.</p>
+<p>Com referência a essa situação hipotética e ao poder regulamentar,
+julgue os próximos itens.</p>
+<p><strong>9</strong> Na hipótese considerada, a portaria não ofendeu o
+princípio da legalidade administrativa, tendo em vista o fenômeno da
+deslegalização com fundamento na CF.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Errado (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> A portaria criou gratificação
+<strong>com fundamento direto em princípio constitucional</strong>, sem
+lei. Viola a legalidade: a remuneração dos servidores só pode ser fixada
+ou alterada por <strong>lei específica</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="X">art.
+37, X</a>), e ato infralegal não pode inovar na ordem jurídica para
+criar vantagem pecuniária. A <strong>deslegalização</strong> pressupõe
+uma <strong>lei</strong> que rebaixe o grau da matéria, e não se aplica
+a matérias sob reserva legal. O princípio da eficiência não é fonte de
+competência normativa autônoma.</p>
+</div>
+
+<hr />
+<p>Anterior: <a href="administrativo-m04.html">M4 – Atos
+administrativos</a></p>
+<p>Próximo: <a href="administrativo-m06.html">M6 – Licitações, contratos
+e
+convênios</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+(function(){
+var pop=document.getElementById('pop-lei'),tm=null,atual=null;
+function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function classe(l){return /^[IVXLC]+ ?[-–]/.test(l)?'inc':(/^[a-z]\)/.test(l)?'ali':'')}
+function alvos(ls,u){if(!u)return[];var partes=u.split(/\s*,\s*/),i=0,res=[];
+ partes.forEach(function(p){var re=p==='parágrafo único'?/^Parágrafo único/i:(p[0]==='§'?new RegExp('^§\\s*'+p.replace(/\D/g,'')+'\\s*º?\\b'):(/^[IVXLC]+$/.test(p)?new RegExp('^'+p+' ?[-–]'):new RegExp('^'+p+'\\)')));
+  for(var j=i;j<ls.length;j++){if(re.test(ls[j])){i=j;res=[j];return}}});return res}
+function jur(a){var d=(window.JURIS||{})[a.dataset.j];if(!d)return null;var h='<div class="tit">'+esc(d.t)+'</div>'+(d.s?'<div class="sub">'+esc(d.s)+'</div>':'');if(d.m)h+='<div class="resumo"><div class="rt">Em resumo</div><p><b>O que se discutia:</b> '+esc(d.m.q)+'</p><p><b>O que se decidiu:</b> '+esc(d.m.d)+'</p><p><b>Por quê:</b> '+esc(d.m.f)+'</p></div>';d.x.forEach(function(l){h+='<p>'+esc(l)+'</p>'});return h+'<div class="rod">'+esc(d.r)+' <a href="'+d.u+'" target="_blank" rel="noopener">Abrir no STF ↗</a></div>'}
+function mostrar(a){if(a.classList.contains('jur')){var hj=jur(a);if(!hj)return;atual=a;pop.innerHTML=hj;pop.style.display='block';posicionar(a);pop.scrollTop=0;return}
+ var d=(window.LEIS||{})[a.dataset.k];if(!d)return;atual=a;
+ var al=alvos(d.l,a.dataset.u),h='<div class="tit">'+esc(d.n)+'</div>';
+ d.l.forEach(function(l,i){h+='<p class="'+classe(l)+(al.indexOf(i)>=0?' alvo':'')+'">'+esc(l)+'</p>'});
+ h+='<div class="rod">Texto compilado do Planalto, sem trechos revogados. <a href="'+a.href+'" target="_blank" rel="noopener">Abrir no Planalto ↗</a></div>';
+ pop.innerHTML=h;pop.style.display='block';posicionar(a);
+ var t=pop.querySelector('.alvo');pop.scrollTop=t?t.offsetTop-40:0}
+function posicionar(a){
+ var r=a.getBoundingClientRect(),w=pop.offsetWidth,x=Math.max(8,Math.min(r.left+scrollX,scrollX+document.documentElement.clientWidth-w-8));
+ var y=r.bottom+scrollY+6;if(r.bottom+pop.offsetHeight>innerHeight&&r.top>pop.offsetHeight)y=r.top+scrollY-pop.offsetHeight-6;
+ pop.style.left=x+'px';pop.style.top=y+'px'}
+function fechar(){pop.style.display='none';atual=null}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){clearTimeout(tm);if(a!==atual)tm=setTimeout(function(){mostrar(a)},180)}
+ else if(e.target.closest&&e.target.closest('#pop-lei')){clearTimeout(tm)}
+ else if(atual){clearTimeout(tm);tm=setTimeout(fechar,300)}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){e.preventDefault();clearTimeout(tm);a===atual&&pop.style.display==='block'?fechar():mostrar(a)}
+ else if(!(e.target.closest&&e.target.closest('#pop-lei')))fechar()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
+})();
+</script></div><footer>Plano de estudos pessoal. Questões: enunciado do caderno oficial do Cebraspe, gabarito definitivo e comentário próprio; o código leva à questão no Qconcursos.</footer></body></html>

@@ -1,0 +1,440 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>M10
+– Controle da Administração e Tribunal de Contas da União – AGU</title>
+<style>
+:root{color-scheme:light;--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=intermediario]{color-scheme:dark;--bg:#2b3038;--fg:#e4e6eb;--mut:#b0b6c2;--ac:#f2b07a;--line:#434a55;--card:#353b45;--code:#3a414c;--enun:#a9cdf2;--enunbar:#4a6586;--nota:#8a93a1}
+:root[data-tema=escuro]{color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
+@media (prefers-color-scheme:dark){:root:not([data-tema]){color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}}
+.tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+.tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+.fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
+.passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
+.passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.passo a:hover{color:var(--ac)}
+.passo .prox{margin-left:auto;text-align:right}
+.tema{background:var(--card);margin-left:.4rem;padding:.15rem .4rem}
+.tema option{background:var(--card);color:var(--fg)}
+.controles{display:inline-flex;align-items:center;gap:.3rem}
+html{transition:font-size .3s ease}
+@media (prefers-reduced-motion:reduce){html{transition:none}}
+.barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
+header.site a.ativo{color:var(--ac);font-weight:600}
+header.site .marca{font-weight:700;margin-right:auto}
+.atualizado{max-width:1180px;margin:.6rem auto 0;padding:0 1.2rem;color:var(--mut);font-size:.85rem}
+.wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
+#TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
+#TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
+#TOC>ul{padding-left:0}
+#TOC a{color:var(--mut);text-decoration:none;display:block;padding:.15rem 0}
+#TOC a:hover{color:var(--ac)}
+main{min-width:0}
+h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 1rem}
+h2{font-size:1.4rem;margin-top:2.6rem;padding-top:.6rem;border-top:2px solid var(--line)}
+h3{font-size:1.15rem;margin-top:2.2rem;color:var(--ac)}
+a{color:var(--ac)}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--ac);background:var(--card);border-radius:0 6px 6px 0}
+blockquote p{margin:.2rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--code)}
+tbody tr:nth-child(even){background:var(--card)}
+code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+.enunciado{color:var(--enun);border-left:3px solid var(--enunbar);padding:.1rem 0 .1rem .9rem;margin:.8rem 0}
+.enunciado p{margin:.4rem 0}
+.gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
+.gabarito a{color:inherit}
+details.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+details.qlista>summary{cursor:pointer}
+details.qlista[open]>summary{margin-bottom:.6rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+div.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+div.qlista>.qprova{margin:-.4rem 0 .6rem;color:var(--mut);font-size:.9rem}
+div.qlista>.qtitulo{margin:.2rem 0 .6rem;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
+a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
+a.q::after{content:" ↗";font-size:.75em}
+li strong:first-child{color:var(--fg)}
+footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
+@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+
+a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
+#pop-lei .tit{font-weight:600;color:var(--ac);margin-bottom:.4rem}
+#pop-lei p{margin:.25rem 0}
+#pop-lei p.inc{padding-left:1rem}
+#pop-lei p.ali{padding-left:2rem}
+#pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}
+
+a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei .sub{color:var(--mut);font-size:.8rem;margin:-.25rem 0 .45rem}
+#pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
+#pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+#pop-lei .resumo p{margin:.3rem 0}
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+<nav id="TOC"><ul>
+<li><a
+href="#m10--controle-da-administração-e-tribunal-de-contas-da-união"
+id="toc-m10--controle-da-administração-e-tribunal-de-contas-da-união">M10
+– Controle da Administração e Tribunal de Contas da União</a></li>
+</ul></nav><main><h1
+id="m10--controle-da-administração-e-tribunal-de-contas-da-união">M10 –
+Controle da Administração e Tribunal de Contas da União</h1><nav class="passo"><a class="ant" href="administrativo-m09.html" title="Módulo anterior: M9 – Intervenção do Estado na propriedade">← Módulo anterior: M9 – Intervenção do Estado na propriedade</a><a class="prox" href="administrativo-m11.html" title="Próximo módulo: M11 – Responsabilidade civil do Estado">Próximo módulo: M11 – Responsabilidade civil do Estado →</a></nav>
+<p class="nota">Módulo do <a href="direito-administrativo.html">Plano de estudos –
+Direito Administrativo</a> (Advogado da União). Cronograma, incidência
+da banca e lista de módulos estão no plano.</p>
+<p class="nota">Convenções: <strong>CF</strong> = Constituição de 1988;
+<strong>SV</strong> = súmula vinculante; <strong>Súm.</strong> = súmula
+do STF ou do TCU, conforme indicado; <strong>Tema</strong> = tese de
+repercussão geral do STF. Para as questões: código do Qconcursos, ano e
+o tema cobrado em uma linha. Cadernos originais e gabaritos oficiais
+definitivos baixados do Cebraspe ficam em <a
+href="provas.html">questoes/provas</a>.</p>
+<p><strong>Itens:</strong> 46 (controle interno e externo), 47 (sistemas
+de controle jurisdicional: contencioso administrativo e jurisdição una),
+48 (controle jurisdicional no direito brasileiro), 49 (implementação de
+políticas públicas: fundos, consórcios, transferências obrigatórias), 50
+(controle da atividade financeira: espécies e sistemas), 51 (TCU:
+atribuições, jurisprudência e súmulas).</p>
+<p><strong>Legislação:</strong> CF, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art70" data-k="cf:70" data-u="">70</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art75" data-k="cf:75" data-u="">75</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art49" data-k="cf:49" data-u="">49</a>,
+V e X; Lei 8.443/1992 (Lei Orgânica do TCU); CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="XXXV">art.
+5º, XXXV</a> (inafastabilidade). A organização constitucional do TCU
+(composição, garantias dos ministros, MP de Contas) está em <a
+href="constitucional-m10.html">M10 de Constitucional</a>; aqui o foco
+são as competências e a jurisprudência do controle.</p>
+<p><strong>Base de questões pequena.</strong> Só uma questão válida na
+base da AGU (2015). Os itens sobre TCU de 2004 (constitucionalidade de
+leis) e de 2009 (prazo para anular aposentadoria) não estão na base do
+Qconcursos (anulados ou desatualizados). O tema, porém, é central na
+carreira (a AGU representa a União e os agentes públicos perante o TCU e
+defende atos impugnados), e o Cebraspe o cobra nas provas de
+procuradoria. Estude pela jurisprudência do STF.</p>
+<p><strong>Classificações do controle</strong></p>
+<ul>
+<li><strong>Quanto ao órgão</strong>: administrativo (autotutela,
+supervisão ministerial), legislativo (político e financeiro, com o
+auxílio do TC) e judicial.</li>
+<li><strong>Quanto à posição</strong>: <strong>interno</strong> (dentro
+do mesmo Poder: CGU, controladorias, auditorias internas;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art74" data-k="cf:74" data-u="">art.
+74</a>, com o dever de dar ciência ao TCU de irregularidades, sob pena
+de responsabilidade solidária, § 1º) e <strong>externo</strong> (de um
+Poder sobre outro: Congresso com o TCU, Judiciário sobre a
+Administração).</li>
+<li><strong>Quanto ao momento</strong>: prévio, concomitante e
+posterior.</li>
+<li><strong>Quanto ao aspecto</strong>: legalidade e mérito (o mérito só
+pela própria Administração ou, nos casos da CF, pelo Legislativo).</li>
+<li><strong>Controle social</strong>: ação popular, denúncia ao TCU por
+qualquer cidadão, partido, associação ou sindicato
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art74" data-k="cf:74" data-u="§ 2º">art.
+74, § 2º</a>), Lei de Acesso à Informação, ouvidorias.</li>
+</ul>
+<p><strong>Sistemas de controle jurisdicional</strong></p>
+<ul>
+<li><strong>Contencioso administrativo</strong> (sistema francês,
+dualidade de jurisdição): os litígios da Administração são julgados por
+uma jurisdição administrativa própria, com o Conselho de Estado no topo,
+com força de coisa julgada; a jurisdição comum não revê esses atos.</li>
+<li><strong>Jurisdição una</strong> (sistema inglês, adotado no Brasil
+desde a República): só o Judiciário decide com definitividade
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="XXXV">art.
+5º, XXXV</a>). As decisões administrativas, inclusive dos tribunais de
+contas, podem ser revistas judicialmente quanto à legalidade. Não se
+exige, em regra, o esgotamento da via administrativa, com exceções:
+justiça desportiva
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art217" data-k="cf:217" data-u="§ 1º">art.
+217, § 1º</a>), <em>habeas data</em> (prova da recusa) e reclamação
+contra violação de súmula vinculante pela Administração (Lei
+11.417/2006, art. 7º, § 1º). Nos benefícios previdenciários, exige-se o
+<strong>prévio requerimento</strong> administrativo, mas não o
+exaurimento (<strong>Tema 350</strong>, RE 631.240).</li>
+</ul>
+<p><strong>Controle judicial da Administração</strong></p>
+<p>Alcança a <strong>legalidade</strong> em sentido amplo
+(juridicidade): competência, forma, finalidade, motivos (teoria dos
+motivos determinantes), razoabilidade e proporcionalidade. Não substitui
+o mérito administrativo. Instrumentos: mandado de segurança, ação
+popular, ação civil pública, ação de improbidade, <em>habeas data</em>,
+mandado de injunção, ações de procedimento comum. O Judiciário pode
+determinar a implementação de <strong>políticas públicas</strong> em
+caso de omissão ou deficiência grave que comprometa direitos
+fundamentais, com parâmetros fixados pelo STF: a decisão deve apontar as
+finalidades a alcançar e determinar que a Administração apresente um
+plano ou os meios adequados, em vez de fixar as medidas de forma
+pormenorizada
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=698" target="_blank" rel="noopener" data-j="Tema 698">Tema
+698</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur484369/false" target="_blank" rel="noopener" data-j="RE 684612">RE
+684.612</a>, 2023). A reserva do possível não é oponível ao mínimo
+existencial.</p>
+<p><strong>Políticas públicas: instrumentos de
+implementação</strong></p>
+<p>O item 49 cita fundos, consórcios e transferências obrigatórias:
+<strong>fundos</strong> (vinculação de receitas a programas, como
+FUNDEB, FNS e FNAS, com transferências fundo a fundo),
+<strong>consórcios públicos</strong> (gestão associada, <a
+href="administrativo-m03.html">M3</a>), <strong>transferências
+obrigatórias</strong> (constitucionais, como FPE e FPM, e legais, como
+as do SUS e do PNAE) × <strong>voluntárias</strong> (convênios e
+contratos de repasse, com os requisitos da LRF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art25" data-k="cf:25" data-u="">art.
+25</a>), e as <strong>transferências especiais</strong> das emendas
+parlamentares individuais
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art166a" data-k="cf:166-A" data-u="">art.
+166-A</a>, as "emendas Pix"), objeto de controle pelo STF e pelo TCU
+desde 2024.</p>
+<p><strong>Controle da atividade financeira: CF, arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art70" data-k="cf:70" data-u="">70</a>
+e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art71" data-k="cf:71" data-u="">71</a></strong></p>
+<p>CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art70" data-k="cf:70" data-u="">art.
+70</a>: fiscalização contábil, financeira, orçamentária, operacional e
+patrimonial, quanto à <strong>legalidade, legitimidade e
+economicidade</strong>, pelo Congresso, mediante controle externo, e
+pelo sistema de controle interno de cada Poder. Parágrafo único: presta
+contas <strong>qualquer pessoa física ou jurídica, pública ou
+privada</strong>, que utilize, arrecade, guarde, gerencie ou administre
+dinheiros, bens e valores públicos.</p>
+<p>Competências do TCU
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art71" data-k="cf:71" data-u="">art.
+71</a>), em síntese:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Inciso</th>
+<th>Competência</th>
+<th>Natureza</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>I</td>
+<td><strong>apreciar</strong> as contas anuais do Presidente, mediante
+<strong>parecer prévio</strong> em 60 dias</td>
+<td>opinativa; quem <strong>julga</strong> é o Congresso
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art49" data-k="cf:49" data-u="IX">art.
+49, IX</a>)</td>
+</tr>
+<tr class="even">
+<td>II</td>
+<td><strong>julgar</strong> as contas dos administradores e responsáveis
+por dinheiros públicos</td>
+<td>judicante (decisão com eficácia de título executivo, § 3º)</td>
+</tr>
+<tr class="odd">
+<td>III</td>
+<td>apreciar, para registro, a legalidade dos atos de <strong>admissão
+de pessoal</strong> (exceto cargos em comissão) e de
+<strong>aposentadorias, reformas e pensões</strong> (exceto melhorias
+posteriores que não alterem o fundamento)</td>
+<td>controle de legalidade para registro</td>
+</tr>
+<tr class="even">
+<td>IV e VII</td>
+<td>auditorias e inspeções; informações ao Congresso</td>
+<td>fiscalizadora</td>
+</tr>
+<tr class="odd">
+<td>VIII</td>
+<td>aplicar <strong>sanções</strong> (multa proporcional ao dano)</td>
+<td>sancionadora</td>
+</tr>
+<tr class="even">
+<td>IX e X</td>
+<td>assinar prazo para correção; <strong>sustar</strong> a execução do
+<strong>ato</strong> impugnado, se não atendido, comunicando a Câmara e
+o Senado</td>
+<td>corretiva</td>
+</tr>
+<tr class="odd">
+<td>§§ 1º e 2º</td>
+<td><strong>contrato</strong>: a sustação é adotada <strong>diretamente
+pelo Congresso</strong>; se ele ou o Executivo não agirem em 90 dias, o
+TCU decide</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Também: o TCU pode decretar a <strong>indisponibilidade de
+bens</strong> do responsável por até 1 ano (Lei 8.443, art. 44, § 2º) e
+adotar <strong>medidas cautelares</strong>, inclusive suspender
+licitações e contratos (poder geral de cautela, reconhecido pelo STF no
+MS 24.510); pode <strong>declarar a inidoneidade</strong> de licitante
+fraudador por até 5 anos
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art46" data-k="cf:46" data-u="">art.
+46</a>). Não pode quebrar sigilo bancário diretamente (MS 22.801), mas
+tem acesso a dados de operações financiadas com recursos públicos (MS
+33.340, BNDES).</p>
+<p><strong>Jurisprudência do STF sobre o TCU</strong></p>
+<ul>
+<li><strong>Registro de aposentadoria</strong>: não se exige
+contraditório na apreciação inicial (<strong>SV 3</strong>, parte
+final), mas o TCU tem <strong>5 anos</strong>, contados da chegada do
+processo ao tribunal, para julgar a legalidade; depois disso o ato se
+considera registrado (<strong>Tema 445</strong>, RE 636.553, 2020).</li>
+<li><strong>Controle de constitucionalidade</strong>: a <strong>Súm.
+347</strong> ("o TCU, no exercício de suas atribuições, pode apreciar a
+constitucionalidade das leis e dos atos do poder público") foi relida: o
+TCU não exerce controle <strong>abstrato</strong> nem afasta leis com
+efeitos gerais, mas pode deixar de aplicar, no caso concreto, lei
+manifestamente inconstitucional à luz da jurisprudência do STF (MS
+35.410, 2021).</li>
+<li><strong>Prescrição</strong>: a pretensão de ressarcimento fundada em
+decisão de tribunal de contas é <strong>prescritível</strong>
+(<strong>Tema 899</strong>, RE 636.886, 2020); só é imprescritível o
+ressarcimento por <strong>ato doloso de improbidade</strong> reconhecido
+em ação própria (<strong>Tema 897</strong>, RE 852.475). O STF aplica
+aos processos do TCU os prazos da Lei 9.873/1999 (5 anos, e
+intercorrente de 3 anos).</li>
+<li><strong>Execução</strong>: as decisões que imputam débito ou multa
+são <strong>título executivo</strong> (art. 71, § 3º), mas o TCU não as
+executa; a execução cabe ao <strong>ente público beneficiário</strong>
+(no caso de multa a gestor municipal aplicada por TCE, ao
+<strong>município</strong>: <strong>Tema 642</strong>, RE 1.003.433,
+2021), por sua advocacia pública. O MP de Contas não tem legitimidade
+para executar.</li>
+<li><strong>Contas de prefeito</strong>: as contas de governo e de
+gestão do prefeito são julgadas pela <strong>Câmara Municipal</strong>,
+e o parecer do TC é opinativo para fins de inelegibilidade (RE 848.826 e
+RE 729.744, 2016).</li>
+<li><strong>Alcance subjetivo</strong>: o TCU fiscaliza estatais
+(inclusive as que não recebem recursos do Tesouro), conselhos
+profissionais, <strong>serviços sociais autônomos</strong> (Sistema S) e
+particulares que recebem recursos públicos; não fiscaliza a OAB (RE
+1.182.189, 2023).</li>
+</ul>
+<p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e907ceb9-72" target="_blank" rel="noopener">Q563840</a></strong>
+(2015, item 21, Certo/Errado)</p>
+<div class="enunciado">
+
+<p>Com relação ao controle da administração pública e à responsabilidade
+patrimonial do Estado, julgue os seguintes itens.</p>
+<p><strong>21</strong> Em consonância com o entendimento do STF, os
+serviços sociais autônomos estão sujeitos ao controle finalístico do TCU
+no que se refere à aplicação de recursos públicos recebidos.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. Os serviços sociais
+autônomos (Sistema S) são pessoas jurídicas de direito privado, fora da
+administração indireta, mas administram <strong>contribuições
+parafiscais</strong> (recursos públicos,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art240" data-k="cf:240" data-u="">art.
+240</a> da CF). Por isso prestam contas ao <strong>TCU</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art70" data-k="cf:70" data-u="parágrafo único">art.
+70, parágrafo único</a>, e art. 183 do DL 200), em controle
+<strong>finalístico</strong>, voltado para a correta aplicação dos
+recursos. O STF, no Tema 569 (RE 789.874), afirmou que eles não se
+submetem à exigência de concurso público, mas permanecem sujeitos à
+fiscalização do TCU. Ver <a href="administrativo-m03.html">M3</a>.</p>
+<p><strong>Súmulas e teses:</strong></p>
+<p><strong>SV 3</strong> (contraditório nos processos do TCU, salvo na
+apreciação inicial de aposentadoria, reforma e pensão). <strong>Súm.
+347</strong> (relida no MS 35.410). <strong>Súm. 6 do STF</strong> (a
+revogação ou anulação, pelo Executivo, de aposentadoria julgada legal
+pelo TC não produz efeitos antes de aprovada pelo TC). <strong>Tema
+445</strong> (RE 636.553): 5 anos para o registro. <strong>Tema
+899</strong> (RE 636.886): prescritibilidade do ressarcimento fundado em
+decisão de TC. <strong>Tema 897</strong> (RE 852.475): imprescritível só
+o dano por improbidade dolosa. <strong>Tema 642</strong> (RE 1.003.433):
+legitimidade do ente beneficiário para executar.
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=698" target="_blank" rel="noopener" data-j="Tema 698">Tema
+698</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur484369/false" target="_blank" rel="noopener" data-j="RE 684612">RE
+684.612</a>): intervenção judicial em políticas públicas. <strong>Tema
+350</strong> (RE 631.240): prévio requerimento em benefícios
+previdenciários.</p>
+<p><strong>Questões</strong> (enunciado oficial e comentário junto aos
+tópicos acima):</p>
+<div class="qlista aberta">
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e907ceb9-72" target="_blank" rel="noopener">Q563840</a> (2015) – controle finalístico do TCU sobre os serviços sociais autônomos.</p>
+<p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<div class="enunciado">
+
+<p>Com relação ao controle da administração pública e à responsabilidade
+patrimonial do Estado, julgue os seguintes itens.</p>
+<p><strong>21</strong> Em consonância com o entendimento do STF, os
+serviços sociais autônomos estão sujeitos ao controle finalístico do TCU
+no que se refere à aplicação de recursos públicos recebidos.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. Os serviços sociais
+autônomos (Sistema S) são pessoas jurídicas de direito privado, fora da
+administração indireta, mas administram <strong>contribuições
+parafiscais</strong> (recursos públicos,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art240" data-k="cf:240" data-u="">art.
+240</a> da CF). Por isso prestam contas ao <strong>TCU</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art70" data-k="cf:70" data-u="parágrafo único">art.
+70, parágrafo único</a>, e art. 183 do DL 200), em controle
+<strong>finalístico</strong>, voltado para a correta aplicação dos
+recursos. O STF, no Tema 569 (RE 789.874), afirmou que eles não se
+submetem à exigência de concurso público, mas permanecem sujeitos à
+fiscalização do TCU. Ver <a href="administrativo-m03.html">M3</a>.</p>
+</div>
+
+<hr />
+<p>Anterior: <a href="administrativo-m09.html">M9 – Intervenção do
+Estado na propriedade</a></p>
+<p>Próximo: <a href="administrativo-m11.html">M11 – Responsabilidade
+civil do
+Estado</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+(function(){
+var pop=document.getElementById('pop-lei'),tm=null,atual=null;
+function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function classe(l){return /^[IVXLC]+ ?[-–]/.test(l)?'inc':(/^[a-z]\)/.test(l)?'ali':'')}
+function alvos(ls,u){if(!u)return[];var partes=u.split(/\s*,\s*/),i=0,res=[];
+ partes.forEach(function(p){var re=p==='parágrafo único'?/^Parágrafo único/i:(p[0]==='§'?new RegExp('^§\\s*'+p.replace(/\D/g,'')+'\\s*º?\\b'):(/^[IVXLC]+$/.test(p)?new RegExp('^'+p+' ?[-–]'):new RegExp('^'+p+'\\)')));
+  for(var j=i;j<ls.length;j++){if(re.test(ls[j])){i=j;res=[j];return}}});return res}
+function jur(a){var d=(window.JURIS||{})[a.dataset.j];if(!d)return null;var h='<div class="tit">'+esc(d.t)+'</div>'+(d.s?'<div class="sub">'+esc(d.s)+'</div>':'');if(d.m)h+='<div class="resumo"><div class="rt">Em resumo</div><p><b>O que se discutia:</b> '+esc(d.m.q)+'</p><p><b>O que se decidiu:</b> '+esc(d.m.d)+'</p><p><b>Por quê:</b> '+esc(d.m.f)+'</p></div>';d.x.forEach(function(l){h+='<p>'+esc(l)+'</p>'});return h+'<div class="rod">'+esc(d.r)+' <a href="'+d.u+'" target="_blank" rel="noopener">Abrir no STF ↗</a></div>'}
+function mostrar(a){if(a.classList.contains('jur')){var hj=jur(a);if(!hj)return;atual=a;pop.innerHTML=hj;pop.style.display='block';posicionar(a);pop.scrollTop=0;return}
+ var d=(window.LEIS||{})[a.dataset.k];if(!d)return;atual=a;
+ var al=alvos(d.l,a.dataset.u),h='<div class="tit">'+esc(d.n)+'</div>';
+ d.l.forEach(function(l,i){h+='<p class="'+classe(l)+(al.indexOf(i)>=0?' alvo':'')+'">'+esc(l)+'</p>'});
+ h+='<div class="rod">Texto compilado do Planalto, sem trechos revogados. <a href="'+a.href+'" target="_blank" rel="noopener">Abrir no Planalto ↗</a></div>';
+ pop.innerHTML=h;pop.style.display='block';posicionar(a);
+ var t=pop.querySelector('.alvo');pop.scrollTop=t?t.offsetTop-40:0}
+function posicionar(a){
+ var r=a.getBoundingClientRect(),w=pop.offsetWidth,x=Math.max(8,Math.min(r.left+scrollX,scrollX+document.documentElement.clientWidth-w-8));
+ var y=r.bottom+scrollY+6;if(r.bottom+pop.offsetHeight>innerHeight&&r.top>pop.offsetHeight)y=r.top+scrollY-pop.offsetHeight-6;
+ pop.style.left=x+'px';pop.style.top=y+'px'}
+function fechar(){pop.style.display='none';atual=null}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){clearTimeout(tm);if(a!==atual)tm=setTimeout(function(){mostrar(a)},180)}
+ else if(e.target.closest&&e.target.closest('#pop-lei')){clearTimeout(tm)}
+ else if(atual){clearTimeout(tm);tm=setTimeout(fechar,300)}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){e.preventDefault();clearTimeout(tm);a===atual&&pop.style.display==='block'?fechar():mostrar(a)}
+ else if(!(e.target.closest&&e.target.closest('#pop-lei')))fechar()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
+})();
+</script></div><footer>Plano de estudos pessoal. Questões: enunciado do caderno oficial do Cebraspe, gabarito definitivo e comentário próprio; o código leva à questão no Qconcursos.</footer></body></html>

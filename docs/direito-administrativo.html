@@ -1,0 +1,394 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Direito
+Administrativo – AGU</title>
+<style>
+:root{color-scheme:light;--bg:#fbfaf7;--fg:#1f2328;--mut:#5b6370;--ac:#8a3b12;--line:#e3ded4;--card:#fff;--code:#f2efe8;--enun:#1f4e8c;--enunbar:#a9c1e2;--nota:#8a919d}
+:root[data-tema=intermediario]{color-scheme:dark;--bg:#2b3038;--fg:#e4e6eb;--mut:#b0b6c2;--ac:#f2b07a;--line:#434a55;--card:#353b45;--code:#3a414c;--enun:#a9cdf2;--enunbar:#4a6586;--nota:#8a93a1}
+:root[data-tema=escuro]{color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}
+:root[data-tema=sepia]{--bg:#f4ecd8;--fg:#433422;--mut:#7a6a55;--ac:#8a3b12;--line:#dccfb2;--card:#faf4e6;--code:#ebe0c8;--enun:#5a3d1e;--enunbar:#c9ae84;--nota:#a08f74}
+@media (prefers-color-scheme:dark){:root:not([data-tema]){color-scheme:dark;--bg:#0c0d10;--fg:#ececec;--mut:#a3a9b5;--ac:#f3a872;--line:#24272d;--card:#131519;--code:#1a1d22;--enun:#a2c6f4;--enunbar:#34507a;--nota:#707989}}
+.tema,.fonte{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.15rem .6rem;cursor:pointer;font:inherit;font-size:.88rem}
+.tema:hover,.fonte:hover{border-color:var(--ac);color:var(--ac)}
+.fonte{padding:.15rem .45rem}
+.nota{color:var(--nota);font-size:.9em}
+.passo{display:flex;gap:1rem;font-size:.82rem;margin:-.2rem 0 1rem}
+.passo a{color:var(--mut);text-decoration:none;max-width:49%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.passo a:hover{color:var(--ac)}
+.passo .prox{margin-left:auto;text-align:right}
+.tema{background:var(--card);margin-left:.4rem;padding:.15rem .4rem}
+.tema option{background:var(--card);color:var(--fg)}
+.controles{display:inline-flex;align-items:center;gap:.3rem}
+html{transition:font-size .3s ease}
+@media (prefers-reduced-motion:reduce){html{transition:none}}
+.barra-tema{position:fixed;top:.6rem;right:1rem;z-index:6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header.site{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+header.site nav{max-width:1180px;margin:auto;padding:.6rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+header.site a{color:var(--fg);text-decoration:none;font-size:.95rem}
+header.site a.ativo{color:var(--ac);font-weight:600}
+header.site .marca{font-weight:700;margin-right:auto}
+.atualizado{max-width:1180px;margin:.6rem auto 0;padding:0 1.2rem;color:var(--mut);font-size:.85rem}
+.wrap{max-width:1180px;margin:auto;padding:1.5rem 1.2rem 4rem;display:grid;grid-template-columns:260px 1fr;gap:2.5rem}
+#TOC{position:sticky;top:4rem;align-self:start;max-height:calc(100vh - 5rem);overflow:auto;font-size:.86rem;border-right:1px solid var(--line);padding-right:1rem}
+#TOC ul{list-style:none;padding-left:.8rem;margin:.2rem 0}
+#TOC>ul{padding-left:0}
+#TOC a{color:var(--mut);text-decoration:none;display:block;padding:.15rem 0}
+#TOC a:hover{color:var(--ac)}
+main{min-width:0}
+h1{font-size:1.9rem;line-height:1.25;margin:.2rem 0 1rem}
+h2{font-size:1.4rem;margin-top:2.6rem;padding-top:.6rem;border-top:2px solid var(--line)}
+h3{font-size:1.15rem;margin-top:2.2rem;color:var(--ac)}
+a{color:var(--ac)}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:4px solid var(--ac);background:var(--card);border-radius:0 6px 6px 0}
+blockquote p{margin:.2rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--code)}
+tbody tr:nth-child(even){background:var(--card)}
+code{background:var(--code);padding:.05rem .3rem;border-radius:4px;font-size:.9em}
+.enunciado{color:var(--enun);border-left:3px solid var(--enunbar);padding:.1rem 0 .1rem .9rem;margin:.8rem 0}
+.enunciado p{margin:.4rem 0}
+.gabarito{color:var(--mut);opacity:.55;font-size:.88rem}
+.gabarito a{color:inherit}
+details.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+details.qlista>summary{cursor:pointer}
+details.qlista[open]>summary{margin-bottom:.6rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+div.qlista{border:1px solid var(--line);border-radius:6px;margin:.4rem 0;padding:.3rem .8rem;background:var(--card)}
+div.qlista>.qprova{margin:-.4rem 0 .6rem;color:var(--mut);font-size:.9rem}
+div.qlista>.qtitulo{margin:.2rem 0 .6rem;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+hr{border:0;border-top:1px dashed var(--line);margin:2.2rem 0}
+a.q{font-family:ui-monospace,Consolas,monospace;font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ac);white-space:nowrap}
+a.q::after{content:" ↗";font-size:.75em}
+li strong:first-child{color:var(--fg)}
+footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
+@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+
+a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
+#pop-lei .tit{font-weight:600;color:var(--ac);margin-bottom:.4rem}
+#pop-lei p{margin:.25rem 0}
+#pop-lei p.inc{padding-left:1rem}
+#pop-lei p.ali{padding-left:2rem}
+#pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
+#pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}
+
+a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
+#pop-lei .sub{color:var(--mut);font-size:.8rem;margin:-.25rem 0 .45rem}
+#pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
+#pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+#pop-lei .resumo p{margin:.3rem 0}
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+<nav id="TOC"><ul>
+<li><a
+href="#plano-de-estudos--direito-administrativo-advogado-da-união"
+id="toc-plano-de-estudos--direito-administrativo-advogado-da-união">Plano
+de estudos – Direito Administrativo (Advogado da União)</a>
+<ul>
+<li><a href="#1-o-que-a-banca-cobra" id="toc-1-o-que-a-banca-cobra">1. O
+que a banca cobra</a></li>
+<li><a href="#2-cronograma" id="toc-2-cronograma">2. Cronograma</a></li>
+<li><a href="#3-módulos" id="toc-3-módulos">3. Módulos</a></li>
+<li><a href="#4-material" id="toc-4-material">4. Material</a></li>
+<li><a href="#5-limites-deste-plano" id="toc-5-limites-deste-plano">5.
+Limites deste plano</a></li>
+</ul></li>
+</ul></nav><main><h1
+id="plano-de-estudos--direito-administrativo-advogado-da-união">Plano de
+estudos – Direito Administrativo (Advogado da União)</h1>
+<p><a href="conteudo-programatico.html">Programa completo</a> · Edital
+nº 1 – AGU/2022 (Cebraspe), item 17 · Grupo I da prova objetiva (46
+questões, mínimo de 23 acertos no grupo: itens 7.1 e 8.13.4).
+Administrativo também cai na prova oral (item 7.1, P5) e é a matéria
+mais provável do parecer e das questões discursivas do Grupo I (P2 a
+P4).</p>
+<p><strong>Base provisória.</strong> O novo concurso AGU ainda não tem
+edital (situação em 26/11/2026; ver <a href="banca.html">banca.md</a>).
+Este plano segue o programa de 2022 (itens 1 a 66; o número 64 aparece
+duas vezes, para a LAI e para a LGPD). Quando o novo edital sair,
+confira se os itens mudaram.</p>
+<h2 id="1-o-que-a-banca-cobra">1. O que a banca cobra</h2><nav class="passo"><a class="prox" href="#2-cronograma" title="2. Cronograma">2. Cronograma →</a></nav>
+<p>Base: <strong>76 questões de Direito Administrativo</strong> do
+Cebraspe para o cargo de Advogado da União, coletadas no Qconcursos sem
+as anuladas e as desatualizadas e conferidas com os cadernos e os
+gabaritos definitivos: 2023 (9), 2015 (17), 2012 (16), 2009 (15) e 2004
+(19). Em 2023 a prova foi de múltipla escolha, e Administrativo ocupou
+as questões 16 a 25 (a 25 foi anulada). As provas anteriores eram de
+itens Certo/Errado.</p>
+<p>Complemento: <strong>14 questões do caderno de Procurador Federal
+2023</strong>, do mesmo edital e da mesma banca (questões 17 a 32, sem a
+28, que é de legislação da AGU, e sem a 23, anulada). Elas não estão no
+Qconcursos com código próprio e aparecem nos módulos pelo número no
+caderno.</p>
+<p><strong><a href="administrativo-m01.html">M1 Conceito, fontes, regime
+jurídico-administrativo e LINDB</a></strong></p>
+<p>Itens do edital: 1–3, 65</p>
+<p>Questões na base: 5</p>
+<p>Questões em 2023: 1 · PF 2023: 0</p>
+<p><strong><a href="administrativo-m02.html">M2 Organização
+administrativa: órgãos, competência, hierarquia, desconcentração e
+descentralização</a></strong></p>
+<p>Itens do edital: 4–10, 13</p>
+<p>Questões na base: 2</p>
+<p>Questões em 2023: 0 · PF 2023: 1</p>
+<p><strong><a href="administrativo-m03.html">M3 Administração indireta e
+terceiro setor</a></strong></p>
+<p>Itens do edital: 11, 12, 14, 15</p>
+<p>Questões na base: 8</p>
+<p>Questões em 2023: 2 · PF 2023: 4</p>
+<p><strong><a href="administrativo-m04.html">M4 Atos
+administrativos</a></strong></p>
+<p>Itens do edital: 16–24</p>
+<p>Questões na base: 11</p>
+<p>Questões em 2023: 0 · PF 2023: 2</p>
+<p><strong><a href="administrativo-m05.html">M5 Poderes administrativos:
+polícia e poder regulamentar</a></strong></p>
+<p>Itens do edital: 8, 26, 27</p>
+<p>Questões na base: 3</p>
+<p>Questões em 2023: 0 · PF 2023: 0</p>
+<p><strong><a href="administrativo-m06.html">M6 Licitações, contratos e
+convênios</a></strong></p>
+<p>Itens do edital: 25</p>
+<p>Questões na base: 5</p>
+<p>Questões em 2023: 1 · PF 2023: 1</p>
+<p><strong><a href="administrativo-m07.html">M7 Serviços públicos,
+concessões, permissões e PPP</a></strong></p>
+<p>Itens do edital: 28–32</p>
+<p>Questões na base: 7</p>
+<p>Questões em 2023: 1 · PF 2023: 1</p>
+<p><strong><a href="administrativo-m08.html">M8 Bens
+públicos</a></strong></p>
+<p>Itens do edital: 33–39</p>
+<p>Questões na base: 6</p>
+<p>Questões em 2023: 1 · PF 2023: 0</p>
+<p><strong><a href="administrativo-m09.html">M9 Intervenção do Estado na
+propriedade</a></strong></p>
+<p>Itens do edital: 40–45</p>
+<p>Questões na base: 12</p>
+<p>Questões em 2023: 0 · PF 2023: 0</p>
+<p><strong><a href="administrativo-m10.html">M10 Controle da
+Administração e Tribunal de Contas da União</a></strong></p>
+<p>Itens do edital: 46–51</p>
+<p>Questões na base: 1</p>
+<p>Questões em 2023: 0 · PF 2023: 0</p>
+<p><strong><a href="administrativo-m11.html">M11 Responsabilidade civil
+do Estado</a></strong></p>
+<p>Itens do edital: 52, 53</p>
+<p>Questões na base: 4</p>
+<p>Questões em 2023: 0 · PF 2023: 0</p>
+<p><strong><a href="administrativo-m12.html">M12 Agentes públicos e Lei
+8.112/1990</a></strong></p>
+<p>Itens do edital: 54–57, 60, 61</p>
+<p>Questões na base: 5</p>
+<p>Questões em 2023: 0 · PF 2023: 3</p>
+<p><strong><a href="administrativo-m13.html">M13 Improbidade
+administrativa e Lei Anticorrupção</a></strong></p>
+<p>Itens do edital: 58, 59</p>
+<p>Questões na base: 5</p>
+<p>Questões em 2023: 2 · PF 2023: 1</p>
+<p><strong><a href="administrativo-m14.html">M14 Processo
+administrativo, prescrição, acesso à informação e proteção de
+dados</a></strong></p>
+<p>Itens do edital: 62–64, 66</p>
+<p>Questões na base: 2</p>
+<p>Questões em 2023: 1 · PF 2023: 1</p>
+<p>Leitura dos números:</p>
+<p><strong>A prova de 2023 mudou o perfil.</strong> As 9 questões
+válidas foram quase todas de <strong>lei seca recente</strong>: Lei
+13.848 (agências), Lei 13.303 (estatais), Lei 14.133 (licitações), Lei
+11.079 (PPP), Lei 12.846 (anticorrupção), LINDB, Lei 9.784 e
+improbidade. O caderno de Procurador Federal repete o padrão (Lei
+13.303, Lei 8.112, Lei 9.784,
+<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1199" target="_blank" rel="noopener" data-j="Tema 1199">Tema
+1.199</a>). Para a próxima prova, leia essas leis artigo por artigo: é
+onde está a maior parte dos pontos fáceis.</p>
+<p><strong>Atos administrativos (M4) e intervenção na propriedade
+(M9)</strong> somam 23 questões na base, mas todas das provas de 2004 a
+2015, de Certo/Errado e muito apoiadas em doutrina e jurisprudência.
+Continuam no edital e sustentam a discursiva, mas não apareceram em
+2023.</p>
+<p><strong>Administração indireta (M3)</strong> é o tema mais constante:
+aparece em todas as provas e tem 6 questões só nos dois cadernos de 2023
+(AGU e PF).</p>
+<p><strong>Controle e TCU (M10) e responsabilidade do Estado
+(M11)</strong> têm base pequena, mas são o dia a dia do Advogado da
+União (defesa da União no TCU e nas ações indenizatórias) e prováveis na
+discursiva e na oral. Estude pela jurisprudência do STF.</p>
+<p><strong>Questões antigas e leis revogadas.</strong> Parte das
+questões de 2004 a 2015 foi feita sobre a Lei 8.666/1993 e sobre o texto
+original da Lei de Improbidade. Os módulos dão o gabarito da época e
+dizem o que mudou (Lei 14.133/2021 e Lei 14.230/2021).</p>
+<h2 id="2-cronograma">2. Cronograma</h2><nav class="passo"><a class="ant" href="#1-o-que-a-banca-cobra" title="1. O que a banca cobra">← 1. O que a banca cobra</a><a class="prox" href="#3-módulos" title="3. Módulos">3. Módulos →</a></nav>
+<p>Premissas (corrija se não servirem): 15 h por semana no total, das
+quais <strong>cerca de 3 h para Administrativo</strong>; início em
+30/11/2026, junto com o <a href="direito-constitucional.html">plano de
+Constitucional</a>; semana do Natal leve. A cada semana: 1,5 h de lei
+seca e teoria, 1 h de jurisprudência (súmulas, teses, informativos) e
+0,5 h de questões. <strong>Revisão espaçada:</strong> cada módulo volta
+1 e 4 semanas depois de estudado (linha "Revisar").</p>
+<p><strong>Semana 1</strong></p>
+<p>Período: 30/11–06/12/2026</p>
+<p>Estudar: Diagnóstico: as questões 16 a 24 de 2023 sem consulta (30
+min) · <strong>M1</strong>.</p>
+<p><strong>Semana 2</strong></p>
+<p>Período: 07/12–13/12</p>
+<p>Estudar: <strong>M2</strong> · <strong>M3</strong></p>
+<p>Revisar: M1</p>
+<p><strong>Semana 3</strong></p>
+<p>Período: 14/12–20/12</p>
+<p>Estudar: <strong>M4</strong></p>
+<p>Revisar: M2, M3</p>
+<p><strong>Semana 4</strong></p>
+<p>Período: 21/12–27/12</p>
+<p>Estudar: <em>Semana leve</em>: só questões de M1–M4.</p>
+<p>Revisar: M4</p>
+<p><strong>Semana 5</strong></p>
+<p>Período: 28/12–03/01/2027</p>
+<p>Estudar: <strong>M5</strong> · <strong>M6</strong> (licitações).</p>
+<p>Revisar: M1</p>
+<p><strong>Semana 6</strong></p>
+<p>Período: 04/01–10/01</p>
+<p>Estudar: <strong>M6</strong> (contratos e convênios) ·
+<strong>M7</strong>.</p>
+<p>Revisar: M2, M3, M5</p>
+<p><strong>Semana 7</strong></p>
+<p>Período: 11/01–17/01</p>
+<p>Estudar: <strong>M8</strong></p>
+<p>Revisar: M4, M6, M7</p>
+<p><strong>Semana 8</strong></p>
+<p>Período: 18/01–24/01</p>
+<p>Estudar: <strong>M9</strong></p>
+<p>Revisar: M8</p>
+<p><strong>Semana 9</strong></p>
+<p>Período: 25/01–31/01</p>
+<p>Estudar: <strong>M10</strong> · <strong>M11</strong></p>
+<p>Revisar: M5, M9</p>
+<p><strong>Semana 10</strong></p>
+<p>Período: 01/02–07/02</p>
+<p>Estudar: <strong>M12</strong></p>
+<p>Revisar: M6, M7, M10, M11</p>
+<p><strong>Semana 11</strong></p>
+<p>Período: 08/02–14/02</p>
+<p>Estudar: <strong>M13</strong></p>
+<p>Revisar: M8, M12</p>
+<p><strong>Semana 12</strong></p>
+<p>Período: 15/02–21/02</p>
+<p>Estudar: <strong>M14</strong></p>
+<p>Revisar: M9, M13</p>
+<p><strong>Semana 13</strong></p>
+<p>Período: 22/02–28/02</p>
+<p>Estudar: Revisão geral: refazer as questões de Administrativo de 2023
+(AGU, 16 a 24) e de Procurador Federal 2023 (17 a 32) + uma prova
+recente de PGE/PGM do Cebraspe (ver <a
+href="banca.html">banca.md</a>).</p>
+<p>Revisar: M10, M11, M14</p>
+<p><strong>Semana 14 em diante</strong></p>
+<p>Período: 01/03/2027 até a prova.</p>
+<p>Estudar: Manutenção: 1 h/semana com súmulas, teses novas e
+informativos do STF e do STJ, e um bloco de questões por semana.</p>
+<p>Revisar: rodízio M1–M14, começando por M12, M13 e M14 (a segunda
+revisão deles cai nas semanas 14 a 16).</p>
+<h2 id="3-módulos">3. Módulos</h2><nav class="passo"><a class="ant" href="#2-cronograma" title="2. Cronograma">← 2. Cronograma</a><a class="prox" href="#4-material" title="4. Material">4. Material →</a></nav>
+<p>Cada módulo está numa página própria, com os itens do edital, a
+legislação, a jurisprudência, as questões comentadas e as
+tendências.</p>
+<p><strong><a href="administrativo-m01.html">M1 – Conceito, fontes,
+regime jurídico-administrativo e LINDB</a></strong></p>
+<p><strong><a href="administrativo-m02.html">M2 – Organização
+administrativa: órgãos, competência, hierarquia, desconcentração e
+descentralização</a></strong></p>
+<p><strong><a href="administrativo-m03.html">M3 – Administração indireta
+e terceiro setor</a></strong></p>
+<p><strong><a href="administrativo-m04.html">M4 – Atos
+administrativos</a></strong></p>
+<p><strong><a href="administrativo-m05.html">M5 – Poderes
+administrativos: polícia e poder regulamentar</a></strong></p>
+<p><strong><a href="administrativo-m06.html">M6 – Licitações, contratos
+e convênios</a></strong></p>
+<p><strong><a href="administrativo-m07.html">M7 – Serviços públicos,
+concessões, permissões e PPP</a></strong></p>
+<p><strong><a href="administrativo-m08.html">M8 – Bens
+públicos</a></strong></p>
+<p><strong><a href="administrativo-m09.html">M9 – Intervenção do Estado
+na propriedade</a></strong></p>
+<p><strong><a href="administrativo-m10.html">M10 – Controle da
+Administração e Tribunal de Contas da União</a></strong></p>
+<p><strong><a href="administrativo-m11.html">M11 – Responsabilidade
+civil do Estado</a></strong></p>
+<p><strong><a href="administrativo-m12.html">M12 – Agentes públicos e
+Lei 8.112/1990</a></strong></p>
+<p><strong><a href="administrativo-m13.html">M13 – Improbidade
+administrativa e Lei Anticorrupção</a></strong></p>
+<p><strong><a href="administrativo-m14.html">M14 – Processo
+administrativo, prescrição, acesso à informação e proteção de
+dados</a></strong></p>
+<h2 id="4-material">4. Material</h2><nav class="passo"><a class="ant" href="#3-módulos" title="3. Módulos">← 3. Módulos</a><a class="prox" href="#5-limites-deste-plano" title="5. Limites deste plano">5. Limites deste plano →</a></nav>
+<p><strong>Lei seca:</strong> no Planalto, versões compiladas de: Lei
+9.784/1999, Lei 14.133/2021, Lei 8.987/1995, Lei 11.079/2004, Lei
+11.107/2005, Lei 13.303/2016, Lei 13.848/2019, Lei 13.019/2014, Lei
+9.790/1999, Lei 9.637/1998, Lei 8.112/1990, Lei 8.429/1992, Lei
+12.846/2013, Lei 12.527/2011, Lei 13.709/2018, Lei 9.873/1999, Lei
+9.636/1998, Lei 8.629/1993, Lei 4.132/1962, DL 200/1967, DL 3.365/1941,
+DL 25/1937 e LINDB (arts.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art20" data-k="lindb:20" data-u="">20</a>
+a
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art30" data-k="lindb:30" data-u="">30</a>)
+com o Decreto 9.830/2019. A prova discursiva permite legislação não
+comentada (item 9.10.1), então estude no mesmo código que vai levar.</p>
+<p><strong>Jurisprudência:</strong> súmulas vinculantes e teses de
+repercussão geral do STF; súmulas e "Jurisprudência em Teses" do STJ
+(edições de Direito Administrativo); súmulas e acórdãos do TCU para M6 e
+M10; informativos do STF e do STJ a partir de 2023.</p>
+<p><strong>Doutrina:</strong> o edital de 2022 não indica bibliografia.
+Use um manual completo (Maria Sylvia Zanella Di Pietro, <em>Direito
+Administrativo</em>, ou José dos Santos Carvalho Filho, <em>Manual de
+Direito Administrativo</em>) e consulte Celso Antônio Bandeira de Mello
+(<em>Curso de Direito Administrativo</em>) nos conceitos clássicos que a
+banca cita pelo nome (provimento, atributos do ato, serviço público).
+Para licitações, Marçal Justen Filho (<em>Comentários à Lei de
+Licitações e Contratações Administrativas</em>).</p>
+<h2 id="5-limites-deste-plano">5. Limites deste plano</h2><nav class="passo"><a class="ant" href="#4-material" title="4. Material">← 4. Material</a></nav>
+<p>Jurisprudência levantada até a data deste plano. Confira teses e
+súmulas posteriores (sobretudo sobre a Lei 14.133, a reforma da
+improbidade e o TCU) nos informativos.</p>
+<p>Todas as questões transcritas têm o gabarito definitivo do Cebraspe,
+com link para o caderno e o gabarito. Nas provas de 2004 a 2015, o
+gabarito vale para a lei da época; os comentários indicam quando a lei
+mudou.</p>
+<p>A base é pequena em alguns módulos (M5, M10, M11 e M14). Para treinar
+esses temas, acrescente questões recentes do Cebraspe para PGE e PGM no
+Qconcursos.</p>
+<p>As questões do Qconcursos são de uso pessoal: aqui só os códigos, o
+enunciado oficial do caderno da banca e comentários
+próprios.</p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+(function(){
+var pop=document.getElementById('pop-lei'),tm=null,atual=null;
+function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function classe(l){return /^[IVXLC]+ ?[-–]/.test(l)?'inc':(/^[a-z]\)/.test(l)?'ali':'')}
+function alvos(ls,u){if(!u)return[];var partes=u.split(/\s*,\s*/),i=0,res=[];
+ partes.forEach(function(p){var re=p==='parágrafo único'?/^Parágrafo único/i:(p[0]==='§'?new RegExp('^§\\s*'+p.replace(/\D/g,'')+'\\s*º?\\b'):(/^[IVXLC]+$/.test(p)?new RegExp('^'+p+' ?[-–]'):new RegExp('^'+p+'\\)')));
+  for(var j=i;j<ls.length;j++){if(re.test(ls[j])){i=j;res=[j];return}}});return res}
+function jur(a){var d=(window.JURIS||{})[a.dataset.j];if(!d)return null;var h='<div class="tit">'+esc(d.t)+'</div>'+(d.s?'<div class="sub">'+esc(d.s)+'</div>':'');if(d.m)h+='<div class="resumo"><div class="rt">Em resumo</div><p><b>O que se discutia:</b> '+esc(d.m.q)+'</p><p><b>O que se decidiu:</b> '+esc(d.m.d)+'</p><p><b>Por quê:</b> '+esc(d.m.f)+'</p></div>';d.x.forEach(function(l){h+='<p>'+esc(l)+'</p>'});return h+'<div class="rod">'+esc(d.r)+' <a href="'+d.u+'" target="_blank" rel="noopener">Abrir no STF ↗</a></div>'}
+function mostrar(a){if(a.classList.contains('jur')){var hj=jur(a);if(!hj)return;atual=a;pop.innerHTML=hj;pop.style.display='block';posicionar(a);pop.scrollTop=0;return}
+ var d=(window.LEIS||{})[a.dataset.k];if(!d)return;atual=a;
+ var al=alvos(d.l,a.dataset.u),h='<div class="tit">'+esc(d.n)+'</div>';
+ d.l.forEach(function(l,i){h+='<p class="'+classe(l)+(al.indexOf(i)>=0?' alvo':'')+'">'+esc(l)+'</p>'});
+ h+='<div class="rod">Texto compilado do Planalto, sem trechos revogados. <a href="'+a.href+'" target="_blank" rel="noopener">Abrir no Planalto ↗</a></div>';
+ pop.innerHTML=h;pop.style.display='block';posicionar(a);
+ var t=pop.querySelector('.alvo');pop.scrollTop=t?t.offsetTop-40:0}
+function posicionar(a){
+ var r=a.getBoundingClientRect(),w=pop.offsetWidth,x=Math.max(8,Math.min(r.left+scrollX,scrollX+document.documentElement.clientWidth-w-8));
+ var y=r.bottom+scrollY+6;if(r.bottom+pop.offsetHeight>innerHeight&&r.top>pop.offsetHeight)y=r.top+scrollY-pop.offsetHeight-6;
+ pop.style.left=x+'px';pop.style.top=y+'px'}
+function fechar(){pop.style.display='none';atual=null}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){clearTimeout(tm);if(a!==atual)tm=setTimeout(function(){mostrar(a)},180)}
+ else if(e.target.closest&&e.target.closest('#pop-lei')){clearTimeout(tm)}
+ else if(atual){clearTimeout(tm);tm=setTimeout(fechar,300)}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lei,a.jur');
+ if(a){e.preventDefault();clearTimeout(tm);a===atual&&pop.style.display==='block'?fechar():mostrar(a)}
+ else if(!(e.target.closest&&e.target.closest('#pop-lei')))fechar()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
+})();
+</script></div><footer>Plano de estudos pessoal. Questões: enunciado do caderno oficial do Cebraspe, gabarito definitivo e comentário próprio; o código leva à questão no Qconcursos.</footer></body></html>
