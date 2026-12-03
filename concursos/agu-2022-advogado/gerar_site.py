@@ -122,6 +122,10 @@ footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 
 .painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));top:calc(var(--painel-h,0px) + max(.5rem,env(safe-area-inset-top)));z-index:7;width:2.3rem;height:2.3rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 8px rgba(0,0,0,.22);font-size:1rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
 /* a animação só liga depois da primeira medição, para o botão não descer do topo ao abrir a página */
 html.painel-pronto .painel-btn{transition:top .2s ease}
+/* segurar o botão (~0,45 s) solta-o para ser arrastado; a posição escolhida fica salva (.livre: left/top no estilo) */
+.painel-btn{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.painel-btn.livre{right:auto;transition:none!important}
+.painel-btn.arrastando{transform:scale(1.18);opacity:1;cursor:grabbing;box-shadow:0 6px 18px rgba(0,0,0,.35);border-color:var(--ac);transition:transform .12s ease}
 @media (prefers-reduced-motion:reduce){html.painel-pronto .painel-btn{transition:none}}
 .painel-btn:hover{opacity:1;border-color:var(--ac)}
 .painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
@@ -136,7 +140,38 @@ html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
 TEMA_HEAD = ("<script>(function(){try{var t=localStorage.getItem('tema');"
              "if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';"
              "if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script>")
-TEMA_JS = ('<button class="painel-btn" type="button" onclick="alternarPainel()"></button>'
+# Toque rápido no botão alterna o painel; segurar ~0,45 s solta o botão, que passa a seguir o dedo/mouse
+# e fica onde for solto. A posição é salva como fração da tela (vale depois de girar o celular ou redimensionar).
+ARRASTE_JS = r"""(function(){
+var b=document.querySelector('.painel-btn');if(!b)return;
+var ESPERA=450,TOL=8,timer=null,arrastando=false,ultimo=0,ini=null,dx=0,dy=0;
+function limitar(x,y){var w=b.offsetWidth,h=b.offsetHeight;
+ return[Math.max(4,Math.min(innerWidth-w-4,x)),Math.max(4,Math.min(innerHeight-h-4,y))]}
+function pousar(x,y){var p=limitar(x,y);b.classList.add('livre');b.style.left=p[0]+'px';b.style.top=p[1]+'px';return p}
+function restaurar(){try{var s=JSON.parse(localStorage.getItem('painel-pos')||'null');
+ if(s)pousar(s.x*innerWidth,s.y*innerHeight)}catch(e){}}
+restaurar();addEventListener('resize',restaurar);
+b.addEventListener('pointerdown',function(e){if(e.button>0)return;
+ var r=b.getBoundingClientRect();ini=[e.clientX,e.clientY];dx=e.clientX-r.left;dy=e.clientY-r.top;
+ try{b.setPointerCapture(e.pointerId)}catch(_){}
+ clearTimeout(timer);timer=setTimeout(function(){arrastando=true;b.classList.add('arrastando');
+  if(navigator.vibrate)navigator.vibrate(15)},ESPERA)});
+b.addEventListener('pointermove',function(e){if(!ini)return;
+ if(arrastando){e.preventDefault();pousar(e.clientX-dx,e.clientY-dy)}
+ else if(Math.abs(e.clientX-ini[0])>TOL||Math.abs(e.clientY-ini[1])>TOL){clearTimeout(timer);ini=null}});
+// toque/clique sem arrastar alterna o painel já no pointerup (o navegador nem sempre dispara o click
+// depois de um arraste); o click que vier em seguida é ignorado e só vale para o teclado (Enter/Espaço)
+function fim(e){clearTimeout(timer);var toque=ini&&!arrastando&&e.type==='pointerup';ini=null;
+ if(toque){ultimo=Date.now();alternarPainel();return}
+ if(!arrastando)return;
+ arrastando=false;ultimo=Date.now();b.classList.remove('arrastando');
+ var r=b.getBoundingClientRect();
+ try{localStorage.setItem('painel-pos',JSON.stringify({x:r.left/innerWidth,y:r.top/innerHeight}))}catch(e){}}
+b.addEventListener('pointerup',fim);b.addEventListener('pointercancel',fim);
+b.addEventListener('contextmenu',function(e){e.preventDefault()});
+b.addEventListener('click',function(e){if(Date.now()-ultimo<700){e.preventDefault();return}alternarPainel()});
+})();"""
+TEMA_JS = ('<button class="painel-btn" type="button"></button>'
            "<script>var TEMAS=['claro','sepia','intermediario','escuro'];"
            "function temaAtual(){var t=document.documentElement.dataset.tema;"
            "return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}"
@@ -146,7 +181,7 @@ TEMA_JS = ('<button class="painel-btn" type="button" onclick="alternarPainel()">
            "function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}"
            "function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');"
            "document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';"
-           "b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}"
+           "var t=o?'Mostrar o painel superior':'Ocultar o painel superior';b.title=t+' (segure para mover o botão)';b.setAttribute('aria-label',t)})}"
            "function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');"
            "try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel();medirPainel()}"
            # altura do painel visível (cabeçalho das páginas de módulo ou barra de controles das demais),
@@ -156,7 +191,8 @@ TEMA_JS = ('<button class="painel-btn" type="button" onclick="alternarPainel()">
            "if(el&&!document.documentElement.classList.contains('sem-painel'))h=Math.max(0,el.getBoundingClientRect().bottom);"
            "document.documentElement.style.setProperty('--painel-h',h+'px')}"
            "marcarTema();marcarPainel();medirPainel();requestAnimationFrame(function(){document.documentElement.classList.add('painel-pronto')});addEventListener('resize',medirPainel);addEventListener('scroll',medirPainel,{passive:true});"
-           "if(window.ResizeObserver&&painelEl())new ResizeObserver(medirPainel).observe(painelEl());</script>")
+           "if(window.ResizeObserver&&painelEl())new ResizeObserver(medirPainel).observe(painelEl());"
+           + ARRASTE_JS + "</script>")
 BOTAO_TEMA = ('<span class="controles">'
               '<button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button>'
               '<button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button>'
