@@ -63,7 +63,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -79,7 +85,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#m12--agentes-públicos-e-lei-81121990"
 id="toc-m12--agentes-públicos-e-lei-81121990">M12 – Agentes públicos e
@@ -130,7 +136,8 @@ membros do MP. Regime fixado na CF.</li>
 <strong>estatutários</strong> (ocupantes de cargo, regime legal, não
 contratual; o STF suspendeu a EC 19 na parte que permitia regime
 jurídico não único, mantendo o <strong>regime jurídico único</strong>:
-ADI 2.135; no mérito, em 2024, o STF validou a EC 19 nesse ponto, com
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur533441/false" target="_blank" rel="noopener" data-j="ADI 2135">ADI
+2.135</a>; no mérito, em 2024, o STF validou a EC 19 nesse ponto, com
 efeitos prospectivos), <strong>empregados públicos</strong> (CLT, nas
 estatais e, onde a lei permitir, na direta) e
 <strong>temporários</strong>
@@ -161,8 +168,9 @@ de despesa com pessoal
 coincide com o prazo de 3 anos da estabilidade (o
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art20" data-k="l8112:20" data-u="">art.
 20</a> da Lei 8.112 fala em 24 meses, superado). A exoneração do
-servidor reprovado no estágio é ato motivado, com contraditório (Súm. 21
-do STF).</li>
+servidor reprovado no estágio é ato motivado, com contraditório
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula21/false" target="_blank" rel="noopener" data-j="Súm 21">Súm.
+21</a> do STF).</li>
 <li><strong>Vitaliciedade</strong>: magistrados, membros do MP e
 ministros dos TCs; perda só por sentença judicial transitada em julgado
 (após 2 anos de exercício, nos casos de ingresso por concurso).</li>
@@ -194,8 +202,9 @@ href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
 
 <p><strong>Comentário.</strong> Item certo, nas duas partes. O STF
 declarou inconstitucional norma que previa a exoneração do servidor em
-estágio probatório pelo só fato de aderir a greve (ADI 3.235), porque a
-greve é direito constitucional
+estágio probatório pelo só fato de aderir a greve
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur174348/false" target="_blank" rel="noopener" data-j="ADI 3235">ADI
+3.235</a>), porque a greve é direito constitucional
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="VII">art.
 37, VII</a>; aplicação da Lei 7.783/1989 por força dos MIs 670, 708 e
 712) e a participação nela não é, por si, falta de aptidão para o cargo.
@@ -232,30 +241,30 @@ e
 <li><strong>Nomeação</strong>: provimento <strong>originário</strong>
 (os demais são derivados). Posse em <strong>30 dias</strong> da
 publicação, admitida <strong>procuração específica</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art13" data-k="cf:13" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art13" data-k="l8112:13" data-u="">art.
 13</a>, §§ 1º e 3º); exercício em <strong>15 dias</strong> da posse
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art15" data-k="cf:15" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art15" data-k="l8112:15" data-u="">art.
 15</a>).</li>
 <li><strong>Readaptação</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art24" data-k="l8112:24" data-u="">art.
 24</a>): investidura em cargo compatível com a <strong>limitação física
 ou mental</strong> verificada em inspeção médica. É provimento e
 vacância ao mesmo tempo.</li>
 <li><strong>Reversão</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art25" data-k="cf:25" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art25" data-k="l8112:25" data-u="">art.
 25</a>): retorno do <strong>aposentado</strong> (por invalidez, quando
 cessados os motivos; ou voluntariamente, a pedido, no interesse da
 Administração).</li>
 <li><strong>Aproveitamento</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art30" data-k="cf:30" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art30" data-k="l8112:30" data-u="">art.
 30</a>): retorno obrigatório do servidor em
 <strong>disponibilidade</strong> a cargo compatível.</li>
 <li><strong>Reintegração</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art28" data-k="cf:28" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art28" data-k="l8112:28" data-u="">art.
 28</a>): reinvestidura do servidor estável cuja <strong>demissão foi
 invalidada</strong>, com ressarcimento de todas as vantagens.</li>
 <li><strong>Recondução</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art29" data-k="cf:29" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art29" data-k="l8112:29" data-u="">art.
 29</a>): retorno do estável ao cargo anterior por <strong>inabilitação
 em estágio probatório</strong> de outro cargo ou por reintegração do
 anterior ocupante.</li>
@@ -267,7 +276,7 @@ extintas por inconstitucionalidade
 formas de provimento.</li>
 <li><strong>Vagas para pessoas com deficiência</strong>: <strong>até
 20%</strong> das vagas do concurso
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art5" data-k="l8112:5" data-u="§ 2º">art.
 5º, § 2º</a>); o Decreto 9.508/2018 fixa o mínimo de 5%.</li>
 </ul>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/3494a8ee-3f" target="_blank" rel="noopener">Q32842</a></strong>
@@ -297,11 +306,11 @@ href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
 definição: o provimento em cargo compatível com a <strong>limitação de
 capacidade física ou mental</strong> verificada em inspeção médica é a
 <strong>readaptação</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art24" data-k="l8112:24" data-u="">art.
 24</a>), que Celso Antônio classifica como provimento derivado
 <strong>horizontal</strong>. O <strong>aproveitamento</strong> é o
 retorno do servidor em <strong>disponibilidade</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art30" data-k="cf:30" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art30" data-k="l8112:30" data-u="">art.
 30</a>), e a reversão é o retorno do <strong>aposentado</strong>, ambos
 provimentos derivados <strong>por reingresso</strong>. O item troca os
 nomes dos institutos.</p>
@@ -337,7 +346,7 @@ provimento dos cargos públicos.</p>
 
 <p><strong>Errada.</strong> <strong>Permuta</strong> não é forma de
 provimento
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art8" data-k="l8112:8" data-u="">art.
 8º</a>).</p>
 <div class="enunciado">
 
@@ -347,7 +356,7 @@ outro cargo inacumulável e falecimento.</p>
 </div>
 
 <p><strong>Correta.</strong> É a lista do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art33" data-k="cf:33" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art33" data-k="l8112:33" data-u="">art.
 33</a>.</p>
 <div class="enunciado">
 
@@ -359,7 +368,7 @@ ato de provimento.</p>
 
 <p><strong>Errada.</strong> A posse <strong>pode</strong> dar-se por
 procuração específica
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art13" data-k="cf:13" data-u="§ 3º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art13" data-k="l8112:13" data-u="§ 3º">art.
 13, § 3º</a>), e o prazo é de 30 dias da publicação, contado do término
 do impedimento nos casos de licença ou afastamento (§ 2º). Não há
 "prorrogação por 15 dias".</p>
@@ -373,7 +382,7 @@ oferecidas no concurso.</p>
 </div>
 
 <p><strong>Errada.</strong> A reserva é de <strong>até 20%</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art5" data-k="l8112:5" data-u="§ 2º">art.
 5º, § 2º</a>).</p>
 <div class="gabarito">
 
@@ -385,52 +394,56 @@ href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 
 <p><strong>Responsabilidades do servidor e processo
 disciplinar</strong></p>
+<!--lei-do-tópico:l8112-->
+
 <ul>
 <li><strong>Independência das instâncias</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art125" data-k="cf:125" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art125" data-k="l8112:125" data-u="">art.
 125</a>): as sanções civis, penais e administrativas podem cumular-se e
 são independentes. A responsabilidade administrativa só é afastada pela
 <strong>absolvição criminal que negue a existência do fato ou a
 autoria</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art126" data-k="cf:126" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art126" data-k="l8112:126" data-u="">art.
 126</a>). A absolvição por falta de provas não impede a punição
 administrativa. Não é preciso aguardar o processo penal para concluir o
 PAD.</li>
 <li><strong>Sindicância</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art145" data-k="cf:145" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art145" data-k="l8112:145" data-u="">art.
 145</a>): investigativa (inquisitorial) ou punitiva (pode resultar em
 advertência ou suspensão até 30 dias, com contraditório).
 <strong>PAD</strong> obrigatório para penas mais graves
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art146" data-k="cf:146" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art146" data-k="l8112:146" data-u="">art.
 146</a>). Prazo do PAD: <strong>60 dias, prorrogáveis por igual
 período</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art152" data-k="cf:152" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art152" data-k="l8112:152" data-u="">art.
 152</a>); julgamento em 20 dias
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art167" data-k="cf:167" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art167" data-k="l8112:167" data-u="">art.
 167</a>). O julgamento fora do prazo não gera nulidade
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art169" data-k="cf:169" data-u="§ 1º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art169" data-k="l8112:169" data-u="§ 1º">art.
 169, § 1º</a>).</li>
 <li><strong>Rito sumário</strong> (arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art133" data-k="cf:133" data-u="">133</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art133" data-k="l8112:133" data-u="">133</a>
 e
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art140" data-k="cf:140" data-u="">140</a>):
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art140" data-k="l8112:140" data-u="">140</a>):
 acumulação ilegal, <strong>abandono de cargo</strong> (ausência
 intencional por <strong>mais de 30 dias consecutivos</strong>:
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art138" data-k="cf:138" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art138" data-k="l8112:138" data-u="">art.
 138</a>) e <strong>inassiduidade habitual</strong> (falta sem causa
 justificada por <strong>60 dias interpolados em 12 meses</strong>:
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art139" data-k="cf:139" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art139" data-k="l8112:139" data-u="">art.
 139</a>).</li>
 <li><strong>Julgamento</strong>: a autoridade <strong>acata o
 relatório</strong>, salvo se contrário às provas dos autos; nesse caso,
 pode agravar, abrandar ou isentar, motivadamente
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art168" data-k="cf:168" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art168" data-k="l8112:168" data-u="">art.
 168</a>).</li>
 <li><strong>Defesa técnica</strong>: a falta de advogado no PAD não
-ofende a CF (<strong>SV 5</strong>). A Súm. 343 do STJ, em sentido
-contrário, foi superada.</li>
+ofende a CF
+(<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula741/false" target="_blank" rel="noopener" data-j="SV 5">SV
+5</a></strong>). A Súm. 343 do STJ, em sentido contrário, foi
+superada.</li>
 <li><strong>Prescrição</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art142" data-k="cf:142" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art142" data-k="l8112:142" data-u="">art.
 142</a>): 5 anos (demissão, cassação, destituição), 2 anos (suspensão),
 180 dias (advertência), contados da data em que o fato se tornou
 <strong>conhecido pela autoridade competente</strong> para instaurar;
@@ -462,11 +475,13 @@ href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
 </div>
 
 <p><strong>Comentário.</strong> Item certo, nas três afirmações. A
-primeira é a <strong>SV 5</strong>. A segunda: fatos novos apurados no
-curso do PAD podem ampliar a acusação, desde que o servidor tenha
-oportunidade de se defender deles (o acusado se defende dos fatos, e não
-da capitulação). A terceira: a autoridade julgadora <strong>não está
-vinculada</strong> ao relatório da comissão, mas, pela
+primeira é a
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula741/false" target="_blank" rel="noopener" data-j="SV 5">SV
+5</a></strong>. A segunda: fatos novos apurados no curso do PAD podem
+ampliar a acusação, desde que o servidor tenha oportunidade de se
+defender deles (o acusado se defende dos fatos, e não da capitulação). A
+terceira: a autoridade julgadora <strong>não está vinculada</strong> ao
+relatório da comissão, mas, pela
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art168" data-k="l8112:168" data-u="">Lei
 8.112, art. 168</a>, só pode afastá-lo quando contrário às provas dos
 autos, e de forma motivada.</p>
@@ -491,14 +506,14 @@ href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
 
 <p><strong>Comentário.</strong> Pela <strong>independência das
 instâncias</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art125" data-k="cf:125" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art125" data-k="l8112:125" data-u="">art.
 125</a>), o PAD não precisa ser suspenso para aguardar o processo penal.
 A Administração pode demitir o servidor com base nas provas do PAD
 (inclusive prova emprestada do processo penal, Súm. 591 do STJ). Só a
 absolvição penal por <strong>inexistência do fato</strong> ou
 <strong>negativa de autoria</strong> repercutiria na esfera
 administrativa
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art126" data-k="cf:126" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art126" data-k="l8112:126" data-u="">art.
 126</a>), e, se ocorrer depois, permite a revisão e a reintegração.</p>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/93618de0-dc" target="_blank" rel="noopener">Q248549</a></strong>
 (2012, item 18, Certo/Errado)</p>
@@ -521,13 +536,18 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 </div>
 
 <p><strong>Comentário.</strong> Item certo. O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art142" data-k="cf:142" data-u="§ 3º">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art142" data-k="l8112:142" data-u="§ 3º">art.
 142, § 3º</a>, diz que a instauração interrompe a prescrição "até a
-decisão final", o que permitiria uma interrupção indefinida. O STF (RMS
-23.436 e MS 23.299) limitou a interrupção ao prazo legal máximo do PAD,
-de <strong>140 dias</strong> (60 de instrução, 60 de prorrogação e 20 de
+decisão final", o que permitiria uma interrupção indefinida. O STF
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur27281/false" target="_blank" rel="noopener" data-j="RMS 23436">RMS
+23.436</a> e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur98945/false" target="_blank" rel="noopener" data-j="MS 23299">MS
+23.299</a>) limitou a interrupção ao prazo legal máximo do PAD, de
+<strong>140 dias</strong> (60 de instrução, 60 de prorrogação e 20 de
 julgamento). Passados os 140 dias, o prazo volta a correr <strong>por
-inteiro</strong>. O STJ sumulou a regra (Súm. 635).</p>
+inteiro</strong>. O STJ sumulou a regra
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula635/false" target="_blank" rel="noopener" data-j="Súm 635">Súm.
+635</a>).</p>
 <p><strong>PF 2023, questão 27</strong> (Procurador Federal 2023,
 múltipla escolha)</p>
 <div class="enunciado">
@@ -557,7 +577,7 @@ fluir por inteiro decorridos 140 dias desde a suspensão.</p>
 
 <p><strong>Comentário.</strong> A <strong>Súm. 635 do STJ</strong>
 responde à questão inteira: os prazos do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art142" data-k="cf:142" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art142" data-k="l8112:142" data-u="">art.
 142</a> "iniciam-se na data em que a <strong>autoridade competente para
 a abertura do procedimento</strong> administrativo toma conhecimento do
 fato, <strong>interrompem-se</strong> com o primeiro ato de instauração
@@ -619,22 +639,22 @@ disciplinar comum para o servidor C.</p>
 <p><strong>Comentário.</strong> <strong>A</strong> é a correta. Servidor
 A: mais de 60 faltas interpoladas em 12 meses = <strong>inassiduidade
 habitual</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art139" data-k="cf:139" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art139" data-k="l8112:139" data-u="">art.
 139</a>), rito sumário
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art140" data-k="cf:140" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art140" data-k="l8112:140" data-u="">art.
 140</a>). Servidor B: mais de 30 dias consecutivos de ausência
 intencional = <strong>abandono de cargo</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art138" data-k="cf:138" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art138" data-k="l8112:138" data-u="">art.
 138</a>), rito sumário. Servidor C: dano ao patrimônio e ofensa física
 em serviço são puníveis com <strong>demissão</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art132" data-k="cf:132" data-u="VII">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art132" data-k="l8112:132" data-u="VII">art.
 132, VII</a> e X), o que exige <strong>PAD comum</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art146" data-k="cf:146" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art146" data-k="l8112:146" data-u="">art.
 146</a>). <strong>B</strong> e <strong>D</strong> erram porque a
 sindicância não basta para penas de demissão. <strong>E</strong> é o
 distrator: no rito sumário da inassiduidade a lei não exige prova de
 intencionalidade (basta a falta sem causa justificada), só no abandono
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art140" data-k="cf:140" data-u="I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art140" data-k="l8112:140" data-u="I">art.
 140, I</a>, <em>a</em> e <em>b</em>).</p>
 <div class="gabarito">
 
@@ -658,27 +678,31 @@ Funpresp-Jud), que alcança os <strong>servidores titulares de cargo
 efetivo</strong> (os comissionados sem vínculo vão ao RGPS, art. 40, §
 13).</p>
 <p><strong>Súmulas e teses:</strong></p>
-<p><strong>SV 5</strong> (defesa técnica no PAD dispensável).
+<p><strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula741/false" target="_blank" rel="noopener" data-j="SV 5">SV
+5</a></strong> (defesa técnica no PAD dispensável).
 <strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula761/false" target="_blank" rel="noopener" data-j="SV 13">SV
 13</a></strong> (nepotismo).
 <strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula802/false" target="_blank" rel="noopener" data-j="SV 43">SV
 43</a></strong> (provimento derivado sem concurso).
 <strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula803/false" target="_blank" rel="noopener" data-j="SV 44">SV
-44</a></strong> (psicotécnico só por lei). <strong>Súm. 21 do
-STF</strong> (exoneração em estágio probatório com formalidades).
-<strong>Súm. 635 do STJ</strong> (prescrição disciplinar). <strong>Súm.
-591 do STJ</strong> (prova emprestada do processo penal no PAD).
-<strong>Súm. 641 do STJ</strong> (a portaria de instauração do PAD
-dispensa a exposição detalhada dos fatos). <strong>Súm. 650 do
-STJ</strong> (a autoridade não tem discricionariedade para aplicar pena
-diversa da demissão nas hipóteses do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art132" data-k="cf:132" data-u="">art.
-132</a>).
+44</a></strong> (psicotécnico só por lei).
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula21/false" target="_blank" rel="noopener" data-j="Súm 21">Súm.
+21</a> do STF</strong> (exoneração em estágio probatório com
+formalidades). <strong>Súm. 635 do STJ</strong> (prescrição
+disciplinar). <strong>Súm. 591 do STJ</strong> (prova emprestada do
+processo penal no PAD). <strong>Súm. 641 do STJ</strong> (a portaria de
+instauração do PAD dispensa a exposição detalhada dos fatos).
+<strong>Súm. 650 do STJ</strong> (a autoridade não tem
+discricionariedade para aplicar pena diversa da demissão nas hipóteses
+do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art132" data-k="l8112:132" data-u="">art.
+132</a> da Lei 8.112/1990).
 <strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=531" target="_blank" rel="noopener" data-j="Tema 531">Tema
 531</a></strong>
 (<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur375630/false" target="_blank" rel="noopener" data-j="RE 693456">RE
-693.456</a>): desconto dos dias de greve. <strong>ADI 3.235</strong>:
-greve no estágio probatório.
+693.456</a>): desconto dos dias de greve.
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur174348/false" target="_blank" rel="noopener" data-j="ADI 3235">ADI
+3.235</a></strong>: greve no estágio probatório.
 <strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=161" target="_blank" rel="noopener" data-j="Tema 161">Tema
 161</a></strong> e
 <strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=784" target="_blank" rel="noopener" data-j="Tema 784">Tema
@@ -688,6 +712,8 @@ tópicos acima):</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e91c2abc-72" target="_blank" rel="noopener">Q563843</a> (2015) – greve e estágio probatório; desconto dos dias parados.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -707,8 +733,9 @@ href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
 
 <p><strong>Comentário.</strong> Item certo, nas duas partes. O STF
 declarou inconstitucional norma que previa a exoneração do servidor em
-estágio probatório pelo só fato de aderir a greve (ADI 3.235), porque a
-greve é direito constitucional
+estágio probatório pelo só fato de aderir a greve
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur174348/false" target="_blank" rel="noopener" data-j="ADI 3235">ADI
+3.235</a>), porque a greve é direito constitucional
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="VII">art.
 37, VII</a>; aplicação da Lei 7.783/1989 por força dos MIs 670, 708 e
 712) e a participação nela não é, por si, falta de aptidão para o cargo.
@@ -718,11 +745,15 @@ compensação ou se a greve decorreu de conduta ilícita do Poder Público
 531</a></strong>,
 <a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur375630/false" target="_blank" rel="noopener" data-j="RE 693456">RE
 693.456</a>).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/3494a8ee-3f" target="_blank" rel="noopener">Q32842</a> (2009) – aproveitamento × readaptação × reversão.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:l8112-->
 
 <div class="enunciado">
 
@@ -749,19 +780,23 @@ href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
 definição: o provimento em cargo compatível com a <strong>limitação de
 capacidade física ou mental</strong> verificada em inspeção médica é a
 <strong>readaptação</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art24" data-k="l8112:24" data-u="">art.
 24</a>), que Celso Antônio classifica como provimento derivado
 <strong>horizontal</strong>. O <strong>aproveitamento</strong> é o
 retorno do servidor em <strong>disponibilidade</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art30" data-k="cf:30" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art30" data-k="l8112:30" data-u="">art.
 30</a>), e a reversão é o retorno do <strong>aposentado</strong>, ambos
 provimentos derivados <strong>por reingresso</strong>. O item troca os
 nomes dos institutos.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
-<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/392f08e0-3f" target="_blank" rel="noopener">Q32844</a> (2009) – SV 5, ampliação da acusação e relatório da comissão.</p>
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/392f08e0-3f" target="_blank" rel="noopener">Q32844</a> (2009) – <a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula741/false" target="_blank" rel="noopener" data-j="SV 5">SV 5</a>, ampliação da acusação e relatório da comissão.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:l8112-->
 
 <div class="enunciado">
 
@@ -785,19 +820,25 @@ href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
 </div>
 
 <p><strong>Comentário.</strong> Item certo, nas três afirmações. A
-primeira é a <strong>SV 5</strong>. A segunda: fatos novos apurados no
-curso do PAD podem ampliar a acusação, desde que o servidor tenha
-oportunidade de se defender deles (o acusado se defende dos fatos, e não
-da capitulação). A terceira: a autoridade julgadora <strong>não está
-vinculada</strong> ao relatório da comissão, mas, pela
+primeira é a
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula741/false" target="_blank" rel="noopener" data-j="SV 5">SV
+5</a></strong>. A segunda: fatos novos apurados no curso do PAD podem
+ampliar a acusação, desde que o servidor tenha oportunidade de se
+defender deles (o acusado se defende dos fatos, e não da capitulação). A
+terceira: a autoridade julgadora <strong>não está vinculada</strong> ao
+relatório da comissão, mas, pela
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art168" data-k="l8112:168" data-u="">Lei
 8.112, art. 168</a>, só pode afastá-lo quando contrário às provas dos
 autos, e de forma motivada.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e92163f9-72" target="_blank" rel="noopener">Q563844</a> (2015) – independência das instâncias: PAD não aguarda o penal.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:l8112-->
 
 <div class="enunciado">
 
@@ -818,20 +859,24 @@ href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
 
 <p><strong>Comentário.</strong> Pela <strong>independência das
 instâncias</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art125" data-k="cf:125" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art125" data-k="l8112:125" data-u="">art.
 125</a>), o PAD não precisa ser suspenso para aguardar o processo penal.
 A Administração pode demitir o servidor com base nas provas do PAD
 (inclusive prova emprestada do processo penal, Súm. 591 do STJ). Só a
 absolvição penal por <strong>inexistência do fato</strong> ou
 <strong>negativa de autoria</strong> repercutiria na esfera
 administrativa
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art126" data-k="cf:126" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art126" data-k="l8112:126" data-u="">art.
 126</a>), e, se ocorrer depois, permite a revisão e a reintegração.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/93618de0-dc" target="_blank" rel="noopener">Q248549</a> (2012) – interrupção da prescrição disciplinar por 140 dias.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:l8112-->
 
 <div class="enunciado">
 
@@ -852,18 +897,27 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 </div>
 
 <p><strong>Comentário.</strong> Item certo. O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art142" data-k="cf:142" data-u="§ 3º">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art142" data-k="l8112:142" data-u="§ 3º">art.
 142, § 3º</a>, diz que a instauração interrompe a prescrição "até a
-decisão final", o que permitiria uma interrupção indefinida. O STF (RMS
-23.436 e MS 23.299) limitou a interrupção ao prazo legal máximo do PAD,
-de <strong>140 dias</strong> (60 de instrução, 60 de prorrogação e 20 de
+decisão final", o que permitiria uma interrupção indefinida. O STF
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur27281/false" target="_blank" rel="noopener" data-j="RMS 23436">RMS
+23.436</a> e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur98945/false" target="_blank" rel="noopener" data-j="MS 23299">MS
+23.299</a>) limitou a interrupção ao prazo legal máximo do PAD, de
+<strong>140 dias</strong> (60 de instrução, 60 de prorrogação e 20 de
 julgamento). Passados os 140 dias, o prazo volta a correr <strong>por
-inteiro</strong>. O STJ sumulou a regra (Súm. 635).</p>
+inteiro</strong>. O STJ sumulou a regra
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula635/false" target="_blank" rel="noopener" data-j="Súm 635">Súm.
+635</a>).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo">PF 2023, questão 27 – prescrição disciplinar (Súm. 635 do STJ). <strong>Gabarito: A</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<!--lei:l8112-->
 
 <div class="enunciado">
 
@@ -892,7 +946,7 @@ fluir por inteiro decorridos 140 dias desde a suspensão.</p>
 
 <p><strong>Comentário.</strong> A <strong>Súm. 635 do STJ</strong>
 responde à questão inteira: os prazos do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art142" data-k="cf:142" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art142" data-k="l8112:142" data-u="">art.
 142</a> "iniciam-se na data em que a <strong>autoridade competente para
 a abertura do procedimento</strong> administrativo toma conhecimento do
 fato, <strong>interrompem-se</strong> com o primeiro ato de instauração
@@ -911,11 +965,15 @@ definitivo</a>, <a
 href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo">PF 2023, questão 30 – rito sumário (inassiduidade e abandono) e PAD comum. <strong>Gabarito: A</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<!--lei:l8112-->
 
 <div class="enunciado">
 
@@ -958,22 +1016,22 @@ disciplinar comum para o servidor C.</p>
 <p><strong>Comentário.</strong> <strong>A</strong> é a correta. Servidor
 A: mais de 60 faltas interpoladas em 12 meses = <strong>inassiduidade
 habitual</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art139" data-k="cf:139" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art139" data-k="l8112:139" data-u="">art.
 139</a>), rito sumário
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art140" data-k="cf:140" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art140" data-k="l8112:140" data-u="">art.
 140</a>). Servidor B: mais de 30 dias consecutivos de ausência
 intencional = <strong>abandono de cargo</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art138" data-k="cf:138" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art138" data-k="l8112:138" data-u="">art.
 138</a>), rito sumário. Servidor C: dano ao patrimônio e ofensa física
 em serviço são puníveis com <strong>demissão</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art132" data-k="cf:132" data-u="VII">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art132" data-k="l8112:132" data-u="VII">art.
 132, VII</a> e X), o que exige <strong>PAD comum</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art146" data-k="cf:146" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art146" data-k="l8112:146" data-u="">art.
 146</a>). <strong>B</strong> e <strong>D</strong> erram porque a
 sindicância não basta para penas de demissão. <strong>E</strong> é o
 distrator: no rito sumário da inassiduidade a lei não exige prova de
 intencionalidade (basta a falta sem causa justificada), só no abandono
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art140" data-k="cf:140" data-u="I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art140" data-k="l8112:140" data-u="I">art.
 140, I</a>, <em>a</em> e <em>b</em>).</p>
 <div class="gabarito">
 
@@ -983,11 +1041,15 @@ definitivo</a>, <a
 href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo">PF 2023, questão 31 – provimento, vacância, posse e vagas para pessoas com deficiência. <strong>Gabarito: C</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<!--lei:l8112-->
 
 <div class="enunciado">
 
@@ -1019,7 +1081,7 @@ provimento dos cargos públicos.</p>
 
 <p><strong>Errada.</strong> <strong>Permuta</strong> não é forma de
 provimento
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art8" data-k="l8112:8" data-u="">art.
 8º</a>).</p>
 <div class="enunciado">
 
@@ -1029,7 +1091,7 @@ outro cargo inacumulável e falecimento.</p>
 </div>
 
 <p><strong>Correta.</strong> É a lista do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art33" data-k="cf:33" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art33" data-k="l8112:33" data-u="">art.
 33</a>.</p>
 <div class="enunciado">
 
@@ -1041,7 +1103,7 @@ ato de provimento.</p>
 
 <p><strong>Errada.</strong> A posse <strong>pode</strong> dar-se por
 procuração específica
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art13" data-k="cf:13" data-u="§ 3º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art13" data-k="l8112:13" data-u="§ 3º">art.
 13, § 3º</a>), e o prazo é de 30 dias da publicação, contado do término
 do impedimento nos casos de licença ou afastamento (§ 2º). Não há
 "prorrogação por 15 dias".</p>
@@ -1055,7 +1117,7 @@ oferecidas no concurso.</p>
 </div>
 
 <p><strong>Errada.</strong> A reserva é de <strong>até 20%</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm#art5" data-k="l8112:5" data-u="§ 2º">art.
 5º, § 2º</a>).</p>
 <div class="gabarito">
 
@@ -1065,6 +1127,8 @@ definitivo</a>, <a
 href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -1072,7 +1136,7 @@ href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 civil do Estado</a></p>
 <p>Próximo: <a href="administrativo-m13.html">M13 – Improbidade
 administrativa e Lei
-Anticorrupção</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+Anticorrupção</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

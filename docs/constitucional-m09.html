@@ -64,7 +64,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -80,7 +86,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a
 href="#m9--federação-repartição-de-competências-união-estados-e-intervenção"
@@ -924,9 +930,12 @@ constitucional de auto-organização dos referidos entes.</p>
 que estados e DF sejam demandados fora de seus limites territoriais
 (CPC, arts.
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art46" data-k="cpc:46" data-u="">46</a>,
-§ 5º, e 52, parágrafo único, na ADI 5.737 e na ADI 5.492): a regra fere
-a autonomia e a auto-organização dos entes, que se estruturam no seu
-território.</p>
+§ 5º, e 52, parágrafo único, na
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur482739/false" target="_blank" rel="noopener" data-j="ADI 5737">ADI
+5.737</a> e na
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur484404/false" target="_blank" rel="noopener" data-j="ADI 5492">ADI
+5.492</a>): a regra fere a autonomia e a auto-organização dos entes, que
+se estruturam no seu território.</p>
 <div class="enunciado">
 
 <p><strong>E</strong> A vocação sucessória dos cargos de prefeito e
@@ -1457,9 +1466,10 @@ popular, a independência e a autonomia do órgão legislativo local.</p>
 
 <p><strong>Errada.</strong> A câmara municipal é o juiz das contas
 <strong>de governo</strong> e das de gestão do prefeito ordenador de
-despesas no âmbito municipal (Tema 835), mas isso não impede o controle
-pelo tribunal de contas dos recursos de <strong>outro ente</strong>
-repassados por convênio.</p>
+despesas no âmbito municipal
+(<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=835" target="_blank" rel="noopener" data-j="Tema 835">Tema
+835</a>), mas isso não impede o controle pelo tribunal de contas dos
+recursos de <strong>outro ente</strong> repassados por convênio.</p>
 <div class="enunciado">
 
 <p><strong>E</strong> Improcedente, pois o Tribunal de Contas tem a
@@ -1469,8 +1479,9 @@ irregularidades na execução de convênio firmado entre entes
 federativos.</p>
 </div>
 
-<p><strong>Correta.</strong> O STF fixou, em repercussão geral (Tema
-1.287), que o tribunal de contas pode, em <strong>tomada de contas
+<p><strong>Correta.</strong> O STF fixou, em repercussão geral
+(<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1287" target="_blank" rel="noopener" data-j="Tema 1287">Tema
+1.287</a>), que o tribunal de contas pode, em <strong>tomada de contas
 especial</strong>, condenar o ex-prefeito ao pagamento de <strong>débito
 e multa</strong> por irregularidades na execução de
 <strong>convênio</strong> firmado com outro ente, sem necessidade de
@@ -1935,6 +1946,8 @@ tópicos acima):</p>
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/824d990b-e7" target="_blank" rel="noopener">Q2134177</a> (2023, questão 11) – faixa de terras: bens da União × do estado, caso concreto. <strong>Gabarito: E</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
 
+<!--lei:cf-->
+
 <div class="enunciado">
 
 <p>A área técnica do Ministério do Desenvolvimento Regional constatou
@@ -2010,11 +2023,15 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e975dcfa-72" target="_blank" rel="noopener">Q563859</a> (2015) – intervenção federal por grave comprometimento da ordem pública.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2052,11 +2069,15 @@ ordinária das forças de segurança. Nessa hipótese do
 República
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art36" data-k="cf:36" data-u="§ 1º">art.
 36, § 1º</a>), sem necessidade de requisição de outro poder.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e97b1430-72" target="_blank" rel="noopener">Q563860</a> (2015) – formação de novos estados.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2091,11 +2112,15 @@ estabelece, o que preserva a <strong>indissolubilidade</strong> do
 vínculo federativo
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="">art.
 1º</a>) e impede a secessão.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e980b9ef-72" target="_blank" rel="noopener">Q563861</a> (2015) – lei estadual sobre depósito recursal em juizado especial.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2131,11 +2156,15 @@ procedimento e invade o direito processual. O STF aplica essa distinção
 entre <strong>processo</strong> (privativo da União) e
 <strong>procedimento</strong> (concorrente) e declara inconstitucionais
 as leis estaduais que criam ou alteram pressupostos de recurso.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/857e6f05-3e" target="_blank" rel="noopener">Q277716</a> (2004) – federalismo de "duplo grau" e municípios.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2172,11 +2201,15 @@ federação clássica, com dois níveis. Segundo, as competências municipais
 que o intérprete preenche caso a caso. A parte do item sobre a autonomia
 política, administrativa, normativa e financeira do município está
 certa, e é a isca da questão.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/887b14fc-3e" target="_blank" rel="noopener">Q277717</a> (2004) – competência concorrente após revogação da norma geral federal.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2207,11 +2240,15 @@ suspensa</strong>, no que lhe for contrário (§ 4º). Por ser suspensão, e
 não revogação, <strong>revogada a norma geral federal, a lei estadual
 recobra a eficácia</strong>, se não tiver sido revogada por outra lei
 estadual. É a diferença entre suspender e revogar que a banca cobra.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8b78ae9c-3e" target="_blank" rel="noopener">Q277718</a> (2004) – constituição estadual e crimes de responsabilidade do governador (<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula805/false" target="_blank" rel="noopener" data-j="SV 46">SV 46</a>).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2246,11 +2283,15 @@ tipos. A Lei 1.079/1950 (arts.
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l1079.htm#art74" data-k="l1079:74" data-u="">74</a>
 e seguintes) já define os crimes de responsabilidade dos
 governadores.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/57eddfea-3f" target="_blank" rel="noopener">Q32859</a> (2009) – rios e potenciais de energia: bens da União.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2287,11 +2328,15 @@ estados pertencem as águas superficiais ou subterrâneas, fluentes,
 emergentes e em depósito, ressalvadas as da União
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art26" data-k="cf:26" data-u="I">art.
 26, I</a>), o que não alcança o potencial hidráulico.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/742d0230-3f" target="_blank" rel="noopener">Q32876</a> (2009) – meia-passagem em transporte municipal fixada por lei estadual.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2325,11 +2370,15 @@ coletivo <strong>intermunicipal</strong> (competência residual,
 25, § 1º</a>). A previsão estadual invade a autonomia do município, e o
 STF a declara inconstitucional. A equidade entre estudantes que o item
 invoca não afasta a regra de repartição de competências.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/75ea636a-3f" target="_blank" rel="noopener">Q32877</a> (2009) – "federalização" de lei estadual.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2361,11 +2410,15 @@ lei federal ou for revogada por outra. O item confunde a continuidade do
 ordenamento (recepção) com a mudança de natureza da norma. Dizer que a
 lei estadual "permanecerá em vigor como se lei federal fosse" é a parte
 errada.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/77768330-3f" target="_blank" rel="noopener">Q32878</a> (2009) – subdivisão × desmembramento de estados.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2397,11 +2450,15 @@ essas hipóteses exigem plebiscito e lei complementar
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="§ 3º">art.
 18, § 3º</a>). A memorização útil é: subdivisão e incorporação extinguem
 o ente original, desmembramento preserva.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/788aa1f2-3f" target="_blank" rel="noopener">Q32879</a> (2009) – suspensão da eficácia de lei estadual por norma geral superveniente.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2435,11 +2492,15 @@ ponto que a banca explora (ver
 <a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/887b14fc-3e" target="_blank" rel="noopener">Q277717</a>).
 A suspensão só atinge a parte que contraria a norma geral, e não a lei
 estadual inteira.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a6c869f5-dc" target="_blank" rel="noopener">Q248570</a> (2012) – leis estaduais em matérias de competência concorrente.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2473,11 +2534,15 @@ processual, eleitoral, agrário, marítimo, aeronáutico e do trabalho não
 admitem lei estadual, salvo lei complementar que autorize
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="parágrafo único">art.
 22, parágrafo único</a>).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/25c2f629-73" target="_blank" rel="noopener">Q4142602</a> (PGM Porto Velho 2026, questão 4) – organização dos estados. <strong>Gabarito: D</strong></p>
 <p class="qprova">Prova: Cebraspe – Prefeitura de Porto Velho – Procurador do Município 2026</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2537,9 +2602,12 @@ constitucional de auto-organização dos referidos entes.</p>
 que estados e DF sejam demandados fora de seus limites territoriais
 (CPC, arts.
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art46" data-k="cpc:46" data-u="">46</a>,
-§ 5º, e 52, parágrafo único, na ADI 5.737 e na ADI 5.492): a regra fere
-a autonomia e a auto-organização dos entes, que se estruturam no seu
-território.</p>
+§ 5º, e 52, parágrafo único, na
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur482739/false" target="_blank" rel="noopener" data-j="ADI 5737">ADI
+5.737</a> e na
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur484404/false" target="_blank" rel="noopener" data-j="ADI 5492">ADI
+5.492</a>): a regra fere a autonomia e a auto-organização dos entes, que
+se estruturam no seu território.</p>
 <div class="enunciado">
 
 <p><strong>E</strong> A vocação sucessória dos cargos de prefeito e
@@ -2559,11 +2627,15 @@ definitivo</a>, <a
 href="provas/pgm-porto-velho-2026-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/fea8b06a-bd" target="_blank" rel="noopener">Q3113263</a> (TC-DF 2024, item 31) – distrito Federal. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – TC/DF – Procurador do MP de Contas 2024</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2605,11 +2677,15 @@ militar do DF
 polícias pelo governo distrital
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art32" data-k="cf:32" data-u="§ 4º">art.
 32, § 4º</a>).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/feb1aee6-bd" target="_blank" rel="noopener">Q3113267</a> (TC-DF 2024, item 35) – distrito Federal. <strong>Gabarito: Errado</strong></p>
 <p class="qprova">Prova: Cebraspe – TC/DF – Procurador do MP de Contas 2024</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2645,11 +2721,15 @@ previstos em lei
 envolve o sistema financeiro e normas gerais de finanças públicas. O
 ente federado não pode, por lei própria, autorizar o depósito em
 instituições privadas.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7e032484-4e" target="_blank" rel="noopener">Q2548283</a> (PGM Mossoró 2024, item 6) – lei orgânica do município. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – Prefeitura de Mossoró – Procurador do Município (cargo 8) 2024</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2685,11 +2765,15 @@ legislar sobre interesse local,
 30, III</a> a IX). A ressalva das "discussões terminológicas" alude ao
 debate sobre se o município tem poder constituinte decorrente, que a
 maioria nega.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/c4bc3469-33" target="_blank" rel="noopener">Q2516381</a> (Câmara de Maceió 2024, item 94) – lei orgânica do município. <strong>Gabarito: Errado</strong></p>
 <p class="qprova">Prova: Cebraspe – Câmara de Maceió – Procurador Legislativo (cargo 3) 2024</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2718,11 +2802,15 @@ municipal: o município se rege por <strong>lei orgânica</strong> própria
 estadual, mas isso limita a autonomia, não a nega. O item usa a
 repartição de competências como argumento para afastar a autonomia,
 quando, na verdade, é a própria CF que a assegura.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/c4b375cc-33" target="_blank" rel="noopener">Q2516378</a> (Câmara de Maceió 2024, item 91) – lei orgânica do município. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – Câmara de Maceió – Procurador Legislativo (cargo 3) 2024</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2750,11 +2838,15 @@ organização e o funcionamento da administração quando não implicar
 aumento de despesa nem criação ou extinção de órgãos públicos, vale
 também para o <strong>prefeito</strong>. A criação de órgãos e o aumento
 de despesa continuam dependendo de lei municipal.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/93ab3dc4-cc" target="_blank" rel="noopener">Q2371811</a> (PGM Camaçari 2024, questão 1) – intervenção nos municípios. <strong>Gabarito: E</strong></p>
 <p class="qprova">Prova: Cebraspe – Prefeitura de Camaçari – Procurador do Município (cargo 33; edital 2023; Qconcursos: 2024)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2824,11 +2916,15 @@ definitivo</a>, <a
 href="provas/pgm-camacari-2024-procurador-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e2d30c00-db" target="_blank" rel="noopener">Q2385820</a> (PGE-RN 2024, questão 4) – intervenção nos municípios. <strong>Gabarito: E</strong></p>
 <p class="qprova">Prova: Cebraspe – PGE/RN – Procurador do Estado (edital 2023; prova 2024)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2901,11 +2997,15 @@ definitivo</a>, <a
 href="provas/pge-rn-2024-procurador-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/c3ebaed2-33" target="_blank" rel="noopener">Q2516304</a> (Câmara de Maceió 2024, item 17) – decretação da intervenção. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – Câmara de Maceió – Procurador Legislativo (cargo 3) 2024</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2936,11 +3036,15 @@ Judiciário</strong>
 36, I</a>). Na requisição, o Presidente da República está vinculado:
 deve decretar a intervenção. Na solicitação, a decisão é
 discricionária.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/c3ee3122-33" target="_blank" rel="noopener">Q2516305</a> (Câmara de Maceió 2024, item 18) – decretação da intervenção. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – Câmara de Maceió – Procurador Legislativo (cargo 3) 2024</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2973,11 +3077,15 @@ extraordinariamente no mesmo prazo (§ 2º). A apreciação é
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art35" data-k="cf:35" data-u="IV">art.
 35, IV</a>, quando o decreto se limitar a suspender a execução do ato
 impugnado (§ 3º).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/73098398-ca" target="_blank" rel="noopener">Q3742423</a> (FGV, TRF6 2025, questão 80) – competência comum. <strong>Gabarito: A</strong></p>
 <p class="qprova">Prova: FGV – TRF 6ª Região – Juiz Federal Substituto 2025 (caderno tipo 1)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -3048,11 +3156,15 @@ href="provas/fgv-trf6-2025-juiz-gabarito.html">gabarito definitivo</a>,
 <a href="provas/fgv-trf6-2025-juiz-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e334676f-b6" target="_blank" rel="noopener">Q2346669</a> (FGV, Prefeitura de Caraguatatuba 2024, questão 35) – vedações aos entes federados. <strong>Gabarito: C</strong></p>
 <p class="qprova">Prova: FGV – Prefeitura de Caraguatatuba – Procurador 2024 (cópia do Qconcursos)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -3118,11 +3230,15 @@ definitivo</a>, <a
 href="provas/fgv-pmcaraguatatuba-2024-procurador-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/c4ef1e6b-f8" target="_blank" rel="noopener">Q2448933</a> (FGV, AL-PR 2024, questão 19) – fiscalização do município. <strong>Gabarito: E</strong></p>
 <p class="qprova">Prova: FGV – AL-PR – Procurador 2024 (cópia do Qconcursos; gabarito preliminar)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -3184,9 +3300,10 @@ popular, a independência e a autonomia do órgão legislativo local.</p>
 
 <p><strong>Errada.</strong> A câmara municipal é o juiz das contas
 <strong>de governo</strong> e das de gestão do prefeito ordenador de
-despesas no âmbito municipal (Tema 835), mas isso não impede o controle
-pelo tribunal de contas dos recursos de <strong>outro ente</strong>
-repassados por convênio.</p>
+despesas no âmbito municipal
+(<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=835" target="_blank" rel="noopener" data-j="Tema 835">Tema
+835</a>), mas isso não impede o controle pelo tribunal de contas dos
+recursos de <strong>outro ente</strong> repassados por convênio.</p>
 <div class="enunciado">
 
 <p><strong>E</strong> Improcedente, pois o Tribunal de Contas tem a
@@ -3196,8 +3313,9 @@ irregularidades na execução de convênio firmado entre entes
 federativos.</p>
 </div>
 
-<p><strong>Correta.</strong> O STF fixou, em repercussão geral (Tema
-1.287), que o tribunal de contas pode, em <strong>tomada de contas
+<p><strong>Correta.</strong> O STF fixou, em repercussão geral
+(<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1287" target="_blank" rel="noopener" data-j="Tema 1287">Tema
+1.287</a>), que o tribunal de contas pode, em <strong>tomada de contas
 especial</strong>, condenar o ex-prefeito ao pagamento de <strong>débito
 e multa</strong> por irregularidades na execução de
 <strong>convênio</strong> firmado com outro ente, sem necessidade de
@@ -3210,6 +3328,8 @@ preliminar, cópia do Qconcursos</a>, <a
 href="provas/fgv-alpr-2024-procurador-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -3217,7 +3337,7 @@ href="provas/fgv-alpr-2024-procurador-prova.html">caderno</a>).</p>
 processo eleitoral e partidos</a></p>
 <p>Próximo: <a href="constitucional-m10.html">M10 – Poderes Legislativo
 e Executivo, processo legislativo e crimes de
-responsabilidade</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+responsabilidade</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

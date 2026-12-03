@@ -14,7 +14,7 @@ Convenções: **CF** = Constituição de 1988; **Súm.** = súmula do STF ou do 
 
 CF, art. 175: incumbe ao Poder Público, na forma da lei, diretamente ou sob regime de concessão ou permissão, **sempre através de licitação**, a prestação de serviços públicos. Conceito com três elementos (Di Pietro): **subjetivo** (titularidade estatal), **material** (atividade de interesse coletivo) e **formal** (regime de direito público, total ou parcial).
 
-- **Princípios** (serviço adequado, Lei 8.987/1995, art. 6º, § 1º): regularidade, **continuidade**, eficiência, segurança, **atualidade**, **generalidade**, cortesia e **modicidade** das tarifas. Não caracteriza descontinuidade a interrupção em situação de emergência ou, após aviso prévio, por razões de ordem técnica ou de segurança ou por **inadimplemento do usuário**, considerado o interesse da coletividade (art. 6º, § 3º); a interrupção por inadimplência não pode iniciar na sexta-feira, sábado, domingo, feriado ou na véspera de feriado (§ 4º).
+- **Princípios** (serviço adequado, Lei 8.987/1995, art. 6º, § 1º): regularidade, **continuidade**, eficiência, segurança, **atualidade**, **generalidade**, cortesia e **modicidade** das tarifas. Não caracteriza descontinuidade a interrupção em situação de emergência ou, após aviso prévio, por razões de ordem técnica ou de segurança ou por **inadimplemento do usuário**, considerado o interesse da coletividade (Lei 8.987/1995, art. 6º, § 3º); a interrupção por inadimplência não pode iniciar na sexta-feira, sábado, domingo, feriado ou na véspera de feriado (§ 4º).
 - **Classificações**: **gerais** (*uti universi*, indivisíveis, custeados por impostos, como a iluminação pública) × **individuais** (*uti singuli*, divisíveis e mensuráveis, remunerados por taxa ou tarifa, como água e energia); próprios × impróprios; exclusivos e não exclusivos do Estado (saúde, educação e previdência podem ser prestados por particulares independentemente de delegação).
 - **Usuário**: direitos na Lei 8.987/1995, art. 7º, e na Lei 13.460/2017 (manifestações, ouvidorias, conselhos de usuários, carta de serviços). Aplica-se o CDC às relações com concessionárias quando o serviço é remunerado por tarifa (*uti singuli*).
 
@@ -63,6 +63,8 @@ Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gaba
 **Comentário.** Item certo, é o texto do art. 25 da Lei 8.987/1995. A concessão é feita "por conta e risco" do concessionário, que responde diretamente. A fiscalização do poder concedente é um dever do Estado, e não uma assunção de responsabilidade: falha de fiscalização pode, no máximo, gerar responsabilidade **subsidiária** do concedente, se a concessionária não tiver como pagar.
 
 **Extinção da concessão e reversão**
+
+<!--lei-do-tópico:l8987-->
 
 Lei 8.987/1995, arts. 35 a 37
 
@@ -130,6 +132,8 @@ Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gaba
 **Comentário.** Item certo. **Reversão** é a passagem ao poder concedente, ao fim da concessão, dos bens do concessionário afetados ao serviço (**bens reversíveis**), para garantir a continuidade (art. 35, § 1º). Ocorre em qualquer forma de extinção, e não só no advento do termo. Os investimentos em bens reversíveis ainda não amortizados ou depreciados são indenizados (art. 36). O edital deve indicar os bens reversíveis (art. 18, X), e o contrato, as condições da reversão (art. 23, X).
 
 **Permissão e autorização de serviço público**
+
+<!--lei-do-tópico:l8987-->
 
 - **Permissão** (art. 2º, IV, e art. 40): delegação a título precário, mediante **licitação** (qualquer modalidade compatível), a **pessoa física ou jurídica**, formalizada por **contrato de adesão**, com precariedade e revogabilidade unilateral. A precariedade não afasta o direito ao equilíbrio e à indenização quando houver investimentos.
 - **Autorização de serviço público**: ato unilateral, discricionário e precário, sem licitação, para serviços de interesse restrito ou emergenciais (a CF a prevê no art. 21, XI e XII). Não se confunde com a autorização de **uso de bem público** ([M8](administrativo-m08.md)) nem com a autorização de **polícia** ([M5](administrativo-m05.md)).
@@ -282,7 +286,7 @@ Gabarito: E ([gabarito definitivo](../questoes/provas/agu-2023-procurador-federa
 
 Q277694 (2004) – concessão: contrato administrativo e tarifa como preço público.
 
-Q248554 (2012) – responsabilidade da concessionária e fiscalização (art. 25).
+Q248554 (2012) – responsabilidade da concessionária e fiscalização (Lei 8.987/1995, art. 25).
 
 Q277695 (2004) – encampação × caducidade.
 

@@ -63,7 +63,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -79,7 +85,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#m7--serviços-públicos-concessões-permissões-e-ppp"
 id="toc-m7--serviços-públicos-concessões-permissões-e-ppp">M7 – Serviços
@@ -127,10 +133,10 @@ parcial).</p>
 a interrupção em situação de emergência ou, após aviso prévio, por
 razões de ordem técnica ou de segurança ou por <strong>inadimplemento do
 usuário</strong>, considerado o interesse da coletividade
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="§ 3º">art.
-6º, § 3º</a>); a interrupção por inadimplência não pode iniciar na
-sexta-feira, sábado, domingo, feriado ou na véspera de feriado (§
-4º).</li>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art6" data-k="l8987:6" data-u="§ 3º">Lei
+8.987/1995, art. 6º, § 3º</a>); a interrupção por inadimplência não pode
+iniciar na sexta-feira, sábado, domingo, feriado ou na véspera de
+feriado (§ 4º).</li>
 <li><strong>Classificações</strong>: <strong>gerais</strong> (<em>uti
 universi</em>, indivisíveis, custeados por impostos, como a iluminação
 pública) × <strong>individuais</strong> (<em>uti singuli</em>,
@@ -160,33 +166,38 @@ cláusulas regulamentares (alteráveis unilateralmente) e econômicas
 <strong>tarifa</strong> paga pelo usuário (preço público, e não taxa),
 fixada pelo preço da proposta vencedora e preservada pelas regras de
 revisão
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art9" data-k="cf:9" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art9" data-k="l8987:9" data-u="">art.
 9º</a>); admitidas <strong>receitas alternativas</strong>,
 complementares, acessórias ou de projetos associados, para favorecer a
 modicidade
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art11" data-k="l8987:11" data-u="">art.
 11</a>). Tarifas diferenciadas por características técnicas e custos de
 atendimento a segmentos distintos de usuários são permitidas
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art13" data-k="cf:13" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art13" data-k="l8987:13" data-u="">art.
 13</a>).</li>
 <li><strong>Responsabilidade</strong>: a concessionária responde por
 todos os prejuízos causados ao poder concedente, aos usuários ou a
 terceiros, e a fiscalização não exclui nem atenua essa responsabilidade
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art25" data-k="cf:25" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art25" data-k="l8987:25" data-u="">art.
 25</a>). A responsabilidade perante usuários <strong>e não
 usuários</strong> é <strong>objetiva</strong>
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="§ 6º">art.
-37, § 6º</a>, da CF; RE 591.874, Tema 130); a do poder concedente é
-<strong>subsidiária</strong>.</li>
+37, § 6º</a>, da CF;
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur171551/false" target="_blank" rel="noopener" data-j="RE 591874">RE
+591.874</a>,
+<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=130" target="_blank" rel="noopener" data-j="Tema 130">Tema
+130</a>); a do poder concedente é <strong>subsidiária</strong>.</li>
 <li><strong>Subconcessão</strong>: admitida se prevista no contrato e
 autorizada pelo concedente, precedida de concorrência
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art26" data-k="cf:26" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art26" data-k="l8987:26" data-u="">art.
 26</a>). <strong>Transferência</strong> da concessão ou do controle
 societário sem anuência gera <strong>caducidade</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art27" data-k="cf:27" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art27" data-k="l8987:27" data-u="">art.
 27</a>); o STF validou o
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art27" data-k="cf:27" data-u="">art.
-27</a> (ADI 2.946, 2022), dispensando nova licitação.</li>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art27" data-k="l8987:27" data-u="">art.
+27</a>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur464437/false" target="_blank" rel="noopener" data-j="ADI 2946">ADI
+2.946</a>, 2022), dispensando nova licitação.</li>
 </ul>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/36915cd8-3e" target="_blank" rel="noopener">Q277694</a></strong>
 (2004, item 17, Certo/Errado)</p>
@@ -218,9 +229,10 @@ contrato") com o
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art9" data-k="l8987:9" data-u="">art.
 9º</a> da Lei 8.987/1995. A tarifa é <strong>preço público</strong>
 (receita originária, contratual), e não taxa (tributo, que exige lei e
-se submete à legalidade e à anterioridade tributárias): Súm. 545 do STF.
-Por isso o reajuste e a revisão da tarifa seguem o contrato e o
-edital.</p>
+se submete à legalidade e à anterioridade tributárias):
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula545/false" target="_blank" rel="noopener" data-j="Súm 545">Súm.
+545</a> do STF. Por isso o reajuste e a revisão da tarifa seguem o
+contrato e o edital.</p>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/97feb64d-dc" target="_blank" rel="noopener">Q248554</a></strong>
 (2012, item 23, Certo/Errado)</p>
 <div class="enunciado">
@@ -250,6 +262,8 @@ falha de fiscalização pode, no máximo, gerar responsabilidade
 <strong>subsidiária</strong> do concedente, se a concessionária não
 tiver como pagar.</p>
 <p><strong>Extinção da concessão e reversão</strong></p>
+<!--lei-do-tópico:l8987-->
+
 <p>Lei 8.987/1995, arts.
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art35" data-k="l8987:35" data-u="">35</a>
 a
@@ -298,7 +312,7 @@ indenização</strong></td>
 para corrigir as falhas; declarada por <strong>decreto</strong>;
 indenização só dos bens reversíveis não amortizados, descontadas multas
 e danos
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art38" data-k="cf:38" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art38" data-k="l8987:38" data-u="">art.
 38</a>)</td>
 </tr>
 <tr class="odd">
@@ -306,7 +320,7 @@ e danos
 <td>inadimplemento do <strong>poder concedente</strong></td>
 <td><strong>ação judicial</strong>; o serviço não pode ser interrompido
 até o trânsito em julgado
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art39" data-k="cf:39" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art39" data-k="l8987:39" data-u="">art.
 39</a>)</td>
 </tr>
 <tr class="even">
@@ -339,11 +353,11 @@ href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
 <p><strong>Comentário.</strong> A retomada por
 <strong>descumprimento</strong> da concessionária é a
 <strong>caducidade</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art38" data-k="cf:38" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art38" data-k="l8987:38" data-u="">art.
 38</a>). A <strong>encampação</strong> é a retomada por
 <strong>interesse público</strong>, sem culpa da concessionária, e exige
 lei autorizativa específica e indenização prévia
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art37" data-k="l8987:37" data-u="">art.
 37</a>). É a troca mais cobrada do tema: encampação = interesse público;
 caducidade = culpa da concessionária; rescisão = culpa do concedente,
 pela via judicial.</p>
@@ -369,22 +383,24 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 a passagem ao poder concedente, ao fim da concessão, dos bens do
 concessionário afetados ao serviço (<strong>bens reversíveis</strong>),
 para garantir a continuidade
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art35" data-k="cf:35" data-u="§ 1º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art35" data-k="l8987:35" data-u="§ 1º">art.
 35, § 1º</a>). Ocorre em qualquer forma de extinção, e não só no advento
 do termo. Os investimentos em bens reversíveis ainda não amortizados ou
 depreciados são indenizados
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art36" data-k="cf:36" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art36" data-k="l8987:36" data-u="">art.
 36</a>). O edital deve indicar os bens reversíveis
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="X">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art18" data-k="l8987:18" data-u="X">art.
 18, X</a>), e o contrato, as condições da reversão
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="X">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art23" data-k="l8987:23" data-u="X">art.
 23, X</a>).</p>
 <p><strong>Permissão e autorização de serviço público</strong></p>
+<!--lei-do-tópico:l8987-->
+
 <ul>
 <li><strong>Permissão</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="IV">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art2" data-k="l8987:2" data-u="IV">art.
 2º, IV</a>, e
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art40" data-k="cf:40" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art40" data-k="l8987:40" data-u="">art.
 40</a>): delegação a título precário, mediante
 <strong>licitação</strong> (qualquer modalidade compatível), a
 <strong>pessoa física ou jurídica</strong>, formalizada por
@@ -429,40 +445,40 @@ a caso fortuito, força maior, fato do príncipe e álea econômica
 extraordinária;</p>
 </blockquote>
 <p>Números e regras: <strong>vedações</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="§ 4º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art2" data-k="l11079:2" data-u="§ 4º">art.
 2º, § 4º</a>): contrato de valor inferior a <strong>R$ 10
 milhões</strong>, prazo inferior a <strong>5 anos</strong>, ou objeto
 único de fornecimento de mão de obra, fornecimento e instalação de
 equipamentos ou execução de obra pública. Prazo de <strong>5 a 35
 anos</strong>, prorrogação incluída. Licitação por <strong>concorrência
 ou diálogo competitivo</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art10" data-k="l11079:10" data-u="">art.
 10</a>), com possibilidade de <strong>inversão das fases</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art13" data-k="cf:13" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art13" data-k="l11079:13" data-u="">art.
 13</a>) e lances em viva voz, sendo <strong>vedado ao edital limitar a
 quantidade de lances</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="§ 1º, I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art12" data-k="l11079:12" data-u="§ 1º, I">art.
 12, § 1º, I</a>). <strong>Repartição objetiva de riscos</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="VI">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art4" data-k="l11079:4" data-u="VI">art.
 4º, VI</a>), inclusive caso fortuito e força maior. <strong>Sociedade de
 propósito específico</strong> obrigatória antes da celebração
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art9" data-k="cf:9" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art9" data-k="l11079:9" data-u="">art.
 9º</a>). Contraprestação só depois da disponibilização do serviço
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art7" data-k="cf:7" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art7" data-k="l11079:7" data-u="">art.
 7º</a>), por ordem bancária, cessão de créditos não tributários, outorga
 de direitos em face da Administração ou sobre bens dominicais
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art6" data-k="l11079:6" data-u="">art.
 6º</a>). Garantias do parceiro público, inclusive <strong>fundo
 garantidor</strong> (arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">8º</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art8" data-k="l11079:8" data-u="">8º</a>
 e
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art16" data-k="cf:16" data-u="">16</a>).
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art16" data-k="l11079:16" data-u="">16</a>).
 Limite de comprometimento da receita corrente líquida com PPPs:
 <strong>5%</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art28" data-k="cf:28" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art28" data-k="l11079:28" data-u="">art.
 28</a>). Indelegáveis: regulação, jurisdição, poder de polícia e
 atividades exclusivas do Estado
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="III">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art4" data-k="l11079:4" data-u="III">art.
 4º, III</a>).</p>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8268e293-e7" target="_blank" rel="noopener">Q2134185</a></strong>
 (2023, questão 19, múltipla escolha)</p>
@@ -519,7 +535,7 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 </div>
 
 <p><strong>Comentário.</strong> A segunda parte está certa
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art10" data-k="l11079:10" data-u="I">art.
 10, I</a>: autorização da autoridade competente fundamentada em estudo
 técnico). O erro é a modalidade: a PPP exige
 <strong>concorrência</strong>, e hoje também admite o <strong>diálogo
@@ -552,11 +568,11 @@ href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
 
 <p><strong>Comentário.</strong> Item certo. A diferença entre PPP e
 concessão comum está na <strong>repartição objetiva de riscos</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="VI">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art4" data-k="l11079:4" data-u="VI">art.
 4º, VI</a>): o contrato de PPP deve prever a divisão dos riscos entre as
 partes, <strong>inclusive</strong> os de caso fortuito, força maior,
 fato do príncipe e álea econômica extraordinária
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="III">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art5" data-k="l11079:5" data-u="III">art.
 5º, III</a>). Na concessão comum, o concessionário atua "por sua conta e
 risco". Na PPP, o parceiro público compartilha os prejuízos, conforme a
 matriz de riscos, mesmo diante de fato imprevisível como a tempestade. O
@@ -580,10 +596,10 @@ ao edital limitar a quantidade desses lances.</p>
 </div>
 
 <p><strong>Errada.</strong> A primeira parte é o
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="III">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art12" data-k="l11079:12" data-u="III">art.
 12, III</a>; mas é <strong>vedado</strong> ao edital limitar a
 quantidade de lances
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="§ 1º, I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art12" data-k="l11079:12" data-u="§ 1º, I">art.
 12, § 1º, I</a>). O edital pode, isso sim, restringir os lances em viva
 voz aos licitantes cuja proposta escrita seja no máximo 20% maior que a
 melhor (§ 1º, II).</p>
@@ -598,10 +614,10 @@ parceiro público ao parceiro privado.</p>
 
 <p><strong>Errada.</strong> A PPP só tem as modalidades
 <strong>patrocinada e administrativa</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art2" data-k="l11079:2" data-u="">art.
 2º</a>). A concessão <strong>comum</strong>, sem contraprestação
 pecuniária, <strong>não</strong> é PPP
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="§ 3º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art2" data-k="l11079:2" data-u="§ 3º">art.
 2º, § 3º</a>).</p>
 <div class="enunciado">
 
@@ -613,7 +629,7 @@ sobre bens públicos dominicais.</p>
 
 <p><strong>Errada.</strong> As duas formas estão
 <strong>admitidas</strong> no
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="III">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art6" data-k="l11079:6" data-u="III">art.
 6º, III</a> e IV.</p>
 <div class="enunciado">
 
@@ -625,7 +641,7 @@ de bens.</p>
 
 <p><strong>Errada.</strong> A lei diz "<strong>ainda que
 envolva</strong> execução de obra ou fornecimento e instalação de bens"
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art2" data-k="l11079:2" data-u="§ 2º">art.
 2º, § 2º</a>). O que não pode é o objeto <strong>único</strong> ser obra
 ou fornecimento (§ 4º, III).</p>
 <div class="enunciado">
@@ -637,7 +653,7 @@ os contratos de parceria público-privada.</p>
 </div>
 
 <p><strong>Correta.</strong> Texto do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art15" data-k="cf:15" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art15" data-k="l11079:15" data-u="">art.
 15</a> (normas aplicáveis à União).</p>
 <div class="gabarito">
 
@@ -648,21 +664,28 @@ href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 </div>
 
 <p><strong>Súmulas e teses:</strong></p>
-<p><strong>Súm. 545 do STF</strong> (preços de serviços públicos e taxas
-não se confundem). <strong>Tema 130</strong> (RE 591.874):
-responsabilidade objetiva da concessionária também perante não usuários.
-<strong>Súm. 407 do STJ</strong> (é legítima a cobrança de tarifa de
-água por faixas de consumo). <strong>Súm. 356 do STJ</strong> (legítima
-a tarifa básica de telefonia). <strong>ADI 2.946</strong> (2022):
-transferência da concessão com anuência do concedente, sem nova
-licitação. <strong>Tema repetitivo 565 do STJ</strong> (REsp 1.339.313):
-legítima a tarifa de esgoto quando há coleta e transporte, ainda que sem
-tratamento.</p>
+<p><strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula545/false" target="_blank" rel="noopener" data-j="Súm 545">Súm.
+545</a> do STF</strong> (preços de serviços públicos e taxas não se
+confundem).
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=130" target="_blank" rel="noopener" data-j="Tema 130">Tema
+130</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur171551/false" target="_blank" rel="noopener" data-j="RE 591874">RE
+591.874</a>): responsabilidade objetiva da concessionária também perante
+não usuários. <strong>Súm. 407 do STJ</strong> (é legítima a cobrança de
+tarifa de água por faixas de consumo). <strong>Súm. 356 do STJ</strong>
+(legítima a tarifa básica de telefonia).
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur464437/false" target="_blank" rel="noopener" data-j="ADI 2946">ADI
+2.946</a></strong> (2022): transferência da concessão com anuência do
+concedente, sem nova licitação. <strong>Tema repetitivo 565 do
+STJ</strong> (REsp 1.339.313): legítima a tarifa de esgoto quando há
+coleta e transporte, ainda que sem tratamento.</p>
 <p><strong>Questões</strong> (enunciado oficial e comentário junto aos
 tópicos acima):</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/36915cd8-3e" target="_blank" rel="noopener">Q277694</a> (2004) – concessão: contrato administrativo e tarifa como preço público.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:l8987-->
 
 <div class="enunciado">
 
@@ -692,14 +715,19 @@ contrato") com o
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art9" data-k="l8987:9" data-u="">art.
 9º</a> da Lei 8.987/1995. A tarifa é <strong>preço público</strong>
 (receita originária, contratual), e não taxa (tributo, que exige lei e
-se submete à legalidade e à anterioridade tributárias): Súm. 545 do STF.
-Por isso o reajuste e a revisão da tarifa seguem o contrato e o
-edital.</p>
+se submete à legalidade e à anterioridade tributárias):
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula545/false" target="_blank" rel="noopener" data-j="Súm 545">Súm.
+545</a> do STF. Por isso o reajuste e a revisão da tarifa seguem o
+contrato e o edital.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
-<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/97feb64d-dc" target="_blank" rel="noopener">Q248554</a> (2012) – responsabilidade da concessionária e fiscalização (art. 25).</p>
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/97feb64d-dc" target="_blank" rel="noopener">Q248554</a> (2012) – responsabilidade da concessionária e fiscalização (Lei 8.987/1995, art. 25).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:l8987-->
 
 <div class="enunciado">
 
@@ -727,11 +755,15 @@ concedente é um dever do Estado, e não uma assunção de responsabilidade:
 falha de fiscalização pode, no máximo, gerar responsabilidade
 <strong>subsidiária</strong> do concedente, se a concessionária não
 tiver como pagar.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/397185c9-3e" target="_blank" rel="noopener">Q277695</a> (2004) – encampação × caducidade.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:l8987-->
 
 <div class="enunciado">
 
@@ -754,19 +786,23 @@ href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
 <p><strong>Comentário.</strong> A retomada por
 <strong>descumprimento</strong> da concessionária é a
 <strong>caducidade</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art38" data-k="cf:38" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art38" data-k="l8987:38" data-u="">art.
 38</a>). A <strong>encampação</strong> é a retomada por
 <strong>interesse público</strong>, sem culpa da concessionária, e exige
 lei autorizativa específica e indenização prévia
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art37" data-k="l8987:37" data-u="">art.
 37</a>). É a troca mais cobrada do tema: encampação = interesse público;
 caducidade = culpa da concessionária; rescisão = culpa do concedente,
 pela via judicial.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/99daa756-dc" target="_blank" rel="noopener">Q248556</a> (2012) – reversão dos bens.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:l8987-->
 
 <div class="enunciado">
 
@@ -788,21 +824,25 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 a passagem ao poder concedente, ao fim da concessão, dos bens do
 concessionário afetados ao serviço (<strong>bens reversíveis</strong>),
 para garantir a continuidade
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art35" data-k="cf:35" data-u="§ 1º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art35" data-k="l8987:35" data-u="§ 1º">art.
 35, § 1º</a>). Ocorre em qualquer forma de extinção, e não só no advento
 do termo. Os investimentos em bens reversíveis ainda não amortizados ou
 depreciados são indenizados
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art36" data-k="cf:36" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art36" data-k="l8987:36" data-u="">art.
 36</a>). O edital deve indicar os bens reversíveis
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="X">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art18" data-k="l8987:18" data-u="X">art.
 18, X</a>), e o contrato, as condições da reversão
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="X">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm#art23" data-k="l8987:23" data-u="X">art.
 23, X</a>).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8268e293-e7" target="_blank" rel="noopener">Q2134185</a> (2023) – prazo da PPP: 5 a 35 anos.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<!--lei:l11079-->
 
 <div class="enunciado">
 
@@ -837,11 +877,15 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/98e99277-dc" target="_blank" rel="noopener">Q248555</a> (2012) – PPP: concorrência, e não convite.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:l11079-->
 
 <div class="enunciado">
 
@@ -861,7 +905,7 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 </div>
 
 <p><strong>Comentário.</strong> A segunda parte está certa
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art10" data-k="l11079:10" data-u="I">art.
 10, I</a>: autorização da autoridade competente fundamentada em estudo
 técnico). O erro é a modalidade: a PPP exige
 <strong>concorrência</strong>, e hoje também admite o <strong>diálogo
@@ -870,11 +914,15 @@ competitivo</strong>
 10</a>, na redação da Lei 14.133/2021). O convite, modalidade para
 contratos de pequeno valor, era incompatível com contratos de no mínimo
 R$ 10 milhões (à época, R$ 20 milhões) e nem existe mais.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8ece26e-72" target="_blank" rel="noopener">Q563835</a> (2015) – PPP: repartição de riscos inclusive em caso fortuito.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:l11079-->
 
 <div class="enunciado">
 
@@ -898,21 +946,25 @@ href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
 
 <p><strong>Comentário.</strong> Item certo. A diferença entre PPP e
 concessão comum está na <strong>repartição objetiva de riscos</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="VI">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art4" data-k="l11079:4" data-u="VI">art.
 4º, VI</a>): o contrato de PPP deve prever a divisão dos riscos entre as
 partes, <strong>inclusive</strong> os de caso fortuito, força maior,
 fato do príncipe e álea econômica extraordinária
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="III">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art5" data-k="l11079:5" data-u="III">art.
 5º, III</a>). Na concessão comum, o concessionário atua "por sua conta e
 risco". Na PPP, o parceiro público compartilha os prejuízos, conforme a
 matriz de riscos, mesmo diante de fato imprevisível como a tempestade. O
 "solidarizar-se" do item é a expressão doutrinária para essa
 partilha.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo">PF 2023, questão 22 – Lei 11.079/2004: lances, modalidades, contraprestação, competência. <strong>Gabarito: E</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<!--lei:l11079-->
 
 <div class="enunciado">
 
@@ -930,10 +982,10 @@ ao edital limitar a quantidade desses lances.</p>
 </div>
 
 <p><strong>Errada.</strong> A primeira parte é o
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="III">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art12" data-k="l11079:12" data-u="III">art.
 12, III</a>; mas é <strong>vedado</strong> ao edital limitar a
 quantidade de lances
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="§ 1º, I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art12" data-k="l11079:12" data-u="§ 1º, I">art.
 12, § 1º, I</a>). O edital pode, isso sim, restringir os lances em viva
 voz aos licitantes cuja proposta escrita seja no máximo 20% maior que a
 melhor (§ 1º, II).</p>
@@ -948,10 +1000,10 @@ parceiro público ao parceiro privado.</p>
 
 <p><strong>Errada.</strong> A PPP só tem as modalidades
 <strong>patrocinada e administrativa</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art2" data-k="l11079:2" data-u="">art.
 2º</a>). A concessão <strong>comum</strong>, sem contraprestação
 pecuniária, <strong>não</strong> é PPP
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="§ 3º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art2" data-k="l11079:2" data-u="§ 3º">art.
 2º, § 3º</a>).</p>
 <div class="enunciado">
 
@@ -963,7 +1015,7 @@ sobre bens públicos dominicais.</p>
 
 <p><strong>Errada.</strong> As duas formas estão
 <strong>admitidas</strong> no
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="III">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art6" data-k="l11079:6" data-u="III">art.
 6º, III</a> e IV.</p>
 <div class="enunciado">
 
@@ -975,7 +1027,7 @@ de bens.</p>
 
 <p><strong>Errada.</strong> A lei diz "<strong>ainda que
 envolva</strong> execução de obra ou fornecimento e instalação de bens"
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art2" data-k="l11079:2" data-u="§ 2º">art.
 2º, § 2º</a>). O que não pode é o objeto <strong>único</strong> ser obra
 ou fornecimento (§ 4º, III).</p>
 <div class="enunciado">
@@ -987,7 +1039,7 @@ os contratos de parceria público-privada.</p>
 </div>
 
 <p><strong>Correta.</strong> Texto do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art15" data-k="cf:15" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm#art15" data-k="l11079:15" data-u="">art.
 15</a> (normas aplicáveis à União).</p>
 <div class="gabarito">
 
@@ -997,13 +1049,15 @@ definitivo</a>, <a
 href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <hr />
 <p>Anterior: <a href="administrativo-m06.html">M6 – Licitações,
 contratos e convênios</a></p>
 <p>Próximo: <a href="administrativo-m08.html">M8 – Bens
-públicos</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+públicos</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

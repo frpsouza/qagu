@@ -33,11 +33,11 @@ SIGLA = "(?:" + "|".join(sorted(SIGLAS, key=len, reverse=True)) + r")(?![A-Za-z]
 
 MARCA = re.compile(
     r"\b(ADCT|CPC|LINDB|" + SIGLA + r"|CF/\d{4}|CF|Constituição(?: Federal)?(?: de (?:\d{4}|5 de outubro de 1988))?"
-    r"|(?:Lei Complementar|LC)\s*(?:n[ºo.]\s*)?[\d.]+|Decreto(?:-Lei)?\s*(?:n[ºo.]\s*)?[\d.]+|Lei\s*(?:n[ºo.]\s*)?[\d.]+)")
+    r"|(?:Lei Complementar|LC)\s*(?:n[ºo.]\s*)?[\d.]+|(?:Decreto(?:-Lei)?|DL)\s*(?:n[ºo.]\s*)?[\d.]+|Lei\s*(?:n[ºo.]\s*)?[\d.]+)")
 ANTIGA = re.compile(r"\b(1824|1891|1934|1937|1946|1967|1969|Weimar|Portugal|portugu[eê]s|então\s*$|Lei Fundamental"
                     r"|CF/(?!1988)\d{4})")
 DEPOIS = re.compile(r"[^;()]{0,15}?\s*,?\s*d[oa]s?\s+(ADCT|CPC|LINDB|" + SIGLA + r"|CF/\d{4}|CF\b|Constituição(?: de \d{4})?"
-                    r"|(?:Lei Complementar|LC)\s*(?:n[ºo.]\s*)?[\d.]+|Decreto(?:-Lei)?\s*(?:n[ºo.]\s*)?[\d.]+|Lei\s*(?:n[ºo.]\s*)?[\d.]+)")
+                    r"|(?:Lei Complementar|LC)\s*(?:n[ºo.]\s*)?[\d.]+|(?:Decreto(?:-Lei)?|DL)\s*(?:n[ºo.]\s*)?[\d.]+|Lei\s*(?:n[ºo.]\s*)?[\d.]+)")
 OUTRA = re.compile(r"\s*,?\s*d[oa]s?\s+(?!CF\b|Constitui)[A-Z]")
 NUM = r"(\d+(?:\.\d{3})*)(?:\s*º|°)?(-[A-Z])?"
 UNID = r"(?:,\s*(?:§\s*\d+\s*º?|parágrafo único|[IVXLC]+(?![\wº-])|\"[a-z]\"))"
@@ -82,22 +82,44 @@ def chave_de(marca: str):
     return CHAVES.get(num)
 
 
+def lei_do_titulo(par: str):
+    """Para um título (# ou linha toda em negrito): a lei que ele cita (ou "cf"); para outro parágrafo: None."""
+    if not (par.startswith("#") or re.fullmatch(r"\*\*[^*]+\*\*", par.strip())):
+        return None
+    txt = re.sub(r"\[[^\]]*\]\([^)]*\)", "", par)  # títulos que são links (índice de módulos) não contam
+    marcas = list(MARCA.finditer(txt))
+    lei = chave_de(marcas[-1].group(1)) if marcas else None
+    # tópico "ADCT" em Constitucional fala das disposições transitórias, mas os artigos soltos são da CF
+    return lei if lei and lei != "adct" else "cf"
+
+
 class Linkador:
     def __init__(self) -> None:
         self.leis = carregar()
         self.usados: dict[str, dict] = {}
         self.topico = "cf"  # lei do tópico corrente (artigos citados sem lei)
+        self._pilha: list[str] = []
 
     def acompanhar(self, par: str) -> None:
         """Títulos (# ou linha toda em negrito) abrem tópico novo; se o título cita uma lei, ela vale para os
-        artigos citados sem lei no tópico. Sem lei no título, vale a CF."""
-        if not (par.startswith("#") or re.fullmatch(r"\*\*[^*]+\*\*", par.strip())):
+        artigos citados sem lei no tópico. Sem lei no título, vale a CF. Blocos de questões copiados para outro
+        lugar da página trazem a lei do tópico de origem entre marcas <!--lei:...--> e <!--lei:fim-->.
+        Um título sem a lei pode recebê-la por uma marca invisível no parágrafo seguinte: <!--lei-do-tópico:l8112-->."""
+        m = re.fullmatch(r"<!--lei-do-tópico:(\w+)-->", par.strip())
+        if m:  # marca invisível logo abaixo de um título que não cita a lei
+            self.topico = m.group(1)
             return
-        txt = re.sub(r"\[[^\]]*\]\([^)]*\)", "", par)  # títulos que são links (índice de módulos) não contam
-        marcas = list(MARCA.finditer(txt))
-        lei = chave_de(marcas[-1].group(1)) if marcas else None
-        # tópico "ADCT" em Constitucional fala das disposições transitórias, mas os artigos soltos são da CF
-        self.topico = lei if lei and lei != "adct" else "cf"
+        m = re.fullmatch(r"<!--lei:(\w+)-->", par.strip())
+        if m:
+            if m.group(1) == "fim":
+                self.topico = self._pilha.pop() if self._pilha else "cf"
+            else:
+                self._pilha.append(self.topico)
+                self.topico = m.group(1)
+            return
+        lei = lei_do_titulo(par)
+        if lei is not None:
+            self.topico = lei
 
     def lei_para(self, par: str, ini: int, fim: int):
         m = DEPOIS.match(par[fim:fim + 60])
@@ -155,7 +177,7 @@ class Linkador:
                 continue
             ini = m.start()
             # "Lei 9.868/1999, art. 28": o link cobre também o nome da lei
-            antes = re.search(r"(?:Lei Complementar|Decreto-Lei|Lei|LC)\s*(?:n[ºo.]\s*)?[\d.]+(?:/\d{2,4})?,\s*$|"
+            antes = re.search(r"(?:Lei Complementar|Decreto-Lei|DL|Lei|LC)\s*(?:n[ºo.]\s*)?[\d.]+(?:/\d{2,4})?,\s*$|"
                               r"\b(?:ADCT|CPC|LINDB|" + SIGLA + r"),\s*$", par[max(0, ini - 40):ini])
             if antes:
                 ini -= len(antes.group(0))
@@ -169,7 +191,7 @@ class Linkador:
         return par
 
     def texto(self, md: str) -> str:
-        self.topico = "cf"
+        self.topico, self._pilha = "cf", []
         saida = []
         for p in md.split("\n\n"):
             saida.append(self.paragrafo(p))

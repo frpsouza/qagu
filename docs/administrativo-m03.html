@@ -63,7 +63,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -79,7 +85,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#m3--administração-indireta-e-terceiro-setor"
 id="toc-m3--administração-indireta-e-terceiro-setor">M3 – Administração
@@ -107,9 +113,9 @@ públicos), 15 (terceiro setor; Leis 13.019/2014, 9.790/1999 e
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="XIX">art.
 37, XIX</a> e XX, e
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art173" data-k="cf:173" data-u="§ 1º">art.
-173, § 1º</a>; DL 200,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
-5º</a>; Lei 13.848/2019; Lei 13.303/2016, arts.
+173, § 1º</a>;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art5" data-k="dl200:5" data-u="">DL
+200, art. 5º</a>; Lei 13.848/2019; Lei 13.303/2016, arts.
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art1" data-k="l13303:1" data-u="">1º</a>
 a
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art27" data-k="l13303:27" data-u="">27</a>;
@@ -135,10 +141,14 @@ criada por lei, com regime de autarquia) ou de direito privado
 (autorizada por lei); a lei complementar do inciso XIX define só as
 <strong>áreas de atuação</strong> das fundações. Para as subsidiárias, o
 STF admite <strong>autorização legislativa genérica</strong> na lei que
-criou a estatal (ADI 1.649) e decidiu que a <strong>alienação do
-controle</strong> acionário de estatais exige lei, mas a venda de
-subsidiárias e controladas não exige lei nem licitação, bastando
-procedimento competitivo (ADI 5.624 MC-Ref, 2019).</p>
+criou a estatal
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur13129/false" target="_blank" rel="noopener" data-j="ADI 1649">ADI
+1.649</a>) e decidiu que a <strong>alienação do controle</strong>
+acionário de estatais exige lei, mas a venda de subsidiárias e
+controladas não exige lei nem licitação, bastando procedimento
+competitivo
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur415929/false" target="_blank" rel="noopener" data-j="ADI 5624">ADI
+5.624</a> MC-Ref, 2019).</p>
 <p><strong>PF 2023, questão 19</strong> (Procurador Federal 2023,
 múltipla escolha)</p>
 <div class="enunciado">
@@ -199,18 +209,24 @@ nos casos de <strong>dolo ou culpa</strong>
 servidores e responsabilidade civil, como é comum nas provas de múltipla
 escolha do Cebraspe.</p>
 <p><strong>Autarquias e agências</strong></p>
+<!--lei-do-tópico:l13848-->
+
 <p>Autarquia é pessoa jurídica <strong>de direito público</strong>,
 criada por lei, para atividades típicas de Estado, com gestão
-descentralizada (DL 200,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="I">art.
-5º, I</a>). Tem as prerrogativas da Fazenda Pública: bens públicos
-(impenhoráveis), imunidade recíproca
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art150" data-k="cf:150" data-u="§ 2º">art.
-150, § 2º</a>), prazos processuais diferenciados, execução por
-precatório, responsabilidade objetiva. Os conselhos de fiscalização
-profissional são autarquias (ADI 1.717), com exceção da OAB (ADI 3.026),
-e o STF admitiu o regime celetista para seus empregados (ADC 36 e ADI
-5.367, 2020).</p>
+descentralizada
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art5" data-k="dl200:5" data-u="I">DL
+200, art. 5º, I</a>). Tem as prerrogativas da Fazenda Pública: bens
+públicos (impenhoráveis), imunidade recíproca (art. 150, § 2º), prazos
+processuais diferenciados, execução por precatório, responsabilidade
+objetiva. Os conselhos de fiscalização profissional são autarquias
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur97651/false" target="_blank" rel="noopener" data-j="ADI 1717">ADI
+1.717</a>), com exceção da OAB
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur8214/false" target="_blank" rel="noopener" data-j="ADI 3026">ADI
+3.026</a>), e o STF admitiu o regime celetista para seus empregados
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur436314/false" target="_blank" rel="noopener" data-j="ADC 36">ADC
+36</a> e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur436315/false" target="_blank" rel="noopener" data-j="ADI 5367">ADI
+5.367</a>, 2020).</p>
 <p><strong>Agências reguladoras</strong> são autarquias <strong>em
 regime especial</strong>: o "regime especial" é o conjunto de garantias
 de autonomia reforçada que a lei lhes dá.</p>
@@ -228,35 +244,35 @@ leis específicas voltadas à sua implementação.</p>
 <strong>colegiadas</strong>
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art7" data-k="l13848:7" data-u="">art.
 7º</a>); reuniões deliberativas <strong>públicas e gravadas</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art8" data-k="l13848:8" data-u="">art.
 8º</a>); <strong>análise de impacto regulatório</strong> antes de atos
 normativos de interesse geral
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art6" data-k="l13848:6" data-u="">art.
 6º</a>); <strong>consulta pública</strong> obrigatória para minutas de
 atos normativos
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art9" data-k="cf:9" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art9" data-k="l13848:9" data-u="">art.
 9º</a>) e audiência pública facultativa
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art10" data-k="l13848:10" data-u="">art.
 10</a>); outros meios de participação definidos <strong>em regimento
 interno</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art11" data-k="l13848:11" data-u="">art.
 11</a>); <strong>controle externo pelo Congresso com auxílio do
 TCU</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art14" data-k="l13848:14" data-u="">art.
 14</a>); <strong>plano estratégico</strong> e <strong>plano de gestão
 anual</strong> (arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art17" data-k="cf:17" data-u="">17</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art17" data-k="l13848:17" data-u="">17</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art19" data-k="cf:19" data-u="">19</a>);
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art19" data-k="l13848:19" data-u="">19</a>);
 um <strong>ouvidor</strong> por agência (arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="">22</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art22" data-k="l13848:22" data-u="">22</a>
 e
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="">23</a>);
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art23" data-k="l13848:23" data-u="">23</a>);
 articulação com os órgãos de defesa da concorrência e do consumidor
 (arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art25" data-k="cf:25" data-u="">25</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art25" data-k="l13848:25" data-u="">25</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art33" data-k="cf:33" data-u="">33</a>).
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art33" data-k="l13848:33" data-u="">33</a>).
 Pela Lei 9.986/2000 (alterada pela Lei 13.848), os dirigentes têm
 <strong>mandato de 5 anos, vedada a recondução</strong>, com nomeação
 pelo Presidente após aprovação do Senado e quarentena de 6 meses.</p>
@@ -284,7 +300,7 @@ atribuições sem acumulação com outras funções.</p>
 
 <p><strong>Errada.</strong> Há <strong>um</strong> ouvidor em cada
 agência
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art22" data-k="l13848:22" data-u="">art.
 22</a>, <em>caput</em>). O resto da frase (sem subordinação, sem
 acumulação) é texto da lei, o que torna a alternativa traiçoeira.</p>
 <div class="enunciado">
@@ -294,7 +310,7 @@ acumulação) é texto da lei, o que torna a alternativa traiçoeira.</p>
 
 <p><strong>Errada.</strong> O mandato é de <strong>3 anos</strong>,
 vedada a recondução
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="§ 1º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art23" data-k="l13848:23" data-u="§ 1º">art.
 23, § 1º</a>).</p>
 <div class="enunciado">
 
@@ -304,7 +320,7 @@ vedada a recondução
 <p><strong>Errada.</strong> Durante o mandato, o ouvidor só perde o
 cargo por <strong>renúncia, condenação judicial transitada em julgado ou
 condenação em PAD</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="§ 1º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art23" data-k="l13848:23" data-u="§ 1º">art.
 23, § 1º</a>).</p>
 <div class="enunciado">
 
@@ -317,7 +333,7 @@ agência.</p>
 ministério</strong> a que a agência está vinculada, por iniciativa do
 ministro ou do ministro da CGU, em decorrência de representação do
 colegiado da agência
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="§ 3º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art23" data-k="l13848:23" data-u="§ 3º">art.
 23, § 3º</a>). O colegiado só representa.</p>
 <div class="enunciado">
 
@@ -355,7 +371,7 @@ concursos públicos.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="§ 2º, I">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art3" data-k="l13848:3" data-u="§ 2º, I">art.
 3º, § 2º, I</a>, <em>a</em>, manda solicitar diretamente ao ministério
 responsável pela gestão de pessoal (na redação, "Ministério da
 Economia"), e não ao ministério setorial de vinculação. A autonomia
@@ -370,7 +386,7 @@ dirigentes e estabilidade durante os mandatos.</p>
 </div>
 
 <p><strong>Correta.</strong> Texto do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art3" data-k="l13848:3" data-u="">art.
 3º</a>, <em>caput</em>.</p>
 <div class="enunciado">
 
@@ -384,7 +400,7 @@ Internet em até 15 dias úteis após o encerramento da reunião.</p>
 <p><strong>Errada.</strong> As reuniões são <strong>públicas</strong> e
 gravadas, e a gravação fica à disposição dos
 <strong>interessados</strong> em até 15 dias úteis
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art8" data-k="l13848:8" data-u="">art.
 8º</a>, <em>caput</em> e § 3º). O sigilo é exceção (§ 6º).</p>
 <div class="enunciado">
 
@@ -396,7 +412,7 @@ legalmente reconhecidas.</p>
 
 <p><strong>Errada.</strong> O instrumento é o <strong>regimento
 interno</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art11" data-k="l13848:11" data-u="">art.
 11</a>), e não portaria.</p>
 <div class="enunciado">
 
@@ -406,7 +422,7 @@ exercido exclusivamente pelo Tribunal de Contas da União (TCU).</p>
 
 <p><strong>Errada.</strong> O controle externo é do <strong>Congresso
 Nacional, com auxílio do TCU</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art14" data-k="l13848:14" data-u="">art.
 14</a>). "Exclusivamente" é o erro.</p>
 <div class="gabarito">
 
@@ -475,22 +491,26 @@ admitida a participação de outros entes e entidades da indireta; SEM:
 maioria do capital <strong>votante</strong> público, com capital
 privado); <strong>forma</strong> (EP: qualquer forma admitida; SEM:
 sempre <strong>S.A.</strong>); <strong>foro</strong> (EP federal:
-Justiça Federal,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art109" data-k="cf:109" data-u="I">art.
-109, I</a>; SEM federal: Justiça Estadual, Súm. 556 e 517 do STF).
-Ambas: regime de direito privado com derrogações (concurso, licitação
-pela própria Lei 13.303, controle do TCU, teto remuneratório se recebem
-recursos para custeio), <strong>não se sujeitam à falência</strong> (Lei
-11.101/2005, art. 2º, I). Governança: Conselho de Administração
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">art.
+Justiça Federal, art. 109, I; SEM federal: Justiça Estadual,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula556/false" target="_blank" rel="noopener" data-j="Súm 556">Súm.
+556</a> e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula517/false" target="_blank" rel="noopener" data-j="Súm 517">517</a>
+do STF). Ambas: regime de direito privado com derrogações (concurso,
+licitação pela própria Lei 13.303, controle do TCU, teto remuneratório
+se recebem recursos para custeio), <strong>não se sujeitam à
+falência</strong> (Lei 11.101/2005, art. 2º, I). Governança: Conselho de
+Administração
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art18" data-k="l13303:18" data-u="">art.
 18</a>), <strong>Comitê de Auditoria Estatutário</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art24" data-k="l13303:24" data-u="">art.
 24</a>), requisitos e vedações para administradores
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art17" data-k="cf:17" data-u="">art.
-17</a>; o STF, na ADI 7.331, de 2024, validou as vedações de indicação
-de dirigentes partidários e ministros).</p>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art17" data-k="l13303:17" data-u="">art.
+17</a>; o STF, na
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur508016/false" target="_blank" rel="noopener" data-j="ADI 7331">ADI
+7.331</a>, de 2024, validou as vedações de indicação de dirigentes
+partidários e ministros).</p>
 <p>Competências do Comitê de Auditoria Estatutário
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="§ 1º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art24" data-k="l13303:24" data-u="§ 1º">art.
 24, § 1º</a>): opinar sobre a contratação e destituição de auditor
 independente; supervisionar os auditores independentes e as áreas de
 controle interno, auditoria interna e demonstrações financeiras;
@@ -515,7 +535,7 @@ agentes.</p>
 
 <p><strong>Errada.</strong> É competência do <strong>Conselho de
 Administração</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art18" data-k="l13303:18" data-u="I">art.
 18, I</a>).</p>
 <div class="enunciado">
 
@@ -524,10 +544,10 @@ administração no exercício de suas funções.</p>
 </div>
 
 <p><strong>Errada.</strong> Não está entre as competências do comitê
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="§ 1º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art24" data-k="l13303:24" data-u="§ 1º">art.
 24, § 1º</a>). O comitê é órgão <strong>auxiliar</strong> do Conselho de
 Administração, a quem se reporta diretamente
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art24" data-k="l13303:24" data-u="">art.
 24</a>, <em>caput</em>).</p>
 <div class="enunciado">
 
@@ -546,9 +566,9 @@ a sociedade de economia mista.</p>
 
 <p><strong>Errada.</strong> Competência do <strong>Conselho de
 Administração</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="II">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art18" data-k="l13303:18" data-u="II">art.
 18, II</a>). O comitê <strong>avalia e monitora</strong> riscos
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="§ 1º, V">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art24" data-k="l13303:24" data-u="§ 1º, V">art.
 24, § 1º, V</a>), mas não implementa os sistemas.</p>
 <div class="enunciado">
 
@@ -559,14 +579,14 @@ dos executivos da empresa pública ou da sociedade de economia mista.</p>
 
 <p><strong>Errada.</strong> Também é do <strong>Conselho de
 Administração</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="III">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art18" data-k="l13303:18" data-u="III">art.
 18, III</a>). A questão usou os incisos do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art18" data-k="l13303:18" data-u="">art.
 18</a> como distratores: memorize a lista curta do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art18" data-k="l13303:18" data-u="">art.
 18</a> (governança, riscos, porta-vozes, avaliação de diretores) para
 separar do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art24" data-k="l13303:24" data-u="">art.
 24</a>.</p>
 <div class="gabarito">
 
@@ -594,7 +614,7 @@ municípios ou a entidade da administração indireta.</p>
 </div>
 
 <p><strong>Correta.</strong> Texto do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art4" data-k="l13303:4" data-u="">art.
 4º</a>, <em>caput</em>.</p>
 <div class="enunciado">
 
@@ -607,7 +627,7 @@ pelos municípios.</p>
 
 <p><strong>Errada.</strong> A empresa pública tem personalidade
 <strong>de direito privado</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art3" data-k="l13303:3" data-u="">art.
 3º</a>). "De direito público ou privado" é o erro.</p>
 <div class="enunciado">
 
@@ -618,7 +638,7 @@ as normas da Comissão de Valores Mobiliários.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art7" data-k="cf:7" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art7" data-k="l13303:7" data-u="">art.
 7º</a> manda aplicar <strong>a todas</strong> (EP, SEM de capital
 fechado e subsidiárias) a Lei 6.404/1976 <strong>e</strong> as normas da
 CVM sobre escrituração e demonstrações financeiras. A alternativa separa
@@ -632,7 +652,7 @@ pessoas jurídicas de direito público interno.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="parágrafo único">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art3" data-k="l13303:3" data-u="parágrafo único">art.
 3º, parágrafo único</a>, <strong>admite</strong> a participação de
 outras pessoas de direito público interno e de entidades da indireta,
 desde que a maioria do capital votante fique com o ente controlador.</p>
@@ -645,7 +665,7 @@ social deve estar relacionado ao da investidora.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="§ 2º">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art2" data-k="l13303:2" data-u="§ 2º">art.
 2º, § 2º</a>, exige autorização legislativa <strong>também</strong> para
 a participação em empresa privada (salvo as exceções do § 3º, como
 operações de tesouraria).</p>
@@ -681,26 +701,33 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 11.101/2005, art. 2º, I, exclui ambas da falência). O erro é a distinção
 na imunidade: a imunidade recíproca não depende de a estatal ser empresa
 pública ou sociedade de economia mista, e sim da
-<strong>atividade</strong>. O STF estende a imunidade do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art150" data-k="cf:150" data-u="VI">art.
-150, VI</a>, <em>a</em>, às estatais <strong>prestadoras de serviço
-público</strong> em regime de exclusividade ou não concorrencial, sejam
-EP (ECT, Infraero) ou SEM (Companhia Docas, RE 253.472). E nega a
-imunidade a quem explora atividade econômica em concorrência ou tem
-capital aberto com distribuição de lucros a particulares (<strong>Tema
-508</strong>, RE 600.867, Sabesp). Para a imunidade, a forma societária
-é irrelevante.</p>
+<strong>atividade</strong>. O STF estende a imunidade do art. 150, VI,
+<em>a</em>, às estatais <strong>prestadoras de serviço público</strong>
+em regime de exclusividade ou não concorrencial, sejam EP (ECT,
+Infraero) ou SEM (Companhia Docas,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur186591/false" target="_blank" rel="noopener" data-j="RE 253472">RE
+253.472</a>). E nega a imunidade a quem explora atividade econômica em
+concorrência ou tem capital aberto com distribuição de lucros a
+particulares
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=508" target="_blank" rel="noopener" data-j="Tema 508">Tema
+508</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur432798/false" target="_blank" rel="noopener" data-j="RE 600867">RE
+600.867</a>, Sabesp). Para a imunidade, a forma societária é
+irrelevante.</p>
 <p><strong>Fundações públicas</strong></p>
 <p>A fundação pública é patrimônio personalizado afetado a um fim
 social. Se de <strong>direito público</strong> (fundação autárquica),
 segue o regime das autarquias: criada por lei, bens públicos, servidores
 estatutários. Se de <strong>direito privado</strong>, tem a criação
-autorizada por lei e personalidade adquirida com o registro (DL 200,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="§ 3º">art.
-5º, § 3º</a>), regime híbrido. O STF fixou que a fundação pública com
-personalidade de direito privado pode ter regime celetista para seus
-empregados, desde que não exerça atividade estatal típica (<strong>Tema
-545</strong>, RE 716.378, 2019).</p>
+autorizada por lei e personalidade adquirida com o registro
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art5" data-k="dl200:5" data-u="§ 3º">DL
+200, art. 5º, § 3º</a>), regime híbrido. O STF fixou que a fundação
+pública com personalidade de direito privado pode ter regime celetista
+para seus empregados, desde que não exerça atividade estatal típica
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=545" target="_blank" rel="noopener" data-j="Tema 545">Tema
+545</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur427618/false" target="_blank" rel="noopener" data-j="RE 716378">RE
+716.378</a>, 2019).</p>
 <p><strong>Consórcios públicos (Lei 11.107/2005)</strong></p>
 <p><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art6" data-k="l11107:6" data-u="">Lei
 11.107/2005, art. 6º</a></p>
@@ -723,26 +750,26 @@ Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº
 </blockquote>
 <p>O roteiro de constituição: <strong>protocolo de intenções</strong>
 (cláusulas necessárias no
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art4" data-k="l11107:4" data-u="">art.
 4º</a>; <strong>publicado na imprensa oficial</strong>,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="§ 5º">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art4" data-k="l11107:4" data-u="§ 5º">art.
 4º, § 5º</a>) → <strong>ratificação por lei</strong> de cada ente
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art5" data-k="l11107:5" data-u="">art.
 5º</a>; dispensada para o ente que já disciplinou por lei sua
 participação, § 4º) → <strong>contrato de consórcio</strong>. Recursos
 dos entes entram por <strong>contrato de rateio</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art8" data-k="l11107:8" data-u="">art.
 8º</a>); obrigações de prestação de serviço entre entes, por
 <strong>contrato de programa</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art13" data-k="cf:13" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art13" data-k="l11107:13" data-u="">art.
 13</a>). A <strong>União só participa</strong> se também participarem
 todos os estados em cujos territórios estejam os municípios consorciados
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art1" data-k="l11107:1" data-u="§ 2º">art.
 1º, § 2º</a>). Os consórcios de saúde obedecem às normas do SUS
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="§ 3º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art1" data-k="l11107:1" data-u="§ 3º">art.
 1º, § 3º</a>). A União pode celebrar <strong>convênios</strong> com
 consórcios
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art14" data-k="l11107:14" data-u="">art.
 14</a>), e a regularidade exigida é a do próprio consórcio. A Lei
 14.026/2020 vedou novos contratos de programa para saneamento (art. 13,
 § 8º).</p>
@@ -768,7 +795,7 @@ href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
 </div>
 
 <p><strong>Comentário.</strong> Item certo: reúne o
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="I">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art6" data-k="l11107:6" data-u="I">art.
 6º, I</a> e § 1º, e o
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art1" data-k="l11107:1" data-u="§ 2º">art.
 1º, § 2º</a>, da Lei 11.107/2005. Três dados para não errar: a
@@ -797,7 +824,7 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 </div>
 
 <p><strong>Comentário.</strong> Item certo, é o
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="§ 1º">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art6" data-k="l11107:6" data-u="§ 1º">art.
 6º, § 1º</a>. Atenção ao consórcio de <strong>direito privado</strong>:
 a lei não diz que integra a administração indireta, e a doutrina diverge
 (a maioria entende que integra, por ser criado pelos entes para
@@ -823,7 +850,7 @@ legislativo.</p>
 
 <p><strong>Errada.</strong> A ratificação é <strong>mediante
 lei</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art5" data-k="l11107:5" data-u="">art.
 5º</a>, <em>caput</em>).</p>
 <div class="enunciado">
 
@@ -833,7 +860,7 @@ viabilizar a descentralização e a prestação de políticas públicas.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art14" data-k="l11107:14" data-u="">art.
 14</a> autoriza expressamente esses convênios.</p>
 <div class="enunciado">
 
@@ -844,7 +871,7 @@ Federação consorciados.</p>
 
 <p><strong>Errada.</strong> Integra a de <strong>todos</strong> os
 consorciados
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="§ 1º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art6" data-k="l11107:6" data-u="§ 1º">art.
 6º, § 1º</a>).</p>
 <div class="enunciado">
 
@@ -862,10 +889,10 @@ intenções, dispensando-se a publicação deste na imprensa oficial.</p>
 </div>
 
 <p><strong>Errada.</strong> A primeira parte é o
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art3" data-k="l11107:3" data-u="">art.
 3º</a>, mas o protocolo <strong>deve ser publicado</strong> na imprensa
 oficial
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="§ 5º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art4" data-k="l11107:4" data-u="§ 5º">art.
 4º, § 5º</a>).</p>
 <div class="gabarito">
 
@@ -885,30 +912,34 @@ SESC, SENAC etc.): pessoas de direito privado criadas por
 <strong>autorização legal</strong>, mantidas por contribuições
 parafiscais; prestam atividade privada de interesse público (serviço
 social não exclusivo do Estado), e <strong>não</strong> serviço público
-delegado. Não precisam de concurso (o STF dispensou: <strong>Tema
-569</strong>, RE 789.874) nem seguem a lei geral de licitações (têm
-regulamentos próprios), mas prestam contas ao <strong>TCU</strong> (ver
-<a href="administrativo-m10.html">M10</a>).</li>
+delegado. Não precisam de concurso (o STF dispensou:
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=569" target="_blank" rel="noopener" data-j="Tema 569">Tema
+569</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur285318/false" target="_blank" rel="noopener" data-j="RE 789874">RE
+789.874</a>) nem seguem a lei geral de licitações (têm regulamentos
+próprios), mas prestam contas ao <strong>TCU</strong> (ver <a
+href="administrativo-m10.html">M10</a>).</li>
 <li><strong>Organizações sociais (OS, Lei 9.637/1998)</strong>:
 qualificação <strong>discricionária</strong> do Executivo, vínculo por
 <strong>contrato de gestão</strong>; áreas de ensino, pesquisa,
 desenvolvimento tecnológico, meio ambiente, cultura e saúde. Podem
 receber bens, recursos e servidores cedidos; contratação por dispensa (o
-STF validou o modelo na <strong>ADI 1.923</strong>, exigindo
-procedimento objetivo e impessoal na qualificação, na seleção e nas
-contratações).</li>
+STF validou o modelo na
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur334200/false" target="_blank" rel="noopener" data-j="ADI 1923">ADI
+1.923</a></strong>, exigindo procedimento objetivo e impessoal na
+qualificação, na seleção e nas contratações).</li>
 <li><strong>OSCIP (Lei 9.790/1999)</strong>: qualificação
 <strong>vinculada</strong>
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9790.htm#art1" data-k="l9790:1" data-u="§ 2º">art.
 1º, § 2º</a>), pelo Ministério da Justiça, para entidades com pelo menos
 <strong>3 anos</strong> de funcionamento; vínculo por <strong>termo de
 parceria</strong>. O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="">art.
-2º</a> lista quem <strong>não</strong> pode se qualificar: sociedades
-comerciais, sindicatos, instituições religiosas, partidos, entidades de
-benefício mútuo, planos de saúde, hospitais e escolas privadas não
-gratuitos, <strong>OS</strong>, <strong>cooperativas</strong>, fundações
-públicas, entre outros.</li>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9790.htm#art2" data-k="l9790:2" data-u="">art.
+2º</a> da Lei 9.790/1999 lista quem <strong>não</strong> pode se
+qualificar: sociedades comerciais, sindicatos, instituições religiosas,
+partidos, entidades de benefício mútuo, planos de saúde, hospitais e
+escolas privadas não gratuitos, <strong>OS</strong>,
+<strong>cooperativas</strong>, fundações públicas, entre outros.</li>
 <li><strong>Organizações da sociedade civil (OSC, Lei 13.019/2014,
 MROSC)</strong>: parcerias por <strong>termo de colaboração</strong>
 (proposta da Administração), <strong>termo de fomento</strong> (proposta
@@ -916,8 +947,8 @@ da OSC) ou <strong>acordo de cooperação</strong> (sem transferência de
 recursos), em regra precedidas de <strong>chamamento público</strong>.
 As cooperativas sociais e as que atuam em programas de combate à pobreza
 podem ser OSC
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="I">art.
-2º, I</a>, <em>c</em>).</li>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13019.htm#art2" data-k="l13019:2" data-u="I">Lei
+13.019/2014, art. 2º, I</a>, <em>c</em>).</li>
 <li><strong>Entidades de apoio</strong>: fundações, associações ou
 cooperativas privadas que atuam junto a universidades e hospitais
 públicos, em regra por convênio (Lei 8.958/1994 para as fundações de
@@ -949,10 +980,11 @@ se dediquem às atividades da lei
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9790.htm#art2" data-k="l9790:2" data-u="I">Lei
 9.790/1999, art. 2º, I</a> e X). Além disso, a assistência social é
 apenas <strong>uma</strong> das finalidades admitidas no
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
-3º</a> (que inclui cultura, educação, saúde, meio ambiente,
-voluntariado, combate à pobreza, direitos humanos, entre outras); não é
-requisito obrigatório. O item erra no sujeito e no requisito.</p>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9790.htm#art3" data-k="l9790:3" data-u="">art.
+3º</a> da Lei 9.790/1999 (que inclui cultura, educação, saúde, meio
+ambiente, voluntariado, combate à pobreza, direitos humanos, entre
+outras); não é requisito obrigatório. O item erra no sujeito e no
+requisito.</p>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/58e5cf7a-3f" target="_blank" rel="noopener">Q32860</a></strong>
 (2009, item 23, Certo/Errado)</p>
 <div class="enunciado">
@@ -986,23 +1018,45 @@ Estado <strong>fomenta</strong> (com as contribuições do
 serviço público. "Serviço público delegado" descreve concessionárias e
 permissionárias.</p>
 <p><strong>Súmulas e teses:</strong></p>
-<p><strong>Súm. 556 do STF</strong> (competência da Justiça comum para
-causas de sociedade de economia mista) e <strong>Súm. 517</strong> (SEM
-federal só vai à Justiça Federal se a União intervier). <strong>Tema
-508</strong> (RE 600.867): SEM com ações em bolsa e lucro distribuído
-não tem imunidade recíproca. <strong>Tema 545</strong> (RE 716.378):
-regime celetista em fundação pública de direito privado. <strong>Tema
-569</strong> (RE 789.874): serviços sociais autônomos não precisam de
-concurso. <strong>ADI 1.923</strong> (OS). <strong>ADI 1.649</strong> e
-<strong>ADI 5.624</strong> (subsidiárias e alienação de controle).
-<strong>ADI 1.717</strong> e <strong>ADC 36</strong> (conselhos
-profissionais). <strong>ADI 7.331</strong> (2024, vedações da Lei 13.303
-para dirigentes de estatais).</p>
+<p><strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula556/false" target="_blank" rel="noopener" data-j="Súm 556">Súm.
+556</a> do STF</strong> (competência da Justiça comum para causas de
+sociedade de economia mista) e
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula517/false" target="_blank" rel="noopener" data-j="Súm 517">Súm.
+517</a></strong> (SEM federal só vai à Justiça Federal se a União
+intervier).
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=508" target="_blank" rel="noopener" data-j="Tema 508">Tema
+508</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur432798/false" target="_blank" rel="noopener" data-j="RE 600867">RE
+600.867</a>): SEM com ações em bolsa e lucro distribuído não tem
+imunidade recíproca.
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=545" target="_blank" rel="noopener" data-j="Tema 545">Tema
+545</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur427618/false" target="_blank" rel="noopener" data-j="RE 716378">RE
+716.378</a>): regime celetista em fundação pública de direito privado.
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=569" target="_blank" rel="noopener" data-j="Tema 569">Tema
+569</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur285318/false" target="_blank" rel="noopener" data-j="RE 789874">RE
+789.874</a>): serviços sociais autônomos não precisam de concurso.
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur334200/false" target="_blank" rel="noopener" data-j="ADI 1923">ADI
+1.923</a></strong> (OS).
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur13129/false" target="_blank" rel="noopener" data-j="ADI 1649">ADI
+1.649</a></strong> e
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur415929/false" target="_blank" rel="noopener" data-j="ADI 5624">ADI
+5.624</a></strong> (subsidiárias e alienação de controle).
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur97651/false" target="_blank" rel="noopener" data-j="ADI 1717">ADI
+1.717</a></strong> e
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur436314/false" target="_blank" rel="noopener" data-j="ADC 36">ADC
+36</a></strong> (conselhos profissionais).
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur508016/false" target="_blank" rel="noopener" data-j="ADI 7331">ADI
+7.331</a></strong> (2024, vedações da Lei 13.303 para dirigentes de
+estatais).</p>
 <p><strong>Questões</strong> (enunciado oficial e comentário junto aos
 tópicos acima):</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/825f9826-e7" target="_blank" rel="noopener">Q2134182</a> (2023) – ouvidor das agências reguladoras (Lei 13.848/2019).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<!--lei:l13848-->
 
 <div class="enunciado">
 
@@ -1019,7 +1073,7 @@ atribuições sem acumulação com outras funções.</p>
 
 <p><strong>Errada.</strong> Há <strong>um</strong> ouvidor em cada
 agência
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art22" data-k="l13848:22" data-u="">art.
 22</a>, <em>caput</em>). O resto da frase (sem subordinação, sem
 acumulação) é texto da lei, o que torna a alternativa traiçoeira.</p>
 <div class="enunciado">
@@ -1029,7 +1083,7 @@ acumulação) é texto da lei, o que torna a alternativa traiçoeira.</p>
 
 <p><strong>Errada.</strong> O mandato é de <strong>3 anos</strong>,
 vedada a recondução
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="§ 1º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art23" data-k="l13848:23" data-u="§ 1º">art.
 23, § 1º</a>).</p>
 <div class="enunciado">
 
@@ -1039,7 +1093,7 @@ vedada a recondução
 <p><strong>Errada.</strong> Durante o mandato, o ouvidor só perde o
 cargo por <strong>renúncia, condenação judicial transitada em julgado ou
 condenação em PAD</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="§ 1º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art23" data-k="l13848:23" data-u="§ 1º">art.
 23, § 1º</a>).</p>
 <div class="enunciado">
 
@@ -1052,7 +1106,7 @@ agência.</p>
 ministério</strong> a que a agência está vinculada, por iniciativa do
 ministro ou do ministro da CGU, em decorrência de representação do
 colegiado da agência
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="§ 3º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art23" data-k="l13848:23" data-u="§ 3º">art.
 23, § 3º</a>). O colegiado só representa.</p>
 <div class="enunciado">
 
@@ -1072,11 +1126,15 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8262b362-e7" target="_blank" rel="noopener">Q2134183</a> (2023) – comitê de auditoria estatutário (Lei 13.303/2016).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<!--lei:l13303-->
 
 <div class="enunciado">
 
@@ -1094,7 +1152,7 @@ agentes.</p>
 
 <p><strong>Errada.</strong> É competência do <strong>Conselho de
 Administração</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art18" data-k="l13303:18" data-u="I">art.
 18, I</a>).</p>
 <div class="enunciado">
 
@@ -1103,10 +1161,10 @@ administração no exercício de suas funções.</p>
 </div>
 
 <p><strong>Errada.</strong> Não está entre as competências do comitê
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="§ 1º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art24" data-k="l13303:24" data-u="§ 1º">art.
 24, § 1º</a>). O comitê é órgão <strong>auxiliar</strong> do Conselho de
 Administração, a quem se reporta diretamente
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art24" data-k="l13303:24" data-u="">art.
 24</a>, <em>caput</em>).</p>
 <div class="enunciado">
 
@@ -1125,9 +1183,9 @@ a sociedade de economia mista.</p>
 
 <p><strong>Errada.</strong> Competência do <strong>Conselho de
 Administração</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="II">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art18" data-k="l13303:18" data-u="II">art.
 18, II</a>). O comitê <strong>avalia e monitora</strong> riscos
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="§ 1º, V">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art24" data-k="l13303:24" data-u="§ 1º, V">art.
 24, § 1º, V</a>), mas não implementa os sistemas.</p>
 <div class="enunciado">
 
@@ -1138,14 +1196,14 @@ dos executivos da empresa pública ou da sociedade de economia mista.</p>
 
 <p><strong>Errada.</strong> Também é do <strong>Conselho de
 Administração</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="III">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art18" data-k="l13303:18" data-u="III">art.
 18, III</a>). A questão usou os incisos do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art18" data-k="l13303:18" data-u="">art.
 18</a> como distratores: memorize a lista curta do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art18" data-k="l13303:18" data-u="">art.
 18</a> (governança, riscos, porta-vozes, avaliação de diretores) para
 separar do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art24" data-k="l13303:24" data-u="">art.
 24</a>.</p>
 <div class="gabarito">
 
@@ -1154,11 +1212,15 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/873f2a0f-dc" target="_blank" rel="noopener">Q248536</a> (2012) – falência e imunidade das estatais.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:l13303-->
 
 <div class="enunciado">
 
@@ -1182,20 +1244,28 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 11.101/2005, art. 2º, I, exclui ambas da falência). O erro é a distinção
 na imunidade: a imunidade recíproca não depende de a estatal ser empresa
 pública ou sociedade de economia mista, e sim da
-<strong>atividade</strong>. O STF estende a imunidade do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art150" data-k="cf:150" data-u="VI">art.
-150, VI</a>, <em>a</em>, às estatais <strong>prestadoras de serviço
-público</strong> em regime de exclusividade ou não concorrencial, sejam
-EP (ECT, Infraero) ou SEM (Companhia Docas, RE 253.472). E nega a
-imunidade a quem explora atividade econômica em concorrência ou tem
-capital aberto com distribuição de lucros a particulares (<strong>Tema
-508</strong>, RE 600.867, Sabesp). Para a imunidade, a forma societária
-é irrelevante.</p>
+<strong>atividade</strong>. O STF estende a imunidade do art. 150, VI,
+<em>a</em>, às estatais <strong>prestadoras de serviço público</strong>
+em regime de exclusividade ou não concorrencial, sejam EP (ECT,
+Infraero) ou SEM (Companhia Docas,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur186591/false" target="_blank" rel="noopener" data-j="RE 253472">RE
+253.472</a>). E nega a imunidade a quem explora atividade econômica em
+concorrência ou tem capital aberto com distribuição de lucros a
+particulares
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=508" target="_blank" rel="noopener" data-j="Tema 508">Tema
+508</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur432798/false" target="_blank" rel="noopener" data-j="RE 600867">RE
+600.867</a>, Sabesp). Para a imunidade, a forma societária é
+irrelevante.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8847f906-dc" target="_blank" rel="noopener">Q248537</a> (2012) – OSCIP: sociedades comerciais e cooperativas.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1221,15 +1291,20 @@ se dediquem às atividades da lei
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9790.htm#art2" data-k="l9790:2" data-u="I">Lei
 9.790/1999, art. 2º, I</a> e X). Além disso, a assistência social é
 apenas <strong>uma</strong> das finalidades admitidas no
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
-3º</a> (que inclui cultura, educação, saúde, meio ambiente,
-voluntariado, combate à pobreza, direitos humanos, entre outras); não é
-requisito obrigatório. O item erra no sujeito e no requisito.</p>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9790.htm#art3" data-k="l9790:3" data-u="">art.
+3º</a> da Lei 9.790/1999 (que inclui cultura, educação, saúde, meio
+ambiente, voluntariado, combate à pobreza, direitos humanos, entre
+outras); não é requisito obrigatório. O item erra no sujeito e no
+requisito.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8933c682-dc" target="_blank" rel="noopener">Q248538</a> (2012) – consórcio público de direito público na administração indireta.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:l11107-->
 
 <div class="enunciado">
 
@@ -1248,7 +1323,7 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 </div>
 
 <p><strong>Comentário.</strong> Item certo, é o
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="§ 1º">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art6" data-k="l11107:6" data-u="§ 1º">art.
 6º, § 1º</a>. Atenção ao consórcio de <strong>direito privado</strong>:
 a lei não diz que integra a administração indireta, e a doutrina diverge
 (a maioria entende que integra, por ser criado pelos entes para
@@ -1257,11 +1332,15 @@ de direito privado "não se submete a normas de direito público", está
 errado: o § 2º manda observar as normas de licitação, contratos,
 prestação de contas e admissão de pessoal (regime da
 <strong>CLT</strong>, para ambos).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/498b6efe-3f" target="_blank" rel="noopener">Q32852</a> (2009) – consórcio: personalidade, administração indireta e participação da União.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:l11107-->
 
 <div class="enunciado">
 
@@ -1283,7 +1362,7 @@ href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
 </div>
 
 <p><strong>Comentário.</strong> Item certo: reúne o
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="I">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art6" data-k="l11107:6" data-u="I">art.
 6º, I</a> e § 1º, e o
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art1" data-k="l11107:1" data-u="§ 2º">art.
 1º, § 2º</a>, da Lei 11.107/2005. Três dados para não errar: a
@@ -1293,11 +1372,15 @@ registro); a associação pública integra a indireta de
 <strong>todos</strong> os consorciados (por isso é chamada de autarquia
 interfederativa ou multifederada); e a União não pode se consorciar
 diretamente com municípios sem o estado respectivo.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/58e5cf7a-3f" target="_blank" rel="noopener">Q32860</a> (2009) – entidades de apoio e serviços sociais autônomos.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1329,11 +1412,15 @@ Estado <strong>fomenta</strong> (com as contribuições do
 240</a> da CF), sem transferir-lhes a titularidade ou a execução de
 serviço público. "Serviço público delegado" descreve concessionárias e
 permissionárias.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/5a22336a-3f" target="_blank" rel="noopener">Q32861</a> (2009) – agência executiva e "subordinação hierárquica".</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:l13848-->
 
 <div class="enunciado">
 
@@ -1364,11 +1451,15 @@ administração indireta e o ministério há <strong>vinculação</strong> e
 controle finalístico (supervisão ministerial), e nunca hierarquia. É a
 mesma confusão entre vinculação e subordinação do item de
 desconcentração em <a href="administrativo-m02.html">M2</a>.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo">PF 2023, questão 19 – criação de entidades, acumulação e responsabilidade. <strong>Gabarito: B</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1427,11 +1518,15 @@ nos casos de <strong>dolo ou culpa</strong>
 37, § 6º</a>). A questão mistura organização administrativa com
 servidores e responsabilidade civil, como é comum nas provas de múltipla
 escolha do Cebraspe.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo">PF 2023, questão 21 – consórcios públicos (Lei 11.107/2005). <strong>Gabarito: D</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<!--lei:l11107-->
 
 <div class="enunciado">
 
@@ -1448,7 +1543,7 @@ legislativo.</p>
 
 <p><strong>Errada.</strong> A ratificação é <strong>mediante
 lei</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art5" data-k="l11107:5" data-u="">art.
 5º</a>, <em>caput</em>).</p>
 <div class="enunciado">
 
@@ -1458,7 +1553,7 @@ viabilizar a descentralização e a prestação de políticas públicas.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art14" data-k="l11107:14" data-u="">art.
 14</a> autoriza expressamente esses convênios.</p>
 <div class="enunciado">
 
@@ -1469,7 +1564,7 @@ Federação consorciados.</p>
 
 <p><strong>Errada.</strong> Integra a de <strong>todos</strong> os
 consorciados
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="§ 1º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art6" data-k="l11107:6" data-u="§ 1º">art.
 6º, § 1º</a>).</p>
 <div class="enunciado">
 
@@ -1487,10 +1582,10 @@ intenções, dispensando-se a publicação deste na imprensa oficial.</p>
 </div>
 
 <p><strong>Errada.</strong> A primeira parte é o
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art3" data-k="l11107:3" data-u="">art.
 3º</a>, mas o protocolo <strong>deve ser publicado</strong> na imprensa
 oficial
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="§ 5º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm#art4" data-k="l11107:4" data-u="§ 5º">art.
 4º, § 5º</a>).</p>
 <div class="gabarito">
 
@@ -1500,11 +1595,15 @@ definitivo</a>, <a
 href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo">PF 2023, questão 26 – empresa pública e sociedade de economia mista (Lei 13.303/2016). <strong>Gabarito: A</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<!--lei:l13303-->
 
 <div class="enunciado">
 
@@ -1523,7 +1622,7 @@ municípios ou a entidade da administração indireta.</p>
 </div>
 
 <p><strong>Correta.</strong> Texto do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art4" data-k="l13303:4" data-u="">art.
 4º</a>, <em>caput</em>.</p>
 <div class="enunciado">
 
@@ -1536,7 +1635,7 @@ pelos municípios.</p>
 
 <p><strong>Errada.</strong> A empresa pública tem personalidade
 <strong>de direito privado</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art3" data-k="l13303:3" data-u="">art.
 3º</a>). "De direito público ou privado" é o erro.</p>
 <div class="enunciado">
 
@@ -1547,7 +1646,7 @@ as normas da Comissão de Valores Mobiliários.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art7" data-k="cf:7" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art7" data-k="l13303:7" data-u="">art.
 7º</a> manda aplicar <strong>a todas</strong> (EP, SEM de capital
 fechado e subsidiárias) a Lei 6.404/1976 <strong>e</strong> as normas da
 CVM sobre escrituração e demonstrações financeiras. A alternativa separa
@@ -1561,7 +1660,7 @@ pessoas jurídicas de direito público interno.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="parágrafo único">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art3" data-k="l13303:3" data-u="parágrafo único">art.
 3º, parágrafo único</a>, <strong>admite</strong> a participação de
 outras pessoas de direito público interno e de entidades da indireta,
 desde que a maioria do capital votante fique com o ente controlador.</p>
@@ -1574,7 +1673,7 @@ social deve estar relacionado ao da investidora.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="§ 2º">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm#art2" data-k="l13303:2" data-u="§ 2º">art.
 2º, § 2º</a>, exige autorização legislativa <strong>também</strong> para
 a participação em empresa privada (salvo as exceções do § 3º, como
 operações de tesouraria).</p>
@@ -1586,11 +1685,15 @@ definitivo</a>, <a
 href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo">PF 2023, questão 32 – agências reguladoras (Lei 13.848/2019). <strong>Gabarito: B</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<!--lei:l13848-->
 
 <div class="enunciado">
 
@@ -1608,7 +1711,7 @@ concursos públicos.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="§ 2º, I">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art3" data-k="l13848:3" data-u="§ 2º, I">art.
 3º, § 2º, I</a>, <em>a</em>, manda solicitar diretamente ao ministério
 responsável pela gestão de pessoal (na redação, "Ministério da
 Economia"), e não ao ministério setorial de vinculação. A autonomia
@@ -1623,7 +1726,7 @@ dirigentes e estabilidade durante os mandatos.</p>
 </div>
 
 <p><strong>Correta.</strong> Texto do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art3" data-k="l13848:3" data-u="">art.
 3º</a>, <em>caput</em>.</p>
 <div class="enunciado">
 
@@ -1637,7 +1740,7 @@ Internet em até 15 dias úteis após o encerramento da reunião.</p>
 <p><strong>Errada.</strong> As reuniões são <strong>públicas</strong> e
 gravadas, e a gravação fica à disposição dos
 <strong>interessados</strong> em até 15 dias úteis
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art8" data-k="l13848:8" data-u="">art.
 8º</a>, <em>caput</em> e § 3º). O sigilo é exceção (§ 6º).</p>
 <div class="enunciado">
 
@@ -1649,7 +1752,7 @@ legalmente reconhecidas.</p>
 
 <p><strong>Errada.</strong> O instrumento é o <strong>regimento
 interno</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art11" data-k="l13848:11" data-u="">art.
 11</a>), e não portaria.</p>
 <div class="enunciado">
 
@@ -1659,7 +1762,7 @@ exercido exclusivamente pelo Tribunal de Contas da União (TCU).</p>
 
 <p><strong>Errada.</strong> O controle externo é do <strong>Congresso
 Nacional, com auxílio do TCU</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm#art14" data-k="l13848:14" data-u="">art.
 14</a>). "Exclusivamente" é o erro.</p>
 <div class="gabarito">
 
@@ -1669,6 +1772,8 @@ definitivo</a>, <a
 href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -1676,7 +1781,7 @@ href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 administrativa: órgãos, competência, hierarquia, desconcentração e
 descentralização</a></p>
 <p>Próximo: <a href="administrativo-m04.html">M4 – Atos
-administrativos</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+administrativos</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

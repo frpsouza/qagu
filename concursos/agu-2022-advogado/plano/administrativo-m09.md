@@ -108,6 +108,8 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gab
 
 **Tombamento**
 
+<!--lei-do-tópico:dl25-->
+
 Proteção do patrimônio histórico, artístico e cultural (CF, art. 216, § 1º; DL 25/1937). Pode ser voluntário ou compulsório, provisório ou definitivo, de bens móveis ou imóveis, públicos ou privados (respeitada a hierarquia, segundo a doutrina; o STJ e o STF admitiram tombamento de bem da União por estado em casos específicos). Efeitos: o proprietário conserva o bem e não pode destruí-lo, demoli-lo ou mutilá-lo; obras dependem de autorização do órgão de proteção; restrições à vizinhança (não se pode construir obra que impeça a visibilidade do bem tombado: DL 25, art. 18). O direito de preferência do art. 22 do DL 25 foi revogado pelo CPC/2015 (art. 1.072, I). O tombamento é ato do **Executivo**; o STF admite tombamento por lei como ato de efeitos concretos em alguns casos, mas a regra é o procedimento administrativo.
 
 DL 25/1937, art. 10
@@ -184,9 +186,11 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gab
 
 </div>
 
-**Comentário.** "**Todos os bens** poderão ser desapropriados" (DL 3.365, art. 2º): móveis, imóveis, corpóreos, incorpóreos, espaço aéreo, subsolo, posse, direitos e ações. O erro é a restrição "desde que sejam privados": **bens públicos** também podem ser desapropriados, respeitada a hierarquia federativa (a União desapropria bens de estados, DF e municípios, e os estados, bens dos municípios), sempre com **autorização legislativa** do ente expropriante (art. 2º, § 2º). Não podem ser desapropriados, por exemplo, dinheiro (moeda corrente), direitos personalíssimos e margens de rios navegáveis (Súm. 479).
+**Comentário.** "**Todos os bens** poderão ser desapropriados" (DL 3.365, art. 2º): móveis, imóveis, corpóreos, incorpóreos, espaço aéreo, subsolo, posse, direitos e ações. O erro é a restrição "desde que sejam privados": **bens públicos** também podem ser desapropriados, respeitada a hierarquia federativa (a União desapropria bens de estados, DF e municípios, e os estados, bens dos municípios), sempre com **autorização legislativa** do ente expropriante (DL 3.365/1941, art. 2º, § 2º). Não podem ser desapropriados, por exemplo, dinheiro (moeda corrente), direitos personalíssimos e margens de rios navegáveis (Súm. 479).
 
 **Procedimento: fases declaratória e executória**
+
+<!--lei-do-tópico:dl3365-->
 
 - **Fase declaratória**: decreto do chefe do Executivo (ou lei do Legislativo, DL 3.365, art. 8º; leis específicas autorizam algumas autarquias, como a ANEEL e o DNIT, a expedir a declaração). Efeitos: fixa o estado do bem (benfeitorias posteriores só são indenizadas se necessárias, ou úteis autorizadas: art. 26, § 1º), autoriza as autoridades a penetrar no imóvel (art. 7º) e inicia o prazo de **caducidade**: **5 anos** na utilidade pública (art. 10), **2 anos** no interesse social (Lei 4.132, art. 3º).
 - **Fase executória**: por **acordo** (desapropriação amigável, inclusive por mediação ou arbitragem: art. 10-B, incluído em 2019) ou **judicial**. Na ação, a contestação só pode versar sobre **vício do processo judicial ou impugnação do preço**; qualquer outra questão vai para ação direta (art. 20). O Judiciário não decide se há ou não utilidade pública (art. 9º), mas controla a legalidade (desvio de finalidade).
@@ -235,7 +239,7 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gab
 - **Por zona** (DL 3.365, art. 4º): abrange a área contígua necessária ao desenvolvimento da obra e as **zonas que se valorizarem extraordinariamente** em consequência da obra, que serão **revendidas**. A declaração deve indicar quais áreas são para a obra e quais para revenda. A alternativa à desapropriação por zona é a cobrança de **contribuição de melhoria** (CF, art. 145, III).
 - **Direito de extensão**: o expropriado pode exigir que a desapropriação inclua a parte remanescente do bem que se tornou inútil ou de difícil aproveitamento (LC 76/1993, art. 4º; Decreto 4.956/1903, art. 12).
 - **Retrocessão**: se o bem desapropriado não tiver o destino para o qual foi desapropriado, nem for usado em obras ou serviços públicos (**tredestinação ilícita** ou **adestinação**), o ex-proprietário tem direito de **preferência** na recompra pelo preço atual (CC, art. 519), que se aplica às desapropriações por utilidade pública **e por interesse social**. A jurisprudência majoritária lhe dá natureza de direito pessoal, resolvendo-se em perdas e danos se o bem já tiver sido alienado (art. 35 do DL 3.365). A **tredestinação lícita** (outra finalidade pública) não gera retrocessão.
-- **Desapropriação indireta**: apossamento administrativo sem o devido processo; o proprietário só pode pleitear **indenização** (não pode reivindicar, art. 35). Prazo: **10 anos** em regra, quando o Poder Público realizou obras ou serviços no imóvel (Tema repetitivo 1.019 do STJ, com base no CC, art. 1.238, parágrafo único). O art. 10, parágrafo único, do DL 3.365 (5 anos) vale para ações por restrições ao direito de propriedade, como limitações e servidões.
+- **Desapropriação indireta**: apossamento administrativo sem o devido processo; o proprietário só pode pleitear **indenização** (não pode reivindicar: DL 3.365/1941, art. 35). Prazo: **10 anos** em regra, quando o Poder Público realizou obras ou serviços no imóvel (Tema repetitivo 1.019 do STJ, com base no CC, art. 1.238, parágrafo único). O art. 10, parágrafo único, do DL 3.365 (5 anos) vale para ações por restrições ao direito de propriedade, como limitações e servidões.
 
 **Q248552** (2012, item 21, Certo/Errado)
 

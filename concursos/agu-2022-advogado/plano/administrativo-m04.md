@@ -188,7 +188,7 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gab
 
 </div>
 
-**Comentário.** A LPA, art. 55, admite a convalidação de atos que apresentem **defeitos sanáveis** (atos anuláveis), desde que não acarretem lesão ao interesse público nem prejuízo a terceiros. Ato **inexistente** não se convalida: não há o que sanar. A condição do item (sem lesão nem prejuízo) é a do art. 55, mas aplicada ao objeto errado.
+**Comentário.** A LPA, art. 55, admite a convalidação de atos que apresentem **defeitos sanáveis** (atos anuláveis), desde que não acarretem lesão ao interesse público nem prejuízo a terceiros. Ato **inexistente** não se convalida: não há o que sanar. A condição do item (sem lesão nem prejuízo) é a do art. 55 da LPA, mas aplicada ao objeto errado.
 
 **Extinção: anulação, revogação, convalidação**
 
@@ -329,7 +329,7 @@ Assinale a opção correta acerca da anulação, revogação e convalidação do
 
 </div>
 
-**Errada.** O prazo do art. 54 é de **decadência** ("decai"), e não de prescrição.
+**Errada.** O prazo do art. 54 da LPA é de **decadência** ("decai"), e não de prescrição.
 
 <div class="enunciado">
 
@@ -337,7 +337,7 @@ Assinale a opção correta acerca da anulação, revogação e convalidação do
 
 </div>
 
-**Errada.** O art. 54, § 2º, diz o oposto: é exercício do direito de anular a medida de autoridade **que importe** impugnação à validade do ato.
+**Errada.** O art. 54, § 2º, da LPA diz o oposto: é exercício do direito de anular a medida de autoridade **que importe** impugnação à validade do ato.
 
 <div class="enunciado">
 
@@ -345,7 +345,7 @@ Assinale a opção correta acerca da anulação, revogação e convalidação do
 
 </div>
 
-**Errada.** O termo inicial está certo (art. 54, § 1º), mas o prazo é de **decadência**.
+**Errada.** O termo inicial está certo (LPA, art. 54, § 1º), mas o prazo é de **decadência**.
 
 <div class="enunciado">
 
@@ -399,7 +399,7 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gab
 
 </div>
 
-**Comentário.** O parecer era **opinativo**: não é ato administrativo decisório, e o parecerista não responde solidariamente com a autoridade que praticou o ato, salvo se demonstrados **dolo, erro grosseiro ou culpa grave** (MS 24.073 e MS 24.631). Além disso, superfaturamento de preços é matéria técnica e de gestão, alheia ao exame jurídico. Responsabilizar o advogado sem prova de má-fé ou erro grosseiro violaria a inviolabilidade profissional (Estatuto da OAB, art. 2º, § 3º, e art. 32). Hoje o art. 28 da LINDB reforça: o agente responde pessoalmente por suas opiniões técnicas só em caso de dolo ou erro grosseiro.
+**Comentário.** O parecer era **opinativo**: não é ato administrativo decisório, e o parecerista não responde solidariamente com a autoridade que praticou o ato, salvo se demonstrados **dolo, erro grosseiro ou culpa grave** (MS 24.073 e MS 24.631). Além disso, superfaturamento de preços é matéria técnica e de gestão, alheia ao exame jurídico. Responsabilizar o advogado sem prova de má-fé ou erro grosseiro violaria a inviolabilidade profissional (Estatuto da OAB, Lei 8.906/1994, art. 2º, § 3º, e art. 32). Hoje o art. 28 da LINDB reforça: o agente responde pessoalmente por suas opiniões técnicas só em caso de dolo ou erro grosseiro.
 
 **Súmulas e teses:**
 

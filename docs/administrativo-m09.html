@@ -63,7 +63,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -79,7 +85,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#m9--intervenção-do-estado-na-propriedade"
 id="toc-m9--intervenção-do-estado-na-propriedade">M9 – Intervenção do
@@ -149,9 +155,9 @@ limitação × ocupação) e as espécies de desapropriação (utilidade públic
 </tr>
 <tr class="even">
 <td><strong>Ocupação temporária</strong></td>
-<td>uso transitório de imóvel não edificado vizinho a obras (DL 3.365,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art36" data-k="cf:36" data-u="">art.
-36</a>)</td>
+<td>uso transitório de imóvel não edificado vizinho a obras
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art36" data-k="dl3365:36" data-u="">DL
+3.365, art. 36</a>)</td>
 <td>em regra, sim</td>
 <td>ato administrativo</td>
 </tr>
@@ -245,16 +251,18 @@ para permitir a execução de obras ou serviços públicos (passagem de
 linhas de transmissão, aquedutos, placas de rua). Instituída por
 <strong>lei</strong>, por <strong>acordo</strong> ou por
 <strong>sentença judicial</strong>, precedidos de declaração de
-utilidade pública (DL 3.365,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art40" data-k="cf:40" data-u="">art.
-40</a>). Caráter <strong>perpétuo</strong> enquanto houver a utilidade;
-extingue-se com a perda da coisa gravada, a desafetação do bem dominante
-ou a incorporação do imóvel serviente ao patrimônio público. Indenização
-só se houver <strong>prejuízo efetivo</strong>; a servidão por acordo ou
-sentença é, em regra, indenizada. Pode recair sobre bem público,
-observada a <strong>hierarquia federativa</strong> (a União sobre bens
-de estados e municípios; o estado sobre bens dos municípios), por
-analogia ao art. 2º, § 2º, do DL 3.365.</p>
+utilidade pública
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art40" data-k="dl3365:40" data-u="">DL
+3.365, art. 40</a>). Caráter <strong>perpétuo</strong> enquanto houver a
+utilidade; extingue-se com a perda da coisa gravada, a desafetação do
+bem dominante ou a incorporação do imóvel serviente ao patrimônio
+público. Indenização só se houver <strong>prejuízo efetivo</strong>; a
+servidão por acordo ou sentença é, em regra, indenizada. Pode recair
+sobre bem público, observada a <strong>hierarquia federativa</strong> (a
+União sobre bens de estados e municípios; o estado sobre bens dos
+municípios), por analogia ao
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art2" data-k="dl3365:2" data-u="§ 2º">art.
+2º, § 2º</a>, do DL 3.365.</p>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/43539e10-3e" target="_blank" rel="noopener">Q277698</a></strong>
 (2004, item 21, Certo/Errado)</p>
 <div class="enunciado">
@@ -307,13 +315,15 @@ instituída por lei, ou por acordo ou sentença com base em lei e em
 declaração de utilidade pública), como toda restrição ao direito de
 propriedade. Segundo, a servidão que recai sobre <strong>imóvel
 determinado</strong> por acordo ou <strong>decisão judicial</strong> é,
-em regra, <strong>indenizável</strong> (DL 3.365,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art40" data-k="cf:40" data-u="">art.
-40</a>), porque impõe sacrifício individualizado. A ausência de
-indenização é a regra da servidão instituída diretamente por lei, de
+em regra, <strong>indenizável</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art40" data-k="dl3365:40" data-u="">DL
+3.365, art. 40</a>), porque impõe sacrifício individualizado. A ausência
+de indenização é a regra da servidão instituída diretamente por lei, de
 modo geral, que se aproxima da limitação administrativa. A parte do meio
 (perpetuidade e causas de extinção) está certa.</p>
 <p><strong>Tombamento</strong></p>
+<!--lei-do-tópico:dl25-->
+
 <p>Proteção do patrimônio histórico, artístico e cultural (CF,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art216" data-k="cf:216" data-u="§ 1º">art.
 216, § 1º</a>; DL 25/1937). Pode ser voluntário ou compulsório,
@@ -323,23 +333,24 @@ admitiram tombamento de bem da União por estado em casos específicos).
 Efeitos: o proprietário conserva o bem e não pode destruí-lo, demoli-lo
 ou mutilá-lo; obras dependem de autorização do órgão de proteção;
 restrições à vizinhança (não se pode construir obra que impeça a
-visibilidade do bem tombado: DL 25,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18" data-k="cf:18" data-u="">art.
-18</a>). O direito de preferência do art. 22 do DL 25 foi revogado pelo
-CPC/2015
+visibilidade do bem tombado:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0025.htm#art18" data-k="dl25:18" data-u="">DL
+25, art. 18</a>). O direito de preferência do art. 22 do DL 25 foi
+revogado pelo CPC/2015
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm#art1072" data-k="cpc:1072" data-u="I">art.
 1.072, I</a>). O tombamento é ato do <strong>Executivo</strong>; o STF
 admite tombamento por lei como ato de efeitos concretos em alguns casos,
 mas a regra é o procedimento administrativo.</p>
-<p>DL 25/1937, art. 10</p>
+<p><a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0025.htm#art10" data-k="dl25:10" data-u="">DL
+25/1937, art. 10</a></p>
 <blockquote>
 <p>Art. 10. O tombamento dos bens, a que se refere o
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0025.htm#art6" data-k="dl25:6" data-u="">art.
 6º</a> desta lei, será considerado provisório ou definitivo, conforme
 esteja o respectivo processo iniciado pela notificação ou concluído pela
 inscrição dos referidos bens no competente Livro do Tombo.</p>
 <p>Parágrafo único. Para todas os efeitos, salvo a disposição do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art13" data-k="cf:13" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0025.htm#art13" data-k="dl25:13" data-u="">art.
 13</a> desta lei, o tombamento provisório se equiparará ao
 definitivo.</p>
 </blockquote>
@@ -367,7 +378,7 @@ href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
 do proprietário, tem <strong>natureza cautelar</strong>: antecipa os
 efeitos de proteção para que o bem não seja destruído durante o processo
 (por isso se equipara ao definitivo,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="parágrafo único">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0025.htm#art10" data-k="dl25:10" data-u="parágrafo único">art.
 10, parágrafo único</a>). Se o processo ultrapassa o prazo e o
 provisório caduca, isso não impede que o tombamento definitivo seja
 concluído validamente: a caducidade atinge só a medida cautelar.</p>
@@ -381,13 +392,16 @@ dano. É autoexecutória, transitória e de competência legislativa
 privativa da União
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="III">art.
 22, III</a>). Na pandemia, o STF decidiu que a União não pode requisitar
-bens já requisitados ou contratados por estados e municípios (ACO 3.393
-e 3.463). <strong>Ocupação temporária</strong>: uso transitório de
-terrenos não edificados vizinhos a obras públicas, para depósito de
-materiais e instalações (DL 3.365,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art36" data-k="cf:36" data-u="">art.
-36</a>), com indenização; também usada na pesquisa arqueológica e na
-intervenção em concessões.</p>
+bens já requisitados ou contratados por estados e municípios
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur428107/false" target="_blank" rel="noopener" data-j="ACO 3393">ACO
+3.393</a> e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur534198/false" target="_blank" rel="noopener" data-j="ACO 3463">3.463</a>).
+<strong>Ocupação temporária</strong>: uso transitório de terrenos não
+edificados vizinhos a obras públicas, para depósito de materiais e
+instalações
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art36" data-k="dl3365:36" data-u="">DL
+3.365, art. 36</a>), com indenização; também usada na pesquisa
+arqueológica e na intervenção em concessões.</p>
 <p><strong>Desapropriação: espécies e competência</strong></p>
 <table>
 <thead>
@@ -503,33 +517,37 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 </div>
 
 <p><strong>Comentário.</strong> "<strong>Todos os bens</strong> poderão
-ser desapropriados" (DL 3.365,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="">art.
-2º</a>): móveis, imóveis, corpóreos, incorpóreos, espaço aéreo, subsolo,
-posse, direitos e ações. O erro é a restrição "desde que sejam
-privados": <strong>bens públicos</strong> também podem ser
+ser desapropriados"
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art2" data-k="dl3365:2" data-u="">DL
+3.365, art. 2º</a>): móveis, imóveis, corpóreos, incorpóreos, espaço
+aéreo, subsolo, posse, direitos e ações. O erro é a restrição "desde que
+sejam privados": <strong>bens públicos</strong> também podem ser
 desapropriados, respeitada a hierarquia federativa (a União desapropria
 bens de estados, DF e municípios, e os estados, bens dos municípios),
 sempre com <strong>autorização legislativa</strong> do ente expropriante
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="§ 2º">art.
-2º, § 2º</a>). Não podem ser desapropriados, por exemplo, dinheiro
-(moeda corrente), direitos personalíssimos e margens de rios navegáveis
-(Súm. 479).</p>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art2" data-k="dl3365:2" data-u="§ 2º">DL
+3.365/1941, art. 2º, § 2º</a>). Não podem ser desapropriados, por
+exemplo, dinheiro (moeda corrente), direitos personalíssimos e margens
+de rios navegáveis
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula479/false" target="_blank" rel="noopener" data-j="Súm 479">Súm.
+479</a>).</p>
 <p><strong>Procedimento: fases declaratória e executória</strong></p>
+<!--lei-do-tópico:dl3365-->
+
 <ul>
 <li><strong>Fase declaratória</strong>: decreto do chefe do Executivo
-(ou lei do Legislativo, DL 3.365,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
-8º</a>; leis específicas autorizam algumas autarquias, como a ANEEL e o
-DNIT, a expedir a declaração). Efeitos: fixa o estado do bem
+(ou lei do Legislativo,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art8" data-k="dl3365:8" data-u="">DL
+3.365, art. 8º</a>; leis específicas autorizam algumas autarquias, como
+a ANEEL e o DNIT, a expedir a declaração). Efeitos: fixa o estado do bem
 (benfeitorias posteriores só são indenizadas se necessárias, ou úteis
 autorizadas:
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art26" data-k="cf:26" data-u="§ 1º">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art26" data-k="dl3365:26" data-u="§ 1º">art.
 26, § 1º</a>), autoriza as autoridades a penetrar no imóvel
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art7" data-k="cf:7" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art7" data-k="dl3365:7" data-u="">art.
 7º</a>) e inicia o prazo de <strong>caducidade</strong>: <strong>5
 anos</strong> na utilidade pública
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art10" data-k="dl3365:10" data-u="">art.
 10</a>), <strong>2 anos</strong> no interesse social
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l4132.htm#art3" data-k="l4132:3" data-u="">Lei
 4.132, art. 3º</a>).</li>
@@ -539,34 +557,40 @@ anos</strong> na utilidade pública
 contestação só pode versar sobre <strong>vício do processo judicial ou
 impugnação do preço</strong>; qualquer outra questão vai para ação
 direta
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art20" data-k="dl3365:20" data-u="">art.
 20</a>). O Judiciário não decide se há ou não utilidade pública
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art9" data-k="cf:9" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art9" data-k="dl3365:9" data-u="">art.
 9º</a>), mas controla a legalidade (desvio de finalidade).</li>
 <li><strong>Imissão provisória na posse</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art15" data-k="cf:15" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art15" data-k="dl3365:15" data-u="">art.
 15</a>): mediante alegação de <strong>urgência</strong> e
 <strong>depósito</strong> do valor arbitrado; deve ser requerida em até
 120 dias da alegação de urgência, que não pode ser renovada. Cabe na
 utilidade pública e também na reforma agrária (LC 76/1993, art. 6º). O
 expropriado pode levantar 80% do depósito
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art33" data-k="cf:33" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art33" data-k="dl3365:33" data-u="§ 2º">art.
 33, § 2º</a>).</li>
 <li><strong>Indenização</strong>: valor do bem, lucros cessantes, danos
 emergentes, <strong>juros compensatórios</strong> (até <strong>6% ao
 ano</strong> sobre a diferença entre o preço ofertado e o fixado na
-sentença, desde a imissão na posse: art. 15-A; o STF, na ADI 2.332, de
-2018, validou o limite de 6% e cancelou a base de cálculo de 80%,
-superando a Súm. 618 de 12%), <strong>juros moratórios</strong> (6% ao
-ano a partir de 1º de janeiro do exercício seguinte ao em que o
-pagamento deveria ser feito: art. 15-B), correção monetária e honorários
-(0,5% a 5% sobre a diferença:
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art27" data-k="cf:27" data-u="§ 1º">art.
+sentença, desde a imissão na posse:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art15a" data-k="dl3365:15-A" data-u="">art.
+15-A</a>; o STF, na
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur402205/false" target="_blank" rel="noopener" data-j="ADI 2332">ADI
+2.332</a>, de 2018, validou o limite de 6% e cancelou a base de cálculo
+de 80%, superando a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula618/false" target="_blank" rel="noopener" data-j="Súm 618">Súm.
+618</a> de 12%), <strong>juros moratórios</strong> (6% ao ano a partir
+de 1º de janeiro do exercício seguinte ao em que o pagamento deveria ser
+feito:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art15b" data-k="dl3365:15-B" data-u="">art.
+15-B</a>), correção monetária e honorários (0,5% a 5% sobre a diferença:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art27" data-k="dl3365:27" data-u="§ 1º">art.
 27, § 1º</a>).</li>
 <li><strong>Incorporação</strong>: os bens incorporados à Fazenda não
 podem ser reivindicados, ainda que fundada em nulidade do processo;
 procedente a ação, resolve-se em perdas e danos
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art35" data-k="cf:35" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art35" data-k="dl3365:35" data-u="">art.
 35</a>).</li>
 </ul>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8f95e58-72" target="_blank" rel="noopener">Q563837</a></strong>
@@ -590,10 +614,14 @@ href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
 
 <p><strong>Comentário.</strong> A imissão provisória na posse <strong>é
 admitida</strong> na desapropriação por utilidade pública: é justamente
-a hipótese do art. 15 do DL 3.365 (urgência declarada e depósito
-prévio). Também é admitida na reforma agrária (LC 76/1993, art. 6º). O
-STF considerou constitucional a imissão com depósito do valor arbitrado,
-sem exigir pagamento integral prévio (Súm. 652 do STF).</p>
+a hipótese do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art15" data-k="dl3365:15" data-u="">art.
+15</a> do DL 3.365 (urgência declarada e depósito prévio). Também é
+admitida na reforma agrária (LC 76/1993, art. 6º). O STF considerou
+constitucional a imissão com depósito do valor arbitrado, sem exigir
+pagamento integral prévio
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula652/false" target="_blank" rel="noopener" data-j="Súm 652">Súm.
+652</a> do STF).</p>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4711b1a6-3f" target="_blank" rel="noopener">Q32851</a></strong>
 (2009, item 14, Certo/Errado)</p>
 <div class="enunciado">
@@ -614,33 +642,39 @@ href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
 </div>
 
 <p><strong>Comentário.</strong> Em 2009, a primeira parte estava de
-acordo com a Súm. 618 do STF (12% ao ano). O erro estava na segunda: as
-margens dos rios navegáveis (<strong>terrenos reservados</strong>) são
-de domínio público, <strong>insuscetíveis de expropriação e excluídas da
-indenização</strong> (Súm. 479 do STF). <strong>Atualização:</strong>
-hoje a primeira parte também está errada. Desde a ADI 2.332 (2018), os
-juros compensatórios são de <strong>até 6% ao ano</strong> (DL 3.365,
-art. 15-A), incidentes sobre a diferença entre o valor ofertado e o
-fixado na sentença, e só compensam lucros cessantes comprovados (§
-1º).</p>
+acordo com a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula618/false" target="_blank" rel="noopener" data-j="Súm 618">Súm.
+618</a> do STF (12% ao ano). O erro estava na segunda: as margens dos
+rios navegáveis (<strong>terrenos reservados</strong>) são de domínio
+público, <strong>insuscetíveis de expropriação e excluídas da
+indenização</strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula479/false" target="_blank" rel="noopener" data-j="Súm 479">Súm.
+479</a> do STF). <strong>Atualização:</strong> hoje a primeira parte
+também está errada. Desde a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur402205/false" target="_blank" rel="noopener" data-j="ADI 2332">ADI
+2.332</a> (2018), os juros compensatórios são de <strong>até 6% ao
+ano</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art15a" data-k="dl3365:15-A" data-u="">DL
+3.365, art. 15-A</a>), incidentes sobre a diferença entre o valor
+ofertado e o fixado na sentença, e só compensam lucros cessantes
+comprovados (§ 1º).</p>
 <p><strong>Desapropriação por zona, direito de extensão, retrocessão e
 desapropriação indireta</strong></p>
 <ul>
-<li><strong>Por zona</strong> (DL 3.365,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">art.
-4º</a>): abrange a área contígua necessária ao desenvolvimento da obra e
-as <strong>zonas que se valorizarem extraordinariamente</strong> em
-consequência da obra, que serão <strong>revendidas</strong>. A
-declaração deve indicar quais áreas são para a obra e quais para
-revenda. A alternativa à desapropriação por zona é a cobrança de
-<strong>contribuição de melhoria</strong> (CF,
+<li><strong>Por zona</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art4" data-k="dl3365:4" data-u="">DL
+3.365, art. 4º</a>): abrange a área contígua necessária ao
+desenvolvimento da obra e as <strong>zonas que se valorizarem
+extraordinariamente</strong> em consequência da obra, que serão
+<strong>revendidas</strong>. A declaração deve indicar quais áreas são
+para a obra e quais para revenda. A alternativa à desapropriação por
+zona é a cobrança de <strong>contribuição de melhoria</strong> (CF,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art145" data-k="cf:145" data-u="III">art.
 145, III</a>).</li>
 <li><strong>Direito de extensão</strong>: o expropriado pode exigir que
 a desapropriação inclua a parte remanescente do bem que se tornou inútil
 ou de difícil aproveitamento (LC 76/1993, art. 4º; Decreto 4.956/1903,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="">art.
-12</a>).</li>
+art. 12).</li>
 <li><strong>Retrocessão</strong>: se o bem desapropriado não tiver o
 destino para o qual foi desapropriado, nem for usado em obras ou
 serviços públicos (<strong>tredestinação ilícita</strong> ou
@@ -649,17 +683,20 @@ serviços públicos (<strong>tredestinação ilícita</strong> ou
 519), que se aplica às desapropriações por utilidade pública <strong>e
 por interesse social</strong>. A jurisprudência majoritária lhe dá
 natureza de direito pessoal, resolvendo-se em perdas e danos se o bem já
-tiver sido alienado (art. 35 do DL 3.365). A <strong>tredestinação
-lícita</strong> (outra finalidade pública) não gera retrocessão.</li>
+tiver sido alienado
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art35" data-k="dl3365:35" data-u="">art.
+35</a> do DL 3.365). A <strong>tredestinação lícita</strong> (outra
+finalidade pública) não gera retrocessão.</li>
 <li><strong>Desapropriação indireta</strong>: apossamento administrativo
 sem o devido processo; o proprietário só pode pleitear
-<strong>indenização</strong> (não pode reivindicar,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art35" data-k="cf:35" data-u="">art.
-35</a>). Prazo: <strong>10 anos</strong> em regra, quando o Poder
-Público realizou obras ou serviços no imóvel (Tema repetitivo 1.019 do
-STJ, com base no CC, art. 1.238, parágrafo único). O art. 10, parágrafo
-único, do DL 3.365 (5 anos) vale para ações por restrições ao direito de
-propriedade, como limitações e servidões.</li>
+<strong>indenização</strong> (não pode reivindicar:
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art35" data-k="dl3365:35" data-u="">DL
+3.365/1941, art. 35</a>). Prazo: <strong>10 anos</strong> em regra,
+quando o Poder Público realizou obras ou serviços no imóvel (Tema
+repetitivo 1.019 do STJ, com base no CC, art. 1.238, parágrafo único). O
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art10" data-k="dl3365:10" data-u="parágrafo único">art.
+10, parágrafo único</a>, do DL 3.365 (5 anos) vale para ações por
+restrições ao direito de propriedade, como limitações e servidões.</li>
 </ul>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/96249b4a-dc" target="_blank" rel="noopener">Q248552</a></strong>
 (2012, item 21, Certo/Errado)</p>
@@ -744,15 +781,22 @@ decreto, por si, não transfere a propriedade: ele abre a fase
 executória. O procedimento judicial segue o rito sumário da LC 76/1993,
 com imissão na posse e contraditório limitado.</p>
 <p><strong>Súmulas e teses:</strong></p>
-<p><strong>Súm. 479 do STF</strong> (margens de rios navegáveis).
-<strong>Súm. 652 do STF</strong> (imissão provisória com depósito:
-constitucional). <strong>Súm. 618 do STF</strong> (12%: superada pela
-ADI 2.332). <strong>ADI 2.332</strong> (2018): juros compensatórios de
-6% sobre a diferença. <strong>Súm. 56 do STJ</strong> (na desapropriação
-para instituir servidão administrativa são devidos juros compensatórios
-pela limitação de uso). <strong>Súm. 119 do STJ</strong> (ação de
-desapropriação indireta: 20 anos, superada pelo CC/2002: hoje 10 anos,
-Tema repetitivo 1.019).
+<p><strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula479/false" target="_blank" rel="noopener" data-j="Súm 479">Súm.
+479</a> do STF</strong> (margens de rios navegáveis).
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula652/false" target="_blank" rel="noopener" data-j="Súm 652">Súm.
+652</a> do STF</strong> (imissão provisória com depósito:
+constitucional).
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula618/false" target="_blank" rel="noopener" data-j="Súm 618">Súm.
+618</a> do STF</strong> (12%: superada pela
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur402205/false" target="_blank" rel="noopener" data-j="ADI 2332">ADI
+2.332</a>).
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur402205/false" target="_blank" rel="noopener" data-j="ADI 2332">ADI
+2.332</a></strong> (2018): juros compensatórios de 6% sobre a diferença.
+<strong>Súm. 56 do STJ</strong> (na desapropriação para instituir
+servidão administrativa são devidos juros compensatórios pela limitação
+de uso). <strong>Súm. 119 do STJ</strong> (ação de desapropriação
+indireta: 20 anos, superada pelo CC/2002: hoje 10 anos, Tema repetitivo
+1.019).
 <strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=399" target="_blank" rel="noopener" data-j="Tema 399">Tema
 399</a></strong>
 (<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur373545/false" target="_blank" rel="noopener" data-j="RE 635336">RE
@@ -765,6 +809,8 @@ tópicos acima):</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8ead47fc-dc" target="_blank" rel="noopener">Q248544</a> (2012) – limitação de gabarito: geral e não indenizável.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -798,11 +844,15 @@ geral que a distingue da servidão (que recai sobre bem determinado) e da
 desapropriação. A indenização devida ao empreendedor no caso decorre da
 <strong>revogação da licença</strong> já concedida (ver o item 15 em <a
 href="administrativo-m04.html">M4</a>), e não da limitação em si.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8fa0ee22-dc" target="_blank" rel="noopener">Q248545</a> (2012) – limitações urbanísticas e direitos entre vizinhos.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -836,11 +886,15 @@ insolação, ventilação e paisagem). Por isso o vizinho prejudicado tem
 legitimidade para exigir judicialmente a observância da norma (ação
 demolitória ou de nunciação, hoje pelo procedimento comum), sem depender
 da atuação do município.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/43539e10-3e" target="_blank" rel="noopener">Q277698</a> (2004) – servidão: supremacia do interesse público, bens públicos e privados.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -864,11 +918,15 @@ e na função social da propriedade. A servidão pode recair sobre
 <strong>bens públicos</strong>, desde que respeitada a hierarquia
 federativa: a União pode instituí-la sobre bens estaduais e municipais,
 e o estado sobre bens municipais, mas não o inverso.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/44b905d0-3f" target="_blank" rel="noopener">Q32850</a> (2009) – servidão: lei e indenização na servidão judicial.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -896,17 +954,21 @@ instituída por lei, ou por acordo ou sentença com base em lei e em
 declaração de utilidade pública), como toda restrição ao direito de
 propriedade. Segundo, a servidão que recai sobre <strong>imóvel
 determinado</strong> por acordo ou <strong>decisão judicial</strong> é,
-em regra, <strong>indenizável</strong> (DL 3.365,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art40" data-k="cf:40" data-u="">art.
-40</a>), porque impõe sacrifício individualizado. A ausência de
-indenização é a regra da servidão instituída diretamente por lei, de
+em regra, <strong>indenizável</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art40" data-k="dl3365:40" data-u="">DL
+3.365, art. 40</a>), porque impõe sacrifício individualizado. A ausência
+de indenização é a regra da servidão instituída diretamente por lei, de
 modo geral, que se aproxima da limitação administrativa. A parte do meio
 (perpetuidade e causas de extinção) está certa.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/53a749e4-3f" target="_blank" rel="noopener">Q32856</a> (2009) – tombamento provisório como medida assecuratória.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:dl25-->
 
 <div class="enunciado">
 
@@ -930,15 +992,19 @@ href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
 do proprietário, tem <strong>natureza cautelar</strong>: antecipa os
 efeitos de proteção para que o bem não seja destruído durante o processo
 (por isso se equipara ao definitivo,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="parágrafo único">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0025.htm#art10" data-k="dl25:10" data-u="parágrafo único">art.
 10, parágrafo único</a>). Se o processo ultrapassa o prazo e o
 provisório caduca, isso não impede que o tombamento definitivo seja
 concluído validamente: a caducidade atinge só a medida cautelar.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/971c5f4d-dc" target="_blank" rel="noopener">Q248553</a> (2012) – reforma agrária é interesse social, não utilidade pública.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -964,11 +1030,15 @@ descumpre a função social, para reforma agrária, é desapropriação
 indenização em <strong>títulos da dívida agrária</strong>. Utilidade
 pública é a do DL 3.365/1941, para obras e serviços, com indenização em
 dinheiro. A troca entre as duas espécies é o erro do item.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/953cd284-dc" target="_blank" rel="noopener">Q248551</a> (2012) – objeto da desapropriação: inclusive bens públicos.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -987,23 +1057,29 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 </div>
 
 <p><strong>Comentário.</strong> "<strong>Todos os bens</strong> poderão
-ser desapropriados" (DL 3.365,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="">art.
-2º</a>): móveis, imóveis, corpóreos, incorpóreos, espaço aéreo, subsolo,
-posse, direitos e ações. O erro é a restrição "desde que sejam
-privados": <strong>bens públicos</strong> também podem ser
+ser desapropriados"
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art2" data-k="dl3365:2" data-u="">DL
+3.365, art. 2º</a>): móveis, imóveis, corpóreos, incorpóreos, espaço
+aéreo, subsolo, posse, direitos e ações. O erro é a restrição "desde que
+sejam privados": <strong>bens públicos</strong> também podem ser
 desapropriados, respeitada a hierarquia federativa (a União desapropria
 bens de estados, DF e municípios, e os estados, bens dos municípios),
 sempre com <strong>autorização legislativa</strong> do ente expropriante
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="§ 2º">art.
-2º, § 2º</a>). Não podem ser desapropriados, por exemplo, dinheiro
-(moeda corrente), direitos personalíssimos e margens de rios navegáveis
-(Súm. 479).</p>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art2" data-k="dl3365:2" data-u="§ 2º">DL
+3.365/1941, art. 2º, § 2º</a>). Não podem ser desapropriados, por
+exemplo, dinheiro (moeda corrente), direitos personalíssimos e margens
+de rios navegáveis
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula479/false" target="_blank" rel="noopener" data-j="Súm 479">Súm.
+479</a>).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8f95e58-72" target="_blank" rel="noopener">Q563837</a> (2015) – imissão provisória na utilidade pública.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:dl3365-->
 
 <div class="enunciado">
 
@@ -1024,15 +1100,23 @@ href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
 
 <p><strong>Comentário.</strong> A imissão provisória na posse <strong>é
 admitida</strong> na desapropriação por utilidade pública: é justamente
-a hipótese do art. 15 do DL 3.365 (urgência declarada e depósito
-prévio). Também é admitida na reforma agrária (LC 76/1993, art. 6º). O
-STF considerou constitucional a imissão com depósito do valor arbitrado,
-sem exigir pagamento integral prévio (Súm. 652 do STF).</p>
+a hipótese do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art15" data-k="dl3365:15" data-u="">art.
+15</a> do DL 3.365 (urgência declarada e depósito prévio). Também é
+admitida na reforma agrária (LC 76/1993, art. 6º). O STF considerou
+constitucional a imissão com depósito do valor arbitrado, sem exigir
+pagamento integral prévio
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula652/false" target="_blank" rel="noopener" data-j="Súm 652">Súm.
+652</a> do STF).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4711b1a6-3f" target="_blank" rel="noopener">Q32851</a> (2009) – juros compensatórios e terrenos reservados.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:dl3365-->
 
 <div class="enunciado">
 
@@ -1052,20 +1136,31 @@ href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
 </div>
 
 <p><strong>Comentário.</strong> Em 2009, a primeira parte estava de
-acordo com a Súm. 618 do STF (12% ao ano). O erro estava na segunda: as
-margens dos rios navegáveis (<strong>terrenos reservados</strong>) são
-de domínio público, <strong>insuscetíveis de expropriação e excluídas da
-indenização</strong> (Súm. 479 do STF). <strong>Atualização:</strong>
-hoje a primeira parte também está errada. Desde a ADI 2.332 (2018), os
-juros compensatórios são de <strong>até 6% ao ano</strong> (DL 3.365,
-art. 15-A), incidentes sobre a diferença entre o valor ofertado e o
-fixado na sentença, e só compensam lucros cessantes comprovados (§
-1º).</p>
+acordo com a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula618/false" target="_blank" rel="noopener" data-j="Súm 618">Súm.
+618</a> do STF (12% ao ano). O erro estava na segunda: as margens dos
+rios navegáveis (<strong>terrenos reservados</strong>) são de domínio
+público, <strong>insuscetíveis de expropriação e excluídas da
+indenização</strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula479/false" target="_blank" rel="noopener" data-j="Súm 479">Súm.
+479</a> do STF). <strong>Atualização:</strong> hoje a primeira parte
+também está errada. Desde a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur402205/false" target="_blank" rel="noopener" data-j="ADI 2332">ADI
+2.332</a> (2018), os juros compensatórios são de <strong>até 6% ao
+ano</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm#art15a" data-k="dl3365:15-A" data-u="">DL
+3.365, art. 15-A</a>), incidentes sobre a diferença entre o valor
+ofertado e o fixado na sentença, e só compensam lucros cessantes
+comprovados (§ 1º).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/96249b4a-dc" target="_blank" rel="noopener">Q248552</a> (2012) – desapropriação por zona × contribuição de melhoria.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1091,11 +1186,15 @@ são <strong>alternativas</strong> para o mesmo fim (recuperar a
 mais-valia gerada pela obra pública): o Poder Público escolhe uma ou
 outra. Os novos adquirentes compram pelo preço já valorizado e não pagam
 contribuição de melhoria por aquela obra.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4690836c-3e" target="_blank" rel="noopener">Q277699</a> (2004) – retrocessão também no interesse social.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1123,11 +1222,15 @@ decorre da <strong>tredestinação ilícita</strong> ou da
 <strong>adestinação</strong> (o bem não é usado em nenhuma finalidade
 pública), e não de mero desinteresse que leve a outro uso público, que
 seria tredestinação lícita.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e2059402-3e" target="_blank" rel="noopener">Q277746</a> (2004) – decreto de reforma agrária e ação de desapropriação.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1155,6 +1258,8 @@ até <strong>2 anos</strong> da publicação do decreto (art. 3º). O
 decreto, por si, não transfere a propriedade: ele abre a fase
 executória. O procedimento judicial segue o rito sumário da LC 76/1993,
 com imissão na posse e contraditório limitado.</p>
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -1162,7 +1267,7 @@ com imissão na posse e contraditório limitado.</p>
 públicos</a></p>
 <p>Próximo: <a href="administrativo-m10.html">M10 – Controle da
 Administração e Tribunal de Contas da
-União</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+União</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

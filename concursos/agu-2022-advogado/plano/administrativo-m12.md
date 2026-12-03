@@ -161,6 +161,8 @@ Gabarito: C ([gabarito definitivo](../questoes/provas/agu-2023-procurador-federa
 
 **Responsabilidades do servidor e processo disciplinar**
 
+<!--lei-do-tópico:l8112-->
+
 - **Independência das instâncias** (art. 125): as sanções civis, penais e administrativas podem cumular-se e são independentes. A responsabilidade administrativa só é afastada pela **absolvição criminal que negue a existência do fato ou a autoria** (art. 126). A absolvição por falta de provas não impede a punição administrativa. Não é preciso aguardar o processo penal para concluir o PAD.
 - **Sindicância** (art. 145): investigativa (inquisitorial) ou punitiva (pode resultar em advertência ou suspensão até 30 dias, com contraditório). **PAD** obrigatório para penas mais graves (art. 146). Prazo do PAD: **60 dias, prorrogáveis por igual período** (art. 152); julgamento em 20 dias (art. 167). O julgamento fora do prazo não gera nulidade (art. 169, § 1º).
 - **Rito sumário** (arts. 133 e 140): acumulação ilegal, **abandono de cargo** (ausência intencional por **mais de 30 dias consecutivos**: art. 138) e **inassiduidade habitual** (falta sem causa justificada por **60 dias interpolados em 12 meses**: art. 139).
@@ -290,7 +292,7 @@ Ver [M12 de Constitucional](constitucional-m12.md): art. 40 após a EC 103/2019 
 
 **Súmulas e teses:**
 
-**SV 5** (defesa técnica no PAD dispensável). **SV 13** (nepotismo). **SV 43** (provimento derivado sem concurso). **SV 44** (psicotécnico só por lei). **Súm. 21 do STF** (exoneração em estágio probatório com formalidades). **Súm. 635 do STJ** (prescrição disciplinar). **Súm. 591 do STJ** (prova emprestada do processo penal no PAD). **Súm. 641 do STJ** (a portaria de instauração do PAD dispensa a exposição detalhada dos fatos). **Súm. 650 do STJ** (a autoridade não tem discricionariedade para aplicar pena diversa da demissão nas hipóteses do art. 132). **Tema 531** (RE 693.456): desconto dos dias de greve. **ADI 3.235**: greve no estágio probatório. **Tema 161** e **Tema 784**: direito à nomeação dos aprovados.
+**SV 5** (defesa técnica no PAD dispensável). **SV 13** (nepotismo). **SV 43** (provimento derivado sem concurso). **SV 44** (psicotécnico só por lei). **Súm. 21 do STF** (exoneração em estágio probatório com formalidades). **Súm. 635 do STJ** (prescrição disciplinar). **Súm. 591 do STJ** (prova emprestada do processo penal no PAD). **Súm. 641 do STJ** (a portaria de instauração do PAD dispensa a exposição detalhada dos fatos). **Súm. 650 do STJ** (a autoridade não tem discricionariedade para aplicar pena diversa da demissão nas hipóteses do art. 132 da Lei 8.112/1990). **Tema 531** (RE 693.456): desconto dos dias de greve. **ADI 3.235**: greve no estágio probatório. **Tema 161** e **Tema 784**: direito à nomeação dos aprovados.
 
 **Questões** (enunciado oficial e comentário junto aos tópicos acima):
 

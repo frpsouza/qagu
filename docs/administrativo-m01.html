@@ -63,7 +63,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -79,7 +85,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a
 href="#m1--conceito-fontes-regime-jurídico-administrativo-e-lindb"
@@ -112,10 +118,7 @@ Administrativo).</p>
 a
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art30" data-k="lindb:30" data-u="">30</a>
 (incluídos pela Lei 13.655/2018); Decreto 9.830/2019 (regulamento dos
-arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="">20</a>
-a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art30" data-k="cf:30" data-u="">30</a>).</p>
+arts. 20 a 30).</p>
 <p><strong>Critérios de conceituação do Direito
 Administrativo</strong></p>
 <p>A doutrina registra vários critérios, e o Cebraspe cobra a
@@ -339,8 +342,11 @@ Constitucional</a>. Aqui, os pontos de interesse administrativo: a
 razoabilidade, proporcionalidade, ampla defesa, contraditório, segurança
 jurídica e interesse público (ver <a
 href="administrativo-m14.html">M14</a>); e o princípio da
-<strong>autotutela</strong> (Súm. 346 e 473 do STF), cobrado em <a
-href="administrativo-m04.html">M4</a>.</p>
+<strong>autotutela</strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula346/false" target="_blank" rel="noopener" data-j="Súm 346">Súm.
+346</a> e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula473/false" target="_blank" rel="noopener" data-j="Súm 473">473</a>
+do STF), cobrado em <a href="administrativo-m04.html">M4</a>.</p>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/36f601d2-3f" target="_blank" rel="noopener">Q32843</a></strong>
 (2009, item 6, Certo/Errado)</p>
 <div class="enunciado">
@@ -380,7 +386,49 @@ política</strong> (secretários de estado e ministros), salvo fraude ou
 inequívoca falta de qualificação; e a vedação dispensa lei formal. O
 item 8 da mesma prova (nomeação do irmão do governador para secretário
 de obras, com qualificação técnica) teve gabarito
-<strong>Certo</strong>, justamente por essa exceção.</p>
+<strong>Certo</strong>, justamente por essa exceção. Ele vem transcrito
+logo abaixo.</p>
+<p><strong>2009, item 8 (Certo/Errado).</strong> Mesmo texto-base e
+mesmo comando do item 6.</p>
+<div class="enunciado">
+
+<p>Considerando o texto acima e com base nos princípios que regem a
+administração pública, julgue os próximos itens.</p>
+<p><strong>8</strong> Considere que Platão, governador de estado da
+Federação, tenha nomeado seu irmão, Aristóteles, que possui formação
+superior na área de engenharia, para o cargo de secretário de estado de
+obras. Pressupondo-se que Aristóteles atenda a todos os requisitos
+legais para a referida nomeação, conclui-se que esta não vai de encontro
+ao posicionamento adotado em recente julgado do STF.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. "Não vai de encontro"
+significa "não contraria": a nomeação é compatível com a jurisprudência
+do STF. Logo depois de editar a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula761/false" target="_blank" rel="noopener" data-j="SV 13">SV
+13</a>, o Tribunal decidiu que a vedação ao nepotismo não alcança, em
+regra, a nomeação para <strong>cargo de natureza política</strong>, como
+o de secretário de estado (entendimento firmado no
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur87801/false" target="_blank" rel="noopener" data-j="RE 579951">RE
+579.951</a>, um dos precedentes da súmula, e aplicado na
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur86353/false" target="_blank" rel="noopener" data-j="Rcl 6650">Rcl
+6.650</a> MC-AgR, ambos de 2008; a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur86353/false" target="_blank" rel="noopener" data-j="Rcl 6650">Rcl
+6.650</a> tratava justamente da nomeação do irmão de um governador para
+secretário estadual de transportes). A exceção cai quando há fraude à
+lei (nepotismo cruzado disfarçado, por exemplo) ou inequívoca falta de
+razoabilidade, como a ausência de qualificação técnica ou de idoneidade
+moral para o cargo. O item afasta essas hipóteses ao dizer que
+Aristóteles é engenheiro e atende a todos os requisitos legais. A
+pegadinha está na expressão "ir de encontro a" (contrariar), que muitos
+confundem com "ir ao encontro de" (concordar).</p>
 <p><strong>LINDB e o Direito Administrativo (Lei
 13.655/2018)</strong></p>
 <p>A Lei 13.655/2018 acrescentou à LINDB os arts.
@@ -442,38 +490,37 @@ segurança jurídica na aplicação das normas, inclusive por meio de
 regulamentos, súmulas administrativas e respostas a consultas.</p>
 </blockquote>
 <p>Resumo para a prova: consequencialismo
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art20" data-k="lindb:20" data-u="">art.
 20</a>); invalidação com consequências expressas e condições de
 regularização sem perdas excessivas
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art21" data-k="lindb:21" data-u="">art.
 21</a>); primazia da realidade do gestor
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art22" data-k="lindb:22" data-u="">art.
 22</a>); regime de transição para nova interpretação
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art23" data-k="lindb:23" data-u="">art.
 23</a>); vedação de invalidar situação constituída com base em mudança
 posterior de orientação
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art24" data-k="cf:24" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art24" data-k="lindb:24" data-u="">art.
 24</a>); compromisso para eliminar incerteza
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art26" data-k="cf:26" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art26" data-k="lindb:26" data-u="">art.
 26</a>); compensação por benefícios indevidos ou prejuízos anormais
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art27" data-k="cf:27" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art27" data-k="lindb:27" data-u="">art.
 27</a>); responsabilidade pessoal do agente só por <strong>dolo ou erro
 grosseiro</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art28" data-k="cf:28" data-u="">art.
-28</a>; o Decreto 9.830/2019,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="">art.
-12</a>, define erro grosseiro como o manifesto, evidente e inescusável,
-praticado com culpa grave); consulta pública prévia para atos normativos
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art29" data-k="cf:29" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art28" data-k="lindb:28" data-u="">art.
+28</a>; o Decreto 9.830/2019, art. 12, define erro grosseiro como o
+manifesto, evidente e inescusável, praticado com culpa grave); consulta
+pública prévia para atos normativos
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art29" data-k="lindb:29" data-u="">art.
 29</a>); instrumentos de segurança jurídica vinculantes para o próprio
 órgão
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art30" data-k="cf:30" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art30" data-k="lindb:30" data-u="">art.
 30</a>).</p>
 <p>O STF, nas ADIs 6.421 e outras (2020, MP 966/2020), afirmou que o
 "erro grosseiro" deve ser interpretado à luz dos critérios científicos e
 técnicos e dos princípios da precaução e da prevenção; e o TCU entende
 que o
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art28" data-k="cf:28" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art28" data-k="lindb:28" data-u="">art.
 28</a> não afasta a responsabilidade <strong>financeira</strong> de
 ressarcir o dano ao erário, que segue o
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="§ 5º">art.
@@ -496,8 +543,8 @@ condições para a sua regularização, quando for o caso.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="parágrafo único">art.
-21, parágrafo único</a>, veda impor ao atingido ônus ou perdas
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art21" data-k="lindb:21" data-u="parágrafo único">art.
+21, parágrafo único</a>, da LINDB veda impor ao atingido ônus ou perdas
 <strong>anormais ou excessivos</strong> e manda indicar, quando for o
 caso, as condições de regularização.</p>
 <div class="enunciado">
@@ -508,9 +555,9 @@ jurídicas e administrativas advindas dessa invalidação.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="">art.
-21</a>, <em>caput</em>, exige que a decisão invalidadora indique
-<strong>de modo expresso</strong> suas consequências jurídicas e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art21" data-k="lindb:21" data-u="">art.
+21</a>, <em>caput</em>, da LINDB exige que a decisão invalidadora
+indique <strong>de modo expresso</strong> suas consequências jurídicas e
 administrativas.</p>
 <div class="enunciado">
 
@@ -533,9 +580,8 @@ das condições para a sua regularização.</p>
 
 <p><strong>Correta.</strong> É a síntese do
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art21" data-k="lindb:21" data-u="parágrafo único">art.
-21, parágrafo único</a>, da LINDB (e do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art4" data-k="lindb:4" data-u="§ 4º">art.
-4º, § 4º</a> e seguintes, do Decreto 9.830/2019).</p>
+21, parágrafo único</a>, da LINDB (e do art. 4º, § 4º e seguintes, do
+Decreto 9.830/2019).</p>
 <div class="enunciado">
 
 <p><strong>E</strong> A indicação de formas de regularização de ato
@@ -556,14 +602,21 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 
 <p><strong>Súmulas e teses:</strong></p>
 <p><strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula761/false" target="_blank" rel="noopener" data-j="SV 13">SV
-13</a></strong> (nepotismo). <strong>Súm. 346 e 473</strong>
-(autotutela). <strong>ADI 6.421</strong> (2020): erro grosseiro e
-critérios técnicos e científicos (MP 966/2020).</p>
+13</a></strong> (nepotismo).
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula346/false" target="_blank" rel="noopener" data-j="Súm 346">Súm.
+346</a> e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula473/false" target="_blank" rel="noopener" data-j="Súm 473">473</a></strong>
+(autotutela).
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur500494/false" target="_blank" rel="noopener" data-j="ADI 6421">ADI
+6.421</a></strong> (2020): erro grosseiro e critérios técnicos e
+científicos (MP 966/2020).</p>
 <p><strong>Questões</strong> (enunciado oficial e comentário junto aos
 tópicos acima):</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4f0f6574-3f" target="_blank" rel="noopener">Q32854</a> (2009) – Escola do Serviço Público e competência dos tribunais administrativos.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -593,11 +646,15 @@ administrativos (o contencioso administrativo francês) se fixa pela
 presença de serviço público. O critério entrou em crise quando o Estado
 passou a atuar em atividades econômicas sob regime privado e a delegar
 serviços a particulares.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/513bb974-3f" target="_blank" rel="noopener">Q32855</a> (2009) – critério teleológico × relações jurídicas × negativista.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -628,11 +685,15 @@ critério, o <strong>negativista</strong>, segundo o qual o Direito
 Administrativo é o que resta da atividade estatal depois de excluídas a
 legislação e a jurisdição. A pegadinha típica do Cebraspe é trocar o
 nome do critério pela definição de outro.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/0b6b4468-3e" target="_blank" rel="noopener">Q277679</a> (2004) – Administração em sentido formal e material.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -663,11 +724,15 @@ sistemático, legal e técnico, dos serviços próprios do Estado. Note que,
 para o Cebraspe, "formal" = "subjetivo" = "orgânico", e "material" =
 "objetivo" = "funcional". O erro clássico em outros itens é inverter os
 dois sentidos.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/36f601d2-3f" target="_blank" rel="noopener">Q32843</a> (2009) – nepotismo (<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula761/false" target="_blank" rel="noopener" data-j="SV 13">SV 13</a>).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -706,12 +771,58 @@ política</strong> (secretários de estado e ministros), salvo fraude ou
 inequívoca falta de qualificação; e a vedação dispensa lei formal. O
 item 8 da mesma prova (nomeação do irmão do governador para secretário
 de obras, com qualificação técnica) teve gabarito
-<strong>Certo</strong>, justamente por essa exceção.</p>
+<strong>Certo</strong>, justamente por essa exceção. Ele vem transcrito
+logo abaixo.</p>
+<p><strong>2009, item 8 (Certo/Errado).</strong> Mesmo texto-base e
+mesmo comando do item 6.</p>
+<div class="enunciado">
+
+<p>Considerando o texto acima e com base nos princípios que regem a
+administração pública, julgue os próximos itens.</p>
+<p><strong>8</strong> Considere que Platão, governador de estado da
+Federação, tenha nomeado seu irmão, Aristóteles, que possui formação
+superior na área de engenharia, para o cargo de secretário de estado de
+obras. Pressupondo-se que Aristóteles atenda a todos os requisitos
+legais para a referida nomeação, conclui-se que esta não vai de encontro
+ao posicionamento adotado em recente julgado do STF.</p>
+</div>
+
+<div class="gabarito">
+
+<p>Gabarito: Certo (<a
+href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
+<a href="provas/agu-2009-advogado-prova.html">caderno</a>).</p>
+</div>
+
+<p><strong>Comentário.</strong> Item certo. "Não vai de encontro"
+significa "não contraria": a nomeação é compatível com a jurisprudência
+do STF. Logo depois de editar a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula761/false" target="_blank" rel="noopener" data-j="SV 13">SV
+13</a>, o Tribunal decidiu que a vedação ao nepotismo não alcança, em
+regra, a nomeação para <strong>cargo de natureza política</strong>, como
+o de secretário de estado (entendimento firmado no
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur87801/false" target="_blank" rel="noopener" data-j="RE 579951">RE
+579.951</a>, um dos precedentes da súmula, e aplicado na
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur86353/false" target="_blank" rel="noopener" data-j="Rcl 6650">Rcl
+6.650</a> MC-AgR, ambos de 2008; a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur86353/false" target="_blank" rel="noopener" data-j="Rcl 6650">Rcl
+6.650</a> tratava justamente da nomeação do irmão de um governador para
+secretário estadual de transportes). A exceção cai quando há fraude à
+lei (nepotismo cruzado disfarçado, por exemplo) ou inequívoca falta de
+razoabilidade, como a ausência de qualificação técnica ou de idoneidade
+moral para o cargo. O item afasta essas hipóteses ao dizer que
+Aristóteles é engenheiro e atende a todos os requisitos legais. A
+pegadinha está na expressão "ir de encontro a" (contrariar), que muitos
+confundem com "ir ao encontro de" (concordar).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/826f1e78-e7" target="_blank" rel="noopener">Q2134187</a> (2023) – LINDB, art. 21: invalidação, consequências e regularização.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<!--lei:lindb-->
 
 <div class="enunciado">
 
@@ -729,8 +840,8 @@ condições para a sua regularização, quando for o caso.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="parágrafo único">art.
-21, parágrafo único</a>, veda impor ao atingido ônus ou perdas
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art21" data-k="lindb:21" data-u="parágrafo único">art.
+21, parágrafo único</a>, da LINDB veda impor ao atingido ônus ou perdas
 <strong>anormais ou excessivos</strong> e manda indicar, quando for o
 caso, as condições de regularização.</p>
 <div class="enunciado">
@@ -741,9 +852,9 @@ jurídicas e administrativas advindas dessa invalidação.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="">art.
-21</a>, <em>caput</em>, exige que a decisão invalidadora indique
-<strong>de modo expresso</strong> suas consequências jurídicas e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art21" data-k="lindb:21" data-u="">art.
+21</a>, <em>caput</em>, da LINDB exige que a decisão invalidadora
+indique <strong>de modo expresso</strong> suas consequências jurídicas e
 administrativas.</p>
 <div class="enunciado">
 
@@ -766,9 +877,8 @@ das condições para a sua regularização.</p>
 
 <p><strong>Correta.</strong> É a síntese do
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art21" data-k="lindb:21" data-u="parágrafo único">art.
-21, parágrafo único</a>, da LINDB (e do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm#art4" data-k="lindb:4" data-u="§ 4º">art.
-4º, § 4º</a> e seguintes, do Decreto 9.830/2019).</p>
+21, parágrafo único</a>, da LINDB (e do art. 4º, § 4º e seguintes, do
+Decreto 9.830/2019).</p>
 <div class="enunciado">
 
 <p><strong>E</strong> A indicação de formas de regularização de ato
@@ -787,12 +897,14 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <hr />
 <p>Próximo: <a href="administrativo-m02.html">M2 – Organização
 administrativa: órgãos, competência, hierarquia, desconcentração e
-descentralização</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+descentralização</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

@@ -63,7 +63,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -79,7 +85,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#m13--improbidade-administrativa-e-lei-anticorrupção"
 id="toc-m13--improbidade-administrativa-e-lei-anticorrupção">M13 –
@@ -117,22 +123,24 @@ jurisprudência do STF sobre a reforma
 (<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1199" target="_blank" rel="noopener" data-j="Tema 1199">Tema
 1.199</a> e ADIs 7.042 e 7.043).</p>
 <p><strong>Improbidade: natureza e elemento subjetivo</strong></p>
+<!--lei-do-tópico:l8429-->
+
 <p><a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art1" data-k="l8429:1" data-u="">Lei
 8.429/1992, art. 1º</a>, §§ 1º a 4º</p>
 <blockquote>
 <p>§ 1º Consideram-se atos de improbidade administrativa as condutas
 dolosas tipificadas nos arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art9" data-k="cf:9" data-u="">9º</a>,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="">10</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art9" data-k="l8429:9" data-u="">9º</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art10" data-k="l8429:10" data-u="">10</a>
 e
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">11</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art11" data-k="l8429:11" data-u="">11</a>
 desta Lei, ressalvados tipos previstos em leis especiais.</p>
 <p>§ 2º Considera-se dolo a vontade livre e consciente de alcançar o
 resultado ilícito tipificado nos arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art9" data-k="cf:9" data-u="">9º</a>,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="">10</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art9" data-k="l8429:9" data-u="">9º</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art10" data-k="l8429:10" data-u="">10</a>
 e
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">11</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art11" data-k="l8429:11" data-u="">11</a>
 desta Lei, não bastando a voluntariedade do agente.</p>
 <p>§ 3º O mero exercício da função ou desempenho de competências
 públicas, sem comprovação de ato doloso com fim ilícito, afasta a
@@ -143,37 +151,40 @@ princípios constitucionais do direito administrativo sancionador.</p>
 <ul>
 <li><strong>Natureza</strong>: ilícito de natureza
 <strong>civil</strong> (e político-administrativa), <strong>não
-penal</strong>. As sanções do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="§ 4º">art.
-37, § 4º</a>, aplicam-se "sem prejuízo da ação penal cabível": o mesmo
-fato pode ser também crime, mas a improbidade em si não é crime. Pelo
-art. 17-D, a ação de improbidade é "repressiva, de caráter
-sancionatório" e "não constitui ação civil" [pública]: não serve para o
-controle de políticas públicas nem para a tutela de interesses difusos,
-que seguem a Lei 7.347/1985.</li>
+penal</strong>. As sanções do art. 37, § 4º, aplicam-se "sem prejuízo da
+ação penal cabível": o mesmo fato pode ser também crime, mas a
+improbidade em si não é crime. Pelo
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art17d" data-k="l8429:17-D" data-u="">art.
+17-D</a>, a ação de improbidade é "repressiva, de caráter sancionatório"
+e "não constitui ação civil" [pública]: não serve para o controle de
+políticas públicas nem para a tutela de interesses difusos, que seguem a
+Lei 7.347/1985.</li>
 <li><strong>Só dolo</strong>: a modalidade <strong>culposa</strong> do
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l7347orig.htm#art10" data-k="l7347:10" data-u="">art.
 10</a> foi extinta. A divergência interpretativa razoável não é
 improbidade
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="§ 8º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art1" data-k="l8429:1" data-u="§ 8º">art.
 1º, § 8º</a>).</li>
 <li><strong>Três espécies</strong>: <strong>enriquecimento
 ilícito</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art9" data-k="cf:9" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art9" data-k="l8429:9" data-u="">art.
 9º</a>), <strong>dano ao erário</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art10" data-k="l8429:10" data-u="">art.
 10</a>, exige perda patrimonial efetiva) e <strong>violação de
 princípios</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art11" data-k="l8429:11" data-u="">art.
 11</a>, rol <strong>taxativo</strong> após a reforma, sem necessidade de
 dano ou enriquecimento).</li>
 <li><strong>Sujeitos</strong>: o agente público (amplo,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art2" data-k="l8429:2" data-u="">art.
 2º</a>) e o particular que induza ou concorra dolosamente
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art3" data-k="l8429:3" data-u="">art.
 3º</a>). Agentes políticos respondem por improbidade e por crime de
-responsabilidade, salvo o Presidente da República (Tema 576, RE
-976.566).</li>
+responsabilidade, salvo o Presidente da República
+(<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=576" target="_blank" rel="noopener" data-j="Tema 576">Tema
+576</a>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur411759/false" target="_blank" rel="noopener" data-j="RE 976566">RE
+976.566</a>).</li>
 </ul>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/827862dd-e7" target="_blank" rel="noopener">Q2134190</a></strong>
 (2023, questão 24, múltipla escolha)</p>
@@ -226,7 +237,7 @@ infração disciplinar, punível com demissão
 sanções previstas na CF
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="§ 4º">art.
 37, § 4º</a>) e na LIA
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art12" data-k="l8429:12" data-u="I">art.
 12, I</a> e II).</p>
 <div class="gabarito">
 
@@ -256,18 +267,21 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 
 <p><strong>Comentário.</strong> Na época, o STJ entendia que a
 prescrição do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art23" data-k="l8429:23" data-u="">art.
 23</a> alcançava só as sanções, e que o ressarcimento ao erário era
 imprescritível (CF,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="§ 5º">art.
 37, § 5º</a>), podendo o processo seguir só quanto a ele. Hoje a
 afirmação precisa de um ajuste: o STF fixou que só é imprescritível o
 ressarcimento decorrente de <strong>ato doloso</strong> de improbidade
-(<strong>Tema 897</strong>, RE 852.475); o ressarcimento por ilícito
-civil comum prescreve (Tema 666). Como a improbidade agora é sempre
-dolosa, o raciocínio do item continua válido: prescritas as sanções, a
-ação pode prosseguir para o ressarcimento, desde que se reconheça o ato
-doloso de improbidade.</p>
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=897" target="_blank" rel="noopener" data-j="Tema 897">Tema
+897</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur400617/false" target="_blank" rel="noopener" data-j="RE 852475">RE
+852.475</a>); o ressarcimento por ilícito civil comum prescreve
+(<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=666" target="_blank" rel="noopener" data-j="Tema 666">Tema
+666</a>). Como a improbidade agora é sempre dolosa, o raciocínio do item
+continua válido: prescritas as sanções, a ação pode prosseguir para o
+ressarcimento, desde que se reconheça o ato doloso de improbidade.</p>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/651108c2-3f" target="_blank" rel="noopener">Q32991</a></strong>
 (2009, item 154, Certo/Errado)</p>
 <div class="enunciado">
@@ -294,15 +308,17 @@ do prefeito, havendo procuradoria própria, configura ato de improbidade
 só há improbidade com <strong>dolo</strong>. A lei passou a prever que a
 assessoria jurídica que emitiu o parecer atestando a legalidade do ato
 "ficará obrigada a defendê-lo judicialmente"
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art17" data-k="cf:17" data-u="§ 20">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art17" data-k="l8429:17" data-u="§ 20">art.
 17, § 20</a>); o STF, nas ADIs 7.042 e 7.043, afastou a obrigatoriedade:
 a defesa pela advocacia pública é possível, mas não obrigatória. Fora
 dessa hipótese, a contratação de advogado privado com dinheiro público
 para a defesa pessoal do prefeito continua podendo configurar
 improbidade, se dolosa.</p>
 <p><strong>Sanções
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art12" data-k="l8429:12" data-u="">art.
 12</a>)</strong></p>
+<!--lei-do-tópico:l8429-->
+
 <table>
 <thead>
 <tr class="header">
@@ -316,7 +332,7 @@ improbidade, se dolosa.</p>
 <tbody>
 <tr class="odd">
 <td>Enriquecimento ilícito
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art9" data-k="cf:9" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art9" data-k="l8429:9" data-u="">art.
 9º</a>)</td>
 <td>até 14 anos</td>
 <td>até 14 anos</td>
@@ -325,7 +341,7 @@ improbidade, se dolosa.</p>
 </tr>
 <tr class="even">
 <td>Dano ao erário
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art10" data-k="l8429:10" data-u="">art.
 10</a>)</td>
 <td>até 12 anos</td>
 <td>até 12 anos</td>
@@ -334,7 +350,7 @@ improbidade, se dolosa.</p>
 </tr>
 <tr class="odd">
 <td>Violação de princípios
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art11" data-k="l8429:11" data-u="">art.
 11</a>)</td>
 <td>não há</td>
 <td>até 4 anos</td>
@@ -346,14 +362,16 @@ improbidade, se dolosa.</p>
 <ul>
 <li>As sanções podem ser aplicadas <strong>isolada ou
 cumulativamente</strong>, conforme a gravidade
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art12" data-k="l8429:12" data-u="">art.
 12</a>, <em>caput</em>), e só são executadas após o <strong>trânsito em
 julgado</strong> (§ 9º).</li>
 <li>A perda da função atinge <strong>só o vínculo</strong> da época da
 infração, salvo extensão excepcional no
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art9" data-k="cf:9" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art9" data-k="l8429:9" data-u="">art.
 9º</a> (§ 1º; a eficácia desse parágrafo foi suspensa pelo STF em
-cautelar na ADI 7.236).</li>
+cautelar na
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/despacho1368904/false" target="_blank" rel="noopener" data-j="ADI 7236">ADI
+7.236</a>).</li>
 <li>O ressarcimento integral do dano não é sanção: é consequência do
 dano, e se soma às sanções.</li>
 </ul>
@@ -393,21 +411,24 @@ trocadas: no texto original, eram suspensão dos direitos políticos de
 <strong>5 a 8 anos</strong> e proibição de contratar por <strong>5
 anos</strong> (os 8 a 10 anos eram do enriquecimento ilícito). Hoje, são
 até <strong>12 anos</strong> para ambas
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="II">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art12" data-k="l8429:12" data-u="II">art.
 12, II</a>).</p>
 <p><strong>Processo e prescrição</strong></p>
+<!--lei-do-tópico:l8429-->
+
 <ul>
 <li><strong>Legitimidade</strong>: MP e pessoa jurídica interessada
 (ADIs 7.042 e 7.043). Não há foro por prerrogativa de função: a ação
 corre no primeiro grau.</li>
 <li><strong>Prescrição</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art23" data-k="l8429:23" data-u="">art.
 23</a>): <strong>8 anos</strong> do fato (ou da cessação da
 permanência). Interrompe-se pelo ajuizamento e pelas decisões
 condenatórias, e recomeça <strong>pela metade</strong> (4 anos), o que
 gera a <strong>prescrição intercorrente</strong> (§§ 4º, 5º e 8º).</li>
-<li><strong>Acordo de não persecução civil</strong> (art. 17-B):
-admitido, com ressarcimento integral e reversão da vantagem
+<li><strong>Acordo de não persecução civil</strong>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art17b" data-k="l8429:17-B" data-u="">art.
+17-B</a>): admitido, com ressarcimento integral e reversão da vantagem
 indevida.</li>
 <li><strong>Retroatividade
 (<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1199" target="_blank" rel="noopener" data-j="Tema 1199">Tema
@@ -415,10 +436,10 @@ indevida.</li>
 <a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur473324/false" target="_blank" rel="noopener" data-j="ARE 843989">ARE
 843.989</a>, 2022): (1) é necessário o <strong>dolo</strong> para os
 arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art9" data-k="cf:9" data-u="">9º</a>,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="">10</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art9" data-k="l8429:9" data-u="">9º</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art10" data-k="l8429:10" data-u="">10</a>
 e
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">11</a>;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art11" data-k="l8429:11" data-u="">11</a>;
 (2) a revogação da modalidade culposa é <strong>irretroativa</strong>:
 não atinge a coisa julgada nem a execução das penas; (3) a nova lei
 aplica-se aos atos culposos praticados antes dela <strong>sem condenação
@@ -527,13 +548,13 @@ Lei praticados em seu interesse ou benefício, exclusivo ou não.</p>
 <li><strong>Responsabilidade objetiva</strong> da pessoa jurídica (não é
 preciso provar dolo ou culpa dela); a dos dirigentes é
 <strong>subjetiva</strong>, na medida da culpabilidade
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art3" data-k="l12846:3" data-u="§ 2º">art.
 3º, § 2º</a>). Subsiste em caso de alteração contratual, fusão ou
 incorporação
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art4" data-k="l12846:4" data-u="">art.
 4º</a>).</li>
 <li><strong>Sanções administrativas</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art6" data-k="l12846:6" data-u="">art.
 6º</a>): só duas, <strong>multa</strong> (0,1% a 20% do faturamento
 bruto) e <strong>publicação extraordinária</strong> da decisão,
 aplicadas "isolada ou cumulativamente" (§ 1º), precedidas de
@@ -541,37 +562,37 @@ aplicadas "isolada ou cumulativamente" (§ 1º), precedidas de
 <strong>sem excluir, em qualquer hipótese, a reparação integral do
 dano</strong> (§ 3º).</li>
 <li><strong>Sanções judiciais</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art19" data-k="cf:19" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art19" data-k="l12846:19" data-u="">art.
 19</a>): perdimento de bens, suspensão ou interdição parcial de
 atividades, <strong>dissolução compulsória</strong> e proibição de
 receber incentivos, subsídios e empréstimos públicos por 1 a 5 anos.
 Legitimados: a União, os estados, o DF e os municípios, por suas
 advocacias públicas, e o MP.</li>
 <li><strong>PAR</strong> (arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">8º</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art8" data-k="l12846:8" data-u="">8º</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="">10</a>):
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art10" data-k="l12846:10" data-u="">10</a>):
 instaurado e julgado pela <strong>autoridade máxima</strong> do órgão ou
 entidade, <strong>de ofício ou mediante provocação</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art8" data-k="l12846:8" data-u="">art.
 8º</a>); a comissão é composta por <strong>2 ou mais servidores
 estáveis</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art10" data-k="l12846:10" data-u="">art.
 10</a>). No Executivo federal, a <strong>CGU</strong> tem competência
 concorrente e pode avocar
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art8" data-k="l12846:8" data-u="§ 2º">art.
 8º, § 2º</a>), e é competente para os atos contra a
 <strong>administração pública estrangeira</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art9" data-k="cf:9" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art9" data-k="l12846:9" data-u="">art.
 9º</a>).</li>
 <li><strong>Acordo de leniência</strong> (arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art16" data-k="cf:16" data-u="">16</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art16" data-k="l12846:16" data-u="">16</a>
 e
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art17" data-k="cf:17" data-u="">17</a>):
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art17" data-k="l12846:17" data-u="">17</a>):
 celebrado com a pessoa jurídica que colabore efetivamente; no Executivo
 federal e nos atos contra administração estrangeira, cabe à
 <strong>CGU</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art16" data-k="cf:16" data-u="§ 10">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art16" data-k="l12846:16" data-u="§ 10">art.
 16, § 10</a>). Efeitos: isenta da publicação extraordinária e da
 proibição de receber incentivos, e reduz a multa em até 2/3; <strong>não
 exime da reparação integral</strong> do dano; <strong>interrompe a
@@ -579,16 +600,15 @@ prescrição</strong>; os efeitos se <strong>estendem às pessoas jurídicas
 do mesmo grupo econômico</strong> que o firmem em conjunto.</li>
 <li><strong>Prescrição</strong>: 5 anos, contados da
 <strong>ciência</strong> da infração
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art25" data-k="cf:25" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art25" data-k="l12846:25" data-u="">art.
 25</a>).</li>
 <li><strong>Non bis in idem</strong> com a LIA: as sanções a pessoas
 jurídicas pelas duas leis devem observar o <em>non bis in idem</em>
-(LIA,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="§ 7º">art.
-12, § 7º</a>); e as sanções da LIA não se aplicam à pessoa jurídica se o
-mesmo ato for sancionado como ato lesivo da LAC (LIA,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="§ 2º">art.
-3º, § 2º</a>).</li>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art12" data-k="l8429:12" data-u="§ 7º">LIA,
+art. 12, § 7º</a>); e as sanções da LIA não se aplicam à pessoa jurídica
+se o mesmo ato for sancionado como ato lesivo da LAC
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art3" data-k="l8429:3" data-u="§ 2º">LIA,
+art. 3º, § 2º</a>).</li>
 </ul>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/826c018d-e7" target="_blank" rel="noopener">Q2134186</a></strong>
 (2023, questão 20, múltipla escolha)</p>
@@ -610,7 +630,7 @@ consideradas responsáveis por atos lesivos previstos na lei.</p>
 <p><strong>Errada.</strong> As sanções administrativas são
 <strong>multa</strong> e <strong>publicação extraordinária</strong> da
 decisão condenatória
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art6" data-k="l12846:6" data-u="">art.
 6º</a>).</p>
 <div class="enunciado">
 
@@ -621,7 +641,7 @@ não poderão ser aplicadas de forma cumulativa.</p>
 
 <p><strong>Errada.</strong> Podem ser aplicadas "isolada ou
 cumulativamente"
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="§ 1º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art6" data-k="l12846:6" data-u="§ 1º">art.
 6º, § 1º</a>).</p>
 <div class="enunciado">
 
@@ -634,7 +654,7 @@ condições nele estabelecidas.</p>
 <p><strong>Errada.</strong> Os efeitos <strong>são estendidos</strong>
 às pessoas jurídicas do mesmo grupo econômico que firmem o acordo em
 conjunto
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art16" data-k="cf:16" data-u="§ 5º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art16" data-k="l12846:16" data-u="§ 5º">art.
 16, § 5º</a>).</p>
 <div class="enunciado">
 
@@ -645,7 +665,7 @@ equivalente, do ente público é dispensável.</p>
 
 <p><strong>Errada.</strong> A aplicação das sanções "será precedida da
 manifestação jurídica" da advocacia pública
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art6" data-k="l12846:6" data-u="§ 2º">art.
 6º, § 2º</a>).</p>
 <div class="enunciado">
 
@@ -655,7 +675,7 @@ causado.</p>
 </div>
 
 <p><strong>Correta.</strong> Reprodução do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="§ 3º">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art6" data-k="l12846:6" data-u="§ 3º">art.
 6º, § 3º</a>.</p>
 <div class="gabarito">
 
@@ -670,11 +690,11 @@ href="provas/agu-2023-procurador-federal-gabarito.html">gabarito</a>, <a
 href="provas/agu-2023-procurador-federal-prova.html">caderno</a>). Vale
 ler as alternativas como exercício: a comissão do PAR tem <strong>2 ou
 mais</strong> servidores estáveis, e não 3
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art10" data-k="cf:10" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art10" data-k="l12846:10" data-u="">art.
 10</a>); a leniência <strong>interrompe</strong> a prescrição e
 <strong>não exime</strong> da reparação; a autoridade máxima age
 <strong>de ofício ou mediante provocação</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art8" data-k="l12846:8" data-u="">art.
 8º</a>); a CGU celebra a leniência no Executivo federal e nos atos
 contra a administração estrangeira.</p>
 <p><strong>Súmulas e teses:</strong></p>
@@ -683,18 +703,29 @@ contra a administração estrangeira.</p>
 (<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur473324/false" target="_blank" rel="noopener" data-j="ARE 843989">ARE
 843.989</a>): dolo e irretroatividade da Lei 14.230. <strong>ADIs 7.042
 e 7.043</strong>: legitimidade da pessoa jurídica interessada; defesa do
-agente pela advocacia pública não obrigatória. <strong>Tema 897</strong>
-(RE 852.475): imprescritibilidade só do ressarcimento por improbidade
-dolosa. <strong>Tema 576</strong> (RE 976.566): agentes políticos
-respondem por improbidade e por crime de responsabilidade. <strong>Súm.
-634 do STJ</strong> (aplica-se ao particular o mesmo regime
-prescricional do agente público). <strong>Tema 309</strong> (RE
-656.558): contratação de advogado sem licitação, requisitos.</p>
+agente pela advocacia pública não obrigatória.
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=897" target="_blank" rel="noopener" data-j="Tema 897">Tema
+897</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur400617/false" target="_blank" rel="noopener" data-j="RE 852475">RE
+852.475</a>): imprescritibilidade só do ressarcimento por improbidade
+dolosa.
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=576" target="_blank" rel="noopener" data-j="Tema 576">Tema
+576</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur411759/false" target="_blank" rel="noopener" data-j="RE 976566">RE
+976.566</a>): agentes políticos respondem por improbidade e por crime de
+responsabilidade. <strong>Súm. 634 do STJ</strong> (aplica-se ao
+particular o mesmo regime prescricional do agente público).
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=309" target="_blank" rel="noopener" data-j="Tema 309">Tema
+309</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur522123/false" target="_blank" rel="noopener" data-j="RE 656558">RE
+656.558</a>): contratação de advogado sem licitação, requisitos.</p>
 <p><strong>Questões</strong> (enunciado oficial e comentário junto aos
 tópicos acima):</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/827862dd-e7" target="_blank" rel="noopener">Q2134190</a> (2023) – improbidade não constitui, por si só, crime. <strong>Gabarito: B</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<!--lei:l8429-->
 
 <div class="enunciado">
 
@@ -745,7 +776,7 @@ infração disciplinar, punível com demissão
 sanções previstas na CF
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="§ 4º">art.
 37, § 4º</a>) e na LIA
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art12" data-k="l8429:12" data-u="I">art.
 12, I</a> e II).</p>
 <div class="gabarito">
 
@@ -754,11 +785,15 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
-<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/917d1601-dc" target="_blank" rel="noopener">Q248547</a> (2012) – prescrição das sanções e ressarcimento (ver Tema 897).</p>
+<p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/917d1601-dc" target="_blank" rel="noopener">Q248547</a> (2012) – prescrição das sanções e ressarcimento (ver <a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=897" target="_blank" rel="noopener" data-j="Tema 897">Tema 897</a>).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:l8429-->
 
 <div class="enunciado">
 
@@ -779,23 +814,30 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 
 <p><strong>Comentário.</strong> Na época, o STJ entendia que a
 prescrição do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art23" data-k="cf:23" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art23" data-k="l8429:23" data-u="">art.
 23</a> alcançava só as sanções, e que o ressarcimento ao erário era
 imprescritível (CF,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="§ 5º">art.
 37, § 5º</a>), podendo o processo seguir só quanto a ele. Hoje a
 afirmação precisa de um ajuste: o STF fixou que só é imprescritível o
 ressarcimento decorrente de <strong>ato doloso</strong> de improbidade
-(<strong>Tema 897</strong>, RE 852.475); o ressarcimento por ilícito
-civil comum prescreve (Tema 666). Como a improbidade agora é sempre
-dolosa, o raciocínio do item continua válido: prescritas as sanções, a
-ação pode prosseguir para o ressarcimento, desde que se reconheça o ato
-doloso de improbidade.</p>
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=897" target="_blank" rel="noopener" data-j="Tema 897">Tema
+897</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur400617/false" target="_blank" rel="noopener" data-j="RE 852475">RE
+852.475</a>); o ressarcimento por ilícito civil comum prescreve
+(<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=666" target="_blank" rel="noopener" data-j="Tema 666">Tema
+666</a>). Como a improbidade agora é sempre dolosa, o raciocínio do item
+continua válido: prescritas as sanções, a ação pode prosseguir para o
+ressarcimento, desde que se reconheça o ato doloso de improbidade.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/651108c2-3f" target="_blank" rel="noopener">Q32991</a> (2009) – advogado privado pago pelo município para defender o prefeito.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:l8429-->
 
 <div class="enunciado">
 
@@ -821,17 +863,21 @@ do prefeito, havendo procuradoria própria, configura ato de improbidade
 só há improbidade com <strong>dolo</strong>. A lei passou a prever que a
 assessoria jurídica que emitiu o parecer atestando a legalidade do ato
 "ficará obrigada a defendê-lo judicialmente"
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art17" data-k="cf:17" data-u="§ 20">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art17" data-k="l8429:17" data-u="§ 20">art.
 17, § 20</a>); o STF, nas ADIs 7.042 e 7.043, afastou a obrigatoriedade:
 a defesa pela advocacia pública é possível, mas não obrigatória. Fora
 dessa hipótese, a contratação de advogado privado com dinheiro público
 para a defesa pessoal do prefeito continua podendo configurar
 improbidade, se dolosa.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/323fab98-3f" target="_blank" rel="noopener">Q32841</a> (2009) – legitimidade e sanções do dano ao erário (texto original da LIA).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:l8429-->
 
 <div class="enunciado">
 
@@ -867,13 +913,17 @@ trocadas: no texto original, eram suspensão dos direitos políticos de
 <strong>5 a 8 anos</strong> e proibição de contratar por <strong>5
 anos</strong> (os 8 a 10 anos eram do enriquecimento ilícito). Hoje, são
 até <strong>12 anos</strong> para ambas
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art12" data-k="cf:12" data-u="II">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l8429.htm#art12" data-k="l8429:12" data-u="II">art.
 12, II</a>).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/826c018d-e7" target="_blank" rel="noopener">Q2134186</a> (2023) – sanções e acordo de leniência na Lei 12.846/2013. <strong>Gabarito: E</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<!--lei:l12846-->
 
 <div class="enunciado">
 
@@ -893,7 +943,7 @@ consideradas responsáveis por atos lesivos previstos na lei.</p>
 <p><strong>Errada.</strong> As sanções administrativas são
 <strong>multa</strong> e <strong>publicação extraordinária</strong> da
 decisão condenatória
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art6" data-k="l12846:6" data-u="">art.
 6º</a>).</p>
 <div class="enunciado">
 
@@ -904,7 +954,7 @@ não poderão ser aplicadas de forma cumulativa.</p>
 
 <p><strong>Errada.</strong> Podem ser aplicadas "isolada ou
 cumulativamente"
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="§ 1º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art6" data-k="l12846:6" data-u="§ 1º">art.
 6º, § 1º</a>).</p>
 <div class="enunciado">
 
@@ -917,7 +967,7 @@ condições nele estabelecidas.</p>
 <p><strong>Errada.</strong> Os efeitos <strong>são estendidos</strong>
 às pessoas jurídicas do mesmo grupo econômico que firmem o acordo em
 conjunto
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art16" data-k="cf:16" data-u="§ 5º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art16" data-k="l12846:16" data-u="§ 5º">art.
 16, § 5º</a>).</p>
 <div class="enunciado">
 
@@ -928,7 +978,7 @@ equivalente, do ente público é dispensável.</p>
 
 <p><strong>Errada.</strong> A aplicação das sanções "será precedida da
 manifestação jurídica" da advocacia pública
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art6" data-k="l12846:6" data-u="§ 2º">art.
 6º, § 2º</a>).</p>
 <div class="enunciado">
 
@@ -938,7 +988,7 @@ causado.</p>
 </div>
 
 <p><strong>Correta.</strong> Reprodução do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="§ 3º">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm#art6" data-k="l12846:6" data-u="§ 3º">art.
 6º, § 3º</a>.</p>
 <div class="gabarito">
 
@@ -947,11 +997,15 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo">PF 2023, questão 29 – STF e a retroatividade da Lei 14.230/2021 (<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1199" target="_blank" rel="noopener" data-j="Tema 1199">Tema 1.199</a>). <strong>Gabarito: C</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<!--lei:l8429-->
 
 <div class="enunciado">
 
@@ -1036,6 +1090,8 @@ definitivo</a>, <a
 href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <p>PF 2023, questão 23 – Lei Anticorrupção (anulada).</p>
@@ -1044,7 +1100,7 @@ href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 Lei 8.112/1990</a></p>
 <p>Próximo: <a href="administrativo-m14.html">M14 – Processo
 administrativo, prescrição, acesso à informação e proteção de
-dados</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+dados</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

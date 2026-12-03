@@ -31,7 +31,7 @@ Alcança a **legalidade** em sentido amplo (juridicidade): competência, forma, 
 
 **Políticas públicas: instrumentos de implementação**
 
-O item 49 cita fundos, consórcios e transferências obrigatórias: **fundos** (vinculação de receitas a programas, como FUNDEB, FNS e FNAS, com transferências fundo a fundo), **consórcios públicos** (gestão associada, [M3](administrativo-m03.md)), **transferências obrigatórias** (constitucionais, como FPE e FPM, e legais, como as do SUS e do PNAE) × **voluntárias** (convênios e contratos de repasse, com os requisitos da LRF, art. 25), e as **transferências especiais** das emendas parlamentares individuais (art. 166-A, as "emendas Pix"), objeto de controle pelo STF e pelo TCU desde 2024.
+O item 49 cita fundos, consórcios e transferências obrigatórias: **fundos** (vinculação de receitas a programas, como FUNDEB, FNS e FNAS, com transferências fundo a fundo), **consórcios públicos** (gestão associada, [M3](administrativo-m03.md)), **transferências obrigatórias** (constitucionais, como FPE e FPM, e legais, como as do SUS e do PNAE) × **voluntárias** (convênios e contratos de repasse, com os requisitos da LRF, art. 25), e as **transferências especiais** das emendas parlamentares individuais (CF, art. 166-A, as "emendas Pix"), objeto de controle pelo STF e pelo TCU desde 2024.
 
 **Controle da atividade financeira: CF, arts. 70 e 71**
 
@@ -49,7 +49,7 @@ Competências do TCU (art. 71), em síntese:
 | IX e X | assinar prazo para correção; **sustar** a execução do **ato** impugnado, se não atendido, comunicando a Câmara e o Senado | corretiva |
 | §§ 1º e 2º | **contrato**: a sustação é adotada **diretamente pelo Congresso**; se ele ou o Executivo não agirem em 90 dias, o TCU decide | |
 
-Também: o TCU pode decretar a **indisponibilidade de bens** do responsável por até 1 ano (Lei 8.443, art. 44, § 2º) e adotar **medidas cautelares**, inclusive suspender licitações e contratos (poder geral de cautela, reconhecido pelo STF no MS 24.510); pode **declarar a inidoneidade** de licitante fraudador por até 5 anos (art. 46). Não pode quebrar sigilo bancário diretamente (MS 22.801), mas tem acesso a dados de operações financiadas com recursos públicos (MS 33.340, BNDES).
+Também: o TCU pode decretar a **indisponibilidade de bens** do responsável por até 1 ano (Lei 8.443, art. 44, § 2º) e adotar **medidas cautelares**, inclusive suspender licitações e contratos (poder geral de cautela, reconhecido pelo STF no MS 24.510); pode **declarar a inidoneidade** de licitante fraudador por até 5 anos (Lei 8.443/1992, art. 46). Não pode quebrar sigilo bancário diretamente (MS 22.801), mas tem acesso a dados de operações financiadas com recursos públicos (MS 33.340, BNDES).
 
 **Jurisprudência do STF sobre o TCU**
 
@@ -76,7 +76,7 @@ Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gaba
 
 </div>
 
-**Comentário.** Item certo. Os serviços sociais autônomos (Sistema S) são pessoas jurídicas de direito privado, fora da administração indireta, mas administram **contribuições parafiscais** (recursos públicos, art. 240 da CF). Por isso prestam contas ao **TCU** (art. 70, parágrafo único, e art. 183 do DL 200), em controle **finalístico**, voltado para a correta aplicação dos recursos. O STF, no Tema 569 (RE 789.874), afirmou que eles não se submetem à exigência de concurso público, mas permanecem sujeitos à fiscalização do TCU. Ver [M3](administrativo-m03.md).
+**Comentário.** Item certo. Os serviços sociais autônomos (Sistema S) são pessoas jurídicas de direito privado, fora da administração indireta, mas administram **contribuições parafiscais** (recursos públicos, art. 240 da CF). Por isso prestam contas ao **TCU** (CF, art. 70, parágrafo único, e DL 200, art. 183), em controle **finalístico**, voltado para a correta aplicação dos recursos. O STF, no Tema 569 (RE 789.874), afirmou que eles não se submetem à exigência de concurso público, mas permanecem sujeitos à fiscalização do TCU. Ver [M3](administrativo-m03.md).
 
 **Súmulas e teses:**
 

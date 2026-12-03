@@ -233,14 +233,18 @@ def _prova_do_bloco(corpo: str) -> str:
 
 def blocos_questoes() -> dict[str, tuple[str, str]]:
     """Código -> (prova de onde foi extraída, bloco markdown com enunciado, gabarito e comentário).
-    O cabeçalho "**Qxxx** (...)" sai do corpo, porque o código já aparece no título do bloco."""
+    O bloco vai entre marcas <!--lei:...--> com a lei do tópico onde foi escrito. O cabeçalho "**Qxxx** (...)" sai do corpo, porque o código já aparece no título do bloco."""
     res: dict[str, tuple[str, str]] = {}
     for f in arquivos_modulos():
         linhas = f.read_text(encoding="utf-8").split("\n")
-        i = 0
+        i, topico = 0, "cf"
         while i < len(linhas):
             m = _BLOCO.match(linhas[i])
             if not m:
+                lei = leis_popup.lei_do_titulo(linhas[i])
+                marca = re.fullmatch(r"<!--lei-do-tópico:(\w+)-->", linhas[i].strip())
+                if lei is not None or marca:
+                    topico = marca.group(1) if marca else lei
                 i += 1
                 continue
             j = i + 1
@@ -249,6 +253,8 @@ def blocos_questoes() -> dict[str, tuple[str, str]]:
                                                                   "**PF 2023", "**2023, questão", "---"))):
                 j += 1
             corpo = _CABECALHO.sub("", "\n".join(linhas[i + 1:j]).strip())
+            # a lei do tópico de origem acompanha o bloco quando ele é repetido em outro lugar (popups de artigos)
+            corpo = f"<!--lei:{topico}-->\n\n{corpo}\n\n<!--lei:fim-->"
             res.setdefault(m.group(1), (_prova_do_bloco(corpo), corpo))
             i = j
     return res

@@ -50,6 +50,8 @@ Gabarito: B ([gabarito definitivo](../questoes/provas/agu-2023-procurador-federa
 
 **Autarquias e agências**
 
+<!--lei-do-tópico:l13848-->
+
 Autarquia é pessoa jurídica **de direito público**, criada por lei, para atividades típicas de Estado, com gestão descentralizada (DL 200, art. 5º, I). Tem as prerrogativas da Fazenda Pública: bens públicos (impenhoráveis), imunidade recíproca (art. 150, § 2º), prazos processuais diferenciados, execução por precatório, responsabilidade objetiva. Os conselhos de fiscalização profissional são autarquias (ADI 1.717), com exceção da OAB (ADI 3.026), e o STF admitiu o regime celetista para seus empregados (ADC 36 e ADI 5.367, 2020).
 
 **Agências reguladoras** são autarquias **em regime especial**: o "regime especial" é o conjunto de garantias de autonomia reforçada que a lei lhes dá.
@@ -444,8 +446,8 @@ Entidades privadas, sem fins lucrativos, que prestam atividades de interesse pú
 
 - **Serviços sociais autônomos** (Sistema S: SESI, SENAI, SESC, SENAC etc.): pessoas de direito privado criadas por **autorização legal**, mantidas por contribuições parafiscais; prestam atividade privada de interesse público (serviço social não exclusivo do Estado), e **não** serviço público delegado. Não precisam de concurso (o STF dispensou: **Tema 569**, RE 789.874) nem seguem a lei geral de licitações (têm regulamentos próprios), mas prestam contas ao **TCU** (ver [M10](administrativo-m10.md)).
 - **Organizações sociais (OS, Lei 9.637/1998)**: qualificação **discricionária** do Executivo, vínculo por **contrato de gestão**; áreas de ensino, pesquisa, desenvolvimento tecnológico, meio ambiente, cultura e saúde. Podem receber bens, recursos e servidores cedidos; contratação por dispensa (o STF validou o modelo na **ADI 1.923**, exigindo procedimento objetivo e impessoal na qualificação, na seleção e nas contratações).
-- **OSCIP (Lei 9.790/1999)**: qualificação **vinculada** (art. 1º, § 2º), pelo Ministério da Justiça, para entidades com pelo menos **3 anos** de funcionamento; vínculo por **termo de parceria**. O art. 2º lista quem **não** pode se qualificar: sociedades comerciais, sindicatos, instituições religiosas, partidos, entidades de benefício mútuo, planos de saúde, hospitais e escolas privadas não gratuitos, **OS**, **cooperativas**, fundações públicas, entre outros.
-- **Organizações da sociedade civil (OSC, Lei 13.019/2014, MROSC)**: parcerias por **termo de colaboração** (proposta da Administração), **termo de fomento** (proposta da OSC) ou **acordo de cooperação** (sem transferência de recursos), em regra precedidas de **chamamento público**. As cooperativas sociais e as que atuam em programas de combate à pobreza podem ser OSC (art. 2º, I, *c*).
+- **OSCIP (Lei 9.790/1999)**: qualificação **vinculada** (art. 1º, § 2º), pelo Ministério da Justiça, para entidades com pelo menos **3 anos** de funcionamento; vínculo por **termo de parceria**. O art. 2º da Lei 9.790/1999 lista quem **não** pode se qualificar: sociedades comerciais, sindicatos, instituições religiosas, partidos, entidades de benefício mútuo, planos de saúde, hospitais e escolas privadas não gratuitos, **OS**, **cooperativas**, fundações públicas, entre outros.
+- **Organizações da sociedade civil (OSC, Lei 13.019/2014, MROSC)**: parcerias por **termo de colaboração** (proposta da Administração), **termo de fomento** (proposta da OSC) ou **acordo de cooperação** (sem transferência de recursos), em regra precedidas de **chamamento público**. As cooperativas sociais e as que atuam em programas de combate à pobreza podem ser OSC (Lei 13.019/2014, art. 2º, I, *c*).
 - **Entidades de apoio**: fundações, associações ou cooperativas privadas que atuam junto a universidades e hospitais públicos, em regra por convênio (Lei 8.958/1994 para as fundações de apoio às instituições federais de ensino).
 
 **Q248537** (2012, item 6, Certo/Errado)
@@ -464,7 +466,7 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2012-advogado/gab
 
 </div>
 
-**Comentário.** **Sociedades comerciais e cooperativas não podem** ser qualificadas como OSCIP, ainda que se dediquem às atividades da lei (Lei 9.790/1999, art. 2º, I e X). Além disso, a assistência social é apenas **uma** das finalidades admitidas no art. 3º (que inclui cultura, educação, saúde, meio ambiente, voluntariado, combate à pobreza, direitos humanos, entre outras); não é requisito obrigatório. O item erra no sujeito e no requisito.
+**Comentário.** **Sociedades comerciais e cooperativas não podem** ser qualificadas como OSCIP, ainda que se dediquem às atividades da lei (Lei 9.790/1999, art. 2º, I e X). Além disso, a assistência social é apenas **uma** das finalidades admitidas no art. 3º da Lei 9.790/1999 (que inclui cultura, educação, saúde, meio ambiente, voluntariado, combate à pobreza, direitos humanos, entre outras); não é requisito obrigatório. O item erra no sujeito e no requisito.
 
 **Q32860** (2009, item 23, Certo/Errado)
 

@@ -64,7 +64,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -80,7 +86,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a
 href="#m11--poder-judiciário-ministério-público-advocacia-pública-e-pgfn"
@@ -266,10 +272,11 @@ o Presidente da República nas <strong>infrações penais comuns</strong>
 o mandato e em razão do cargo</strong>. O crime contra a honra do item
 teria sido praticado <strong>antes da investidura</strong>, quando o
 agente era apenas candidato, e a prerrogativa de foro não alcança esse
-fato (a Súmula 394 do STF, que estendia o foro a crimes anteriores, foi
-cancelada em 1999). Além disso, o Presidente não pode ser
-responsabilizado, na vigência do mandato, por atos estranhos ao
-exercício de suas funções
+fato (a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula394/false" target="_blank" rel="noopener" data-j="Súm 394">Súmula
+394</a> do STF, que estendia o foro a crimes anteriores, foi cancelada
+em 1999). Além disso, o Presidente não pode ser responsabilizado, na
+vigência do mandato, por atos estranhos ao exercício de suas funções
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art86" data-k="cf:86" data-u="§ 4º">art.
 86, § 4º</a>). A leitura que sustenta o gabarito é a de que o STF não é
 competente para a ação penal por crime anterior ao mandato nem, por
@@ -338,8 +345,9 @@ href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
 </div>
 
-<p><strong>Comentário.</strong> Item certo. O STF decidiu (RE 398.041)
-que a redução a condição análoga à de escravo (CP,
+<p><strong>Comentário.</strong> Item certo. O STF decidiu
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur88431/false" target="_blank" rel="noopener" data-j="RE 398041">RE
+398.041</a>) que a redução a condição análoga à de escravo (CP,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art149" data-k="cf:149" data-u="">art.
 149</a>) é <strong>crime contra a organização do trabalho</strong>, de
 competência da <strong>Justiça Federal</strong>
@@ -912,6 +920,8 @@ tópicos acima):</p>
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/824a8747-e7" target="_blank" rel="noopener">Q2134176</a> (2023, questão 10) – Poder Judiciário (STF e CNJ). <strong>Gabarito: A</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
 
+<!--lei:cf-->
+
 <div class="enunciado">
 
 <p>Quanto ao Poder Judiciário, assinale a opção correta.</p>
@@ -1001,11 +1011,15 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e99b038f-72" target="_blank" rel="noopener">Q563866</a> (2015) – competência da Justiça Federal para o crime de redução a condição análoga à de escravo.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1025,8 +1039,9 @@ href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2015-advogado-prova.html">caderno</a>).</p>
 </div>
 
-<p><strong>Comentário.</strong> Item certo. O STF decidiu (RE 398.041)
-que a redução a condição análoga à de escravo (CP,
+<p><strong>Comentário.</strong> Item certo. O STF decidiu
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur88431/false" target="_blank" rel="noopener" data-j="RE 398041">RE
+398.041</a>) que a redução a condição análoga à de escravo (CP,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art149" data-k="cf:149" data-u="">art.
 149</a>) é <strong>crime contra a organização do trabalho</strong>, de
 competência da <strong>Justiça Federal</strong>
@@ -1038,11 +1053,15 @@ contexto das relações de trabalho</strong>, como diz o item. O mesmo
 raciocínio não vale para outros crimes comuns contra o trabalhador, que
 seguem para a Justiça estadual quando ofendem só o interesse
 individual.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e9a1473c-72" target="_blank" rel="noopener">Q563867</a> (2015) – representação da União pelo advogado da União (decorre da lei).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1071,11 +1090,15 @@ que lhes dá o poder de representação, e por isso <strong>dispensam
 procuração</strong> (mandato) para atuar em juízo. A lei orgânica da AGU
 (LC 73/1993) confirma isso e dispõe sobre a representação. Quem estuda a
 AGU deve fixar: a representação decorre da lei, não de mandato.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/983a5902-3e" target="_blank" rel="noopener">Q277722</a> (2004) – promoção por merecimento de magistrados.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1107,11 +1130,15 @@ integre. A promoção é alternada, por antiguidade e merecimento, e é
 obrigatória para quem figure três vezes consecutivas ou cinco alternadas
 em lista de merecimento (alínea "a"). Quem erra essa questão esquece a
 ressalva final da alínea "b".</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/9b1a512f-3e" target="_blank" rel="noopener">Q277723</a> (2004) – competência originária do STF para HC.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1140,19 +1167,24 @@ o Presidente da República nas <strong>infrações penais comuns</strong>
 o mandato e em razão do cargo</strong>. O crime contra a honra do item
 teria sido praticado <strong>antes da investidura</strong>, quando o
 agente era apenas candidato, e a prerrogativa de foro não alcança esse
-fato (a Súmula 394 do STF, que estendia o foro a crimes anteriores, foi
-cancelada em 1999). Além disso, o Presidente não pode ser
-responsabilizado, na vigência do mandato, por atos estranhos ao
-exercício de suas funções
+fato (a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula394/false" target="_blank" rel="noopener" data-j="Súm 394">Súmula
+394</a> do STF, que estendia o foro a crimes anteriores, foi cancelada
+em 1999). Além disso, o Presidente não pode ser responsabilizado, na
+vigência do mandato, por atos estranhos ao exercício de suas funções
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art86" data-k="cf:86" data-u="§ 4º">art.
 86, § 4º</a>). A leitura que sustenta o gabarito é a de que o STF não é
 competente para a ação penal por crime anterior ao mandato nem, por
 consequência, para o habeas corpus que a ataque.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a1eeaf56-3e" target="_blank" rel="noopener">Q277725</a> (2004) – AGU, órgãos vinculados e PGFN.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1185,11 +1217,15 @@ natureza tributária</strong>, a representação da União cabe à
 PGFN se limita à dívida <strong>tributária</strong>: a dívida ativa
 <strong>não tributária</strong> segue a lei e cabe aos órgãos da AGU
 competentes para ela. O item é fiel ao texto constitucional.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a89d4434-dc" target="_blank" rel="noopener">Q248572</a> (2012) – consultoria da AGU: só Poder Executivo (art. 131).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1219,11 +1255,15 @@ contrário, abrange todos os Poderes quando eles litigam como União (por
 exemplo, a União em juízo, ainda que o ato seja do Legislativo). A
 distinção entre <strong>representação (União)</strong> e
 <strong>consultoria (Executivo)</strong> é a chave da questão.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a99663a0-dc" target="_blank" rel="noopener">Q248573</a> (2012) – PGFN na execução da dívida ativa tributária.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1252,11 +1292,15 @@ porque o art. 131, § 3º, a menciona expressamente. A dívida ativa
 representada pela AGU por outros órgãos (PGU e, para autarquias e
 fundações, a PGF). O Cebraspe cobra com frequência essa distinção entre
 tributária e não tributária.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/aa860707-dc" target="_blank" rel="noopener">Q248574</a> (2012) – causas cíveis contra o presidente: competência do STF?.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1290,11 +1334,15 @@ cíveis seguem as regras gerais de competência, a começar pela primeira
 instância. O item acerta ao reconhecer que o rol é taxativo e erra em
 afirmar que o Tribunal ampliou a própria competência. É o clássico item
 que combina premissa verdadeira com conclusão falsa.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/ab7ddaf6-dc" target="_blank" rel="noopener">Q248575</a> (2012) – quarentena de juízes aposentados ou exonerados.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1325,11 +1373,15 @@ simetria, membros do Ministério Público
 128, § 6º</a>). Convém não confundir com as vedações de exercer outro
 cargo ou função, de receber custas e de atividade político-partidária
 (incisos I a IV).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/2d87a038-3f" target="_blank" rel="noopener">Q32838</a> (2009) – modelo italiano de advocacia de Estado.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1362,11 +1414,15 @@ jurídico do Poder Executivo
 Ministério Público Federal, e a Constituição separou as funções, criando
 a AGU para a defesa da União e atribuindo ao MP a defesa da ordem
 jurídica.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/86692b18-3f" target="_blank" rel="noopener">Q32886</a> (2009) – requisitos para nomeação do AGU.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1405,11 +1461,15 @@ pelo <strong>STF</strong>, salvo nos crimes conexos aos do Presidente da
 República, que vão ao Senado
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art52" data-k="cf:52" data-u="I">art.
 52, I</a>). Não precisa ser membro da carreira da AGU.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a9ce62e0-bc" target="_blank" rel="noopener">Q4343984</a> (PGE-AL 2026, questão 32) – procuradores dos estados e do DF. <strong>Gabarito: E</strong></p>
 <p class="qprova">Prova: Cebraspe – PGE/AL – Procurador do Estado 2026</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1483,11 +1543,15 @@ definitivo</a>, <a
 href="provas/pge-al-2026-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4ae46c41-bf" target="_blank" rel="noopener">Q3720468</a> (PGE-ES 2025, questão 9) – procuradores dos estados e do DF. <strong>Gabarito: A</strong></p>
 <p class="qprova">Prova: Cebraspe – PGE/ES – Procurador do Estado 2025</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1577,6 +1641,8 @@ definitivo</a>, <a
 href="provas/pge-es-2025-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -1584,7 +1650,7 @@ href="provas/pge-es-2025-prova.html">caderno</a>).</p>
 e Executivo, processo legislativo e crimes de responsabilidade</a></p>
 <p>Próximo: <a href="constitucional-m12.html">M12 – Administração
 pública e servidores na
-Constituição</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+Constituição</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

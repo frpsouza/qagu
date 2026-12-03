@@ -63,7 +63,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -79,7 +85,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#m12--administração-pública-e-servidores-na-constituição"
 id="toc-m12--administração-pública-e-servidores-na-constituição">M12 –
@@ -258,10 +264,11 @@ público</strong>
 43</a></strong>, que declara inconstitucional toda modalidade de
 provimento que propicie ao servidor investir-se, sem prévia aprovação em
 concurso público destinado ao seu provimento, em cargo que não integra a
-carreira na qual anteriormente investido. Também é a antiga Súmula 685.
-A <strong>ascensão</strong> é diferente da <strong>progressão</strong>
-dentro da mesma carreira, que é válida, e da <strong>promoção</strong>
-para cargo da mesma carreira.</p>
+carreira na qual anteriormente investido. Também é a antiga
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula685/false" target="_blank" rel="noopener" data-j="Súm 685">Súmula
+685</a>. A <strong>ascensão</strong> é diferente da
+<strong>progressão</strong> dentro da mesma carreira, que é válida, e da
+<strong>promoção</strong> para cargo da mesma carreira.</p>
 <p><strong>Vencimentos: vedação de vinculação ou equiparação e
 irredutibilidade</strong></p>
 <p>CF,
@@ -300,8 +307,10 @@ href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
 pode aumentar vencimentos</strong> de servidores com fundamento no
 princípio da isonomia: é a
 <strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula787/false" target="_blank" rel="noopener" data-j="SV 37">SV
-37</a></strong> (e a Súmula 339, que a precedeu). Aumento ou equiparação
-de remuneração depende de <strong>lei</strong>
+37</a></strong> (e a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula339/false" target="_blank" rel="noopener" data-j="Súm 339">Súmula
+339</a>, que a precedeu). Aumento ou equiparação de remuneração depende
+de <strong>lei</strong>
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="X">art.
 37, X</a>) e de iniciativa do chefe do poder competente
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art61" data-k="cf:61" data-u="§ 1º, II, a">art.
@@ -479,8 +488,9 @@ isonomia),
 <strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula814/false" target="_blank" rel="noopener" data-j="SV 55">SV
 55</a></strong> (auxílio-alimentação não vai para inativos);
 <strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula683/false" target="_blank" rel="noopener" data-j="Súm 683">Súm.
-683</a> e 684</strong> (limite de idade em concurso; veto imotivado de
-candidato).</p>
+683</a> e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula684/false" target="_blank" rel="noopener" data-j="Súm 684">684</a></strong>
+(limite de idade em concurso; veto imotivado de candidato).</p>
 <p><strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=161" target="_blank" rel="noopener" data-j="Tema 161">Tema
 161</a></strong>
 (<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur199510/false" target="_blank" rel="noopener" data-j="RE 598099">RE
@@ -527,6 +537,8 @@ tópicos acima):</p>
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e95a482d-72" target="_blank" rel="noopener">Q563854</a> (2015) – vantagem de função comissionada levada para o novo cargo efetivo.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
 
+<!--lei:cf-->
+
 <div class="enunciado">
 
 <p>Com base nas normas constitucionais e na jurisprudência do STF,
@@ -559,11 +571,15 @@ vínculo com o cargo efetivo anterior e extingue a base da vantagem, que
 não acompanha o servidor para o novo cargo. O item invoca o
 <strong>direito adquirido</strong> para manter a vantagem no novo cargo,
 e é essa a falha.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e990e6da-72" target="_blank" rel="noopener">Q563864</a> (2015) – registro de infração prescrita nos assentamentos funcionais.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -596,11 +612,15 @@ foi apurado não pode produzir efeitos negativos para o servidor. Os
 registros funcionais devem refletir apenas fatos apurados em processo
 regular. A pegadinha é achar que a mera ocorrência do fato autoriza o
 registro, mesmo sem apuração.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/827fde07-3e" target="_blank" rel="noopener">Q277715</a> (2004) – irredutibilidade e aumento do salário-base.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -633,11 +653,15 @@ salário-base que assegura aumento nominal do total, com redução dos
 percentuais da gratificação e <strong>sem redução nominal</strong> do
 valor desta. A irredutibilidade alcança a remuneração total e o valor
 nominal, e não a forma de cálculo.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8f41738a-3e" target="_blank" rel="noopener">Q277719</a> (2004) – transparência e eficiência.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -670,11 +694,15 @@ Cebraspe, que cobra os cinco princípios expressos (LIMPE) e os
 implícitos (razoabilidade, proporcionalidade, motivação, segurança
 jurídica, supremacia do interesse público), em itens que trocam o
 princípio de que decorre cada consequência.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/721979e2-3f" target="_blank" rel="noopener">Q32875</a> (2009) – equiparação de vencimentos pelo Judiciário (<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula787/false" target="_blank" rel="noopener" data-j="SV 37">SV 37</a>).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -697,8 +725,10 @@ href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
 pode aumentar vencimentos</strong> de servidores com fundamento no
 princípio da isonomia: é a
 <strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula787/false" target="_blank" rel="noopener" data-j="SV 37">SV
-37</a></strong> (e a Súmula 339, que a precedeu). Aumento ou equiparação
-de remuneração depende de <strong>lei</strong>
+37</a></strong> (e a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula339/false" target="_blank" rel="noopener" data-j="Súm 339">Súmula
+339</a>, que a precedeu). Aumento ou equiparação de remuneração depende
+de <strong>lei</strong>
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="X">art.
 37, X</a>) e de iniciativa do chefe do poder competente
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art61" data-k="cf:61" data-u="§ 1º, II, a">art.
@@ -710,11 +740,15 @@ equiparasse vencimentos, atuaria como <strong>legislador
 positivo</strong>, invadindo a competência do Legislativo e do
 Executivo. O item erra ao dizer que isonomia autoriza a equiparação
 entre servidores de atribuições diferentes.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7b253c7e-3f" target="_blank" rel="noopener">Q32880</a> (2009) – nepotismo sem lei formal (<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula761/false" target="_blank" rel="noopener" data-j="SV 13">SV 13</a>).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -749,11 +783,15 @@ cruzado). A
 <a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula761/false" target="_blank" rel="noopener" data-j="SV 13">SV
 13</a> tem limites: <strong>não alcança cargos políticos</strong>
 (secretários, por exemplo), salvo fraude ou nepotismo cruzado.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7d3253ee-3f" target="_blank" rel="noopener">Q32881</a> (2009) – ascensão funcional (<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula802/false" target="_blank" rel="noopener" data-j="SV 43">SV 43</a>).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -782,15 +820,20 @@ público</strong>
 43</a></strong>, que declara inconstitucional toda modalidade de
 provimento que propicie ao servidor investir-se, sem prévia aprovação em
 concurso público destinado ao seu provimento, em cargo que não integra a
-carreira na qual anteriormente investido. Também é a antiga Súmula 685.
-A <strong>ascensão</strong> é diferente da <strong>progressão</strong>
-dentro da mesma carreira, que é válida, e da <strong>promoção</strong>
-para cargo da mesma carreira.</p>
+carreira na qual anteriormente investido. Também é a antiga
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula685/false" target="_blank" rel="noopener" data-j="Súm 685">Súmula
+685</a>. A <strong>ascensão</strong> é diferente da
+<strong>progressão</strong> dentro da mesma carreira, que é válida, e da
+<strong>promoção</strong> para cargo da mesma carreira.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/b8478e77-fb" target="_blank" rel="noopener">Q3231209</a> (PGM Aracaju 2024, item 134) – regime previdenciário dos servidores. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – PGM Aracaju – Procurador do Município (edital 2024; Qconcursos: 2025)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -823,11 +866,15 @@ as aposentadorias e pensões do regime próprio. Antes da emenda a
 instituição era facultativa ("poderão"). O teto do RGPS só se aplica a
 quem ingressar depois da instituição do regime complementar, ou a quem
 optar expressamente por ele (§ 16).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/c4caed63-33" target="_blank" rel="noopener">Q2516386</a> (Câmara de Maceió 2024, item 99) – regime previdenciário dos servidores. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – Câmara de Maceió – Procurador Legislativo (cargo 3) 2024</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -857,6 +904,8 @@ servidores que ingressarem depois da instituição do regime complementar,
 e para os anteriores apenas se fizerem <strong>prévia e expressa
 opção</strong> (§ 16). Quem entrou antes e não optou mantém as regras de
 cálculo anteriores.</p>
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -864,7 +913,7 @@ cálculo anteriores.</p>
 Ministério Público, Advocacia Pública e PGFN</a></p>
 <p>Próximo: <a href="constitucional-m13.html">M13 – Tributação, ordem
 econômica e financeira, meio ambiente e
-indígenas</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+indígenas</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

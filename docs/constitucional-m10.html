@@ -64,7 +64,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -80,7 +86,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a
 href="#m10--poderes-legislativo-e-executivo-processo-legislativo-e-crimes-de-responsabilidade"
@@ -309,10 +315,11 @@ href="provas/pc-ma-2026-delegado-gabarito.html">gabarito definitivo</a>,
 determinar busca e apreensão domiciliar ante a cláusula de reserva de
 jurisdição, podendo ordenar, entretanto, busca e apreensão de bens,
 objetos e computadores, desde que essa diligência não se efetive em
-local inviolável. JUSTIFICATIVA - Certo. No julgamento do MS 33.663 MC,
-o STF assim assentou: “Impossibilidade jurídica de CPI praticar atos
-sobre os quais incida a cláusula constitucional da reserva de
-jurisdição, como a busca e apreensão domiciliar (...). Possibilidade,
+local inviolável. JUSTIFICATIVA - Certo. No julgamento do
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/despacho533428/false" target="_blank" rel="noopener" data-j="MS 33663">MS
+33.663</a> MC, o STF assim assentou: “Impossibilidade jurídica de CPI
+praticar atos sobre os quais incida a cláusula constitucional da reserva
+de jurisdição, como a busca e apreensão domiciliar (...). Possibilidade,
 contudo, de a CPI ordenar busca e apreensão de bens, objetos e
 computadores, desde que essa diligência não se efetive em local
 inviolável, como os espaços domiciliares, sob pena, em tal hipótese, de
@@ -1237,6 +1244,8 @@ tópicos acima):</p>
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8253a8f2-e7" target="_blank" rel="noopener">Q2134179</a> (2023, questão 13) – garantias e imunidades de deputados e senadores. <strong>Gabarito: E</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
 
+<!--lei:cf-->
+
 <div class="enunciado">
 
 <p>Conforme a Constituição Federal de 1988 (CF), deputados federais e
@@ -1304,11 +1313,15 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/825901ba-e7" target="_blank" rel="noopener">Q2134180</a> (2023, questão 14) – medidas provisórias na CF e no STF. <strong>Gabarito: D</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1383,11 +1396,15 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8b400e7-72" target="_blank" rel="noopener">Q563826</a> (2015) – portaria que exorbita o poder regulamentar e sustação pelo CN.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1423,11 +1440,15 @@ regulamentar lei, exorbita. Nessa situação, a gratificação de servidores
 depende de <strong>lei</strong>, de modo que a portaria com fundamento
 direto na eficiência cria vantagem sem lei e é passível de sustação. O
 Congresso não precisa de decisão judicial para isso.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e9a73991-72" target="_blank" rel="noopener">Q563868</a> (2015) – lei de iniciativa parlamentar que anistia sanções de servidores grevistas.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1461,11 +1482,15 @@ presidencial não convalida o vício (o STF superou a
 5</a>). O mesmo raciocínio vale, por simetria, para os estados: lei
 estadual de iniciativa parlamentar sobre regime de servidores estaduais
 é inconstitucional.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e9ac821b-72" target="_blank" rel="noopener">Q563869</a> (2015) – controle judicial das razões do veto.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1497,11 +1522,15 @@ exigida pela Constituição ("comunicará, dentro de quarenta e oito horas,
 <strong>inconstitucionalidade</strong> se faz no Legislativo, que pode
 rejeitá-lo por maioria absoluta em sessão conjunta (§ 4º), e depois, se
 a lei for promulgada, pelo controle de constitucionalidade comum.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e9b220a2-72" target="_blank" rel="noopener">Q563870</a> (2015) – MP para plebiscito ou referendo.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1533,11 +1562,15 @@ dos arts.
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art49" data-k="cf:49" data-u="">49</a>
 e
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art62" data-k="cf:62" data-u="">62</a>.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/924ec47f-3e" target="_blank" rel="noopener">Q277720</a> (2004) – vigência da MP depois de aprovado o projeto de lei de conversão.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1574,11 +1607,15 @@ o Presidente vetar o projeto, a MP não volta a valer por prazo, e o
 Congresso disciplina as relações jurídicas por decreto legislativo. Se a
 conversão for <strong>sem alterações</strong>, a lei é promulgada pelo
 Presidente do Congresso, sem sanção.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/953c8fd4-3e" target="_blank" rel="noopener">Q277721</a> (2004) – autorização da Câmara no crime de responsabilidade do presidente.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1615,11 +1652,15 @@ julgados pelo <strong>STF</strong>
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="I, c">art.
 102, I, "c"</a>). O item reproduz esse desenho: conexão com o Presidente
 é o que leva o ministro à Câmara e ao Senado.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8dbe2b74-dc" target="_blank" rel="noopener">Q248543</a> (2012) – delegação do indulto ao AGU.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1651,11 +1692,15 @@ poder regulamentar do
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art84" data-k="cf:84" data-u="IV">art.
 84, IV</a>. Anotar que o AGU está no rol de delegatários, com ministros
 e PGR.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a7b74741-dc" target="_blank" rel="noopener">Q248571</a> (2012) – votação conclusiva em comissões.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1688,11 +1733,15 @@ por resolução, e não decreto legislativo da Mesa diretora. A regra geral
 projetos que nunca podem ser votados conclusivamente: os de lei
 complementar, os de código e os de iniciativa popular, entre outros,
 conforme os regimentos.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/ac659ff7-dc" target="_blank" rel="noopener">Q248576</a> (2012) – comandantes das Forças Armadas e oficiais-generais.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1723,11 +1772,15 @@ Ministro da Defesa, mediante lista dos comandantes, e é aí que está o
 erro: a promoção dos oficiais-generais é do <strong>Presidente</strong>,
 e a lista de escolha é apenas procedimento das Forças. Os demais
 oficiais são promovidos pelos comandantes, na forma da lei.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/ad5123d0-dc" target="_blank" rel="noopener">Q248577</a> (2012) – julgamento de ministros por crime de responsabilidade.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1760,11 +1813,15 @@ os conexos, e é essa a falha. A competência do Senado é
 para ministro, comandantes militares e outras autoridades do
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="I, c">art.
 102, I, "c"</a>, a regra é o STF.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/ae3a81da-dc" target="_blank" rel="noopener">Q248578</a> (2012) – decreto que cria cargos públicos.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1799,11 +1856,15 @@ decreto, e a lei delegada tem limites
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art68" data-k="cf:68" data-u="">art.
 68</a>). O que torna o item errado é o verbo "criar": extinguir cargo
 vago, por decreto, pode; criar cargo, não.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/6de5a080-3f" target="_blank" rel="noopener">Q32873</a> (2009) – lei de atuação exclusiva do Legislativo.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1839,11 +1900,15 @@ ao negar essa participação. A ideia correta é a de que <strong>obrigação
 de fazer ou deixar de fazer</strong> só nasce de lei em sentido formal
 (ou de ato com força de lei, como a medida provisória), e o regulamento
 só pode detalhar o que a lei fixa.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8287a6e6-3f" target="_blank" rel="noopener">Q32883</a> (2009) – decreto do governador sobre organização administrativa (simetria).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1874,11 +1939,15 @@ não regulamenta lei e retira seu fundamento diretamente da Constituição.
 Criar ou extinguir órgão, ou aumentar despesa, depende de lei. A
 pegadinha usual é trocar "e" por "ou", ou omitir o limite da
 despesa.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8454fac8-3f" target="_blank" rel="noopener">Q32884</a> (2009) – espécies normativas sem sanção ou veto.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1913,11 +1982,15 @@ lei de conversão vai à sanção). O veto só existe no <strong>projeto de
 lei</strong> (ordinária ou complementar), que é a regra geral do
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art66" data-k="cf:66" data-u="">art.
 66</a>.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/85946e1e-3f" target="_blank" rel="noopener">Q32885</a> (2009) – perda de eficácia da MP não convertida.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1946,11 +2019,15 @@ vigência são disciplinadas por <strong>decreto legislativo</strong> do
 Congresso; se ele não for editado em 60 dias, elas <strong>continuam
 regidas pela MP</strong> (§ 11). A pegadinha é a data inicial da perda
 de eficácia.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/c9cbe573-3e" target="_blank" rel="noopener">Q277738</a> (2004) – competências do Senado (finanças).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1985,11 +2062,15 @@ passivo: compromissos assumidos pelo ente, de prazo superior a doze
 meses (Lei de Responsabilidade Fiscal,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art29" data-k="cf:29" data-u="I">art.
 29, I</a>). Trocar crédito por dívida é a pegadinha.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/fd6d5e88-3e" target="_blank" rel="noopener">Q277755</a> (2004) – Senado e avaliação das administrações tributárias (art. 52, XV).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2019,11 +2100,15 @@ federativa: a avaliação é de caráter político e institucional, e não de
 intervenção. Item pegadinha porque o início ("apesar da forma
 federativa") sugere impossibilidade, mas é a CF que dá a
 competência.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/cc70cf91-e2" target="_blank" rel="noopener">Q4447872</a> (PC-MA 2026, questão 34) – comissões parlamentares de inquérito. <strong>Gabarito: E</strong></p>
 <p class="qprova">Prova: Cebraspe – PC/MA – Delegado de Polícia Civil 2026</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2097,11 +2182,15 @@ href="provas/pc-ma-2026-delegado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/pc-ma-2026-delegado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/315ec091-7f" target="_blank" rel="noopener">Q4174524</a> (PC-DF 2026, item 28) – comissões parlamentares de inquérito. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – PC/DF – Delegado de Polícia 2026 (caderno com gabarito preliminar e justificativas)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2109,10 +2198,11 @@ href="provas/pc-ma-2026-delegado-gabarito.html">gabarito definitivo</a>,
 determinar busca e apreensão domiciliar ante a cláusula de reserva de
 jurisdição, podendo ordenar, entretanto, busca e apreensão de bens,
 objetos e computadores, desde que essa diligência não se efetive em
-local inviolável. JUSTIFICATIVA - Certo. No julgamento do MS 33.663 MC,
-o STF assim assentou: “Impossibilidade jurídica de CPI praticar atos
-sobre os quais incida a cláusula constitucional da reserva de
-jurisdição, como a busca e apreensão domiciliar (...). Possibilidade,
+local inviolável. JUSTIFICATIVA - Certo. No julgamento do
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/despacho533428/false" target="_blank" rel="noopener" data-j="MS 33663">MS
+33.663</a> MC, o STF assim assentou: “Impossibilidade jurídica de CPI
+praticar atos sobre os quais incida a cláusula constitucional da reserva
+de jurisdição, como a busca e apreensão domiciliar (...). Possibilidade,
 contudo, de a CPI ordenar busca e apreensão de bens, objetos e
 computadores, desde que essa diligência não se efetive em local
 inviolável, como os espaços domiciliares, sob pena, em tal hipótese, de
@@ -2146,11 +2236,15 @@ inclusive a apreensão de bens e documentos, desde que <strong>fora de
 local protegido pela inviolabilidade</strong>. A distinção entre o que a
 CPI pode fazer por conta própria e o que depende de juiz é a pegadinha
 recorrente.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/c4fe7982-f8" target="_blank" rel="noopener">Q2448940</a> (FGV, AL-PR 2024, questão 26) – crimes de responsabilidade do Presidente. <strong>Gabarito: A</strong></p>
 <p class="qprova">Prova: FGV – AL-PR – Procurador 2024 (cópia do Qconcursos; gabarito preliminar)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2229,6 +2323,8 @@ preliminar, cópia do Qconcursos</a>, <a
 href="provas/fgv-alpr-2024-procurador-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -2236,7 +2332,7 @@ href="provas/fgv-alpr-2024-procurador-prova.html">caderno</a>).</p>
 repartição de competências, União, estados e intervenção</a></p>
 <p>Próximo: <a href="constitucional-m11.html">M11 – Poder Judiciário,
 Ministério Público, Advocacia Pública e
-PGFN</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+PGFN</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

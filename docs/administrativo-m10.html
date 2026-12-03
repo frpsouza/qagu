@@ -63,7 +63,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -79,7 +85,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a
 href="#m10--controle-da-administração-e-tribunal-de-contas-da-união"
@@ -162,7 +168,9 @@ justiça desportiva
 contra violação de súmula vinculante pela Administração (Lei
 11.417/2006, art. 7º, § 1º). Nos benefícios previdenciários, exige-se o
 <strong>prévio requerimento</strong> administrativo, mas não o
-exaurimento (<strong>Tema 350</strong>, RE 631.240).</li>
+exaurimento (<strong>Tema 350</strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur283852/false" target="_blank" rel="noopener" data-j="RE 631240">RE
+631.240</a>).</li>
 </ul>
 <p><strong>Controle judicial da Administração</strong></p>
 <p>Alcança a <strong>legalidade</strong> em sentido amplo
@@ -191,11 +199,10 @@ FUNDEB, FNS e FNAS, com transferências fundo a fundo),
 href="administrativo-m03.html">M3</a>), <strong>transferências
 obrigatórias</strong> (constitucionais, como FPE e FPM, e legais, como
 as do SUS e do PNAE) × <strong>voluntárias</strong> (convênios e
-contratos de repasse, com os requisitos da LRF,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art25" data-k="cf:25" data-u="">art.
-25</a>), e as <strong>transferências especiais</strong> das emendas
-parlamentares individuais
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art166a" data-k="cf:166-A" data-u="">art.
+contratos de repasse, com os requisitos da LRF, art. 25), e as
+<strong>transferências especiais</strong> das emendas parlamentares
+individuais (CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art166a" data-k="cf:166-A" data-u="">art.
 166-A</a>, as "emendas Pix"), objeto de controle pelo STF e pelo TCU
 desde 2024.</p>
 <p><strong>Controle da atividade financeira: CF, arts.
@@ -275,49 +282,72 @@ TCU decide</td>
 bens</strong> do responsável por até 1 ano (Lei 8.443, art. 44, § 2º) e
 adotar <strong>medidas cautelares</strong>, inclusive suspender
 licitações e contratos (poder geral de cautela, reconhecido pelo STF no
-MS 24.510); pode <strong>declarar a inidoneidade</strong> de licitante
-fraudador por até 5 anos
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art46" data-k="cf:46" data-u="">art.
-46</a>). Não pode quebrar sigilo bancário diretamente (MS 22.801), mas
-tem acesso a dados de operações financiadas com recursos públicos (MS
-33.340, BNDES).</p>
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur13476/false" target="_blank" rel="noopener" data-j="MS 24510">MS
+24.510</a>); pode <strong>declarar a inidoneidade</strong> de licitante
+fraudador por até 5 anos (Lei 8.443/1992, art. 46). Não pode quebrar
+sigilo bancário diretamente
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur90390/false" target="_blank" rel="noopener" data-j="MS 22801">MS
+22.801</a>), mas tem acesso a dados de operações financiadas com
+recursos públicos
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur313576/false" target="_blank" rel="noopener" data-j="MS 33340">MS
+33.340</a>, BNDES).</p>
 <p><strong>Jurisprudência do STF sobre o TCU</strong></p>
 <ul>
 <li><strong>Registro de aposentadoria</strong>: não se exige
-contraditório na apreciação inicial (<strong>SV 3</strong>, parte
-final), mas o TCU tem <strong>5 anos</strong>, contados da chegada do
-processo ao tribunal, para julgar a legalidade; depois disso o ato se
-considera registrado (<strong>Tema 445</strong>, RE 636.553, 2020).</li>
-<li><strong>Controle de constitucionalidade</strong>: a <strong>Súm.
-347</strong> ("o TCU, no exercício de suas atribuições, pode apreciar a
-constitucionalidade das leis e dos atos do poder público") foi relida: o
-TCU não exerce controle <strong>abstrato</strong> nem afasta leis com
-efeitos gerais, mas pode deixar de aplicar, no caso concreto, lei
-manifestamente inconstitucional à luz da jurisprudência do STF (MS
-35.410, 2021).</li>
+contraditório na apreciação inicial
+(<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula739/false" target="_blank" rel="noopener" data-j="SV 3">SV
+3</a></strong>, parte final), mas o TCU tem <strong>5 anos</strong>,
+contados da chegada do processo ao tribunal, para julgar a legalidade;
+depois disso o ato se considera registrado
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=445" target="_blank" rel="noopener" data-j="Tema 445">Tema
+445</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur425435/false" target="_blank" rel="noopener" data-j="RE 636553">RE
+636.553</a>, 2020).</li>
+<li><strong>Controle de constitucionalidade</strong>: a
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula347/false" target="_blank" rel="noopener" data-j="Súm 347">Súm.
+347</a></strong> ("o TCU, no exercício de suas atribuições, pode
+apreciar a constitucionalidade das leis e dos atos do poder público")
+foi relida: o TCU não exerce controle <strong>abstrato</strong> nem
+afasta leis com efeitos gerais, mas pode deixar de aplicar, no caso
+concreto, lei manifestamente inconstitucional à luz da jurisprudência do
+STF
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur446764/false" target="_blank" rel="noopener" data-j="MS 35410">MS
+35.410</a>, 2021).</li>
 <li><strong>Prescrição</strong>: a pretensão de ressarcimento fundada em
 decisão de tribunal de contas é <strong>prescritível</strong>
-(<strong>Tema 899</strong>, RE 636.886, 2020); só é imprescritível o
-ressarcimento por <strong>ato doloso de improbidade</strong> reconhecido
-em ação própria (<strong>Tema 897</strong>, RE 852.475). O STF aplica
-aos processos do TCU os prazos da Lei 9.873/1999 (5 anos, e
-intercorrente de 3 anos).</li>
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=899" target="_blank" rel="noopener" data-j="Tema 899">Tema
+899</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur427219/false" target="_blank" rel="noopener" data-j="RE 636886">RE
+636.886</a>, 2020); só é imprescritível o ressarcimento por <strong>ato
+doloso de improbidade</strong> reconhecido em ação própria
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=897" target="_blank" rel="noopener" data-j="Tema 897">Tema
+897</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur400617/false" target="_blank" rel="noopener" data-j="RE 852475">RE
+852.475</a>). O STF aplica aos processos do TCU os prazos da Lei
+9.873/1999 (5 anos, e intercorrente de 3 anos).</li>
 <li><strong>Execução</strong>: as decisões que imputam débito ou multa
 são <strong>título executivo</strong> (art. 71, § 3º), mas o TCU não as
 executa; a execução cabe ao <strong>ente público beneficiário</strong>
 (no caso de multa a gestor municipal aplicada por TCE, ao
-<strong>município</strong>: <strong>Tema 642</strong>, RE 1.003.433,
-2021), por sua advocacia pública. O MP de Contas não tem legitimidade
-para executar.</li>
+<strong>município</strong>:
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=642" target="_blank" rel="noopener" data-j="Tema 642">Tema
+642</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur454322/false" target="_blank" rel="noopener" data-j="RE 1003433">RE
+1.003.433</a>, 2021), por sua advocacia pública. O MP de Contas não tem
+legitimidade para executar.</li>
 <li><strong>Contas de prefeito</strong>: as contas de governo e de
 gestão do prefeito são julgadas pela <strong>Câmara Municipal</strong>,
-e o parecer do TC é opinativo para fins de inelegibilidade (RE 848.826 e
-RE 729.744, 2016).</li>
+e o parecer do TC é opinativo para fins de inelegibilidade
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur371897/false" target="_blank" rel="noopener" data-j="RE 848826">RE
+848.826</a> e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur371855/false" target="_blank" rel="noopener" data-j="RE 729744">RE
+729.744</a>, 2016).</li>
 <li><strong>Alcance subjetivo</strong>: o TCU fiscaliza estatais
 (inclusive as que não recebem recursos do Tesouro), conselhos
 profissionais, <strong>serviços sociais autônomos</strong> (Sistema S) e
-particulares que recebem recursos públicos; não fiscaliza a OAB (RE
-1.182.189, 2023).</li>
+particulares que recebem recursos públicos; não fiscaliza a OAB
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur481923/false" target="_blank" rel="noopener" data-j="RE 1182189">RE
+1.182.189</a>, 2023).</li>
 </ul>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e907ceb9-72" target="_blank" rel="noopener">Q563840</a></strong>
 (2015, item 21, Certo/Errado)</p>
@@ -342,35 +372,61 @@ autônomos (Sistema S) são pessoas jurídicas de direito privado, fora da
 administração indireta, mas administram <strong>contribuições
 parafiscais</strong> (recursos públicos,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art240" data-k="cf:240" data-u="">art.
-240</a> da CF). Por isso prestam contas ao <strong>TCU</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art70" data-k="cf:70" data-u="parágrafo único">art.
-70, parágrafo único</a>, e art. 183 do DL 200), em controle
-<strong>finalístico</strong>, voltado para a correta aplicação dos
-recursos. O STF, no Tema 569 (RE 789.874), afirmou que eles não se
-submetem à exigência de concurso público, mas permanecem sujeitos à
-fiscalização do TCU. Ver <a href="administrativo-m03.html">M3</a>.</p>
+240</a> da CF). Por isso prestam contas ao <strong>TCU</strong> (CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art70" data-k="cf:70" data-u="parágrafo único">art.
+70, parágrafo único</a>, e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art183" data-k="dl200:183" data-u="">DL
+200, art. 183</a>), em controle <strong>finalístico</strong>, voltado
+para a correta aplicação dos recursos. O STF, no
+<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=569" target="_blank" rel="noopener" data-j="Tema 569">Tema
+569</a>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur285318/false" target="_blank" rel="noopener" data-j="RE 789874">RE
+789.874</a>), afirmou que eles não se submetem à exigência de concurso
+público, mas permanecem sujeitos à fiscalização do TCU. Ver <a
+href="administrativo-m03.html">M3</a>.</p>
 <p><strong>Súmulas e teses:</strong></p>
-<p><strong>SV 3</strong> (contraditório nos processos do TCU, salvo na
-apreciação inicial de aposentadoria, reforma e pensão). <strong>Súm.
-347</strong> (relida no MS 35.410). <strong>Súm. 6 do STF</strong> (a
-revogação ou anulação, pelo Executivo, de aposentadoria julgada legal
-pelo TC não produz efeitos antes de aprovada pelo TC). <strong>Tema
-445</strong> (RE 636.553): 5 anos para o registro. <strong>Tema
-899</strong> (RE 636.886): prescritibilidade do ressarcimento fundado em
-decisão de TC. <strong>Tema 897</strong> (RE 852.475): imprescritível só
-o dano por improbidade dolosa. <strong>Tema 642</strong> (RE 1.003.433):
-legitimidade do ente beneficiário para executar.
+<p><strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula739/false" target="_blank" rel="noopener" data-j="SV 3">SV
+3</a></strong> (contraditório nos processos do TCU, salvo na apreciação
+inicial de aposentadoria, reforma e pensão).
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula347/false" target="_blank" rel="noopener" data-j="Súm 347">Súm.
+347</a></strong> (relida no
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur446764/false" target="_blank" rel="noopener" data-j="MS 35410">MS
+35.410</a>).
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula6/false" target="_blank" rel="noopener" data-j="Súm 6">Súm.
+6</a> do STF</strong> (a revogação ou anulação, pelo Executivo, de
+aposentadoria julgada legal pelo TC não produz efeitos antes de aprovada
+pelo TC).
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=445" target="_blank" rel="noopener" data-j="Tema 445">Tema
+445</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur425435/false" target="_blank" rel="noopener" data-j="RE 636553">RE
+636.553</a>): 5 anos para o registro.
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=899" target="_blank" rel="noopener" data-j="Tema 899">Tema
+899</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur427219/false" target="_blank" rel="noopener" data-j="RE 636886">RE
+636.886</a>): prescritibilidade do ressarcimento fundado em decisão de
+TC.
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=897" target="_blank" rel="noopener" data-j="Tema 897">Tema
+897</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur400617/false" target="_blank" rel="noopener" data-j="RE 852475">RE
+852.475</a>): imprescritível só o dano por improbidade dolosa.
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=642" target="_blank" rel="noopener" data-j="Tema 642">Tema
+642</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur454322/false" target="_blank" rel="noopener" data-j="RE 1003433">RE
+1.003.433</a>): legitimidade do ente beneficiário para executar.
 <strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=698" target="_blank" rel="noopener" data-j="Tema 698">Tema
 698</a></strong>
 (<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur484369/false" target="_blank" rel="noopener" data-j="RE 684612">RE
 684.612</a>): intervenção judicial em políticas públicas. <strong>Tema
-350</strong> (RE 631.240): prévio requerimento em benefícios
-previdenciários.</p>
+350</strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur283852/false" target="_blank" rel="noopener" data-j="RE 631240">RE
+631.240</a>): prévio requerimento em benefícios previdenciários.</p>
 <p><strong>Questões</strong> (enunciado oficial e comentário junto aos
 tópicos acima):</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e907ceb9-72" target="_blank" rel="noopener">Q563840</a> (2015) – controle finalístico do TCU sobre os serviços sociais autônomos.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -393,13 +449,20 @@ autônomos (Sistema S) são pessoas jurídicas de direito privado, fora da
 administração indireta, mas administram <strong>contribuições
 parafiscais</strong> (recursos públicos,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art240" data-k="cf:240" data-u="">art.
-240</a> da CF). Por isso prestam contas ao <strong>TCU</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art70" data-k="cf:70" data-u="parágrafo único">art.
-70, parágrafo único</a>, e art. 183 do DL 200), em controle
-<strong>finalístico</strong>, voltado para a correta aplicação dos
-recursos. O STF, no Tema 569 (RE 789.874), afirmou que eles não se
-submetem à exigência de concurso público, mas permanecem sujeitos à
-fiscalização do TCU. Ver <a href="administrativo-m03.html">M3</a>.</p>
+240</a> da CF). Por isso prestam contas ao <strong>TCU</strong> (CF,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art70" data-k="cf:70" data-u="parágrafo único">art.
+70, parágrafo único</a>, e
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art183" data-k="dl200:183" data-u="">DL
+200, art. 183</a>), em controle <strong>finalístico</strong>, voltado
+para a correta aplicação dos recursos. O STF, no
+<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=569" target="_blank" rel="noopener" data-j="Tema 569">Tema
+569</a>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur285318/false" target="_blank" rel="noopener" data-j="RE 789874">RE
+789.874</a>), afirmou que eles não se submetem à exigência de concurso
+público, mas permanecem sujeitos à fiscalização do TCU. Ver <a
+href="administrativo-m03.html">M3</a>.</p>
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -407,7 +470,7 @@ fiscalização do TCU. Ver <a href="administrativo-m03.html">M3</a>.</p>
 Estado na propriedade</a></p>
 <p>Próximo: <a href="administrativo-m11.html">M11 – Responsabilidade
 civil do
-Estado</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+Estado</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

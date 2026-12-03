@@ -33,7 +33,7 @@ Lei 9.873/1999, art. 1º
 >
 > § 2º Quando o fato objeto da ação punitiva da Administração também constituir crime, a prescrição reger-se-á pelo prazo previsto na lei penal.
 
-A Lei 9.873/1999 vale só para a **administração federal** (o STJ não a aplica a estados e municípios, que seguem o Decreto 20.910/1932 por analogia: Súm. 467 do STJ); há prescrição **intercorrente** de 3 anos (§ 1º); a execução do crédito constituído prescreve em 5 anos (art. 1º-A). Ela não se aplica a infrações funcionais nem a processos tributários (art. 5º).
+A Lei 9.873/1999 vale só para a **administração federal** (o STJ não a aplica a estados e municípios, que seguem o Decreto 20.910/1932 por analogia: Súm. 467 do STJ); há prescrição **intercorrente** de 3 anos (§ 1º); a execução do crédito constituído prescreve em 5 anos (art. 1º-A). Ela não se aplica a infrações funcionais nem a processos tributários (Lei 9.873/1999, art. 5º).
 
 **Q248540** (2012, item 9, Certo/Errado)
 

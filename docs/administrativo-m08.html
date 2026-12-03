@@ -63,7 +63,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -79,7 +85,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#m8--bens-públicos" id="toc-m8--bens-públicos">M8 – Bens
 públicos</a></li>
@@ -101,11 +107,7 @@ públicas urbanas e rurais, terras devolutas, vias públicas, cemitérios,
 portos), 38 (recursos minerais e potenciais hidráulicos), 39 (uso de
 bens públicos: autorização, permissão e concessão de uso; ocupação;
 aforamento; concessão de domínio pleno; Lei 9.636/1998).</p>
-<p><strong>Legislação:</strong> CC, arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art98" data-k="cf:98" data-u="">98</a>
-a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art103" data-k="cf:103" data-u="">103</a>;
-CF, arts.
+<p><strong>Legislação:</strong> CC, arts. 98 a 103; CF, arts.
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="">20</a>,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art26" data-k="cf:26" data-u="">26</a>,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art176" data-k="cf:176" data-u="">176</a>,
@@ -115,38 +117,31 @@ CF, arts.
 (Decreto 24.643/1934) e Lei 9.433/1997; Código de Mineração (Decreto-Lei
 227/1967).</p>
 <p><strong>Conceito, classificação e regime</strong></p>
-<p>CC,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art98" data-k="cf:98" data-u="">art.
-98</a>: são públicos os bens do domínio nacional pertencentes às
+<p>CC, art. 98: são públicos os bens do domínio nacional pertencentes às
 <strong>pessoas jurídicas de direito público interno</strong>; todos os
 outros são particulares. Os bens das estatais são privados, mas os
 <strong>afetados a serviço público</strong> recebem proteção do regime
 público (impenhorabilidade dos bens da ECT e de estatais prestadoras de
-serviço público em regime não concorrencial: RE 220.906).</p>
+serviço público em regime não concorrencial:
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur99158/false" target="_blank" rel="noopener" data-j="RE 220906">RE
+220.906</a>).</p>
 <ul>
 <li><strong>Uso comum do povo</strong> (rios, mares, estradas, ruas e
-praças: CC,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art99" data-k="cf:99" data-u="I">art.
-99, I</a>): afetados ao uso coletivo.</li>
+praças: CC, art. 99, I): afetados ao uso coletivo.</li>
 <li><strong>Uso especial</strong> (edifícios ou terrenos destinados a
 serviço ou estabelecimento da Administração, inclusive de autarquias:
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art99" data-k="cf:99" data-u="II">art.
-99, II</a>).</li>
+art. 99, II).</li>
 <li><strong>Dominicais</strong> (patrimônio disponível, como objeto de
-direito pessoal ou real:
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art99" data-k="cf:99" data-u="III">art.
-99, III</a>; e, salvo disposição em contrário, os bens das pessoas de
-direito público com estrutura de direito privado: parágrafo único). As
-<strong>terras devolutas</strong> são dominicais.</li>
+direito pessoal ou real: art. 99, III; e, salvo disposição em contrário,
+os bens das pessoas de direito público com estrutura de direito privado:
+parágrafo único). As <strong>terras devolutas</strong> são
+dominicais.</li>
 <li><strong>Afetação e desafetação</strong>: os de uso comum e especial
 são <strong>inalienáveis enquanto conservarem a qualificação</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art100" data-k="cf:100" data-u="">art.
-100</a>); os dominicais podem ser alienados, observadas as exigências da
-lei
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art101" data-k="cf:101" data-u="">art.
-101</a>: interesse público, avaliação, licitação e, para imóveis da
-administração direta, autárquica e fundacional, <strong>autorização
-legislativa</strong>:
+(CC, art. 100); os dominicais podem ser alienados, observadas as
+exigências da lei (CC, art. 101: interesse público, avaliação, licitação
+e, para imóveis da administração direta, autárquica e fundacional,
+<strong>autorização legislativa</strong>:
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art76" data-k="l14133:76" data-u="">Lei
 14.133/2021, art. 76</a>). A desafetação de bem de uso comum se faz por
 <strong>lei</strong> ou por ato administrativo autorizado por lei; o
@@ -159,11 +154,10 @@ por usucapião: CF,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art183" data-k="cf:183" data-u="§ 3º">art.
 183, § 3º</a>, e
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art191" data-k="cf:191" data-u="parágrafo único">art.
-191, parágrafo único</a>; CC,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="">art.
-102</a>; Súm. 340 do STF, que alcança também os dominicais) e
-<strong>não onerabilidade</strong> (não podem ser dados em garantia
-real).</li>
+191, parágrafo único</a>; CC, art. 102;
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula340/false" target="_blank" rel="noopener" data-j="Súm 340">Súm.
+340</a> do STF, que alcança também os dominicais) e <strong>não
+onerabilidade</strong> (não podem ser dados em garantia real).</li>
 </ul>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8f40392-72" target="_blank" rel="noopener">Q563836</a></strong>
 (2015, item 17, Certo/Errado)</p>
@@ -190,13 +184,11 @@ href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
 
 <p><strong>Comentário.</strong> Bens de uso comum do povo <strong>podem
 ser desafetados</strong>: são inalienáveis apenas "enquanto conservarem
-a sua qualificação, na forma que a lei determinar" (CC,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art100" data-k="cf:100" data-u="">art.
-100</a>). Por <strong>lei</strong> (ou ato administrativo autorizado por
-lei), a praça pode perder a destinação de uso comum e passar a uso
-especial, para receber o prédio da PRU; aqui nem há alienação, apenas
-mudança de afetação. A inalienabilidade é relativa, e a afetação pode
-mudar.</p>
+a sua qualificação, na forma que a lei determinar" (CC, art. 100). Por
+<strong>lei</strong> (ou ato administrativo autorizado por lei), a praça
+pode perder a destinação de uso comum e passar a uso especial, para
+receber o prédio da PRU; aqui nem há alienação, apenas mudança de
+afetação. A inalienabilidade é relativa, e a afetação pode mudar.</p>
 <p><strong>Aquisição de bens pelo Poder Público</strong></p>
 <p>Formas: contratos (compra, permuta, doação, dação), desapropriação,
 <strong>usucapião</strong> (o Estado pode usucapir bem particular,
@@ -341,7 +333,9 @@ particulares.</p>
 <p><strong>Errada.</strong> Como bem público, a terra devoluta é
 <strong>imprescritível</strong>
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art191" data-k="cf:191" data-u="parágrafo único">art.
-191, parágrafo único</a>, e Súm. 340 do STF).</p>
+191, parágrafo único</a>, e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula340/false" target="_blank" rel="noopener" data-j="Súm 340">Súm.
+340</a> do STF).</p>
 <div class="enunciado">
 
 <p><strong>E</strong> não possui qualquer destinação pública.</p>
@@ -472,7 +466,11 @@ quem detém o domínio útil ou a ocupante, nas hipóteses da Lei 9.636/1998
 <li><strong>Uso por concessionárias de serviço público</strong>: o STF
 entende que o município não pode cobrar pelo uso de faixas de domínio e
 do subsolo de vias públicas por concessionárias de serviço público de
-outros entes (<strong>Tema 261</strong>, RE 581.947).</li>
+outros entes
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=261" target="_blank" rel="noopener" data-j="Tema 261">Tema
+261</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur181407/false" target="_blank" rel="noopener" data-j="RE 581947">RE
+581.947</a>).</li>
 </ul>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8fe3dc8-72" target="_blank" rel="noopener">Q563838</a></strong>
 (2015, item 19, Certo/Errado)</p>
@@ -501,21 +499,29 @@ público concorrente e uso mais duradouro (uma banca de revistas, um
 quiosque). O exemplo da festa de rua é o exemplo de manual de
 autorização de uso.</p>
 <p><strong>Súmulas e teses:</strong></p>
-<p><strong>Súm. 340 do STF</strong> (desde o CC de 1916, os bens
-dominicais e os demais bens públicos não podem ser adquiridos por
-usucapião). <strong>Súm. 479 do STF</strong> (margens dos rios
-navegáveis são de domínio público, insuscetíveis de expropriação e
-excluídas de indenização). <strong>Súm. 496 do STJ</strong> (terrenos de
-marinha). <strong>Súm. 619 do STJ</strong> (a ocupação indevida de bem
-público configura mera detenção, sem direito a retenção ou indenização
-por benfeitorias). <strong>Tema 261</strong> (RE 581.947): uso de vias
-públicas por concessionária sem cobrança pelo município. <strong>RE
-220.906</strong>: impenhorabilidade dos bens da ECT.</p>
+<p><strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula340/false" target="_blank" rel="noopener" data-j="Súm 340">Súm.
+340</a> do STF</strong> (desde o CC de 1916, os bens dominicais e os
+demais bens públicos não podem ser adquiridos por usucapião).
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula479/false" target="_blank" rel="noopener" data-j="Súm 479">Súm.
+479</a> do STF</strong> (margens dos rios navegáveis são de domínio
+público, insuscetíveis de expropriação e excluídas de indenização).
+<strong>Súm. 496 do STJ</strong> (terrenos de marinha). <strong>Súm. 619
+do STJ</strong> (a ocupação indevida de bem público configura mera
+detenção, sem direito a retenção ou indenização por benfeitorias).
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=261" target="_blank" rel="noopener" data-j="Tema 261">Tema
+261</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur181407/false" target="_blank" rel="noopener" data-j="RE 581947">RE
+581.947</a>): uso de vias públicas por concessionária sem cobrança pelo
+município.
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur99158/false" target="_blank" rel="noopener" data-j="RE 220906">RE
+220.906</a></strong>: impenhorabilidade dos bens da ECT.</p>
 <p><strong>Questões</strong> (enunciado oficial e comentário junto aos
 tópicos acima):</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8f40392-72" target="_blank" rel="noopener">Q563836</a> (2015) – desafetação de praça (bem de uso comum).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -540,18 +546,20 @@ href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
 
 <p><strong>Comentário.</strong> Bens de uso comum do povo <strong>podem
 ser desafetados</strong>: são inalienáveis apenas "enquanto conservarem
-a sua qualificação, na forma que a lei determinar" (CC,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art100" data-k="cf:100" data-u="">art.
-100</a>). Por <strong>lei</strong> (ou ato administrativo autorizado por
-lei), a praça pode perder a destinação de uso comum e passar a uso
-especial, para receber o prédio da PRU; aqui nem há alienação, apenas
-mudança de afetação. A inalienabilidade é relativa, e a afetação pode
-mudar.</p>
+a sua qualificação, na forma que a lei determinar" (CC, art. 100). Por
+<strong>lei</strong> (ou ato administrativo autorizado por lei), a praça
+pode perder a destinação de uso comum e passar a uso especial, para
+receber o prédio da PRU; aqui nem há alienação, apenas mudança de
+afetação. A inalienabilidade é relativa, e a afetação pode mudar.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8e1b3f2-72" target="_blank" rel="noopener">Q563833</a> (2015) – usucapião de bem particular pela União.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -580,11 +588,15 @@ com ânimo de dono pelo prazo legal). É uma das formas de aquisição de
 bens pelo Estado. Se a ocupação fosse ilegítima, o particular poderia,
 alternativamente, pleitear indenização por desapropriação indireta (<a
 href="administrativo-m09.html">M9</a>).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/82724b36-e7" target="_blank" rel="noopener">Q2134188</a> (2023) – terra devoluta: sem destinação pública.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -625,7 +637,9 @@ particulares.</p>
 <p><strong>Errada.</strong> Como bem público, a terra devoluta é
 <strong>imprescritível</strong>
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art191" data-k="cf:191" data-u="parágrafo único">art.
-191, parágrafo único</a>, e Súm. 340 do STF).</p>
+191, parágrafo único</a>, e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula340/false" target="_blank" rel="noopener" data-j="Súm 340">Súm.
+340</a> do STF).</p>
 <div class="enunciado">
 
 <p><strong>E</strong> não possui qualquer destinação pública.</p>
@@ -640,11 +654,15 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/56887d04-3f" target="_blank" rel="noopener">Q32858</a> (2009) – terras devolutas não são de uso comum do povo.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -674,11 +692,15 @@ são bens de uso comum do povo, e sim bens <strong>dominicais</strong>
 (sem destinação pública). O item pegou o candidato que lê a parte
 constitucional, reconhece o texto e não volta à classificação. A questão
 de 2023 cobrou o mesmo ponto em múltipla escolha.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/3f0d26b6-3e" target="_blank" rel="noopener">Q277697</a> (2004) – regime de monopolização dos recursos minerais.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -707,11 +729,15 @@ aproveitamento depende de execução direta ou indireta do Governo Federal
 Energia ou ANM), autorização de pesquisa, licenciamento (minerais de
 emprego imediato na construção civil, pelo proprietário do solo ou com
 sua autorização) e permissão de lavra garimpeira.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8fe3dc8-72" target="_blank" rel="noopener">Q563838</a> (2015) – autorização de uso para festa de rua.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -737,6 +763,8 @@ discricionário e precário. A permissão de uso pressupõe interesse
 público concorrente e uso mais duradouro (uma banca de revistas, um
 quiosque). O exemplo da festa de rua é o exemplo de manual de
 autorização de uso.</p>
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -744,7 +772,7 @@ autorização de uso.</p>
 concessões, permissões e PPP</a></p>
 <p>Próximo: <a href="administrativo-m09.html">M9 – Intervenção do Estado
 na
-propriedade</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+propriedade</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

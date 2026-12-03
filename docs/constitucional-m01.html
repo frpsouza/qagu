@@ -64,7 +64,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -80,7 +86,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a
 href="#m1--teoria-da-constituição-hermenêutica-normas-constitucionais-adct"
@@ -207,6 +213,8 @@ assim:</p>
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/60fce68d-3e" target="_blank" rel="noopener">Q277704</a></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
 
+<!--lei:cf-->
+
 <div class="enunciado">
 
 <p>Com a promulgação da Constituição de 16 de julho de 1934, inaugurou o
@@ -245,6 +253,8 @@ veio com a EC 16/1965.</p>
 conceito e classificação</h2><nav class="passo"><a class="prox" href="#3-constitucionalismo-transnacional-transconstitucionalismo-neoconstitucionalismo-e-críticas" title="3. Constitucionalismo; transnacional; transconstitucionalismo; neoconstitucionalismo e críticas">3. Constitucionalismo; transnacional; transconstitucionalismo; neoconstitucionalismo e críticas →</a></nav>
 <p><strong>Resumo.</strong> Os quatro conceitos clássicos de
 Constituição, cada um ligado a um autor:</p>
+<!--lei:fim-->
+
 </div>
 
 <p><strong>2. Conceito e classificação</strong></p>
@@ -253,6 +263,8 @@ Constituição, cada um ligado a um autor:</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/9bb95548-dc" target="_blank" rel="noopener">Q248558</a></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -349,6 +361,8 @@ controles metodológicos.</p>
 se funda na adesão aos princípios do <strong>Estado democrático de
 direito</strong> e dos direitos fundamentais, não na etnia ou na nação.
 Liga-se ao item 33.</p>
+<!--lei:fim-->
+
 </div>
 
 <p><strong>3. Constitucionalismo</strong></p>
@@ -358,6 +372,8 @@ Liga-se ao item 33.</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e93154f4-72" target="_blank" rel="noopener">Q563847</a></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -379,10 +395,14 @@ href="provas/agu-2015-advogado-gabarito.html">gabarito definitivo</a>,
 a Constituição deixa de ser documento político dependente do legislador
 e passa a ser norma jurídica aplicável diretamente pelo juiz (Hesse,
 força normativa).</p>
+<!--lei:fim-->
+
 </div>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/82473179-e7" target="_blank" rel="noopener">Q2134175</a></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -575,6 +595,8 @@ prioridade à mediação legislativa e aplicando a eficácia direta só
 quando a lei falta. Argumento de prova oral: no modelo alemão o juiz
 cível não "aplica a Constituição" no lugar do Código Civil; interpreta o
 Código à luz dela. No Brasil o STF pulou essa etapa.</p>
+<!--lei:fim-->
+
 </div>
 
 <p><strong>4. Normas constitucionais</strong></p>
@@ -583,6 +605,8 @@ Código à luz dela. No Brasil o STF pulou essa etapa.</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/9ac78286-dc" target="_blank" rel="noopener">Q248557</a></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -682,6 +706,8 @@ República" está errado, porque é princípio das relações internacionais
 3º</a> fala em <strong>erradicar</strong> a pobreza e a marginalização,
 mas só em <strong>reduzir</strong> as desigualdades sociais e
 regionais.</p>
+<!--lei:fim-->
+
 </div>
 
 <p><strong>5. Preâmbulo, programáticas, princípios</strong></p>
@@ -690,6 +716,8 @@ regionais.</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/63dce4ff-3e" target="_blank" rel="noopener">Q277705</a></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -762,6 +790,8 @@ sujeitam: o STF não controla normas do poder originário
 <p><strong>Autores e obras:</strong> José Afonso da Silva, <em>Curso de
 direito constitucional positivo</em>; Raul Machado Horta, <em>Direito
 constitucional</em> (Del Rey), sobre a natureza do ADCT.</p>
+<!--lei:fim-->
+
 </div>
 
 <p><strong>6. ADCT</strong></p>
@@ -772,6 +802,8 @@ constitucional</em> (Del Rey), sobre a natureza do ADCT.</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/66d92b01-3e" target="_blank" rel="noopener">Q277706</a></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -806,10 +838,14 @@ href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
 Constituição, tem a mesma hierarquia e só se altera por emenda.</p>
 <p>A transitoriedade diz respeito à duração dos efeitos, não à natureza
 da norma.</p>
+<!--lei:fim-->
+
 </div>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/9f68a420-dc" target="_blank" rel="noopener">Q248562</a></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -836,10 +872,14 @@ href="provas/agu-2012-advogado-gabarito.html">gabarito definitivo</a>,
 porque não há normas constitucionais originárias inconstitucionais
 (<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur116053/false" target="_blank" rel="noopener" data-j="ADI 815">ADI
 815</a>; tese de Otto Bachof rejeitada, ver M2).</p>
+<!--lei:fim-->
+
 </div>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a5defc24-dc" target="_blank" rel="noopener">Q248569</a></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -879,6 +919,8 @@ e <strong>princípios</strong> de interpretação.</p>
 o que a
 <a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8237b1e8-e7" target="_blank" rel="noopener">Q2134170</a>
 exige):</p>
+<!--lei:fim-->
+
 </div>
 
 <p><strong>7. Hermenêutica</strong></p>
@@ -890,6 +932,8 @@ exige):</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8237b1e8-e7" target="_blank" rel="noopener">Q2134170</a></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -998,10 +1042,14 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <p><strong>Como estudar:</strong> decore as palavras que denunciam cada
 método, listadas acima. O Cebraspe tende a cobrar o método a partir de
 uma citação doutrinária sem nomear o autor.</p>
+<!--lei:fim-->
+
 </div>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/9c9f0652-dc" target="_blank" rel="noopener">Q248559</a></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1028,10 +1076,14 @@ valores, interpretação elástica e flexível) é do método
 <em>topoi</em>.</p>
 <p>É a mesma confusão que a banca explorou em 2023: aprenda a separar os
 dois.</p>
+<!--lei:fim-->
+
 </div>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/69d70ce4-3e" target="_blank" rel="noopener">Q277707</a></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1069,10 +1121,14 @@ a <strong>repartição de funções</strong> constitucionalmente
 estabelecida (Canotilho; Hesse).</p>
 <p>A banca troca as definições entre si. Treine com pares: unidade ↔︎
 conformidade funcional; concordância prática ↔︎ efeito integrador.</p>
+<!--lei:fim-->
+
 </div>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e937ae04-72" target="_blank" rel="noopener">Q563848</a></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1128,6 +1184,8 @@ condicionada). <strong>Proporcionalidade</strong> em três etapas:
 adequação, necessidade e proporcionalidade em sentido estrito (lei da
 ponderação: quanto maior a restrição de um princípio, maior deve ser a
 importância da satisfação do outro).</p>
+<!--lei:fim-->
+
 </div>
 
 <p><strong>8. Princípios e regras; ponderação</strong></p>
@@ -1136,6 +1194,8 @@ importância da satisfação do outro).</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e937ae04-72" target="_blank" rel="noopener">Q563848</a></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1191,6 +1251,8 @@ condicionada). <strong>Proporcionalidade</strong> em três etapas:
 adequação, necessidade e proporcionalidade em sentido estrito (lei da
 ponderação: quanto maior a restrição de um princípio, maior deve ser a
 importância da satisfação do outro).</p>
+<!--lei:fim-->
+
 </div>
 
 <p><strong>33. Estado Democrático de Direito</strong></p>
@@ -1200,6 +1262,8 @@ alternativa C).</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/82473179-e7" target="_blank" rel="noopener">Q2134175</a></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1392,6 +1456,8 @@ prioridade à mediação legislativa e aplicando a eficácia direta só
 quando a lei falta. Argumento de prova oral: no modelo alemão o juiz
 cível não "aplica a Constituição" no lugar do Código Civil; interpreta o
 Código à luz dela. No Brasil o STF pulou essa etapa.</p>
+<!--lei:fim-->
+
 </div>
 
 <p><strong>Gabaritos.</strong> Todos conferidos no <strong>gabarito
@@ -3124,7 +3190,9 @@ instituto.</p>
 
 <p><strong>Errada.</strong> Nas imunidades tributárias o STF adota com
 frequência a <strong>interpretação teleológica</strong>, como ao
-estender a imunidade dos livros aos livros eletrônicos (Tema 593).</p>
+estender a imunidade dos livros aos livros eletrônicos
+(<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=593" target="_blank" rel="noopener" data-j="Tema 593">Tema
+593</a>).</p>
 <div class="enunciado">
 
 <p><strong>E</strong> A manutenção de decisões das instâncias ordinárias
@@ -3135,8 +3203,9 @@ princípio da máxima efetividade da norma constitucional.</p>
 <p><strong>Errada.</strong> O STF entende que manter decisões
 divergentes da interpretação constitucional por ele fixada
 <strong>enfraquece a força normativa</strong> da Constituição e afronta
-a máxima efetividade, razão pela qual afasta a Súmula 343 em matéria
-constitucional.</p>
+a máxima efetividade, razão pela qual afasta a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula343/false" target="_blank" rel="noopener" data-j="Súm 343">Súmula
+343</a> em matéria constitucional.</p>
 <div class="gabarito">
 
 <p>Gabarito: B (<a
@@ -3841,7 +3910,7 @@ href="provas/tce-pr-2024-auditor-juridica-prova.html">caderno</a>).</p>
 
 <hr />
 <p>Próximo: <a href="constitucional-m02.html">M2 – Poder constituinte e
-reforma</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+reforma</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

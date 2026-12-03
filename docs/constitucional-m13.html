@@ -64,7 +64,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -80,7 +86,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a
 href="#m13--tributação-ordem-econômica-e-financeira-meio-ambiente-e-indígenas"
@@ -173,10 +179,12 @@ consumidor</strong> e a <strong>função social da propriedade</strong>
 econômico</strong> que vise à dominação dos mercados, à eliminação da
 concorrência e ao aumento arbitrário dos lucros. Por isso a lei que
 regule a política de preços quando o poder econômico atua de forma
-abusiva <strong>não ofende</strong> a livre iniciativa (STF, ADI 319,
-sobre o tabelamento de mensalidades escolares). Para a prova, fixar:
-intervenção é possível, mas deve ser <strong>proporcional</strong> e
-voltada a corrigir distorções, não a anular a liberdade.</p>
+abusiva <strong>não ofende</strong> a livre iniciativa (STF,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur108883/false" target="_blank" rel="noopener" data-j="ADI 319">ADI
+319</a>, sobre o tabelamento de mensalidades escolares). Para a prova,
+fixar: intervenção é possível, mas deve ser
+<strong>proporcional</strong> e voltada a corrigir distorções, não a
+anular a liberdade.</p>
 <p><strong>Exploração direta de atividade econômica pelo
 Estado</strong></p>
 <p>CF,
@@ -1292,7 +1300,9 @@ href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
 165</a>, <em>caput</em>), de iniciativa do Executivo e votada pelo
 Congresso. A doutrina clássica o via como lei apenas em sentido formal,
 de efeitos concretos, mas não como ato administrativo. O STF, a partir
-da ADI 4.048, admite inclusive o controle concentrado de leis
+da
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur2718/false" target="_blank" rel="noopener" data-j="ADI 4048">ADI
+4.048</a>, admite inclusive o controle concentrado de leis
 orçamentárias, reconhecendo seu caráter de lei.</p>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/97b95ffa-3f" target="_blank" rel="noopener">Q32895</a></strong>
 (2009, item 58, Certo/Errado)</p>
@@ -1394,6 +1404,8 @@ tópicos acima):</p>
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/82509794-e7" target="_blank" rel="noopener">Q2134178</a> (2023, questão 12) – disposições constitucionais da ordem econômica. <strong>Gabarito: D</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
 
+<!--lei:cf-->
+
 <div class="enunciado">
 
 <p>De acordo com as disposições constitucionais a respeito da ordem
@@ -1481,11 +1493,15 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a5892c13-3e" target="_blank" rel="noopener">Q277726</a> (2004) – contribuição ao PASEP e imunidade recíproca.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1521,11 +1537,15 @@ qualquer tributo: a imunidade do
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art150" data-k="cf:150" data-u="VI, a">art.
 150, VI, "a"</a>, só cobre impostos, e a CF não prevê imunidade de
 contribuições para os entes federados.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a847c0dd-3e" target="_blank" rel="noopener">Q277727</a> (2004) – mineração: EIA e dever de recuperar.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1558,11 +1578,15 @@ degradado</strong>, de acordo com a <strong>solução técnica exigida pelo
 recuperar é <strong>específica da mineração</strong> e vale por força da
 própria Constituição, e não depende de a lei ou do licenciamento a
 repetirem.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/abc2e4ff-3e" target="_blank" rel="noopener">Q277728</a> (2004) – garimpo em terra indígena.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1600,11 +1624,15 @@ o § 7º do
 reserva interrompe a lavra da cooperativa, que não tem prioridade nem
 direito à continuidade. O item acerta a necessidade de autorização do
 Congresso, e erra ao dar prioridade à cooperativa.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/d58281be-3e" target="_blank" rel="noopener">Q277742</a> (2004) – planejamento determinante para o setor público.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1634,11 +1662,15 @@ públicos devem agir de acordo com ele. Já para o setor privado o plano é
 só um guia, que se faz valer por incentivos, e não por imposição. A
 troca de "determinante" por "indicativo" (ou o inverso) é o jeito mais
 comum de montar o item errado.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/d860800c-3e" target="_blank" rel="noopener">Q277743</a> (2004) – cooperativas garimpeiras.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1674,11 +1706,15 @@ terras indígenas</strong>
 231, § 7º</a>), ponto de que o item seguinte,
 <a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/abc2e4ff-3e" target="_blank" rel="noopener">Q277728</a>,
 trata.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/dc0a3586-3e" target="_blank" rel="noopener">Q277744</a> (2004) – pesquisa e lavra mineral pelo proprietário do solo.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1711,11 +1747,15 @@ solo</strong>, e ao proprietário do solo a Constituição garante apenas
 <strong>participação nos resultados da lavra</strong>
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art176" data-k="cf:176" data-u="">art.
 176</a>, <em>caput</em> e § 2º).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/df0862fa-3e" target="_blank" rel="noopener">Q277745</a> (2004) – potencial hidráulico de capacidade reduzida (art. 176, § 4º).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1746,11 +1786,15 @@ União. O item descreve o riacho de pequeno volume e a usina de pequeno
 porte, justamente o caso do § 4º: o proprietário pode aproveitar sem
 autorização. A regra geral (autorização) e a exceção (pequeno porte)
 devem ser memorizadas juntas.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e5031c31-3e" target="_blank" rel="noopener">Q277747</a> (2004) – títulos da dívida agrária.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1783,11 +1827,15 @@ de recursos para o programa de reforma agrária
 184, § 4º</a>), e portanto a emissão <strong>tem limite</strong>, ao
 contrário do que diz o item. As benfeitorias úteis e necessárias são
 indenizadas em dinheiro.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/0de9e9d0-3e" target="_blank" rel="noopener">Q277760</a> (2004) – CIDE sobre minerais e energia.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1820,11 +1868,15 @@ setor econômico e de <strong>destinação vinculada</strong> ao fim que a
 justifica. Quem confunde as espécies tributárias erra o item: a
 restrição aos minerais e à energia elétrica é de imposto, não de
 contribuição.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/17db626c-3e" target="_blank" rel="noopener">Q277763</a> (2004) – ITR e municípios.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1854,11 +1906,15 @@ só <strong>fiscaliza e cobra</strong>. Nesse caso, o município fica com
 158, II</a>), em lugar dos 50% que recebe quando a União cobra. O item
 acerta ao dizer que a lei faculta ao município a cobrança, mas não ao
 município instituir o imposto.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/af2d019e-dc" target="_blank" rel="noopener">Q248579</a> (2012) – MP em matéria tributária e anterioridade.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1894,11 +1950,15 @@ anual. Matéria reservada a <strong>lei complementar</strong> não pode
 ser tratada por MP
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art62" data-k="cf:62" data-u="§ 1º, III">art.
 62, § 1º, III</a>).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/b01e6552-dc" target="_blank" rel="noopener">Q248580</a> (2012) – controle de preços e livre iniciativa.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1930,15 +1990,21 @@ consumidor</strong> e a <strong>função social da propriedade</strong>
 econômico</strong> que vise à dominação dos mercados, à eliminação da
 concorrência e ao aumento arbitrário dos lucros. Por isso a lei que
 regule a política de preços quando o poder econômico atua de forma
-abusiva <strong>não ofende</strong> a livre iniciativa (STF, ADI 319,
-sobre o tabelamento de mensalidades escolares). Para a prova, fixar:
-intervenção é possível, mas deve ser <strong>proporcional</strong> e
-voltada a corrigir distorções, não a anular a liberdade.</p>
+abusiva <strong>não ofende</strong> a livre iniciativa (STF,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur108883/false" target="_blank" rel="noopener" data-j="ADI 319">ADI
+319</a>, sobre o tabelamento de mensalidades escolares). Para a prova,
+fixar: intervenção é possível, mas deve ser
+<strong>proporcional</strong> e voltada a corrigir distorções, não a
+anular a liberdade.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/b10dc3ce-dc" target="_blank" rel="noopener">Q248581</a> (2012) – patrimônio nacional (art. 225, § 4º) × propriedade privada.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1972,11 +2038,15 @@ sujeita a <strong>restrições</strong>, mas não é transferida ao poder
 público. A pegadinha é confundir patrimônio nacional com bem da União
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art20" data-k="cf:20" data-u="">art.
 20</a>).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/b7e053af-dc" target="_blank" rel="noopener">Q248588</a> (2012) – crime de responsabilidade do presidente de tribunal que frustra precatório.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2005,11 +2075,15 @@ penal-política (crime de responsabilidade) e a administrativa, perante o
 CNJ. O dispositivo foi incluído pela EC 62/2009 (e mantido pelas emendas
 posteriores). Quem cobra do Cebraspe são as expressões "comissivo ou
 omissivo" e "tentar frustrar", que ampliam a conduta punível.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/b22cba58-3f" target="_blank" rel="noopener">Q32907</a> (2009) – planejamento: determinante (setor público) × indicativo (setor privado).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2038,11 +2112,15 @@ livre iniciativa
 170</a>). As funções do Estado como agente normativo e regulador
 (fiscalização, incentivo e planejamento) estão corretas no item, e a
 falha está só na parte final.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/538e3317-3e" target="_blank" rel="noopener">Q277861</a> (2004) – PIS/PASEP (art. 239) (comentada no M7, bloco "PIS/Pasep").</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2075,11 +2153,15 @@ formar patrimônio individual de forma plena, com a CF/88, e passou a
 <strong>financiar</strong> o seguro-desemprego e o abono. A pegadinha
 usual é mudar o teto (dois salários mínimos), o valor do abono ou o
 destino da arrecadação.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/aea2110c-3e" target="_blank" rel="noopener">Q277729</a> (2004, item 51) – orçamento público. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2107,11 +2189,15 @@ duração continuada</strong>
 165, § 1º</a>). Não se limita, portanto, às despesas de capital: alcança
 as despesas correntes que delas decorrem (a manutenção do investimento)
 e os programas continuados.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/b16ffee9-3e" target="_blank" rel="noopener">Q277730</a> (2004, item 52) – orçamento público. <strong>Gabarito: Errado</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2145,11 +2231,15 @@ e
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art127" data-k="cf:127" data-u="">127</a>,
 § 3º), mas elas são encaminhadas ao Executivo, que as consolida no
 projeto.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/b42ee1cb-3e" target="_blank" rel="noopener">Q277731</a> (2004, item 53) – orçamento público. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2178,11 +2268,15 @@ crédito, entre outras). A vedação não alcança as <strong>taxas</strong>,
 cuja receita pode ser vinculada à despesa com o serviço ou com o poder
 de polícia que as justifica. Também as contribuições têm receita
 vinculada por natureza.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/b73c512e-3e" target="_blank" rel="noopener">Q277732</a> (2004, item 54) – orçamento público. <strong>Gabarito: Errado</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2209,11 +2303,15 @@ elaboração do orçamento, mas não é <strong>condição</strong> para que a
 lei tributária seja alterada. A alteração depende de lei própria,
 sujeita às limitações do poder de tributar (legalidade, anterioridade),
 e não de autorização prévia da LDO.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/ba880d22-3e" target="_blank" rel="noopener">Q277733</a> (2004, item 55) – orçamento público. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2242,11 +2340,15 @@ capital</strong> ingressos como as <strong>operações de crédito</strong>
 e a alienação de bens, que não se ajustam ao conceito estrito porque
 geram obrigação de devolver ou apenas trocam um ativo por outro. O item
 descreve essa diferença entre a lei e a doutrina.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bd86a4ed-3e" target="_blank" rel="noopener">Q277734</a> (2004, item 56) – orçamento público. <strong>Gabarito: Errado</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2278,11 +2380,15 @@ dois exercícios. Ela não é proibida: sua criação exige
 <strong>demonstração da origem dos recursos</strong>, com compensação
 pelo aumento permanente de receita ou pela redução permanente de despesa
 (§§ 1º e 2º).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/c0c1f18a-3e" target="_blank" rel="noopener">Q277735</a> (2004, item 57) – orçamento público. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2315,11 +2421,15 @@ orçamentários ou adicionais
 liquidação
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62" data-k="l4320:62" data-u="">art.
 62</a>).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8fa3c29c-3f" target="_blank" rel="noopener">Q32890</a> (2009, item 53) – orçamento público. <strong>Gabarito: Errado</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2346,11 +2456,15 @@ a despesa se <strong>fixa</strong> (é limite). O item inverte os verbos.
 As exceções ao princípio são a autorização para abrir créditos
 suplementares e para contratar operações de crédito, ainda que por
 antecipação de receita.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/922b2ed8-3f" target="_blank" rel="noopener">Q32891</a> (2009, item 54) – orçamento público. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2376,11 +2490,15 @@ de crédito, ainda que por antecipação de receita</strong>
 165, § 8º</a>). Rigorosamente, a LOA contém a
 <strong>autorização</strong> para contratar, e não a contratação em si,
 mas a banca aceitou a redação.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/94d046f0-3f" target="_blank" rel="noopener">Q32894</a> (2009, item 57) – orçamento público. <strong>Gabarito: Errado</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2402,13 +2520,19 @@ href="provas/agu-2009-advogado-gabarito.html">gabarito definitivo</a>,
 165</a>, <em>caput</em>), de iniciativa do Executivo e votada pelo
 Congresso. A doutrina clássica o via como lei apenas em sentido formal,
 de efeitos concretos, mas não como ato administrativo. O STF, a partir
-da ADI 4.048, admite inclusive o controle concentrado de leis
+da
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur2718/false" target="_blank" rel="noopener" data-j="ADI 4048">ADI
+4.048</a>, admite inclusive o controle concentrado de leis
 orçamentárias, reconhecendo seu caráter de lei.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/97b95ffa-3f" target="_blank" rel="noopener">Q32895</a> (2009, item 58) – orçamento público. <strong>Gabarito: Errado</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2435,11 +2559,15 @@ e
 e pelo sistema de controle interno de cada Poder. O Judiciário só atua
 quando provocado, no controle de legalidade, e não é o órgão ordinário
 do controle externo.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/99527360-3f" target="_blank" rel="noopener">Q32896</a> (2009, item 59) – orçamento público. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2468,12 +2596,14 @@ transferências no âmbito das atividades de ciência, tecnologia e
 inovação, que podem ser feitas por ato do Executivo
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art167" data-k="cf:167" data-u="§ 5º">art.
 167, § 5º</a>, incluído pela EC 85/2015).</p>
+<!--lei:fim-->
+
 </div>
 
 <hr />
 <p>Anterior: <a href="constitucional-m12.html">M12 – Administração
 pública e servidores na
-Constituição</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+Constituição</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

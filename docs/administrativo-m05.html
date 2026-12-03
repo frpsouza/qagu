@@ -63,7 +63,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -79,7 +85,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#m5--poderes-administrativos-polícia-e-poder-regulamentar"
 id="toc-m5--poderes-administrativos-polícia-e-poder-regulamentar">M5 –
@@ -105,9 +111,8 @@ regulamentos de execução e autônomos; poder normativo não legislativo e
 legalidade; regulamentação e regulação;
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art84" data-k="cf:84" data-u="">art.
 84</a> da CF e limites do poder regulamentar).</p>
-<p><strong>Legislação:</strong> CTN,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art78" data-k="cf:78" data-u="">art.
-78</a> (conceito legal de poder de polícia); Lei 9.873/1999; CF,
+<p><strong>Legislação:</strong> CTN, art. 78 (conceito legal de poder de
+polícia); Lei 9.873/1999; CF,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art84" data-k="cf:84" data-u="IV">art.
 84, IV</a> e VI, e parágrafo único;
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art49" data-k="cf:49" data-u="V">art.
@@ -127,15 +132,13 @@ a gradação tem margem); <strong>regulamentar ou normativo</strong>;
 em excesso de poder (vício de competência) e desvio de poder ou de
 finalidade.</p>
 <p><strong>Poder de polícia</strong></p>
-<p>CTN,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art78" data-k="cf:78" data-u="">art.
-78</a>: atividade da Administração que, limitando ou disciplinando
-direito, interesse ou liberdade, regula a prática de ato ou abstenção de
-fato em razão de interesse público concernente à segurança, higiene,
-ordem, costumes, mercado, exercício de atividades dependentes de
-concessão ou autorização, tranquilidade pública ou respeito à
-propriedade e aos direitos individuais ou coletivos. É fato gerador de
-<strong>taxa</strong>
+<p>CTN, art. 78: atividade da Administração que, limitando ou
+disciplinando direito, interesse ou liberdade, regula a prática de ato
+ou abstenção de fato em razão de interesse público concernente à
+segurança, higiene, ordem, costumes, mercado, exercício de atividades
+dependentes de concessão ou autorização, tranquilidade pública ou
+respeito à propriedade e aos direitos individuais ou coletivos. É fato
+gerador de <strong>taxa</strong>
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art145" data-k="cf:145" data-u="II">art.
 145, II</a>, da CF).</p>
 <ul>
@@ -154,8 +157,11 @@ Delegação a particulares e a estatais: o STF admitiu a delegação a
 indireta</strong>, de capital majoritariamente público, que prestem
 exclusivamente serviço público próprio do Estado em regime não
 concorrencial, inclusive da fase de <strong>sanção</strong>
-(<strong>Tema 532</strong>, RE 633.782, 2020: BHTrans). A
-<strong>ordem</strong> (legislação) continua indelegável.</li>
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=532" target="_blank" rel="noopener" data-j="Tema 532">Tema
+532</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur437046/false" target="_blank" rel="noopener" data-j="RE 633782">RE
+633.782</a>, 2020: BHTrans). A <strong>ordem</strong> (legislação)
+continua indelegável.</li>
 <li><strong>Atributos</strong>: discricionariedade (em regra),
 <strong>autoexecutoriedade</strong> e
 <strong>coercibilidade</strong>.</li>
@@ -198,8 +204,8 @@ o Decreto 20.910/1932 por analogia: Súm. 467 do STJ); há prescrição
 <strong>intercorrente</strong> de 3 anos (§ 1º); a execução do crédito
 constituído prescreve em 5 anos (art. 1º-A). Ela não se aplica a
 infrações funcionais nem a processos tributários
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
-5º</a>).</p>
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9873.htm#art5" data-k="l9873:5" data-u="">Lei
+9.873/1999, art. 5º</a>).</p>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8b06cd81-dc" target="_blank" rel="noopener">Q248540</a></strong>
 (2012, item 9, Certo/Errado)</p>
 <div class="enunciado">
@@ -268,8 +274,10 @@ ministeriais) são regulamentação de <strong>segundo grau</strong>.</li>
 grau hierárquico de certa matéria, permitindo que seja tratada por ato
 infralegal (técnica usada nas agências reguladoras, a partir de
 <em>standards</em> legais). O poder normativo das agências é
-<strong>técnico</strong> e limitado pela lei (ADI 4.874: a ANVISA pode
-editar normas técnicas, inclusive restritivas, nos limites da lei). O
+<strong>técnico</strong> e limitado pela lei
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur397310/false" target="_blank" rel="noopener" data-j="ADI 4874">ADI
+4.874</a>: a ANVISA pode editar normas técnicas, inclusive restritivas,
+nos limites da lei). O
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art25" data-k="adct:25" data-u="">art.
 25</a> do ADCT revogou as delegações de competência normativa do
 Congresso ao Executivo anteriores a 1988.</li>
@@ -342,12 +350,16 @@ uma <strong>lei</strong> que rebaixe o grau da matéria, e não se aplica
 a matérias sob reserva legal. O princípio da eficiência não é fonte de
 competência normativa autônoma.</p>
 <p><strong>Súmulas e teses:</strong></p>
-<p><strong>Tema 532</strong> (RE 633.782, 2020): delegação do poder de
-polícia, inclusive sanção, a estatal de capital majoritariamente público
-que preste serviço público em regime não concorrencial. <strong>Súm. 467
-do STJ</strong> (prescrição da execução de multa ambiental em 5 anos,
-contados do término do processo). <strong>ADI 4.874</strong> (poder
-normativo técnico da ANVISA).
+<p><strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=532" target="_blank" rel="noopener" data-j="Tema 532">Tema
+532</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur437046/false" target="_blank" rel="noopener" data-j="RE 633782">RE
+633.782</a>, 2020): delegação do poder de polícia, inclusive sanção, a
+estatal de capital majoritariamente público que preste serviço público
+em regime não concorrencial. <strong>Súm. 467 do STJ</strong>
+(prescrição da execução de multa ambiental em 5 anos, contados do
+término do processo).
+<strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur397310/false" target="_blank" rel="noopener" data-j="ADI 4874">ADI
+4.874</a></strong> (poder normativo técnico da ANVISA).
 <strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula787/false" target="_blank" rel="noopener" data-j="SV 37">SV
 37</a></strong> (o Judiciário não aumenta vencimentos com base na
 isonomia; a mesma lógica veda ao Executivo criar vantagem sem lei).</p>
@@ -356,6 +368,8 @@ tópicos acima):</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8b06cd81-dc" target="_blank" rel="noopener">Q248540</a> (2012) – cassação de licença e autorização: polícia administrativa, e não judiciária.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -382,11 +396,15 @@ administrativa</strong>, da própria autoridade que concedeu o
 consentimento. A polícia judiciária atua na apuração de infrações penais
 e não tem competência para extinguir atos de consentimento
 administrativo. O item explora a confusão entre as duas polícias.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8ba3bee-72" target="_blank" rel="noopener">Q563827</a> (2015) – portarias como regulamentação de segundo grau.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -416,11 +434,15 @@ Cebraspe considerou <strong>Certo</strong> que a portaria pode ser
 sustada pelo Congresso se exorbitar do poder regulamentar
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art49" data-k="cf:49" data-u="V">art.
 49, V</a>).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8bf3be1-72" target="_blank" rel="noopener">Q563828</a> (2015) – gratificação por portaria e deslegalização.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -451,6 +473,8 @@ criar vantagem pecuniária. A <strong>deslegalização</strong> pressupõe
 uma <strong>lei</strong> que rebaixe o grau da matéria, e não se aplica
 a matérias sob reserva legal. O princípio da eficiência não é fonte de
 competência normativa autônoma.</p>
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -458,7 +482,7 @@ competência normativa autônoma.</p>
 administrativos</a></p>
 <p>Próximo: <a href="administrativo-m06.html">M6 – Licitações, contratos
 e
-convênios</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+convênios</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

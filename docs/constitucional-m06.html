@@ -63,7 +63,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -79,7 +85,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#m6--remédios-constitucionais-e-tutela-coletiva"
 id="toc-m6--remédios-constitucionais-e-tutela-coletiva">M6 – Remédios
@@ -185,19 +191,22 @@ impetrar mandado de segurança coletivo quando a pretensão interessar
 apenas a uma parte da respectiva categoria.</p>
 </div>
 
-<p><strong>Errada.</strong> Súmula 630 do STF: a entidade de classe tem
-legitimidade para o mandado de segurança coletivo <strong>ainda quando a
-pretensão interesse apenas a uma parte</strong> da categoria.</p>
+<p><strong>Errada.</strong>
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula630/false" target="_blank" rel="noopener" data-j="Súm 630">Súmula
+630</a> do STF: a entidade de classe tem legitimidade para o mandado de
+segurança coletivo <strong>ainda quando a pretensão interesse apenas a
+uma parte</strong> da categoria.</p>
 <div class="enunciado">
 
 <p><strong>B</strong> É cabível habeas corpus contra a imposição da pena
 de exclusão de militar ou de perda de patente ou de função pública.</p>
 </div>
 
-<p><strong>Errada.</strong> Súmula 694 do STF: <strong>não cabe</strong>
-habeas corpus contra a imposição da pena de exclusão de militar ou de
-perda de patente ou de função pública. Não há ameaça à liberdade de
-locomoção.</p>
+<p><strong>Errada.</strong>
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula694/false" target="_blank" rel="noopener" data-j="Súm 694">Súmula
+694</a> do STF: <strong>não cabe</strong> habeas corpus contra a
+imposição da pena de exclusão de militar ou de perda de patente ou de
+função pública. Não há ameaça à liberdade de locomoção.</p>
 <div class="enunciado">
 
 <p><strong>C</strong> É inconstitucional lei que fixe prazo decadencial
@@ -205,9 +214,10 @@ para impetração de mandado de segurança, por restringir excessivamente o
 emprego do remédio constitucional.</p>
 </div>
 
-<p><strong>Errada.</strong> Súmula 632 do STF: é
-<strong>constitucional</strong> lei que fixa prazo de decadência para a
-impetração de mandado de segurança (hoje, 120 dias,
+<p><strong>Errada.</strong>
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula632/false" target="_blank" rel="noopener" data-j="Súm 632">Súmula
+632</a> do STF: é <strong>constitucional</strong> lei que fixa prazo de
+decadência para a impetração de mandado de segurança (hoje, 120 dias,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm#art23" data-k="l12016:23" data-u="">Lei
 12.016/2009, art. 23</a>).</p>
 <div class="enunciado">
@@ -217,10 +227,12 @@ a pena de multa, ou relativo a processo em curso por infração penal a
 que a pena pecuniária seja a única cominada.</p>
 </div>
 
-<p><strong>Correta.</strong> É a Súmula 693 do STF: não cabe habeas
-corpus contra decisão condenatória a pena de multa, ou relativo a
-processo por infração penal a que a pena pecuniária seja a única
-cominada. Sem risco à liberdade de locomoção, não há HC.</p>
+<p><strong>Correta.</strong> É a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula693/false" target="_blank" rel="noopener" data-j="Súm 693">Súmula
+693</a> do STF: não cabe habeas corpus contra decisão condenatória a
+pena de multa, ou relativo a processo por infração penal a que a pena
+pecuniária seja a única cominada. Sem risco à liberdade de locomoção,
+não há HC.</p>
 <div class="enunciado">
 
 <p><strong>E</strong> O habeas data não se presta à obtenção, pelo
@@ -354,8 +366,13 @@ em mora o legislador, sem, contudo, regular a matéria.</p>
 </div>
 
 <p><strong>Errada.</strong> O STF abandonou a teoria não concretista e
-adota a <strong>concretista</strong> (MI 670, 708 e 712, sobre a greve
-dos servidores). A
+adota a <strong>concretista</strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur87282/false" target="_blank" rel="noopener" data-j="MI 670">MI
+670</a>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur2477/false" target="_blank" rel="noopener" data-j="MI 708">708</a>
+e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur2462/false" target="_blank" rel="noopener" data-j="MI 712">712</a>,
+sobre a greve dos servidores). A
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13300.htm#art8" data-k="l13300:8" data-u="">Lei
 13.300/2016, art. 8º</a>, prevê que o Judiciário estabeleça as condições
 de exercício do direito, se o impetrado não editar a norma no prazo
@@ -366,9 +383,11 @@ fixado.</p>
 mandato afasta a inelegibilidade reflexa do cônjuge.</p>
 </div>
 
-<p><strong>Errada.</strong> Súmula Vinculante 18: a dissolução da
-sociedade ou do vínculo conjugal no curso do mandato <strong>não
-afasta</strong> a inelegibilidade reflexa do
+<p><strong>Errada.</strong>
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula766/false" target="_blank" rel="noopener" data-j="SV 18">Súmula
+Vinculante 18</a>: a dissolução da sociedade ou do vínculo conjugal no
+curso do mandato <strong>não afasta</strong> a inelegibilidade reflexa
+do
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="§ 7º">art.
 14, § 7º</a>.</p>
 <div class="enunciado">
@@ -472,9 +491,10 @@ competência do <strong>próprio tribunal de justiça</strong>.</p>
 contra decisão judicial transitada em julgado.</p>
 </div>
 
-<p><strong>Errada.</strong> Súmula 268 do STF: não cabe MS contra
-decisão judicial com trânsito em julgado. O instrumento é a ação
-rescisória.</p>
+<p><strong>Errada.</strong>
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula268/false" target="_blank" rel="noopener" data-j="Súm 268">Súmula
+268</a> do STF: não cabe MS contra decisão judicial com trânsito em
+julgado. O instrumento é a ação rescisória.</p>
 <div class="enunciado">
 
 <p><strong>D</strong> Admite-se a impetração de habeas data para
@@ -498,9 +518,11 @@ corpus contra ato de ministro do STF.</p>
 
 <p><strong>Correta.</strong> Não cabe habeas corpus originário no STF
 contra ato de ministro do próprio STF, nem contra decisão colegiada do
-tribunal em habeas corpus (Súmula 606). Contra decisão monocrática a via
-é o agravo interno. O habeas corpus contra ato de tribunal ou de seus
-integrantes só cabe no STF quando o coator é autoridade que o
+tribunal em habeas corpus
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula606/false" target="_blank" rel="noopener" data-j="Súm 606">Súmula
+606</a>). Contra decisão monocrática a via é o agravo interno. O habeas
+corpus contra ato de tribunal ou de seus integrantes só cabe no STF
+quando o coator é autoridade que o
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="I, i">art.
 102, I, "i"</a>, submete a ele, e o ministro do STF não está nesse
 caso.</p>
@@ -753,6 +775,8 @@ tópicos acima):</p>
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/82442d88-e7" target="_blank" rel="noopener">Q2134174</a> (2023, questão 8) – HC e HD conforme o STF. <strong>Gabarito: E</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
 
+<!--lei:cf-->
+
 <div class="enunciado">
 
 <p>No que concerne aos remédios constitucionais, assinale a opção
@@ -790,9 +814,10 @@ competência do <strong>próprio tribunal de justiça</strong>.</p>
 contra decisão judicial transitada em julgado.</p>
 </div>
 
-<p><strong>Errada.</strong> Súmula 268 do STF: não cabe MS contra
-decisão judicial com trânsito em julgado. O instrumento é a ação
-rescisória.</p>
+<p><strong>Errada.</strong>
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula268/false" target="_blank" rel="noopener" data-j="Súm 268">Súmula
+268</a> do STF: não cabe MS contra decisão judicial com trânsito em
+julgado. O instrumento é a ação rescisória.</p>
 <div class="enunciado">
 
 <p><strong>D</strong> Admite-se a impetração de habeas data para
@@ -816,9 +841,11 @@ corpus contra ato de ministro do STF.</p>
 
 <p><strong>Correta.</strong> Não cabe habeas corpus originário no STF
 contra ato de ministro do próprio STF, nem contra decisão colegiada do
-tribunal em habeas corpus (Súmula 606). Contra decisão monocrática a via
-é o agravo interno. O habeas corpus contra ato de tribunal ou de seus
-integrantes só cabe no STF quando o coator é autoridade que o
+tribunal em habeas corpus
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula606/false" target="_blank" rel="noopener" data-j="Súm 606">Súmula
+606</a>). Contra decisão monocrática a via é o agravo interno. O habeas
+corpus contra ato de tribunal ou de seus integrantes só cabe no STF
+quando o coator é autoridade que o
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art102" data-k="cf:102" data-u="I, i">art.
 102, I, "i"</a>, submete a ele, e o ministro do STF não está nesse
 caso.</p>
@@ -829,11 +856,15 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7c16fbf1-3e" target="_blank" rel="noopener">Q277713</a> (2004) – ação popular contra ato jurisdicional.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -862,11 +893,15 @@ patrimônio histórico e cultural
 5º, LXXIII</a>). Note que o item usa a moralidade, que de fato é objeto
 da ação popular, mas o alvo (ato jurisdicional) é o que torna a
 afirmação errada.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/a4f4f9d3-dc" target="_blank" rel="noopener">Q248568</a> (2012) – estado-membro e MS coletivo contra a União.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -900,11 +935,15 @@ cível originária
 individual para defender direito próprio, mas não coletivo em nome da
 população. A pegadinha é achar que o ente federado pode substituir os
 cidadãos.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/30b5eaee-3f" target="_blank" rel="noopener">Q32840</a> (2009) – Lei 4.717: abstenção de contestar e atuação ao lado do autor.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -934,11 +973,15 @@ a União, quem decide e atua é a AGU. A lei dá mais que a faculdade de
 contestar: permite o deslocamento da pessoa jurídica para o polo ativo,
 o que também aparece em prova. A expressão "útil ao interesse público" é
 o parâmetro que a banca cobra.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/f03cad92-3e" target="_blank" rel="noopener">Q277832</a> (2004) – alcance do HC além da liberdade de locomoção.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -971,11 +1014,15 @@ fabricar itens errados, e a regra de ouro é desconfiar delas. Para os
 demais direitos, a via é o mandado de segurança
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="LXIX">art.
 5º, LXIX</a>).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/15a0c48a-0c" target="_blank" rel="noopener">Q2476409</a> (DPE-AC 2024, questão 35) – mandado de segurança. <strong>Gabarito: D</strong></p>
 <p class="qprova">Prova: Cebraspe – DPE/AC – Defensor Público 2024</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -990,19 +1037,22 @@ impetrar mandado de segurança coletivo quando a pretensão interessar
 apenas a uma parte da respectiva categoria.</p>
 </div>
 
-<p><strong>Errada.</strong> Súmula 630 do STF: a entidade de classe tem
-legitimidade para o mandado de segurança coletivo <strong>ainda quando a
-pretensão interesse apenas a uma parte</strong> da categoria.</p>
+<p><strong>Errada.</strong>
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula630/false" target="_blank" rel="noopener" data-j="Súm 630">Súmula
+630</a> do STF: a entidade de classe tem legitimidade para o mandado de
+segurança coletivo <strong>ainda quando a pretensão interesse apenas a
+uma parte</strong> da categoria.</p>
 <div class="enunciado">
 
 <p><strong>B</strong> É cabível habeas corpus contra a imposição da pena
 de exclusão de militar ou de perda de patente ou de função pública.</p>
 </div>
 
-<p><strong>Errada.</strong> Súmula 694 do STF: <strong>não cabe</strong>
-habeas corpus contra a imposição da pena de exclusão de militar ou de
-perda de patente ou de função pública. Não há ameaça à liberdade de
-locomoção.</p>
+<p><strong>Errada.</strong>
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula694/false" target="_blank" rel="noopener" data-j="Súm 694">Súmula
+694</a> do STF: <strong>não cabe</strong> habeas corpus contra a
+imposição da pena de exclusão de militar ou de perda de patente ou de
+função pública. Não há ameaça à liberdade de locomoção.</p>
 <div class="enunciado">
 
 <p><strong>C</strong> É inconstitucional lei que fixe prazo decadencial
@@ -1010,9 +1060,10 @@ para impetração de mandado de segurança, por restringir excessivamente o
 emprego do remédio constitucional.</p>
 </div>
 
-<p><strong>Errada.</strong> Súmula 632 do STF: é
-<strong>constitucional</strong> lei que fixa prazo de decadência para a
-impetração de mandado de segurança (hoje, 120 dias,
+<p><strong>Errada.</strong>
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula632/false" target="_blank" rel="noopener" data-j="Súm 632">Súmula
+632</a> do STF: é <strong>constitucional</strong> lei que fixa prazo de
+decadência para a impetração de mandado de segurança (hoje, 120 dias,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm#art23" data-k="l12016:23" data-u="">Lei
 12.016/2009, art. 23</a>).</p>
 <div class="enunciado">
@@ -1022,10 +1073,12 @@ a pena de multa, ou relativo a processo em curso por infração penal a
 que a pena pecuniária seja a única cominada.</p>
 </div>
 
-<p><strong>Correta.</strong> É a Súmula 693 do STF: não cabe habeas
-corpus contra decisão condenatória a pena de multa, ou relativo a
-processo por infração penal a que a pena pecuniária seja a única
-cominada. Sem risco à liberdade de locomoção, não há HC.</p>
+<p><strong>Correta.</strong> É a
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula693/false" target="_blank" rel="noopener" data-j="Súm 693">Súmula
+693</a> do STF: não cabe habeas corpus contra decisão condenatória a
+pena de multa, ou relativo a processo por infração penal a que a pena
+pecuniária seja a única cominada. Sem risco à liberdade de locomoção,
+não há HC.</p>
 <div class="enunciado">
 
 <p><strong>E</strong> O habeas data não se presta à obtenção, pelo
@@ -1049,11 +1102,15 @@ definitivo</a>, <a
 href="provas/dpe-ac-2024-defensor-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/c3e3ff37-33" target="_blank" rel="noopener">Q2516301</a> (Câmara de Maceió 2024, item 14) – mandado de injunção. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – Câmara de Maceió – Procurador Legislativo (cargo 3) 2024</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1084,11 +1141,15 @@ omissão <strong>parcial</strong> ocorre quando a norma existe, mas é
 insuficiente (parágrafo único). O pressuposto é norma constitucional de
 <strong>eficácia limitada</strong> que dependa de regulamentação para
 ser exercida.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/9c68a2f6-2c" target="_blank" rel="noopener">Q3961804</a> (Câmara de Boa Vista 2025, questão 20) – mandado de injunção. <strong>Gabarito: D</strong></p>
 <p class="qprova">Prova: Cebraspe – Câmara Municipal de Boa Vista – Procurador (edital 2025; Qconcursos: 2026)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1104,8 +1165,13 @@ em mora o legislador, sem, contudo, regular a matéria.</p>
 </div>
 
 <p><strong>Errada.</strong> O STF abandonou a teoria não concretista e
-adota a <strong>concretista</strong> (MI 670, 708 e 712, sobre a greve
-dos servidores). A
+adota a <strong>concretista</strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur87282/false" target="_blank" rel="noopener" data-j="MI 670">MI
+670</a>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur2477/false" target="_blank" rel="noopener" data-j="MI 708">708</a>
+e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur2462/false" target="_blank" rel="noopener" data-j="MI 712">712</a>,
+sobre a greve dos servidores). A
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13300.htm#art8" data-k="l13300:8" data-u="">Lei
 13.300/2016, art. 8º</a>, prevê que o Judiciário estabeleça as condições
 de exercício do direito, se o impetrado não editar a norma no prazo
@@ -1116,9 +1182,11 @@ fixado.</p>
 mandato afasta a inelegibilidade reflexa do cônjuge.</p>
 </div>
 
-<p><strong>Errada.</strong> Súmula Vinculante 18: a dissolução da
-sociedade ou do vínculo conjugal no curso do mandato <strong>não
-afasta</strong> a inelegibilidade reflexa do
+<p><strong>Errada.</strong>
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula766/false" target="_blank" rel="noopener" data-j="SV 18">Súmula
+Vinculante 18</a>: a dissolução da sociedade ou do vínculo conjugal no
+curso do mandato <strong>não afasta</strong> a inelegibilidade reflexa
+do
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art14" data-k="cf:14" data-u="§ 7º">art.
 14, § 7º</a>.</p>
 <div class="enunciado">
@@ -1167,11 +1235,15 @@ definitivo</a>, <a
 href="provas/camara-boa-vista-2025-procurador-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/28fc0992-c6" target="_blank" rel="noopener">Q2367561</a> (FGV, MP-GO 2024, questão 11) – ação civil pública (Ministério Público). <strong>Gabarito: B</strong></p>
 <p class="qprova">Prova: FGV – MP-GO – Promotor de Justiça Substituto (edital 2023; Qconcursos: 2024; caderno tipo 1)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1259,6 +1331,8 @@ definitivo</a>, <a
 href="provas/fgv-mpgo-2024-promotor-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -1266,7 +1340,7 @@ href="provas/fgv-mpgo-2024-promotor-prova.html">caderno</a>).</p>
 fundamentais e direitos individuais</a></p>
 <p>Próximo: <a href="constitucional-m07.html">M7 – Direitos sociais,
 saúde, SUS e princípios do
-trabalho</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+trabalho</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

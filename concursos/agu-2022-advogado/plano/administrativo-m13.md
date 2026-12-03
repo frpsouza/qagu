@@ -14,6 +14,8 @@ Convenções: **CF** = Constituição de 1988; **LIA** = Lei de Improbidade Admi
 
 **Improbidade: natureza e elemento subjetivo**
 
+<!--lei-do-tópico:l8429-->
+
 Lei 8.429/1992, art. 1º, §§ 1º a 4º
 
 > § 1º Consideram-se atos de improbidade administrativa as condutas dolosas tipificadas nos arts. 9º, 10 e 11 desta Lei, ressalvados tipos previstos em leis especiais.
@@ -121,6 +123,8 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gab
 
 **Sanções (art. 12)**
 
+<!--lei-do-tópico:l8429-->
+
 | Espécie | Suspensão dos direitos políticos | Proibição de contratar | Multa civil | Perda da função |
 |---|---|---|---|---|
 | Enriquecimento ilícito (art. 9º) | até 14 anos | até 14 anos | valor do acréscimo | sim |
@@ -150,6 +154,8 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gab
 **Comentário.** Dois erros, então e agora. (1) O **cidadão não tem legitimidade** para a ação de improbidade (ele dispõe da ação popular). Na redação original, a ação cabia ao MP e à pessoa jurídica interessada; a Lei 14.230 deu legitimidade exclusiva ao MP, mas o STF restabeleceu a legitimidade **concorrente da pessoa jurídica interessada** (ADIs 7.042 e 7.043, 2022), que na União é representada pela AGU. (2) As sanções do dano ao erário estão trocadas: no texto original, eram suspensão dos direitos políticos de **5 a 8 anos** e proibição de contratar por **5 anos** (os 8 a 10 anos eram do enriquecimento ilícito). Hoje, são até **12 anos** para ambas (art. 12, II).
 
 **Processo e prescrição**
+
+<!--lei-do-tópico:l8429-->
 
 - **Legitimidade**: MP e pessoa jurídica interessada (ADIs 7.042 e 7.043). Não há foro por prerrogativa de função: a ação corre no primeiro grau.
 - **Prescrição** (art. 23): **8 anos** do fato (ou da cessação da permanência). Interrompe-se pelo ajuizamento e pelas decisões condenatórias, e recomeça **pela metade** (4 anos), o que gera a **prescrição intercorrente** (§§ 4º, 5º e 8º).

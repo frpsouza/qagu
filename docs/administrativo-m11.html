@@ -63,7 +63,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -79,7 +85,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#m11--responsabilidade-civil-do-estado"
 id="toc-m11--responsabilidade-civil-do-estado">M11 – Responsabilidade
@@ -104,10 +110,8 @@ evolução histórica e fundamentos; teorias subjetivas e objetivas), 53
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="§ 6º">art.
 37, § 6º</a>, e
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="LXXV">art.
-5º, LXXV</a>; CC, arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art43" data-k="cf:43" data-u="">43</a>
-e 927, parágrafo único; Decreto 20.910/1932 (prescrição quinquenal); Lei
-9.494/1997, art. 1º-C.</p>
+5º, LXXV</a>; CC, arts. 43 e 927, parágrafo único; Decreto 20.910/1932
+(prescrição quinquenal); Lei 9.494/1997, art. 1º-C.</p>
 <p><strong>Evolução histórica</strong></p>
 <ol type="1">
 <li><strong>Irresponsabilidade</strong> (Estados absolutistas: <em>the
@@ -117,9 +121,7 @@ atos de gestão</strong> (o Estado não responde pelos atos de império,
 praticados com soberania; responde pelos atos de gestão, equiparados aos
 de um particular, mediante prova de culpa do agente) e a da
 <strong>culpa civil</strong> (o Estado responde como um patrão pelos
-atos culposos de seus prepostos; CC/1916,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art15" data-k="cf:15" data-u="">art.
-15</a>).</li>
+atos culposos de seus prepostos; CC/1916, art. 15).</li>
 <li><strong>Teorias publicistas</strong>: <strong>culpa
 administrativa</strong> ou <strong>culpa do serviço</strong> (<em>faute
 du service</em>: o serviço não funcionou, funcionou mal ou atrasou; a
@@ -171,8 +173,11 @@ regresso contra o responsável nos casos de dolo ou culpa.</p>
 <strong>pessoas de direito privado prestadoras de serviço
 público</strong> (concessionárias, permissionárias, estatais
 prestadoras), estas também perante <strong>não usuários</strong>
-(<strong>Tema 130</strong>, RE 591.874). Estatais que exploram atividade
-econômica respondem pelo direito privado.</li>
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=130" target="_blank" rel="noopener" data-j="Tema 130">Tema
+130</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur171551/false" target="_blank" rel="noopener" data-j="RE 591874">RE
+591.874</a>). Estatais que exploram atividade econômica respondem pelo
+direito privado.</li>
 <li><strong>"Nessa qualidade"</strong>: o agente deve agir no exercício
 da função ou a pretexto dela (o policial de folga que usa a arma da
 corporação).</li>
@@ -182,10 +187,9 @@ ou força maior, fato exclusivo de terceiro. A <strong>culpa
 concorrente</strong> da vítima <strong>atenua</strong> a indenização
 (proporcionalidade; CC, art. 945).</li>
 <li><strong>Risco integral</strong> (sem excludentes): dano nuclear
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art21" data-k="cf:21" data-u="XXIII">art.
-21, XXIII</a>, <em>d</em>), dano ambiental (Tema repetitivo 681 do STJ),
-atentados terroristas e atos de guerra contra aeronaves brasileiras
-(Leis 10.309/2001 e 10.744/2003).</li>
+(art. 21, XXIII, <em>d</em>), dano ambiental (Tema repetitivo 681 do
+STJ), atentados terroristas e atos de guerra contra aeronaves
+brasileiras (Leis 10.309/2001 e 10.744/2003).</li>
 <li><strong>Dupla garantia</strong>: a vítima aciona a <strong>pessoa
 jurídica</strong>, e não diretamente o agente, que só responde em
 <strong>regresso</strong>, por dolo ou culpa
@@ -205,11 +209,16 @@ tempo da sentença
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="LXXV">art.
 5º, LXXV</a>). Os tabeliães e registradores: o <strong>Estado responde
 objetivamente</strong>, com regresso contra o titular por dolo ou culpa
-(<strong>Tema 777</strong>, RE 842.846).</li>
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=777" target="_blank" rel="noopener" data-j="Tema 777">Tema
+777</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur408487/false" target="_blank" rel="noopener" data-j="RE 842846">RE
+842.846</a>).</li>
 <li><strong>Prescrição</strong>: <strong>5 anos</strong> contra a
 Fazenda Pública (Decreto 20.910/1932), e não 3 anos do CC (Tema
 repetitivo 553 do STJ). O regresso contra o agente prescreve em 5 anos,
-salvo ato doloso de improbidade (<strong>Tema 897</strong>).</li>
+salvo ato doloso de improbidade
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=897" target="_blank" rel="noopener" data-j="Tema 897">Tema
+897</a></strong>).</li>
 </ul>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e902ddab-72" target="_blank" rel="noopener">Q563839</a></strong>
 (2015, item 20, Certo/Errado)</p>
@@ -255,14 +264,22 @@ deveria ter funcionado e não funcionou).</li>
 específica</strong>, isto é, quando o Estado tinha o dever específico de
 agir para impedir o dano (custódia de presos, alunos em escola pública,
 fiscalização de atividade perigosa). Exemplos: morte de detento
-(<strong>Tema 592</strong>, RE 841.526: o Estado responde, salvo se
-provar que não podia evitar a morte); explosão de fábrica de fogos com
-licença irregular (<strong>Tema 366</strong>, RE 136.861: há
-responsabilidade se houver violação de dever específico de
-fiscalização). Na <strong>omissão genérica</strong> (falta de
+(<strong>Tema 592</strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur352983/false" target="_blank" rel="noopener" data-j="RE 841526">RE
+841.526</a>: o Estado responde, salvo se provar que não podia evitar a
+morte); explosão de fábrica de fogos com licença irregular
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=366" target="_blank" rel="noopener" data-j="Tema 366">Tema
+366</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur429305/false" target="_blank" rel="noopener" data-j="RE 136861">RE
+136.861</a>: há responsabilidade se houver violação de dever específico
+de fiscalização). Na <strong>omissão genérica</strong> (falta de
 policiamento em geral), não há responsabilidade sem nexo causal direto:
 o dano causado por foragido não gera responsabilidade se não houver nexo
-direto com a fuga (<strong>Tema 362</strong>, RE 608.880).</li>
+direto com a fuga
+(<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=362" target="_blank" rel="noopener" data-j="Tema 362">Tema
+362</a></strong>,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur432834/false" target="_blank" rel="noopener" data-j="RE 608880">RE
+608.880</a>).</li>
 <li>O STJ passou a decidir, em vários julgados, que a responsabilidade
 por omissão é subjetiva, mas com culpa presumida ou com a prova da falha
 do serviço; o tema é divergente, o que explica o gabarito da questão
@@ -293,10 +310,12 @@ responsabilidade por omissão é um dos temas mais controvertidos: a
 doutrina clássica e parte dos julgados do STJ exigem culpa (<em>faute du
 service</em>), enquanto o STF e outros julgados do STJ aplicam a
 responsabilidade <strong>objetiva</strong> às omissões
-<strong>específicas</strong> (ver Tema 592 e Tema 366). Diante da
-divergência, a afirmação de que o STJ pacificou a exigência de culpa
-está errada. Para a prova: omissão específica = objetiva; omissão
-genérica = exige demonstrar a falha do serviço e o nexo causal.</p>
+<strong>específicas</strong> (ver Tema 592 e
+<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=366" target="_blank" rel="noopener" data-j="Tema 366">Tema
+366</a>). Diante da divergência, a afirmação de que o STJ pacificou a
+exigência de culpa está errada. Para a prova: omissão específica =
+objetiva; omissão genérica = exige demonstrar a falha do serviço e o
+nexo causal.</p>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/f86c603d-3e" target="_blank" rel="noopener">Q277834</a></strong>
 (2004, item 159, Certo/Errado)</p>
 <div class="enunciado">
@@ -330,25 +349,43 @@ manifestamente ilegal que causasse o dano, por exemplo). A questão
 estava na parte de Direito Civil da prova, mas o tema é de
 responsabilidade estatal.</p>
 <p><strong>Súmulas e teses:</strong></p>
-<p><strong>Tema 130</strong> (RE 591.874): concessionária responde
-objetivamente perante não usuários.
+<p><strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=130" target="_blank" rel="noopener" data-j="Tema 130">Tema
+130</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur171551/false" target="_blank" rel="noopener" data-j="RE 591874">RE
+591.874</a>): concessionária responde objetivamente perante não
+usuários.
 <strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=940" target="_blank" rel="noopener" data-j="Tema 940">Tema
 940</a></strong>
 (<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur416502/false" target="_blank" rel="noopener" data-j="RE 1027633">RE
-1.027.633</a>): dupla garantia. <strong>Tema 592</strong> (RE 841.526):
-morte de detento. <strong>Tema 366</strong> (RE 136.861): omissão no
-dever específico de fiscalização. <strong>Tema 362</strong> (RE
-608.880): dano causado por foragido e nexo causal. <strong>Tema
-777</strong> (RE 842.846): responsabilidade do Estado por atos de
-tabeliães e registradores. <strong>Tema 365</strong> (RE 580.252):
-indenização a preso em condições degradantes. <strong>Tema repetitivo
-553 do STJ</strong>: prescrição quinquenal contra a Fazenda.
+1.027.633</a>): dupla garantia. <strong>Tema 592</strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur352983/false" target="_blank" rel="noopener" data-j="RE 841526">RE
+841.526</a>): morte de detento.
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=366" target="_blank" rel="noopener" data-j="Tema 366">Tema
+366</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur429305/false" target="_blank" rel="noopener" data-j="RE 136861">RE
+136.861</a>): omissão no dever específico de fiscalização.
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=362" target="_blank" rel="noopener" data-j="Tema 362">Tema
+362</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur432834/false" target="_blank" rel="noopener" data-j="RE 608880">RE
+608.880</a>): dano causado por foragido e nexo causal.
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=777" target="_blank" rel="noopener" data-j="Tema 777">Tema
+777</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur408487/false" target="_blank" rel="noopener" data-j="RE 842846">RE
+842.846</a>): responsabilidade do Estado por atos de tabeliães e
+registradores.
+<strong><a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=365" target="_blank" rel="noopener" data-j="Tema 365">Tema
+365</a></strong>
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur373162/false" target="_blank" rel="noopener" data-j="RE 580252">RE
+580.252</a>): indenização a preso em condições degradantes. <strong>Tema
+repetitivo 553 do STJ</strong>: prescrição quinquenal contra a Fazenda.
 <strong>Súm. 37 do STJ</strong> (dano moral e material cumuláveis).</p>
 <p><strong>Questões</strong> (enunciado oficial e comentário junto aos
 tópicos acima):</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4d175a40-3e" target="_blank" rel="noopener">Q277701</a> (2004) – teoria dos atos de império e de gestão.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -376,11 +413,15 @@ pelos <strong>atos de gestão</strong>, cabendo à <strong>vítima</strong>
 provar a <strong>culpa</strong> do agente, como em qualquer relação
 privada. Não havia presunção de culpa contra o Estado nos atos de
 gestão, nem responsabilidade, com ou sem prova, nos atos de império.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e902ddab-72" target="_blank" rel="noopener">Q563839</a> (2015) – culpa concorrente atenua a responsabilidade do Estado.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -413,11 +454,15 @@ responsabilização <strong>integral</strong>, que só existiria no risco
 integral. A justificativa final do item também é impertinente: a culpa
 concorrente atenua a responsabilidade do <strong>Estado</strong> perante
 a vítima, e não a do servidor na esfera administrativa.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/9a20fb8e-74" target="_blank" rel="noopener">Q565644</a> (2015) – omissão: não há jurisprudência pacificada exigindo culpa.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -442,15 +487,21 @@ responsabilidade por omissão é um dos temas mais controvertidos: a
 doutrina clássica e parte dos julgados do STJ exigem culpa (<em>faute du
 service</em>), enquanto o STF e outros julgados do STJ aplicam a
 responsabilidade <strong>objetiva</strong> às omissões
-<strong>específicas</strong> (ver Tema 592 e Tema 366). Diante da
-divergência, a afirmação de que o STJ pacificou a exigência de culpa
-está errada. Para a prova: omissão específica = objetiva; omissão
-genérica = exige demonstrar a falha do serviço e o nexo causal.</p>
+<strong>específicas</strong> (ver Tema 592 e
+<a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=366" target="_blank" rel="noopener" data-j="Tema 366">Tema
+366</a>). Diante da divergência, a afirmação de que o STJ pacificou a
+exigência de culpa está errada. Para a prova: omissão específica =
+objetiva; omissão genérica = exige demonstrar a falha do serviço e o
+nexo causal.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/f86c603d-3e" target="_blank" rel="noopener">Q277834</a> (2004) – licença de construção não transfere ao Estado o dano ao vizinho.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -482,6 +533,8 @@ responderia se houvesse nexo causal direto com uma conduta sua (licença
 manifestamente ilegal que causasse o dano, por exemplo). A questão
 estava na parte de Direito Civil da prova, mas o tema é de
 responsabilidade estatal.</p>
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -489,7 +542,7 @@ responsabilidade estatal.</p>
 Administração e Tribunal de Contas da União</a></p>
 <p>Próximo: <a href="administrativo-m12.html">M12 – Agentes públicos e
 Lei
-8.112/1990</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+8.112/1990</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

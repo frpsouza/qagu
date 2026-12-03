@@ -96,6 +96,8 @@ Gabarito: B ([gabarito definitivo](../questoes/provas/agu-2023-procurador-federa
 
 **Agentes, modalidades e critérios de julgamento**
 
+<!--lei-do-tópico:l14133-->
+
 - **Agente de contratação** (art. 8º): conduz a licitação; designado entre **servidores efetivos ou empregados públicos dos quadros permanentes**; responde individualmente pelos seus atos. No pregão chama-se **pregoeiro**; nas licitações de bens e serviços especiais pode ser substituído por **comissão de contratação** de no mínimo 3 membros. O art. 7º exige preferência por servidores efetivos e veda que o mesmo agente atue em funções suscetíveis a riscos (segregação de funções).
 - **Modalidades** (art. 28): **pregão** (bens e serviços comuns, inclusive serviços comuns de engenharia; critério menor preço ou maior desconto), **concorrência** (bens e serviços especiais, obras e serviços de engenharia), **concurso** (trabalho técnico, científico ou artístico; prêmio ou remuneração), **leilão** (alienação de bens; maior lance) e **diálogo competitivo** (objetos inovadores ou complexos, com diálogo com licitantes previamente selecionados). Tomada de preços e convite deixaram de existir. É vedado criar outras modalidades ou combiná-las (§ 2º).
 - **Critérios de julgamento** (art. 33): menor preço; maior desconto; melhor técnica ou conteúdo artístico; técnica e preço; maior lance (leilão); maior retorno econômico (contrato de eficiência).
@@ -158,6 +160,8 @@ Gabarito: C ([gabarito definitivo](../questoes/provas/agu-2023-advogado/gabarito
 
 **Contratação direta: dispensa e inexigibilidade**
 
+<!--lei-do-tópico:l14133-->
+
 - **Inexigibilidade** (art. 74): **inviabilidade de competição**; rol **exemplificativo** ("em especial"): fornecedor exclusivo, artista consagrado, serviços técnicos especializados de natureza predominantemente intelectual com notória especialização (vedada para publicidade), **credenciamento**, aquisição ou locação de imóvel cujas características tornem necessária sua escolha.
 - **Dispensa** (art. 75): a competição é possível, mas a lei autoriza contratar diretamente; rol **taxativo**. Valores (art. 75, I e II): inferiores a R$ 100 mil para obras, serviços de engenharia e manutenção de veículos, e a R$ 50 mil para outros serviços e compras, **atualizados anualmente por decreto** (confira o decreto vigente na data da prova). Também: licitação deserta ou fracassada há menos de 1 ano (III), emergência ou calamidade (VIII: contrato de até 1 ano, vedada a prorrogação e a recontratação da mesma empresa), entre outras.
 - **Licitação dispensada** (art. 76): alienação de bens em hipóteses legais (doação, permuta, dação etc.), em que a lei já dispensa o certame.
@@ -165,9 +169,13 @@ Gabarito: C ([gabarito definitivo](../questoes/provas/agu-2023-advogado/gabarito
 
 **Registro de preços**
 
+<!--lei-do-tópico:l14133-->
+
 Conjunto de procedimentos para registro formal de preços para contratações futuras (art. 6º, XLV). A indicação da dotação orçamentária só é exigida na **formalização do contrato** (art. 82, § 2º). A **ata vale 1 ano, prorrogável por igual período**, se comprovado o preço vantajoso (art. 84; na Lei 8.666 era de no máximo 1 ano, prorrogações incluídas). Adesão por não participantes ("carona"): limitada a 50% dos quantitativos por órgão aderente e ao dobro no total (art. 86, §§ 4º e 5º).
 
 **Contratos administrativos**
+
+<!--lei-do-tópico:l14133-->
 
 NLLC, art. 104 (cláusulas exorbitantes)
 
@@ -280,6 +288,8 @@ Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2015-advogado/gaba
 **Comentário.** Item certo, conforme orientação normativa da AGU: a indicação do crédito orçamentário e do empenho para os exercícios seguintes não altera o objeto nem as obrigações do ajuste; é mero registro, feito por **apostila**, e por isso dispensa termo aditivo e prévia análise jurídica. A NLLC positivou a solução no art. 136, IV ("empenho de dotações orçamentárias" por simples apostila), aplicável aos convênios no que couber (art. 184).
 
 **Contratações públicas sustentáveis**
+
+<!--lei-do-tópico:l14133-->
 
 O edital de 2022 inclui os tópicos do **Parecer 01/2021/CNS/CGU/AGU**: meio ambiente como direito fundamental (art. 225 da CF), acessibilidade como exigência constitucional, sustentabilidade como princípio vinculante, função regulatória das licitações (o poder de compra do Estado orienta o mercado) e obrigatoriedade de critérios sustentáveis. Na NLLC: **desenvolvimento nacional sustentável** como princípio (art. 5º) e objetivo da licitação (art. 11, IV); consideração do **ciclo de vida** do objeto (art. 11, I); margens de preferência para bens reciclados e recicláveis (art. 26); remuneração variável vinculada a critérios de sustentabilidade (art. 144); exigência de licenciamento ambiental e de destinação adequada de resíduos nas obras (art. 45). O **Guia Nacional de Contratações Sustentáveis** da AGU é o instrumento que padroniza esses critérios e dá segurança jurídica ao gestor.
 

@@ -63,7 +63,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -79,7 +85,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#m8--direitos-políticos-processo-eleitoral-e-partidos"
 id="toc-m8--direitos-políticos-processo-eleitoral-e-partidos">M8 –
@@ -402,7 +408,11 @@ com a suspensão dos direitos políticos.</p>
 <p><strong>Correta.</strong> Inelegibilidade e suspensão de direitos
 políticos são institutos distintos, com fundamentos e efeitos
 diferentes. A inelegibilidade não é pena, e sim condição que protege a
-probidade e a moralidade das eleições (STF, ADC 29 e 30 e
+probidade e a moralidade das eleições (STF,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur211402/false" target="_blank" rel="noopener" data-j="ADC 29">ADC
+29</a> e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur211403/false" target="_blank" rel="noopener" data-j="ADC 30">30</a>
+e
 <a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur211408/false" target="_blank" rel="noopener" data-j="ADI 4578">ADI
 4.578</a>, que declararam a Lei da Ficha Limpa constitucional). Por isso
 podem ser cumulados.</p>
@@ -697,6 +707,8 @@ tópicos acima):</p>
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/825c7728-e7" target="_blank" rel="noopener">Q2134181</a> (2023, questão 15) – direitos políticos, partidos e cláusula de barreira. <strong>Gabarito: D</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
 
+<!--lei:cf-->
+
 <div class="enunciado">
 
 <p>Em relação aos direitos políticos e aos partidos políticos, assinale
@@ -760,7 +772,11 @@ com a suspensão dos direitos políticos.</p>
 <p><strong>Correta.</strong> Inelegibilidade e suspensão de direitos
 políticos são institutos distintos, com fundamentos e efeitos
 diferentes. A inelegibilidade não é pena, e sim condição que protege a
-probidade e a moralidade das eleições (STF, ADC 29 e 30 e
+probidade e a moralidade das eleições (STF,
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur211402/false" target="_blank" rel="noopener" data-j="ADC 29">ADC
+29</a> e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur211403/false" target="_blank" rel="noopener" data-j="ADC 30">30</a>
+e
 <a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur211408/false" target="_blank" rel="noopener" data-j="ADI 4578">ADI
 4.578</a>, que declararam a Lei da Ficha Limpa constitucional). Por isso
 podem ser cumulados.</p>
@@ -783,11 +799,15 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e964d129-72" target="_blank" rel="noopener">Q563856</a> (2015) – desincompatibilização de vice-governador (art. 14, § 6º).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -817,11 +837,15 @@ se afastar para concorrer a outro cargo no prazo de seis meses. A
 situação muda se ele tiver substituído ou sucedido o titular nos seis
 meses anteriores: aí é tratado como titular. É a distinção que a banca
 explora.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/0c2e856b-dc" target="_blank" rel="noopener">Q248672</a> (2012) – cargos privativos de brasileiro nato (art. 12, § 3º; tema de Internacional, itens 49–50).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -854,11 +878,15 @@ elegibilidade
 naturalizados senão nos casos da própria Constituição. Para memorizar:
 são cargos na linha de sucessão presidencial, a cúpula do Judiciário e
 as carreiras ligadas à soberania.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e02a07c5-04" target="_blank" rel="noopener">Q2461729</a> (PGM Cachoeiro de Itapemirim 2024, item 43) – soberania popular e sufrágio. <strong>Gabarito: Errado</strong></p>
 <p class="qprova">Prova: Cebraspe – Prefeitura de Cachoeiro de Itapemirim – Procurador (conhecimentos específicos) 2024</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -889,11 +917,15 @@ anos e os maiores de dezesseis e menores de dezoito
 14, § 1º</a>). Além disso, estrangeiros e conscritos, durante o serviço
 militar obrigatório, não podem se alistar (§ 2º). A primeira parte do
 item é verdadeira, e a conclusão generaliza demais.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/7df89306-4e" target="_blank" rel="noopener">Q2548279</a> (PGM Mossoró 2024, item 2) – soberania popular e sufrágio. <strong>Gabarito: Errado</strong></p>
 <p class="qprova">Prova: Cebraspe – Prefeitura de Mossoró – Procurador do Município (cargo 8) 2024</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -923,11 +955,15 @@ não incidir nas demais causas de perda ou suspensão do
 cumprir obrigação a todos imposta</strong> (inciso IV). Para a
 capacidade eleitoral passiva, ainda há as condições de elegibilidade (§
 3º) e as inelegibilidades (§§ 4º a 9º).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e033855c-04" target="_blank" rel="noopener">Q2461733</a> (PGM Cachoeiro de Itapemirim 2024, item 47) – soberania popular e sufrágio. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – Prefeitura de Cachoeiro de Itapemirim – Procurador (conhecimentos específicos) 2024</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -958,11 +994,15 @@ data das eleições, observados os limites operacionais quanto ao número
 de quesitos. O § 13 veda manifestações de candidatos sobre essas
 questões na propaganda gratuita. A pegadinha possível está no prazo (90
 dias) e no órgão que aprova a consulta (a câmara municipal).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/b6fc1e70-fb" target="_blank" rel="noopener">Q3231084</a> (PGM Aracaju 2024, item 9) – condições de elegibilidade. <strong>Gabarito: Errado</strong></p>
 <p class="qprova">Prova: Cebraspe – PGM Aracaju – Procurador do Município (edital 2024; Qconcursos: 2025)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -996,11 +1036,15 @@ dos votos válidos, só se aplica aos municípios com mais de
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art29" data-k="cf:29" data-u="II">art.
 29, II</a>), e não habitantes. O Cebraspe costuma trocar eleitores por
 habitantes e as idades mínimas dos cargos.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/c7d602a7-8c" target="_blank" rel="noopener">Q3044156</a> (FGV, Prefeitura de Vitória 2024, questão 8) – partidos políticos. <strong>Gabarito: E</strong></p>
 <p class="qprova">Prova: FGV – Prefeitura de Vitória – Procurador Municipal 2024 (caderno tipo 1)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1077,6 +1121,8 @@ definitivo</a>, <a
 href="provas/fgv-pmvitoria-2024-procurador-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -1084,7 +1130,7 @@ href="provas/fgv-pmvitoria-2024-procurador-prova.html">caderno</a>).</p>
 saúde, SUS e princípios do trabalho</a></p>
 <p>Próximo: <a href="constitucional-m09.html">M9 – Federação: repartição
 de competências, União, estados e
-intervenção</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+intervenção</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

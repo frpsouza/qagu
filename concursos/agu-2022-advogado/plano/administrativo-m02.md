@@ -69,7 +69,7 @@ LPA, arts. 11 a 15
 >
 > Art. 15. Será permitida, em caráter excepcional e por motivos relevantes devidamente justificados, a avocação temporária de competência atribuída a órgão hierarquicamente inferior.
 
-Pontos que caem: a competência é **irrenunciável, intransferível, imodificável pela vontade do agente e imprescritível**; a delegação é **parcial**, pode ser feita a órgão **não subordinado** (a avocação não: exige hierarquia); o ato praticado por delegação considera-se do **delegado** (contra ele cabe mandado de segurança: Súm. 510 do STF); os três impedimentos do art. 13 ("**NO-RE-EX**": normativos, recursos, exclusivos). Na CF, o Presidente pode delegar aos ministros, ao PGR e ao **AGU** as atribuições do art. 84, VI, XII e XXV, primeira parte (decretos autônomos, indulto e comutação, provimento de cargos): por isso o item 12 da prova de 2012 ("o AGU pode conceder indulto por delegação expressa do Presidente") foi considerado **Certo**.
+Pontos que caem: a competência é **irrenunciável, intransferível, imodificável pela vontade do agente e imprescritível**; a delegação é **parcial**, pode ser feita a órgão **não subordinado** (a avocação não: exige hierarquia); o ato praticado por delegação considera-se do **delegado** (contra ele cabe mandado de segurança: Súm. 510 do STF); os três impedimentos do art. 13 da LPA ("**NO-RE-EX**": normativos, recursos, exclusivos). Na CF, o Presidente pode delegar aos ministros, ao PGR e ao **AGU** as atribuições do art. 84, VI, XII e XXV, primeira parte (decretos autônomos, indulto e comutação, provimento de cargos): por isso o item 12 da prova de 2012 ("o AGU pode conceder indulto por delegação expressa do Presidente") foi considerado **Certo**.
 
 **Agente de fato**
 
@@ -122,6 +122,8 @@ Gabarito: Errado ([gabarito definitivo](../questoes/provas/agu-2004-advogado/gab
 **Comentário.** Os critérios de desconcentração estão corretos (matéria, grau hierárquico e território). O erro está no fecho: na desconcentração, a unidade de atuação se mantém pela **hierarquia** (subordinação) entre os órgãos de uma mesma pessoa jurídica. **Vinculação** é o elo da **descentralização**: liga a entidade da administração indireta ao ministério supervisor, sem subordinação. O item troca o vínculo próprio de uma figura pelo da outra, que é a confusão que a banca mais explora.
 
 **Supervisão ministerial**
+
+<!--lei-do-tópico:dl200-->
 
 DL 200, art. 19
 

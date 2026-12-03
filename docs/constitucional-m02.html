@@ -63,7 +63,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -79,7 +85,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html" class=ativo>Direito Constitucional</a><a href="direito-administrativo.html">Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#m2--poder-constituinte-e-reforma"
 id="toc-m2--poder-constituinte-e-reforma">M2 – Poder constituinte e
@@ -1093,8 +1099,12 @@ estado-membro.</p>
 preveja <strong>medida provisória</strong> editada pelo governador,
 desde que observe o modelo do
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art62" data-k="cf:62" data-u="">art.
-62</a> da CF (ADI 425 e ADI 2.391). O poder constituinte decorrente pode
-adotar o instrumento, mas não é obrigado a fazê-lo.</p>
+62</a> da CF
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur97410/false" target="_blank" rel="noopener" data-j="ADI 425">ADI
+425</a> e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur90842/false" target="_blank" rel="noopener" data-j="ADI 2391">ADI
+2.391</a>). O poder constituinte decorrente pode adotar o instrumento,
+mas não é obrigado a fazê-lo.</p>
 <div class="gabarito">
 
 <p>Gabarito: E (<a href="provas/pge-es-2025-gabarito.html">gabarito
@@ -1146,7 +1156,9 @@ crimes comuns e de responsabilidade
 julgamento à assembleia legislativa. Quanto ao
 <strong>governador</strong>, o STF declarou inconstitucional a exigência
 de <strong>autorização prévia</strong> da assembleia para que o STJ o
-processe por crime comum (ADI 5.540 e outras): a regra do
+processe por crime comum
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur400895/false" target="_blank" rel="noopener" data-j="ADI 5540">ADI
+5.540</a> e outras): a regra do
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art51" data-k="cf:51" data-u="I">art.
 51, I</a>, é própria do Presidente e não se estende por simetria.</p>
 <div class="enunciado">
@@ -1258,6 +1270,8 @@ tópicos acima):</p>
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8234a312-e7" target="_blank" rel="noopener">Q2134169</a> (2023, questão 3) – características do poder constituinte originário. <strong>Gabarito: D</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
 
+<!--lei:cf-->
+
 <div class="enunciado">
 
 <p>O poder constituinte originário é</p>
@@ -1311,11 +1325,15 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e940305a-72" target="_blank" rel="noopener">Q563849</a> (2015) – poder originário × derivado; limites extrajurídicos.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1345,11 +1363,15 @@ afasta a ilimitação jurídica. Já o poder derivado tem natureza
 <strong>jurídica</strong>: existe porque a Constituição o criou. Atenção
 ao contraste: se o item disser que o originário é <em>limitado pelo
 direito positivo anterior</em>, está errado.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e94f610a-72" target="_blank" rel="noopener">Q563852</a> (2015) – controle de constitucionalidade de emenda constitucional.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1385,11 +1407,15 @@ pela "máxima efetividade", também está errada: o parâmetro é a
 Constituição, e a emenda que a viola é inconstitucional. A máxima
 efetividade é princípio de interpretação, não de solução de antinomia
 entre emenda e texto constitucional.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/6ce4b3e7-3e" target="_blank" rel="noopener">Q277708</a> (2004) – efeitos do poder derivado sobre a legislação anterior.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1419,11 +1445,15 @@ que a lei anterior contrária à nova Constituição é simplesmente não
 recepcionada ou revogada, e a via para discutir isso é a ADPF, não a
 ADI. A parte certa do item (a lei compatível é recepcionada) não salva o
 resto.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/9d838294-dc" target="_blank" rel="noopener">Q248560</a> (2012) – o poder de reforma pode criar cláusulas pétreas?.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1455,11 +1485,15 @@ emenda. Discute-se se esses novos direitos, por serem individuais,
 ganham a proteção do inciso IV do § 4º. A banca dá o item como certo
 porque a premissa (reforma não cria cláusula pétrea) é pacífica e a
 ressalva (pode ampliar direitos) também.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/9e7b8ba8-dc" target="_blank" rel="noopener">Q248561</a> (2012) – cláusulas pétreas implícitas.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2012</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1497,11 +1531,15 @@ considerou cláusula pétrea direito fundamental fora do
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art60" data-k="cf:60" data-u="§ 4º">art.
 60, § 4º</a>) e <strong>implícitas</strong>, e o item erra ao negar as
 implícitas.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/659f5772-3f" target="_blank" rel="noopener">Q32868</a> (2009) – características do poder originário (temporariedade).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1526,11 +1564,15 @@ esgota com a edição da Constituição, fica em estado de latência e pode
 voltar a se manifestar quando a ordem for rompida. O que se esgota é o
 <em>exercício</em> da obra constituinte, não o poder. Tratar o
 originário como "temporário" ou "que se extingue" é a pegadinha.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/6183f30a-3f" target="_blank" rel="noopener">Q32864</a> (2009) – normas constitucionais originárias inconstitucionais (teoria alemã).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (concurso 2008; prova 2009)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1562,11 +1604,15 @@ controle de constitucionalidade. A tese de Bachof é lembrada no Brasil
 apenas para indicar sua não adoção. As emendas, sim, podem ser
 inconstitucionais, mas por vício de forma ou por violação de cláusula
 pétrea, não por afronta a princípios não escritos.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/314538b7-7f" target="_blank" rel="noopener">Q4174514</a> (PC-DF 2026, item 18) – poder constituinte derivado. <strong>Gabarito: Certo</strong></p>
 <p class="qprova">Prova: Cebraspe – PC/DF – Delegado de Polícia 2026 (caderno com gabarito preliminar e justificativas)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1601,11 +1647,15 @@ vedação à <strong>dupla revisão</strong>, que seria alterar primeiro o
 60</a> (por exemplo, revogar o § 4º) para, numa segunda emenda, abolir a
 cláusula pétrea antes protegida. Se o poder derivado pudesse mexer nas
 regras que o limitam, as limitações seriam inócuas.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/cc689b03-e2" target="_blank" rel="noopener">Q4447869</a> (PC-MA 2026, questão 31) – iniciativa de emenda. <strong>Gabarito: anulada</strong></p>
 <p class="qprova">Prova: Cebraspe – PC/MA – Delegado de Polícia Civil 2026</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1683,11 +1733,15 @@ href="provas/pc-ma-2026-delegado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/pc-ma-2026-delegado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4708baef-dd" target="_blank" rel="noopener">Q2388717</a> (PC-PE 2024, questão 1) – limites circunstanciais da emenda. <strong>Gabarito: C</strong></p>
 <p class="qprova">Prova: Cebraspe – PC/PE – Delegado de Polícia (edital 2023; prova 2024; caderno com gabarito preliminar e justificativas)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1829,11 +1883,15 @@ href="provas/pc-pe-2024-delegado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/pc-pe-2024-delegado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/9c661073-2c" target="_blank" rel="noopener">Q3961803</a> (Câmara de Boa Vista 2025, questão 19) – irrepetibilidade da proposta. <strong>Gabarito: C</strong></p>
 <p class="qprova">Prova: Cebraspe – Câmara Municipal de Boa Vista – Procurador (edital 2025; Qconcursos: 2026)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1915,11 +1973,15 @@ definitivo</a>, <a
 href="provas/camara-boa-vista-2025-procurador-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/bc2147a3-3d" target="_blank" rel="noopener">Q3383745</a> (PC-CE 2025, questão 6) – irrepetibilidade da proposta. <strong>Gabarito: E</strong></p>
 <p class="qprova">Prova: Cebraspe – PC/CE – Delegado de Polícia Civil 2025</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1995,11 +2057,15 @@ href="provas/pc-ce-2025-delegado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/pc-ce-2025-delegado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/25be18e3-73" target="_blank" rel="noopener">Q4142600</a> (PGM Porto Velho 2026, questão 2) – organização dos estados. <strong>Gabarito: D</strong></p>
 <p class="qprova">Prova: Cebraspe – Prefeitura de Porto Velho – Procurador do Município 2026</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2072,11 +2138,15 @@ definitivo</a>, <a
 href="provas/pgm-porto-velho-2026-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/4ad2bd47-bf" target="_blank" rel="noopener">Q3720461</a> (PGE-ES 2025, questão 2) – constituições estaduais. <strong>Gabarito: E</strong></p>
 <p class="qprova">Prova: Cebraspe – PGE/ES – Procurador do Estado 2025</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2140,8 +2210,12 @@ estado-membro.</p>
 preveja <strong>medida provisória</strong> editada pelo governador,
 desde que observe o modelo do
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art62" data-k="cf:62" data-u="">art.
-62</a> da CF (ADI 425 e ADI 2.391). O poder constituinte decorrente pode
-adotar o instrumento, mas não é obrigado a fazê-lo.</p>
+62</a> da CF
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur97410/false" target="_blank" rel="noopener" data-j="ADI 425">ADI
+425</a> e
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur90842/false" target="_blank" rel="noopener" data-j="ADI 2391">ADI
+2.391</a>). O poder constituinte decorrente pode adotar o instrumento,
+mas não é obrigado a fazê-lo.</p>
 <div class="gabarito">
 
 <p>Gabarito: E (<a href="provas/pge-es-2025-gabarito.html">gabarito
@@ -2149,11 +2223,15 @@ definitivo</a>, <a
 href="provas/pge-es-2025-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/3db6f97c-69" target="_blank" rel="noopener">Q3513671</a> (PGE-PI 2025, questão 6) – constituições estaduais. <strong>Gabarito: C</strong></p>
 <p class="qprova">Prova: Cebraspe – PGE/PI – Procurador do Estado Substituto 2025</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2197,7 +2275,9 @@ crimes comuns e de responsabilidade
 julgamento à assembleia legislativa. Quanto ao
 <strong>governador</strong>, o STF declarou inconstitucional a exigência
 de <strong>autorização prévia</strong> da assembleia para que o STJ o
-processe por crime comum (ADI 5.540 e outras): a regra do
+processe por crime comum
+(<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/sjur400895/false" target="_blank" rel="noopener" data-j="ADI 5540">ADI
+5.540</a> e outras): a regra do
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art51" data-k="cf:51" data-u="I">art.
 51, I</a>, é própria do Presidente e não se estende por simetria.</p>
 <div class="enunciado">
@@ -2230,11 +2310,15 @@ definitivo</a>, <a
 href="provas/pge-pi-2025-procurador-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/47a77f90-00" target="_blank" rel="noopener">Q2457274</a> (FGV, ALE-TO 2024, questão 49) – quórum de aprovação da emenda. <strong>Gabarito: E</strong></p>
 <p class="qprova">Prova: FGV – ALE-TO – Procurador Jurídico 2024 (caderno tipo 1)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -2323,6 +2407,8 @@ definitivo</a>, <a
 href="provas/fgv-aleto-2024-procurador-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -2330,7 +2416,7 @@ href="provas/fgv-aleto-2024-procurador-prova.html">caderno</a>).</p>
 Constituição, hermenêutica, normas constitucionais, ADCT</a></p>
 <p>Próximo: <a href="constitucional-m03.html">M3 – Controle de
 constitucionalidade: sistemas, controle difuso e papel do
-AGU</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+AGU</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

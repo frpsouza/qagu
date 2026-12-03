@@ -64,7 +64,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -80,7 +86,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a
 href="#m2--organização-administrativa-órgãos-competência-hierarquia-desconcentração-e-descentralização"
@@ -109,15 +115,15 @@ fato), 8 (hierarquia e poder hierárquico), 9 (centralização e
 descentralização; administração direta e indireta), 10 (concentração e
 desconcentração), 13 (supervisão ministerial).</p>
 <p><strong>Legislação:</strong> DL 200, arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">4º</a>,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">5º</a>,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art19" data-k="cf:19" data-u="">19</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art4" data-k="dl200:4" data-u="">4º</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art5" data-k="dl200:5" data-u="">5º</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art19" data-k="dl200:19" data-u="">19</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art28" data-k="cf:28" data-u="">28</a>;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art28" data-k="dl200:28" data-u="">28</a>;
 LPA, arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">11</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9784.htm#art11" data-k="l9784:11" data-u="">11</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art17" data-k="cf:17" data-u="">17</a>;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9784.htm#art17" data-k="l9784:17" data-u="">17</a>;
 CF,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37" data-k="cf:37" data-u="XIX">art.
 37, XIX</a> e XX, e
@@ -199,9 +205,9 @@ o território) e locais.</li>
 e não complexo (ver <a href="administrativo-m04.html">M4</a>).</p>
 <p><strong>Competência: delegação e avocação</strong></p>
 <p>LPA, arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="">11</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9784.htm#art11" data-k="l9784:11" data-u="">11</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art15" data-k="cf:15" data-u="">15</a></p>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9784.htm#art15" data-k="l9784:15" data-u="">15</a></p>
 <blockquote>
 <p>Art. 11. A competência é irrenunciável e se exerce pelos órgãos
 administrativos a que foi atribuída como própria, salvo os casos de
@@ -236,11 +242,12 @@ intransferível, imodificável pela vontade do agente e
 imprescritível</strong>; a delegação é <strong>parcial</strong>, pode
 ser feita a órgão <strong>não subordinado</strong> (a avocação não:
 exige hierarquia); o ato praticado por delegação considera-se do
-<strong>delegado</strong> (contra ele cabe mandado de segurança: Súm.
-510 do STF); os três impedimentos do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art13" data-k="cf:13" data-u="">art.
-13</a> ("<strong>NO-RE-EX</strong>": normativos, recursos, exclusivos).
-Na CF, o Presidente pode delegar aos ministros, ao PGR e ao
+<strong>delegado</strong> (contra ele cabe mandado de segurança:
+<a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula510/false" target="_blank" rel="noopener" data-j="Súm 510">Súm.
+510</a> do STF); os três impedimentos do
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/leis/l9784.htm#art13" data-k="l9784:13" data-u="">art.
+13</a> da LPA ("<strong>NO-RE-EX</strong>": normativos, recursos,
+exclusivos). Na CF, o Presidente pode delegar aos ministros, ao PGR e ao
 <strong>AGU</strong> as atribuições do
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art84" data-k="cf:84" data-u="VI, XII">art.
 84, VI, XII</a> e XXV, primeira parte (decretos autônomos, indulto e
@@ -291,9 +298,8 @@ particular: concessão, permissão); <strong>territorial</strong>
 <li><strong>Concentração</strong> e <strong>centralização</strong> são
 os movimentos inversos.</li>
 </ul>
-<p>DL 200,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="">art.
-4º</a></p>
+<p><a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art4" data-k="dl200:4" data-u="">DL
+200, art. 4º</a></p>
 <blockquote>
 <p>Art. 4° A Administração Federal compreende:</p>
 <p>I - A Administração Direta, que se constitui dos serviços integrados
@@ -342,14 +348,15 @@ indireta ao ministério supervisor, sem subordinação. O item troca o
 vínculo próprio de uma figura pelo da outra, que é a confusão que a
 banca mais explora.</p>
 <p><strong>Supervisão ministerial</strong></p>
-<p>DL 200,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art19" data-k="cf:19" data-u="">art.
-19</a></p>
+<!--lei-do-tópico:dl200-->
+
+<p><a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art19" data-k="dl200:19" data-u="">DL
+200, art. 19</a></p>
 <blockquote>
 <p>Art. 19. Todo e qualquer órgão da Administração Federal, direta ou
 indireta, está sujeito à supervisão do Ministro de Estado competente,
 excetuados unicamente os órgãos mencionados no
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art32" data-k="cf:32" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art32" data-k="dl200:32" data-u="">art.
 32</a>, que estão submetidos à supervisão direta do Presidente da
 República.</p>
 </blockquote>
@@ -357,9 +364,9 @@ República.</p>
 realização dos objetivos fixados no ato de constituição da entidade, a
 harmonia com a política do governo, a eficiência e a
 <strong>autonomia</strong> administrativa, operacional e financeira da
-entidade (DL 200,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art26" data-k="cf:26" data-u="">art.
-26</a>). Instrumentos: nomeação dos dirigentes, designação de
+entidade
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art26" data-k="dl200:26" data-u="">DL
+200, art. 26</a>). Instrumentos: nomeação dos dirigentes, designação de
 representantes nas assembleias, recebimento de relatórios, aprovação de
 orçamento (autarquias), auditoria e <strong>intervenção por interesse
 público</strong>. A supervisão é <strong>controle finalístico</strong>,
@@ -387,7 +394,7 @@ ministérios e das agências reguladoras e agências executivas.</p>
 
 <p><strong>Errada.</strong> A administração direta é só a Presidência e
 os ministérios
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art4" data-k="dl200:4" data-u="I">art.
 4º, I</a>). Agências reguladoras e executivas são autarquias (ou
 fundações), isto é, <strong>administração indireta</strong>.</p>
 <div class="enunciado">
@@ -401,10 +408,10 @@ paralelamente aos órgãos que compõem a administração federal.</p>
 <p><strong>Errada.</strong> O Executivo é exercido pelo Presidente
 <strong>auxiliado</strong> pelos ministros (CF,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art76" data-k="cf:76" data-u="">art.
-76</a>; DL 200,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="">art.
-1º</a>), e não "de forma independente" e "paralelamente" à administração
-federal.</p>
+76</a>;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art1" data-k="dl200:1" data-u="">DL
+200, art. 1º</a>), e não "de forma independente" e "paralelamente" à
+administração federal.</p>
 <div class="enunciado">
 
 <p><strong>C</strong> As entidades compreendidas na administração
@@ -427,7 +434,7 @@ administrativa e financeira centralizada.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="I">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art5" data-k="dl200:5" data-u="I">art.
 5º, I</a>, fala em gestão administrativa e financeira
 <strong>descentralizada</strong>. A troca de uma palavra é a técnica da
 questão.</p>
@@ -443,7 +450,7 @@ da União.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="IV">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art5" data-k="dl200:5" data-u="IV">art.
 5º, IV</a>, diz o contrário: <strong>com</strong> autonomia
 administrativa, <strong>com</strong> patrimônio próprio, e custeio por
 recursos da União <strong>e de outras fontes</strong>.</p>
@@ -456,10 +463,11 @@ href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 </div>
 
 <p><strong>Súmulas e teses:</strong></p>
-<p><strong>Súm. 510 do STF</strong> (praticado o ato por autoridade no
-exercício de competência delegada, contra ela cabe o mandado de
-segurança). <strong>Súm. 525 do STJ</strong> (capacidade processual da
-Câmara de Vereadores só para direitos institucionais). Parecer AGU
+<p><strong><a class="jur" href="https://jurisprudencia.stf.jus.br/pages/search/seq-sumula510/false" target="_blank" rel="noopener" data-j="Súm 510">Súm.
+510</a> do STF</strong> (praticado o ato por autoridade no exercício de
+competência delegada, contra ela cabe o mandado de segurança).
+<strong>Súm. 525 do STJ</strong> (capacidade processual da Câmara de
+Vereadores só para direitos institucionais). Parecer AGU
 <strong>AC-051/2006</strong> (recurso hierárquico impróprio contra
 decisões de agências reguladoras).</p>
 <p><strong>Questões</strong> (enunciado oficial e comentário junto aos
@@ -467,6 +475,8 @@ tópicos acima):</p>
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/0e191958-3e" target="_blank" rel="noopener">Q277680</a> (2004) – teoria do órgão × mandato.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -496,11 +506,15 @@ pessoa jurídica, sem intermediação de mandato. O item mistura a teoria
 do órgão com a <strong>teoria do mandato</strong>, que ela superou. É
 uma das pegadinhas mais antigas do Cebraspe sobre o tema: "mandatário"
 ou "representante" no lugar de "imputação".</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/1121ad92-3e" target="_blank" rel="noopener">Q277681</a> (2004) – desconcentração: critérios e hierarquia.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -532,11 +546,15 @@ pessoa jurídica. <strong>Vinculação</strong> é o elo da
 indireta ao ministério supervisor, sem subordinação. O item troca o
 vínculo próprio de uma figura pelo da outra, que é a confusão que a
 banca mais explora.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo">PF 2023, questão 18 – DL 200: administração direta e indireta, autarquia e fundação. <strong>Gabarito: C</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<!--lei:dl200-->
 
 <div class="enunciado">
 
@@ -554,7 +572,7 @@ ministérios e das agências reguladoras e agências executivas.</p>
 
 <p><strong>Errada.</strong> A administração direta é só a Presidência e
 os ministérios
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art4" data-k="cf:4" data-u="I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art4" data-k="dl200:4" data-u="I">art.
 4º, I</a>). Agências reguladoras e executivas são autarquias (ou
 fundações), isto é, <strong>administração indireta</strong>.</p>
 <div class="enunciado">
@@ -568,10 +586,10 @@ paralelamente aos órgãos que compõem a administração federal.</p>
 <p><strong>Errada.</strong> O Executivo é exercido pelo Presidente
 <strong>auxiliado</strong> pelos ministros (CF,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art76" data-k="cf:76" data-u="">art.
-76</a>; DL 200,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="">art.
-1º</a>), e não "de forma independente" e "paralelamente" à administração
-federal.</p>
+76</a>;
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art1" data-k="dl200:1" data-u="">DL
+200, art. 1º</a>), e não "de forma independente" e "paralelamente" à
+administração federal.</p>
 <div class="enunciado">
 
 <p><strong>C</strong> As entidades compreendidas na administração
@@ -594,7 +612,7 @@ administrativa e financeira centralizada.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="I">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art5" data-k="dl200:5" data-u="I">art.
 5º, I</a>, fala em gestão administrativa e financeira
 <strong>descentralizada</strong>. A troca de uma palavra é a técnica da
 questão.</p>
@@ -610,7 +628,7 @@ da União.</p>
 </div>
 
 <p><strong>Errada.</strong> O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="IV">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm#art5" data-k="dl200:5" data-u="IV">art.
 5º, IV</a>, diz o contrário: <strong>com</strong> autonomia
 administrativa, <strong>com</strong> patrimônio próprio, e custeio por
 recursos da União <strong>e de outras fontes</strong>.</p>
@@ -622,6 +640,8 @@ definitivo</a>, <a
 href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -629,7 +649,7 @@ href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 regime jurídico-administrativo e LINDB</a></p>
 <p>Próximo: <a href="administrativo-m03.html">M3 – Administração
 indireta e terceiro
-setor</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+setor</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}

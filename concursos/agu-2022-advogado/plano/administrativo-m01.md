@@ -186,7 +186,7 @@ Com base nas disposições da Lei de Introdução às Normas do Direito Brasilei
 
 </div>
 
-**Errada.** O art. 21, parágrafo único, veda impor ao atingido ônus ou perdas **anormais ou excessivos** e manda indicar, quando for o caso, as condições de regularização.
+**Errada.** O art. 21, parágrafo único, da LINDB veda impor ao atingido ônus ou perdas **anormais ou excessivos** e manda indicar, quando for o caso, as condições de regularização.
 
 <div class="enunciado">
 
@@ -194,7 +194,7 @@ Com base nas disposições da Lei de Introdução às Normas do Direito Brasilei
 
 </div>
 
-**Errada.** O art. 21, *caput*, exige que a decisão invalidadora indique **de modo expresso** suas consequências jurídicas e administrativas.
+**Errada.** O art. 21, *caput*, da LINDB exige que a decisão invalidadora indique **de modo expresso** suas consequências jurídicas e administrativas.
 
 <div class="enunciado">
 

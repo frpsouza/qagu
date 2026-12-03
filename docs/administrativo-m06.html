@@ -63,7 +63,13 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-@media print{header.site,#TOC{display:none}.wrap{display:block}a.q::after{content:""}}
+/* botão flutuante que oculta/mostra o painel superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn:hover{opacity:1;border-color:var(--ac)}
+.painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
+html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
+@media print{header.site,#TOC,.painel-btn{display:none}.wrap{display:block}a.q::after{content:""}}
 
 a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-offset:3px;cursor:help}
 #pop-lei{position:absolute;z-index:30;display:none;width:min(580px,92vw);max-height:55vh;overflow:auto;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:.8rem 1rem;font-size:.86rem;line-height:1.5}
@@ -79,7 +85,7 @@ a.jur{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei .resumo{margin-top:.7rem;padding:.55rem .75rem;background:var(--code);border-left:3px solid var(--ac);border-radius:4px}
 #pop-lei .resumo .rt{font-weight:600;color:var(--ac);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
 #pop-lei .resumo p{margin:.3rem 0}
-#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%'}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 02/12/2026, 17:58:23</p><div class="wrap">
+#pop-lei .resumo b{color:var(--fg)}</style><script>(function(){try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script></head><body><header class="site"><nav><a class="marca" href="index.html">AGU · Advogado da União</a><a href="direito-constitucional.html">Direito Constitucional</a><a href="direito-administrativo.html" class=ativo>Direito Administrativo</a><a href="conteudo-programatico.html">Conteúdo programático</a><a href="banca.html">Banca</a><a href="provas.html">Provas oficiais</a><span class="controles"><button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button><button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button><button class="fonte" type="button" onclick="mudarFonte(5)" title="Aumentar a letra" aria-label="Aumentar a letra">A+</button><select class="tema" aria-label="Cores da página" title="Cores da página" onchange="definirTema(this.value)"><option value="claro">☀ Claro</option><option value="sepia">◐ Sépia</option><option value="intermediario">◑ Intermediário</option><option value="escuro">☾ Escuro</option></select></span></nav></header><p class="atualizado">Atualizado em 03/12/2026, 17:36:29</p><div class="wrap">
 <nav id="TOC"><ul>
 <li><a href="#m6--licitações-contratos-e-convênios"
 id="toc-m6--licitações-contratos-e-convênios">M6 – Licitações, contratos
@@ -124,33 +130,33 @@ e uma no de Procurador Federal, sempre sobre a NLLC). As questões das
 provas de 2004 a 2015 são sobre a Lei 8.666; estude-as pela lógica do
 instituto e confira, em cada comentário, a regra correspondente da NLLC.
 Leia a NLLC inteira uma vez e volte sempre aos arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">5º</a>,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="">6º</a>,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art28" data-k="cf:28" data-u="">28</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art5" data-k="l14133:5" data-u="">5º</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art6" data-k="l14133:6" data-u="">6º</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art28" data-k="l14133:28" data-u="">28</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art33" data-k="cf:33" data-u="">33</a>,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art72" data-k="cf:72" data-u="">72</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art33" data-k="l14133:33" data-u="">33</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art72" data-k="l14133:72" data-u="">72</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art75" data-k="cf:75" data-u="">75</a>,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art82" data-k="cf:82" data-u="">82</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art75" data-k="l14133:75" data-u="">75</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art82" data-k="l14133:82" data-u="">82</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art86" data-k="cf:86" data-u="">86</a>,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art92" data-k="cf:92" data-u="">92</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art86" data-k="l14133:86" data-u="">86</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art92" data-k="l14133:92" data-u="">92</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art94" data-k="cf:94" data-u="">94</a>,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art104" data-k="cf:104" data-u="">104</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art94" data-k="l14133:94" data-u="">94</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art104" data-k="l14133:104" data-u="">104</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art107" data-k="cf:107" data-u="">107</a>,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art124" data-k="cf:124" data-u="">124</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art107" data-k="l14133:107" data-u="">107</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art124" data-k="l14133:124" data-u="">124</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art139" data-k="cf:139" data-u="">139</a>,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art147" data-k="cf:147" data-u="">147</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art139" data-k="l14133:139" data-u="">139</a>,
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art147" data-k="l14133:147" data-u="">147</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art149" data-k="cf:149" data-u="">149</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art149" data-k="l14133:149" data-u="">149</a>
 e
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art155" data-k="cf:155" data-u="">155</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art155" data-k="l14133:155" data-u="">155</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art163" data-k="cf:163" data-u="">163</a>.</p>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art163" data-k="l14133:163" data-u="">163</a>.</p>
 <p><strong>Fundamento constitucional e âmbito da NLLC</strong></p>
 <p>CF,
 <a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="XXVII">art.
@@ -163,9 +169,9 @@ três níveis, e para as estatais nos termos do
 específicas. Art. 37, XXI: licitação como regra, ressalvados os casos
 especificados na legislação.</p>
 <p>NLLC, arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="">1º</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art1" data-k="l14133:1" data-u="">1º</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="">3º</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art3" data-k="l14133:3" data-u="">3º</a>
 (âmbito)</p>
 <blockquote>
 <p>Art. 1º Esta Lei estabelece normas gerais de licitação e contratação
@@ -192,7 +198,7 @@ financeiro e a concessão de garantia relacionadas a esses contratos;</p>
 própria.</p>
 </blockquote>
 <p><strong>Princípios</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art5" data-k="l14133:5" data-u="">art.
 5º</a>): legalidade, impessoalidade, moralidade, publicidade,
 eficiência, interesse público, probidade administrativa, igualdade,
 <strong>planejamento</strong>, <strong>transparência</strong>,
@@ -225,10 +231,10 @@ garantia relacionada a esses contratos.</p>
 </div>
 
 <p><strong>Errada.</strong> Serviços e obras estão no
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art2" data-k="l14133:2" data-u="">art.
 2º</a>, mas operações de crédito e gestão da dívida pública estão
 <strong>excluídas</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art3" data-k="l14133:3" data-u="I">art.
 3º, I</a>). A alternativa junta os dois artigos.</p>
 <div class="enunciado">
 
@@ -241,7 +247,7 @@ julgamento objetivo.</p>
 </div>
 
 <p><strong>Correta.</strong> Todos estão no
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art5" data-k="l14133:5" data-u="">art.
 5º</a>; "entre outros" cobre os omitidos.</p>
 <div class="enunciado">
 
@@ -252,9 +258,9 @@ contratações de tecnologia da informação e de comunicação.</p>
 
 <p><strong>Errada.</strong> As contratações de TIC estão
 <strong>incluídas</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="VII">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art2" data-k="l14133:2" data-u="VII">art.
 2º, VII</a>). Só a primeira parte é do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="II">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art3" data-k="l14133:3" data-u="II">art.
 3º, II</a>.</p>
 <div class="enunciado">
 
@@ -267,7 +273,7 @@ Nacional e ratificada pelo presidente da República.</p>
 
 <p><strong>Errada.</strong> A regulamentação é editada por
 <strong>ministro de Estado</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art1" data-k="l14133:1" data-u="§ 2º">art.
 1º, § 2º</a>).</p>
 <div class="enunciado">
 
@@ -289,21 +295,23 @@ href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 </div>
 
 <p><strong>Agentes, modalidades e critérios de julgamento</strong></p>
+<!--lei-do-tópico:l14133-->
+
 <ul>
 <li><strong>Agente de contratação</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art8" data-k="l14133:8" data-u="">art.
 8º</a>): conduz a licitação; designado entre <strong>servidores efetivos
 ou empregados públicos dos quadros permanentes</strong>; responde
 individualmente pelos seus atos. No pregão chama-se
 <strong>pregoeiro</strong>; nas licitações de bens e serviços especiais
 pode ser substituído por <strong>comissão de contratação</strong> de no
 mínimo 3 membros. O
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art7" data-k="cf:7" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art7" data-k="l14133:7" data-u="">art.
 7º</a> exige preferência por servidores efetivos e veda que o mesmo
 agente atue em funções suscetíveis a riscos (segregação de
 funções).</li>
 <li><strong>Modalidades</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art28" data-k="cf:28" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art28" data-k="l14133:28" data-u="">art.
 28</a>): <strong>pregão</strong> (bens e serviços comuns, inclusive
 serviços comuns de engenharia; critério menor preço ou maior desconto),
 <strong>concorrência</strong> (bens e serviços especiais, obras e
@@ -314,24 +322,24 @@ científico ou artístico; prêmio ou remuneração), <strong>leilão</strong>
 selecionados). Tomada de preços e convite deixaram de existir. É vedado
 criar outras modalidades ou combiná-las (§ 2º).</li>
 <li><strong>Critérios de julgamento</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art33" data-k="cf:33" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art33" data-k="l14133:33" data-u="">art.
 33</a>): menor preço; maior desconto; melhor técnica ou conteúdo
 artístico; técnica e preço; maior lance (leilão); maior retorno
 econômico (contrato de eficiência).</li>
 <li><strong>Fases</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art17" data-k="cf:17" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art17" data-k="l14133:17" data-u="">art.
 17</a>): preparatória, divulgação do edital, apresentação de propostas e
 lances, <strong>julgamento</strong>, <strong>habilitação</strong> (em
 regra <strong>depois</strong> do julgamento, como no antigo pregão; pode
 ser invertida motivadamente), recursal e homologação. Forma
 preferencialmente <strong>eletrônica</strong>.</li>
 <li><strong>Procedimentos auxiliares</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art78" data-k="cf:78" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art78" data-k="l14133:78" data-u="">art.
 78</a>): credenciamento, pré-qualificação, procedimento de manifestação
 de interesse (PMI), <strong>sistema de registro de preços</strong> e
 registro cadastral (este, unificado no <strong>PNCP</strong>, de uso
 obrigatório:
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art87" data-k="cf:87" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art87" data-k="l14133:87" data-u="">art.
 87</a>).</li>
 </ul>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8265cbb1-e7" target="_blank" rel="noopener">Q2134184</a></strong>
@@ -353,7 +361,7 @@ efeito de cadastro unificado de licitantes, conforme regulamento.</p>
 <p><strong>Errada.</strong> Os órgãos e entidades
 "<strong>deverão</strong> utilizar" o registro cadastral unificado do
 PNCP
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art87" data-k="cf:87" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art87" data-k="l14133:87" data-u="">art.
 87</a>).</p>
 <div class="enunciado">
 
@@ -369,7 +377,7 @@ a sua homologação.</p>
 <p><strong>Errada.</strong> O agente é designado entre
 <strong>servidores efetivos</strong> ou empregados públicos dos quadros
 permanentes
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art8" data-k="l14133:8" data-u="">art.
 8º</a>), e não entre ocupantes de cargo em comissão. A troca de uma
 expressão no texto legal é o padrão das questões de lei seca da
 NLLC.</p>
@@ -382,7 +390,7 @@ leilão; e maior retorno econômico.</p>
 </div>
 
 <p><strong>Correta.</strong> Reproduz o
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art33" data-k="cf:33" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art33" data-k="l14133:33" data-u="">art.
 33</a>.</p>
 <div class="enunciado">
 
@@ -395,7 +403,7 @@ necessária uma nova cláusula que defina a data de sua conclusão.</p>
 <p><strong>Errada.</strong> Nos contratos por escopo, a vigência é
 <strong>automaticamente prorrogada</strong> se o objeto não for
 concluído no prazo
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art111" data-k="cf:111" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art111" data-k="l14133:111" data-u="">art.
 111</a>); havendo culpa do contratado, ele é constituído em mora e a
 Administração pode extinguir o contrato.</p>
 <div class="enunciado">
@@ -408,11 +416,11 @@ daqueles a serem assumidos pelo setor público ou pelo setor privado.</p>
 
 <p><strong>Errada.</strong> A matriz de riscos é, em regra,
 <strong>facultativa</strong> ("o edital poderá contemplar",
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art22" data-k="l14133:22" data-u="">art.
 22</a>). Só é obrigatória nas obras e serviços de <strong>grande
 vulto</strong> e nos regimes de contratação <strong>integrada e
 semi-integrada</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="§ 3º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art22" data-k="l14133:22" data-u="§ 3º">art.
 22, § 3º</a>). O "deverá" genérico torna a alternativa errada.</p>
 <div class="gabarito">
 
@@ -422,9 +430,11 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 </div>
 
 <p><strong>Contratação direta: dispensa e inexigibilidade</strong></p>
+<!--lei-do-tópico:l14133-->
+
 <ul>
 <li><strong>Inexigibilidade</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art74" data-k="cf:74" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art74" data-k="l14133:74" data-u="">art.
 74</a>): <strong>inviabilidade de competição</strong>; rol
 <strong>exemplificativo</strong> ("em especial"): fornecedor exclusivo,
 artista consagrado, serviços técnicos especializados de natureza
@@ -432,10 +442,10 @@ predominantemente intelectual com notória especialização (vedada para
 publicidade), <strong>credenciamento</strong>, aquisição ou locação de
 imóvel cujas características tornem necessária sua escolha.</li>
 <li><strong>Dispensa</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art75" data-k="cf:75" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art75" data-k="l14133:75" data-u="">art.
 75</a>): a competição é possível, mas a lei autoriza contratar
 diretamente; rol <strong>taxativo</strong>. Valores
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art75" data-k="cf:75" data-u="I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art75" data-k="l14133:75" data-u="I">art.
 75, I</a> e II): inferiores a R$ 100 mil para obras, serviços de
 engenharia e manutenção de veículos, e a R$ 50 mil para outros serviços
 e compras, <strong>atualizados anualmente por decreto</strong> (confira
@@ -444,35 +454,38 @@ fracassada há menos de 1 ano (III), emergência ou calamidade (VIII:
 contrato de até 1 ano, vedada a prorrogação e a recontratação da mesma
 empresa), entre outras.</li>
 <li><strong>Licitação dispensada</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art76" data-k="cf:76" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art76" data-k="l14133:76" data-u="">art.
 76</a>): alienação de bens em hipóteses legais (doação, permuta, dação
 etc.), em que a lei já dispensa o certame.</li>
 <li>Processo de contratação direta
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art72" data-k="cf:72" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art72" data-k="l14133:72" data-u="">art.
 72</a>): documento de formalização de demanda, estimativa de despesa,
 <strong>parecer jurídico</strong> e técnico, demonstração de
 disponibilidade orçamentária, razão da escolha e justificativa de preço,
 autorização da autoridade competente e divulgação.</li>
 </ul>
 <p><strong>Registro de preços</strong></p>
+<!--lei-do-tópico:l14133-->
+
 <p>Conjunto de procedimentos para registro formal de preços para
 contratações futuras
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6" data-k="cf:6" data-u="XLV">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art6" data-k="l14133:6" data-u="XLV">art.
 6º, XLV</a>). A indicação da dotação orçamentária só é exigida na
 <strong>formalização do contrato</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art82" data-k="cf:82" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art82" data-k="l14133:82" data-u="§ 2º">art.
 82, § 2º</a>). A <strong>ata vale 1 ano, prorrogável por igual
 período</strong>, se comprovado o preço vantajoso
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art84" data-k="cf:84" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art84" data-k="l14133:84" data-u="">art.
 84</a>; na Lei 8.666 era de no máximo 1 ano, prorrogações incluídas).
 Adesão por não participantes ("carona"): limitada a 50% dos
 quantitativos por órgão aderente e ao dobro no total
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art86" data-k="cf:86" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art86" data-k="l14133:86" data-u="">art.
 86</a>, §§ 4º e 5º).</p>
 <p><strong>Contratos administrativos</strong></p>
-<p>NLLC,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art104" data-k="cf:104" data-u="">art.
-104</a> (cláusulas exorbitantes)</p>
+<!--lei-do-tópico:l14133-->
+
+<p><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art104" data-k="l14133:104" data-u="">NLLC,
+art. 104</a> (cláusulas exorbitantes)</p>
 <blockquote>
 <p>Art. 104. O regime jurídico dos contratos instituído por esta Lei
 confere à Administração, em relação a eles, as prerrogativas de:</p>
@@ -490,34 +503,34 @@ serviços vinculados ao objeto do contrato nas hipóteses de:</p>
 <ul>
 <li><strong>Eficácia</strong>: a divulgação no <strong>PNCP</strong> é
 condição indispensável para a eficácia do contrato e dos aditamentos
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art94" data-k="cf:94" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art94" data-k="l14133:94" data-u="">art.
 94</a>: 20 dias úteis se houve licitação, 10 se contratação
 direta).</li>
 <li><strong>Duração</strong>: a prevista no edital
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art105" data-k="cf:105" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art105" data-k="l14133:105" data-u="">art.
 105</a>); serviços e fornecimentos <strong>contínuos</strong> até
 <strong>5 anos</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art106" data-k="cf:106" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art106" data-k="l14133:106" data-u="">art.
 106</a>), prorrogáveis até <strong>10 anos</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art107" data-k="cf:107" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art107" data-k="l14133:107" data-u="">art.
 107</a>); contratos de receita e de eficiência até 10 anos sem
 investimento ou 35 com investimento
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art110" data-k="cf:110" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art110" data-k="l14133:110" data-u="">art.
 110</a>); contratos por <strong>escopo</strong> prorrogados
 automaticamente
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art111" data-k="cf:111" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art111" data-k="l14133:111" data-u="">art.
 111</a>).</li>
 <li><strong>Alterações</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art124" data-k="cf:124" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art124" data-k="l14133:124" data-u="">art.
 124</a>): unilaterais <strong>qualitativas</strong> (projeto ou
 especificações) e <strong>quantitativas</strong> (acréscimos e
 supressões até <strong>25%</strong>, ou <strong>50%</strong> para
 acréscimos em reforma de edifício ou equipamento:
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art125" data-k="cf:125" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art125" data-k="l14133:125" data-u="">art.
 125</a>); por acordo (garantia, regime de execução, forma de pagamento,
 <strong>reequilíbrio</strong>). Alteração unilateral que muda os
 encargos exige reequilíbrio no mesmo aditivo
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art130" data-k="cf:130" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art130" data-k="l14133:130" data-u="">art.
 130</a>).</li>
 <li><strong>Equilíbrio econômico-financeiro</strong>: a equação entre
 encargos e remuneração fixada na proposta é protegida pela CF
@@ -536,34 +549,33 @@ impede a execução), <strong>caso fortuito e força maior</strong>,
 <strong>sujeições imprevistas</strong> (dificuldades materiais
 preexistentes, como um solo rochoso).</li>
 <li><strong>Apostila</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art136" data-k="cf:136" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art136" data-k="l14133:136" data-u="">art.
 136</a>): reajuste previsto no contrato, compensações financeiras,
 mudança de razão social e <strong>empenho de dotações
 orçamentárias</strong> dispensam termo aditivo.</li>
 <li><strong>Extinção</strong> (arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art137" data-k="cf:137" data-u="">137</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art137" data-k="l14133:137" data-u="">137</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art139" data-k="cf:139" data-u="">139</a>):
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art139" data-k="l14133:139" data-u="">139</a>):
 unilateral, consensual, arbitral ou judicial, sempre motivada e com
 contraditório. O contratado pode pedir a extinção, entre outros casos,
 por <strong>atraso de pagamento superior a 2 meses</strong> e suspensão
 da execução por mais de 3 meses
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art137" data-k="cf:137" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art137" data-k="l14133:137" data-u="§ 2º">art.
 137, § 2º</a>).</li>
 <li><strong>Nulidade</strong> (arts.
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art147" data-k="cf:147" data-u="">147</a>
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art147" data-k="l14133:147" data-u="">147</a>
 a
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art150" data-k="cf:150" data-u="">150</a>):
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art150" data-k="l14133:150" data-u="">150</a>):
 antes de declarar a nulidade, a Administração avalia o interesse público
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art147" data-k="cf:147" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art147" data-k="l14133:147" data-u="">art.
 147</a>), e pode modular os efeitos por até 6 meses, prorrogáveis uma
 vez
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art148" data-k="cf:148" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art148" data-k="l14133:148" data-u="§ 2º">art.
 148, § 2º</a>).</li>
 </ul>
-<p>NLLC,
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art149" data-k="cf:149" data-u="">art.
-149</a></p>
+<p><a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art149" data-k="l14133:149" data-u="">NLLC,
+art. 149</a></p>
 <blockquote>
 <p>Art. 149. A nulidade não exonerará a Administração do dever de
 indenizar o contratado pelo que houver executado até a data em que for
@@ -573,7 +585,7 @@ responsabilização de quem lhe tenha dado causa.</p>
 </blockquote>
 <ul>
 <li><strong>Sanções</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art156" data-k="cf:156" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art156" data-k="l14133:156" data-u="">art.
 156</a>): <strong>advertência</strong>; <strong>multa</strong> (entre
 0,5% e 30% do valor do contrato); <strong>impedimento de licitar e
 contratar</strong> (no âmbito do ente sancionador, até <strong>3
@@ -582,9 +594,9 @@ entes, de <strong>3 a 6 anos</strong>; reabilitação depois de 3 anos). A
 inidoneidade é da competência exclusiva de ministro de Estado,
 secretário estadual ou municipal, e exige processo conduzido por
 comissão de 2 ou mais servidores estáveis
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art158" data-k="cf:158" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art158" data-k="l14133:158" data-u="">art.
 158</a>). Prescrição em 5 anos da ciência da infração
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art158" data-k="cf:158" data-u="§ 4º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art158" data-k="l14133:158" data-u="§ 4º">art.
 158, § 4º</a>).</li>
 <li><strong>Responsabilidade por encargos</strong>: inadimplência
 trabalhista do contratado não transfere à Administração a
@@ -593,7 +605,7 @@ exclusiva de mão de obra, em que responde
 <strong>solidariamente</strong> pelos encargos previdenciários e
 <strong>subsidiariamente</strong> pelos trabalhistas se comprovada falha
 na fiscalização
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art121" data-k="cf:121" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art121" data-k="l14133:121" data-u="§ 2º">art.
 121, § 2º</a>;
 <a class="jur" href="https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=246" target="_blank" rel="noopener" data-j="Tema 246">Tema
 246</a> e
@@ -628,9 +640,9 @@ partes, que torna a execução excessivamente onerosa. Os efeitos são a
 <strong>revisão</strong> para restabelecer o equilíbrio ou, se a
 execução se inviabilizar, a <strong>extinção sem culpa</strong> das
 partes. Na NLLC: reequilíbrio por acordo
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art124" data-k="cf:124" data-u="II">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art124" data-k="l14133:124" data-u="II">art.
 124, II</a>, <em>d</em>) e extinção por fatos supervenientes
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art137" data-k="cf:137" data-u="V">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art137" data-k="l14133:137" data-u="V">art.
 137, V</a>). A álea <strong>ordinária</strong> (risco normal do negócio)
 fica com o contratado; a álea <strong>administrativa</strong> se divide
 em alteração unilateral, fato do príncipe e fato da Administração.</p>
@@ -659,7 +671,7 @@ href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
 Não havia a dispensa afirmada no item. A regra correspondente da NLLC é
 a divulgação no <strong>PNCP</strong> como condição indispensável para a
 eficácia do contrato e dos aditamentos
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art94" data-k="cf:94" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art94" data-k="l14133:94" data-u="">art.
 94</a>), também sem exceção para os contratos sem ônus.</p>
 <p><strong><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8c5123e-72" target="_blank" rel="noopener">Q563829</a></strong>
 (2015, item 10, Certo/Errado)</p>
@@ -690,10 +702,10 @@ indeniza o contratado pelo que foi executado e pelos prejuízos
 comprovados, desde que a nulidade <strong>não seja imputável ao
 contratado</strong>, e apura a responsabilidade de quem lhe deu causa. A
 NLLC repete a regra no
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art149" data-k="cf:149" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art149" data-k="l14133:149" data-u="">art.
 149</a>, acrescentando a possibilidade de a nulidade só produzir efeitos
 em momento futuro
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art148" data-k="cf:148" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art148" data-k="l14133:148" data-u="§ 2º">art.
 148, § 2º</a>). A despesa sem cobertura contratual é reconhecida por
 meio de <strong>reconhecimento de dívida</strong> (despesa de exercício
 anterior, se for o caso).</p>
@@ -705,7 +717,7 @@ programa de interesse <strong>comum</strong> e recíproco, em regime de
 mútua cooperação (interesses convergentes; no contrato, os interesses
 são opostos). Não exige licitação, mas, com OSC, exige chamamento
 público pela Lei 13.019/2014. Aplica-se a NLLC "no que couber"
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art184" data-k="cf:184" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art184" data-k="l14133:184" data-u="">art.
 184</a>).</li>
 <li><strong>Contrato de repasse</strong>: transferência intermediada por
 instituição financeira oficial (Caixa), que atua como
@@ -754,12 +766,14 @@ os exercícios seguintes não altera o objeto nem as obrigações do ajuste;
 é mero registro, feito por <strong>apostila</strong>, e por isso
 dispensa termo aditivo e prévia análise jurídica. A NLLC positivou a
 solução no
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art136" data-k="cf:136" data-u="IV">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art136" data-k="l14133:136" data-u="IV">art.
 136, IV</a> ("empenho de dotações orçamentárias" por simples apostila),
 aplicável aos convênios no que couber
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art184" data-k="cf:184" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art184" data-k="l14133:184" data-u="">art.
 184</a>).</p>
 <p><strong>Contratações públicas sustentáveis</strong></p>
+<!--lei-do-tópico:l14133-->
+
 <p>O edital de 2022 inclui os tópicos do <strong>Parecer
 01/2021/CNS/CGU/AGU</strong>: meio ambiente como direito fundamental
 (<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art225" data-k="cf:225" data-u="">art.
@@ -768,18 +782,18 @@ sustentabilidade como princípio vinculante, função regulatória das
 licitações (o poder de compra do Estado orienta o mercado) e
 obrigatoriedade de critérios sustentáveis. Na NLLC:
 <strong>desenvolvimento nacional sustentável</strong> como princípio
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art5" data-k="l14133:5" data-u="">art.
 5º</a>) e objetivo da licitação
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="IV">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art11" data-k="l14133:11" data-u="IV">art.
 11, IV</a>); consideração do <strong>ciclo de vida</strong> do objeto
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art11" data-k="cf:11" data-u="I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art11" data-k="l14133:11" data-u="I">art.
 11, I</a>); margens de preferência para bens reciclados e recicláveis
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art26" data-k="cf:26" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art26" data-k="l14133:26" data-u="">art.
 26</a>); remuneração variável vinculada a critérios de sustentabilidade
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art144" data-k="cf:144" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art144" data-k="l14133:144" data-u="">art.
 144</a>); exigência de licenciamento ambiental e de destinação adequada
 de resíduos nas obras
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art45" data-k="cf:45" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art45" data-k="l14133:45" data-u="">art.
 45</a>). O <strong>Guia Nacional de Contratações Sustentáveis</strong>
 da AGU é o instrumento que padroniza esses critérios e dá segurança
 jurídica ao gestor.</p>
@@ -805,6 +819,8 @@ tópicos acima):</p>
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/8265cbb1-e7" target="_blank" rel="noopener">Q2134184</a> (2023) – NLLC: PNCP, agente de contratação, critérios de julgamento, escopo, matriz de riscos.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União (edital 2022; prova 2023)</p>
 
+<!--lei:l14133-->
+
 <div class="enunciado">
 
 <p>Com base no que dispõe a Lei n.º 14.133/2021, assinale a opção
@@ -822,7 +838,7 @@ efeito de cadastro unificado de licitantes, conforme regulamento.</p>
 <p><strong>Errada.</strong> Os órgãos e entidades
 "<strong>deverão</strong> utilizar" o registro cadastral unificado do
 PNCP
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art87" data-k="cf:87" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art87" data-k="l14133:87" data-u="">art.
 87</a>).</p>
 <div class="enunciado">
 
@@ -838,7 +854,7 @@ a sua homologação.</p>
 <p><strong>Errada.</strong> O agente é designado entre
 <strong>servidores efetivos</strong> ou empregados públicos dos quadros
 permanentes
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art8" data-k="cf:8" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art8" data-k="l14133:8" data-u="">art.
 8º</a>), e não entre ocupantes de cargo em comissão. A troca de uma
 expressão no texto legal é o padrão das questões de lei seca da
 NLLC.</p>
@@ -851,7 +867,7 @@ leilão; e maior retorno econômico.</p>
 </div>
 
 <p><strong>Correta.</strong> Reproduz o
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art33" data-k="cf:33" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art33" data-k="l14133:33" data-u="">art.
 33</a>.</p>
 <div class="enunciado">
 
@@ -864,7 +880,7 @@ necessária uma nova cláusula que defina a data de sua conclusão.</p>
 <p><strong>Errada.</strong> Nos contratos por escopo, a vigência é
 <strong>automaticamente prorrogada</strong> se o objeto não for
 concluído no prazo
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art111" data-k="cf:111" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art111" data-k="l14133:111" data-u="">art.
 111</a>); havendo culpa do contratado, ele é constituído em mora e a
 Administração pode extinguir o contrato.</p>
 <div class="enunciado">
@@ -877,11 +893,11 @@ daqueles a serem assumidos pelo setor público ou pelo setor privado.</p>
 
 <p><strong>Errada.</strong> A matriz de riscos é, em regra,
 <strong>facultativa</strong> ("o edital poderá contemplar",
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art22" data-k="l14133:22" data-u="">art.
 22</a>). Só é obrigatória nas obras e serviços de <strong>grande
 vulto</strong> e nos regimes de contratação <strong>integrada e
 semi-integrada</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art22" data-k="cf:22" data-u="§ 3º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art22" data-k="l14133:22" data-u="§ 3º">art.
 22, § 3º</a>). O "deverá" genérico torna a alternativa errada.</p>
 <div class="gabarito">
 
@@ -890,11 +906,15 @@ href="provas/agu-2023-advogado-gabarito.html">gabarito definitivo</a>,
 <a href="provas/agu-2023-advogado-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/31040ecd-3e" target="_blank" rel="noopener">Q277692</a> (2004) – teoria da imprevisão: revisão ou rescisão sem culpa.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:l14133-->
 
 <div class="enunciado">
 
@@ -921,17 +941,21 @@ partes, que torna a execução excessivamente onerosa. Os efeitos são a
 <strong>revisão</strong> para restabelecer o equilíbrio ou, se a
 execução se inviabilizar, a <strong>extinção sem culpa</strong> das
 partes. Na NLLC: reequilíbrio por acordo
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art124" data-k="cf:124" data-u="II">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art124" data-k="l14133:124" data-u="II">art.
 124, II</a>, <em>d</em>) e extinção por fatos supervenientes
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art137" data-k="cf:137" data-u="V">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art137" data-k="l14133:137" data-u="V">art.
 137, V</a>). A álea <strong>ordinária</strong> (risco normal do negócio)
 fica com o contratado; a álea <strong>administrativa</strong> se divide
 em alteração unilateral, fato do príncipe e fato da Administração.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/2df63e4e-3e" target="_blank" rel="noopener">Q277691</a> (2004) – publicação do contrato como condição de eficácia, mesmo sem ônus.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2004 (caderno Alfa)</p>
+
+<!--lei:l14133-->
 
 <div class="enunciado">
 
@@ -956,13 +980,17 @@ href="provas/agu-2004-advogado-gabarito.html">gabarito definitivo</a>,
 Não havia a dispensa afirmada no item. A regra correspondente da NLLC é
 a divulgação no <strong>PNCP</strong> como condição indispensável para a
 eficácia do contrato e dos aditamentos
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art94" data-k="cf:94" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art94" data-k="l14133:94" data-u="">art.
 94</a>), também sem exceção para os contratos sem ônus.</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8c5123e-72" target="_blank" rel="noopener">Q563829</a> (2015) – contrato nulo e dever de indenizar (ON AGU 4).</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:l14133-->
 
 <div class="enunciado">
 
@@ -991,18 +1019,22 @@ indeniza o contratado pelo que foi executado e pelos prejuízos
 comprovados, desde que a nulidade <strong>não seja imputável ao
 contratado</strong>, e apura a responsabilidade de quem lhe deu causa. A
 NLLC repete a regra no
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art149" data-k="cf:149" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art149" data-k="l14133:149" data-u="">art.
 149</a>, acrescentando a possibilidade de a nulidade só produzir efeitos
 em momento futuro
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art148" data-k="cf:148" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art148" data-k="l14133:148" data-u="§ 2º">art.
 148, § 2º</a>). A despesa sem cobertura contratual é reconhecida por
 meio de <strong>reconhecimento de dívida</strong> (despesa de exercício
 anterior, se for o caso).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo"><a class="q" href="https://www.qconcursos.com/questoes-de-concursos/questoes/e8d0ac9a-72" target="_blank" rel="noopener">Q563831</a> (2015) – convênio: créditos de exercícios futuros por apostila.</p>
 <p class="qprova">Prova: Cebraspe – AGU – Advogado da União 2015</p>
+
+<!--lei:cf-->
 
 <div class="enunciado">
 
@@ -1031,16 +1063,20 @@ os exercícios seguintes não altera o objeto nem as obrigações do ajuste;
 é mero registro, feito por <strong>apostila</strong>, e por isso
 dispensa termo aditivo e prévia análise jurídica. A NLLC positivou a
 solução no
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art136" data-k="cf:136" data-u="IV">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art136" data-k="l14133:136" data-u="IV">art.
 136, IV</a> ("empenho de dotações orçamentárias" por simples apostila),
 aplicável aos convênios no que couber
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art184" data-k="cf:184" data-u="">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art184" data-k="l14133:184" data-u="">art.
 184</a>).</p>
+<!--lei:fim-->
+
 </div>
 
 <div class="qlista aberta">
 <p class="qtitulo">PF 2023, questão 17 – NLLC: âmbito, exclusões e princípios. <strong>Gabarito: B</strong></p>
 <p class="qprova">Prova: Cebraspe – AGU – Procurador Federal (edital 2022; prova 2023)</p>
+
+<!--lei:l14133-->
 
 <div class="enunciado">
 
@@ -1061,10 +1097,10 @@ garantia relacionada a esses contratos.</p>
 </div>
 
 <p><strong>Errada.</strong> Serviços e obras estão no
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art2" data-k="l14133:2" data-u="">art.
 2º</a>, mas operações de crédito e gestão da dívida pública estão
 <strong>excluídas</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="I">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art3" data-k="l14133:3" data-u="I">art.
 3º, I</a>). A alternativa junta os dois artigos.</p>
 <div class="enunciado">
 
@@ -1077,7 +1113,7 @@ julgamento objetivo.</p>
 </div>
 
 <p><strong>Correta.</strong> Todos estão no
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5" data-k="cf:5" data-u="">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art5" data-k="l14133:5" data-u="">art.
 5º</a>; "entre outros" cobre os omitidos.</p>
 <div class="enunciado">
 
@@ -1088,9 +1124,9 @@ contratações de tecnologia da informação e de comunicação.</p>
 
 <p><strong>Errada.</strong> As contratações de TIC estão
 <strong>incluídas</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art2" data-k="cf:2" data-u="VII">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art2" data-k="l14133:2" data-u="VII">art.
 2º, VII</a>). Só a primeira parte é do
-<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art3" data-k="cf:3" data-u="II">art.
+<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art3" data-k="l14133:3" data-u="II">art.
 3º, II</a>.</p>
 <div class="enunciado">
 
@@ -1103,7 +1139,7 @@ Nacional e ratificada pelo presidente da República.</p>
 
 <p><strong>Errada.</strong> A regulamentação é editada por
 <strong>ministro de Estado</strong>
-(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1" data-k="cf:1" data-u="§ 2º">art.
+(<a class="lei" href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art1" data-k="l14133:1" data-u="§ 2º">art.
 1º, § 2º</a>).</p>
 <div class="enunciado">
 
@@ -1124,6 +1160,8 @@ definitivo</a>, <a
 href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 </div>
 
+<!--lei:fim-->
+
 </div>
 
 <hr />
@@ -1131,7 +1169,7 @@ href="provas/agu-2023-procurador-federal-prova.html">caderno</a>).</p>
 administrativos: polícia e poder regulamentar</a></p>
 <p>Próximo: <a href="administrativo-m07.html">M7 – Serviços públicos,
 concessões, permissões e
-PPP</a></p></main><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}marcarTema();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
+PPP</a></p></main><button class="painel-btn" type="button" onclick="alternarPainel()"></button><script>var TEMAS=['claro','sepia','intermediario','escuro'];function temaAtual(){var t=document.documentElement.dataset.tema;return TEMAS.indexOf(t)>=0?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')}function marcarTema(){var t=temaAtual();document.querySelectorAll('.tema').forEach(function(x){x.value=t})}function definirTema(t){document.documentElement.dataset.tema=t;try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}marcarTema();marcarPainel();</script><script src="leis.js"></script><script src="juris.js"></script><div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
