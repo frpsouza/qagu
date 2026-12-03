@@ -22,7 +22,9 @@ CADEIA = r"((?:\s*(?:,|e)\s*" + NUMERO + r")*)"
 PROC = re.compile(r"(?<![\w-])(" + CLASSES + r")\s+(" + NUMERO + r")" + CADEIA)
 TEMA = re.compile(r"(?<![\w-])(Temas?)\s+(" + NUMERO + r")" + CADEIA)
 SV = re.compile(r"(?<![\w-])(SV|[Ss]úmula [Vv]inculante)\s+(\d{1,3})(?!\d)")
-SUM = re.compile(r"(?<![\w-])(Súm\.|Súmula)\s+(\d{1,3})(?!\d)(?!\s+(?:do|da)\s+(?:STJ|TST|TSE|TCU))")
+SUM = re.compile(r"(?<![\w-])(Súm\.|Súmulas?)\s+(\d{1,3})(?!\d)((?:\s*(?:,|e)\s*\d{1,3}(?!\d))*+)")
+# súmulas de outros tribunais ("Súm. 373 do STJ", "Súmulas 1 e 2 do TST") ficam sem link
+OUTRO_TRIBUNAL = re.compile(r"\s+(?:do|da)\s+(?:STJ|TST|TSE|TCU)\b")
 # trechos onde não se põe link: tags HTML e links markdown já existentes
 PROTEGE = re.compile(r"<a\b.*?</a>|<[^>]+>|\[[^\]]*\]\([^)]*\)", re.S)
 
@@ -48,9 +50,16 @@ def referencias(texto: str):
                 for n in re.finditer(NUMERO, m.group(3)):
                     a = m.start(3) + n.start()
                     yield a, a + len(n.group(0)), chave(classe, n.group(0))
-    for rx in (SV, SUM):
-        for m in rx.finditer(texto):
-            yield m.start(), m.end(), chave(m.group(1), m.group(2))
+    for m in SV.finditer(texto):
+        yield m.start(), m.end(), chave(m.group(1), m.group(2))
+    for m in SUM.finditer(texto):
+        if OUTRO_TRIBUNAL.match(texto, m.end()):
+            continue
+        yield m.start(), m.end(2), chave(m.group(1), m.group(2))
+        # cadeia: "Súm. 346 e 473" -> link também no 473
+        for n in re.finditer(r"\d{1,3}", m.group(3)):
+            a = m.start(3) + n.start()
+            yield a, a + len(n.group(0)), chave("Súm", n.group(0))
 
 
 def chaves_em(texto: str) -> set[str]:

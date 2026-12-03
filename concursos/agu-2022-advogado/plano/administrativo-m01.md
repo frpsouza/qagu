@@ -122,7 +122,25 @@ Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gaba
 
 </div>
 
-**Comentário.** Item certo: é o texto da **SV 13**, editada em 2008 com base nos princípios da impessoalidade, da moralidade, da eficiência e da igualdade (o texto-base do item, de Diogo de Figueiredo, fala de eficiência). A súmula alcança os três Poderes e todos os entes, inclusive a administração indireta, e o **nepotismo cruzado** ("ajuste mediante designações recíprocas"). Limites cobrados com frequência: a SV 13 **não se aplica, em regra, a cargos de natureza política** (secretários de estado e ministros), salvo fraude ou inequívoca falta de qualificação; e a vedação dispensa lei formal. O item 8 da mesma prova (nomeação do irmão do governador para secretário de obras, com qualificação técnica) teve gabarito **Certo**, justamente por essa exceção.
+**Comentário.** Item certo: é o texto da **SV 13**, editada em 2008 com base nos princípios da impessoalidade, da moralidade, da eficiência e da igualdade (o texto-base do item, de Diogo de Figueiredo, fala de eficiência). A súmula alcança os três Poderes e todos os entes, inclusive a administração indireta, e o **nepotismo cruzado** ("ajuste mediante designações recíprocas"). Limites cobrados com frequência: a SV 13 **não se aplica, em regra, a cargos de natureza política** (secretários de estado e ministros), salvo fraude ou inequívoca falta de qualificação; e a vedação dispensa lei formal. O item 8 da mesma prova (nomeação do irmão do governador para secretário de obras, com qualificação técnica) teve gabarito **Certo**, justamente por essa exceção. Ele vem transcrito logo abaixo.
+
+**2009, item 8 (Certo/Errado).** Mesmo texto-base e mesmo comando do item 6.
+
+<div class="enunciado">
+
+Considerando o texto acima e com base nos princípios que regem a administração pública, julgue os próximos itens.
+
+**8** Considere que Platão, governador de estado da Federação, tenha nomeado seu irmão, Aristóteles, que possui formação superior na área de engenharia, para o cargo de secretário de estado de obras. Pressupondo-se que Aristóteles atenda a todos os requisitos legais para a referida nomeação, conclui-se que esta não vai de encontro ao posicionamento adotado em recente julgado do STF.
+
+</div>
+
+<div class="gabarito">
+
+Gabarito: Certo ([gabarito definitivo](../questoes/provas/agu-2009-advogado/gabarito.md), [caderno](../questoes/provas/agu-2009-advogado/prova.md)).
+
+</div>
+
+**Comentário.** Item certo. "Não vai de encontro" significa "não contraria": a nomeação é compatível com a jurisprudência do STF. Logo depois de editar a SV 13, o Tribunal decidiu que a vedação ao nepotismo não alcança, em regra, a nomeação para **cargo de natureza política**, como o de secretário de estado (entendimento firmado no RE 579.951, um dos precedentes da súmula, e aplicado na Rcl 6.650 MC-AgR, ambos de 2008; a Rcl 6.650 tratava justamente da nomeação do irmão de um governador para secretário estadual de transportes). A exceção cai quando há fraude à lei (nepotismo cruzado disfarçado, por exemplo) ou inequívoca falta de razoabilidade, como a ausência de qualificação técnica ou de idoneidade moral para o cargo. O item afasta essas hipóteses ao dizer que Aristóteles é engenheiro e atende a todos os requisitos legais. A pegadinha está na expressão "ir de encontro a" (contrariar), que muitos confundem com "ir ao encontro de" (concordar).
 
 **LINDB e o Direito Administrativo (Lei 13.655/2018)**
 
