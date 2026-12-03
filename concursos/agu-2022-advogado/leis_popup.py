@@ -2,7 +2,8 @@
 
 O texto dos artigos vem de legislacao/<lei>.json (gerado por baixar_leis.py, a partir do Planalto).
 A lei de cada citação é deduzida do contexto: "do ADCT" logo depois; senão a última lei citada na mesma
-oração (até o último ";" ou fim de frase); senão a CF/1988. Citações de Constituições antigas, de Weimar
+oração (até o último ";" ou fim de frase); senão a lei citada no título do tópico (linha em negrito ou
+cabeçalho, como "**Concessão de serviço público (Lei 8.987/1995)**"); senão a CF/1988. Citações de Constituições antigas, de Weimar
 ou de Portugal não viram link.
 Dispositivos de tratados são citados como "artigo 27" (nunca "art."): só viram link se o tratado estiver
 nomeado logo depois ("artigo 27 da Convenção de Viena") ou antes, na mesma oração.
@@ -25,14 +26,18 @@ CHAVES = {
     "8629": "l8629", "4132": "l4132", "200": "dl200", "3365": "dl3365", "25": "dl25",
 }
 CHAVES_LC = {"73": "lc73", "64": "lc64"}
+# siglas usadas no plano; as que não estão na base (CC, CTN, LRF) ficam sem link, em vez de cair na CF
+SIGLAS = {"LIA": "l8429", "LAC": "l12846", "LPA": "l9784", "NLLC": "l14133", "LAI": "l12527", "LGPD": "l13709",
+          "LACP": "l7347", "CC": None, "CTN": None, "LRF": None, "CDC": None}
+SIGLA = "(?:" + "|".join(sorted(SIGLAS, key=len, reverse=True)) + r")(?![A-Za-z])"
 
 MARCA = re.compile(
-    r"\b(ADCT|CPC|LINDB|CF/\d{4}|CF|Constituição(?: Federal)?(?: de (?:\d{4}|5 de outubro de 1988))?"
-    r"|(?:Lei Complementar|LC)\s*(?:n[ºo.]\s*)?[\d.]+|Decreto-Lei\s*(?:n[ºo.]\s*)?[\d.]+|Lei\s*(?:n[ºo.]\s*)?[\d.]+)")
+    r"\b(ADCT|CPC|LINDB|" + SIGLA + r"|CF/\d{4}|CF|Constituição(?: Federal)?(?: de (?:\d{4}|5 de outubro de 1988))?"
+    r"|(?:Lei Complementar|LC)\s*(?:n[ºo.]\s*)?[\d.]+|Decreto(?:-Lei)?\s*(?:n[ºo.]\s*)?[\d.]+|Lei\s*(?:n[ºo.]\s*)?[\d.]+)")
 ANTIGA = re.compile(r"\b(1824|1891|1934|1937|1946|1967|1969|Weimar|Portugal|portugu[eê]s|então\s*$|Lei Fundamental"
                     r"|CF/(?!1988)\d{4})")
-DEPOIS = re.compile(r"[^;()]{0,15}?\s*,?\s*d[oa]s?\s+(ADCT|CPC|LINDB|LACP|CF/\d{4}|CF\b|Constituição(?: de \d{4})?"
-                    r"|(?:Lei Complementar|LC)\s*(?:n[ºo.]\s*)?[\d.]+|Lei\s*(?:n[ºo.]\s*)?[\d.]+)")
+DEPOIS = re.compile(r"[^;()]{0,15}?\s*,?\s*d[oa]s?\s+(ADCT|CPC|LINDB|" + SIGLA + r"|CF/\d{4}|CF\b|Constituição(?: de \d{4})?"
+                    r"|(?:Lei Complementar|LC)\s*(?:n[ºo.]\s*)?[\d.]+|Decreto(?:-Lei)?\s*(?:n[ºo.]\s*)?[\d.]+|Lei\s*(?:n[ºo.]\s*)?[\d.]+)")
 OUTRA = re.compile(r"\s*,?\s*d[oa]s?\s+(?!CF\b|Constitui)[A-Z]")
 NUM = r"(\d+(?:\.\d{3})*)(?:\s*º|°)?(-[A-Z])?"
 UNID = r"(?:,\s*(?:§\s*\d+\s*º?|parágrafo único|[IVXLC]+(?![\wº-])|\"[a-z]\"))"
@@ -65,10 +70,12 @@ def chave_de(marca: str):
         return None if re.search(r"\d{4}", m) and "1988" not in m else "cf"
     if m.startswith("CF/"):
         return None
+    if m.startswith("Decreto") and not m.startswith("Decreto-Lei"):
+        return None  # decretos regulamentares não estão na base
     if m in ("ADCT", "CPC", "LINDB"):
         return m.lower()
-    if m == "LACP":
-        return "l7347"
+    if m in SIGLAS:
+        return SIGLAS[m]
     num = re.sub(r"\D", "", m)
     if m.startswith(("LC", "LeiComplementar")):
         return CHAVES_LC.get(num)
@@ -79,6 +86,18 @@ class Linkador:
     def __init__(self) -> None:
         self.leis = carregar()
         self.usados: dict[str, dict] = {}
+        self.topico = "cf"  # lei do tópico corrente (artigos citados sem lei)
+
+    def acompanhar(self, par: str) -> None:
+        """Títulos (# ou linha toda em negrito) abrem tópico novo; se o título cita uma lei, ela vale para os
+        artigos citados sem lei no tópico. Sem lei no título, vale a CF."""
+        if not (par.startswith("#") or re.fullmatch(r"\*\*[^*]+\*\*", par.strip())):
+            return
+        txt = re.sub(r"\[[^\]]*\]\([^)]*\)", "", par)  # títulos que são links (índice de módulos) não contam
+        marcas = list(MARCA.finditer(txt))
+        lei = chave_de(marcas[-1].group(1)) if marcas else None
+        # tópico "ADCT" em Constitucional fala das disposições transitórias, mas os artigos soltos são da CF
+        self.topico = lei if lei and lei != "adct" else "cf"
 
     def lei_para(self, par: str, ini: int, fim: int):
         m = DEPOIS.match(par[fim:fim + 60])
@@ -94,7 +113,10 @@ class Linkador:
             marca = marcas[-1].group(1)
             generica = marca in ("CF", "Constituição", "Constituição Federal")
             return None if generica and antiga else chave_de(marca)
-        return None if antiga else "cf"
+        if antiga:
+            return None
+        # sem lei na oração: vale a lei do título do tópico ("**Concessão de serviço público (Lei 8.987/1995)**")
+        return self.topico
 
     def tratado_para(self, par: str, ini: int, fim: int):
         m = DEPOIS_T.match(par[fim:fim + 60])
@@ -134,7 +156,7 @@ class Linkador:
             ini = m.start()
             # "Lei 9.868/1999, art. 28": o link cobre também o nome da lei
             antes = re.search(r"(?:Lei Complementar|Decreto-Lei|Lei|LC)\s*(?:n[ºo.]\s*)?[\d.]+(?:/\d{2,4})?,\s*$|"
-                              r"\b(?:ADCT|CPC|LINDB|LACP),\s*$", par[max(0, ini - 40):ini])
+                              r"\b(?:ADCT|CPC|LINDB|" + SIGLA + r"),\s*$", par[max(0, ini - 40):ini])
             if antes:
                 ini -= len(antes.group(0))
             trocas.append((ini, m.end(), self.link(lei, m.group(2) + (m.group(3) or ""), m.group(4), par[ini:m.end()])))
@@ -147,7 +169,12 @@ class Linkador:
         return par
 
     def texto(self, md: str) -> str:
-        return "\n\n".join(self.paragrafo(p) for p in md.split("\n\n"))
+        self.topico = "cf"
+        saida = []
+        for p in md.split("\n\n"):
+            saida.append(self.paragrafo(p))
+            self.acompanhar(p)
+        return "\n\n".join(saida)
 
     def js_dados(self) -> str:
         return "window.LEIS=" + json.dumps(self.usados, ensure_ascii=False, separators=(",", ":")) + ";"
