@@ -187,7 +187,7 @@ Gabarito: C ([gabarito definitivo](../questoes/provas/agu-2023-procurador-federa
 
 **Súmulas e teses:**
 
-**Súm. 510 do STF** (praticado o ato por autoridade no exercício de competência delegada, contra ela cabe o mandado de segurança). **Súm. 525 do STJ** (capacidade processual da Câmara de Vereadores só para direitos institucionais). Parecer AGU **AC-051/2006** (recurso hierárquico impróprio contra decisões de agências reguladoras).
+**Súm. 510 do STF** (praticado o ato por autoridade no exercício de competência delegada, contra ela cabe o mandado de segurança). **Súm. 525 do STJ** (capacidade processual da Câmara de Vereadores só para direitos institucionais). **Parecer AGU AC-051/2006** (recurso hierárquico impróprio contra decisões de agências reguladoras).
 
 **Questões** (enunciado oficial e comentário junto aos tópicos acima):
 

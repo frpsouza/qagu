@@ -15,6 +15,8 @@ ARQ = AQUI / "juris" / "juris.json"
 # resumos em linguagem simples (o que se discutia, o que se decidiu, fundamentos), escritos à mão;
 # ficam fora de juris.json para não se perderem quando baixar_juris.py regrava o arquivo
 RESUMOS = AQUI / "juris" / "resumos.json"
+# fontes que não são do STF (súmulas do STJ, pareceres da AGU), transcritas à mão de fontes oficiais
+OUTROS = AQUI / "juris" / "outros.json"
 
 CLASSES = "ADPF|ADI|ADC|ADO|ARE|RE|RMS|MS|MI|HC|HD|Rcl|ACO|AI|Pet|AP|Inq|SS|SL|STA|IF"
 NUMERO = r"\d{1,3}(?:\.\d{3})*(?![\d/º°]|\.\d)"
@@ -23,7 +25,11 @@ PROC = re.compile(r"(?<![\w-])(" + CLASSES + r")\s+(" + NUMERO + r")" + CADEIA)
 TEMA = re.compile(r"(?<![\w-])(Temas?)\s+(" + NUMERO + r")" + CADEIA)
 SV = re.compile(r"(?<![\w-])(SV|[Ss]úmula [Vv]inculante)\s+(\d{1,3})(?!\d)")
 SUM = re.compile(r"(?<![\w-])(Súm\.|Súmulas?)\s+(\d{1,3})(?!\d)((?:\s*(?:,|e)\s*\d{1,3}(?!\d))*+)")
-# súmulas de outros tribunais ("Súm. 373 do STJ", "Súmulas 1 e 2 do TST") ficam sem link
+# súmulas do STJ ("Súm. 525 do STJ") têm chave própria ("Súm STJ 525"); as demais de outros tribunais
+# ("Súmulas 1 e 2 do TST") ficam sem link
+SUM_STJ = re.compile(r"(?<![\w-])(?:Súm\.|Súmula)\s+(\d{1,3})(?!\d)\s+do\s+STJ\b")
+# pareceres vinculantes da AGU ("Parecer AGU AC-051/2006")
+PARECER = re.compile(r"(?<![\w-])Parecer\s+AGU\s+((?:AC|GQ|GM|JT)-\d{2,3})(?:/(\d{4}))?")
 OUTRO_TRIBUNAL = re.compile(r"\s+(?:do|da)\s+(?:STJ|TST|TSE|TCU)\b")
 # trechos onde não se põe link: tags HTML e links markdown já existentes
 PROTEGE = re.compile(r"<a\b.*?</a>|<[^>]+>|\[[^\]]*\]\([^)]*\)", re.S)
@@ -52,6 +58,10 @@ def referencias(texto: str):
                     yield a, a + len(n.group(0)), chave(classe, n.group(0))
     for m in SV.finditer(texto):
         yield m.start(), m.end(), chave(m.group(1), m.group(2))
+    for m in SUM_STJ.finditer(texto):
+        yield m.start(), m.end(), f"Súm STJ {m.group(1)}"
+    for m in PARECER.finditer(texto):
+        yield m.start(), m.end(), f"Parecer {m.group(1)}"
     for m in SUM.finditer(texto):
         if OUTRO_TRIBUNAL.match(texto, m.end()):
             continue
@@ -69,6 +79,8 @@ def chaves_em(texto: str) -> set[str]:
 class Linkador:
     def __init__(self) -> None:
         self.dados = json.loads(ARQ.read_text(encoding="utf-8")) if ARQ.exists() else {}
+        if OUTROS.exists():
+            self.dados.update(json.loads(OUTROS.read_text(encoding="utf-8")))
         resumos = json.loads(RESUMOS.read_text(encoding="utf-8")) if RESUMOS.exists() else {}
         for k, m in resumos.items():
             if k in self.dados:

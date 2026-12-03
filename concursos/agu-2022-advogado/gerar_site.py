@@ -119,7 +119,7 @@ footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
 /* botão flutuante no alto da tela que oculta/mostra o painel superior: fica à direita, logo abaixo do painel
    (--painel-h, medido no script); com o painel oculto, sobe para a borda superior */
-.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));top:calc(var(--painel-h,0px) + max(.5rem,env(safe-area-inset-top)));z-index:7;width:2.3rem;height:2.3rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 8px rgba(0,0,0,.22);font-size:1rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));top:calc(var(--painel-h,0px) + max(.5rem,env(safe-area-inset-top)));z-index:7;width:2.3rem;height:2.3rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ac);box-shadow:0 2px 8px rgba(0,0,0,.22);font-size:1.05rem;font-family:system-ui,sans-serif;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
 /* a animação só liga depois da primeira medição, para o botão não descer do topo ao abrir a página */
 html.painel-pronto .painel-btn{transition:top .2s ease}
 /* segurar o botão (~0,45 s) solta-o para ser arrastado; a posição escolhida fica salva (.livre: left/top no estilo) */
@@ -180,7 +180,7 @@ TEMA_JS = ('<button class="painel-btn" type="button"></button>'
            "try{localStorage.setItem('tema',t)}catch(e){}marcarTema()}"
            "function mudarFonte(d){var f=d?(parseInt(localStorage.getItem('fonte'))||100)+d:100;f=Math.max(70,Math.min(160,f));document.documentElement.style.fontSize=f+'%';try{localStorage.setItem('fonte',f)}catch(e){}}"
            "function marcarPainel(){var o=document.documentElement.classList.contains('sem-painel');"
-           "document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';"
+           "document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'\u25BC\uFE0E':'\u25B2\uFE0E';"
            "var t=o?'Mostrar o painel superior':'Ocultar o painel superior';b.title=t+' (segure para mover o botão)';b.setAttribute('aria-label',t)})}"
            "function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');"
            "try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel();medirPainel()}"
