@@ -117,8 +117,12 @@ a.q::after{content:" ↗";font-size:.75em}
 li strong:first-child{color:var(--fg)}
 footer{color:var(--mut);font-size:.85rem;max-width:1180px;margin:auto;padding:0 1.2rem 2rem}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}#TOC{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1rem}}
-/* botão flutuante que oculta/mostra o painel superior */
-.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:7;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 10px rgba(0,0,0,.25);font-size:1.15rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+/* botão flutuante no alto da tela que oculta/mostra o painel superior: fica à direita, logo abaixo do painel
+   (--painel-h, medido no script); com o painel oculto, sobe para a borda superior */
+.painel-btn{position:fixed;right:max(1rem,env(safe-area-inset-right));top:calc(var(--painel-h,0px) + max(.5rem,env(safe-area-inset-top)));z-index:7;width:2.3rem;height:2.3rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:0 2px 8px rgba(0,0,0,.22);font-size:1rem;line-height:1;padding:0;cursor:pointer;display:grid;place-items:center;opacity:.85}
+/* a animação só liga depois da primeira medição, para o botão não descer do topo ao abrir a página */
+html.painel-pronto .painel-btn{transition:top .2s ease}
+@media (prefers-reduced-motion:reduce){html.painel-pronto .painel-btn{transition:none}}
 .painel-btn:hover{opacity:1;border-color:var(--ac)}
 .painel-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 html.sem-painel header.site,html.sem-painel .barra-tema{display:none}
@@ -128,7 +132,7 @@ html.sem-painel #TOC{top:1rem;max-height:calc(100vh - 2rem)}
 
 
 # alternância de tema: lê a escolha salva antes de desenhar a página; o botão troca e salva.
-# O botão flutuante (🔺 oculta, 🔻 mostra) recolhe o painel superior e lembra a escolha.
+# O botão flutuante no alto da tela (🔺 oculta, 🔻 mostra) recolhe o painel superior e lembra a escolha.
 TEMA_HEAD = ("<script>(function(){try{var t=localStorage.getItem('tema');"
              "if(t)document.documentElement.dataset.tema=t;var f=localStorage.getItem('fonte');if(f)document.documentElement.style.fontSize=f+'%';"
              "if(localStorage.getItem('painel')==='0')document.documentElement.classList.add('sem-painel')}catch(e){}})();</script>")
@@ -144,8 +148,15 @@ TEMA_JS = ('<button class="painel-btn" type="button" onclick="alternarPainel()">
            "document.querySelectorAll('.painel-btn').forEach(function(b){b.textContent=o?'🔻':'🔺';"
            "b.title=o?'Mostrar o painel superior':'Ocultar o painel superior';b.setAttribute('aria-label',b.title)})}"
            "function alternarPainel(){var o=document.documentElement.classList.toggle('sem-painel');"
-           "try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel()}"
-           "marcarTema();marcarPainel();</script>")
+           "try{localStorage.setItem('painel',o?'0':'1')}catch(e){}marcarPainel();medirPainel()}"
+           # altura do painel visível (cabeçalho das páginas de módulo ou barra de controles das demais),
+           # remedida quando ele muda de tamanho (letra maior, quebra de linha, giro da tela)
+           "function painelEl(){return document.querySelector('header.site')||document.querySelector('.barra-tema')}"
+           "function medirPainel(){var el=painelEl(),h=0;"
+           "if(el&&!document.documentElement.classList.contains('sem-painel'))h=Math.max(0,el.getBoundingClientRect().bottom);"
+           "document.documentElement.style.setProperty('--painel-h',h+'px')}"
+           "marcarTema();marcarPainel();medirPainel();requestAnimationFrame(function(){document.documentElement.classList.add('painel-pronto')});addEventListener('resize',medirPainel);addEventListener('scroll',medirPainel,{passive:true});"
+           "if(window.ResizeObserver&&painelEl())new ResizeObserver(medirPainel).observe(painelEl());</script>")
 BOTAO_TEMA = ('<span class="controles">'
               '<button class="fonte" type="button" onclick="mudarFonte(-5)" title="Diminuir a letra" aria-label="Diminuir a letra">A−</button>'
               '<button class="fonte" type="button" onclick="mudarFonte(0)" title="Tamanho normal" aria-label="Tamanho normal da letra">A</button>'
