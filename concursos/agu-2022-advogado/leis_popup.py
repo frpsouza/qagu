@@ -160,6 +160,24 @@ class Linkador:
         return (f'<a class="lei" href="{self.leis[lei]["url"]}#art{num.replace("-", "").lower()}" '
                 f'data-k="{k}" data-u="{unid}">{rotulo}</a>')
 
+    def link_intervalo(self, lei: str, ini: str, fim: str, rotulo: str) -> str:
+        """Link para um intervalo de artigos: a janela mostra todos, do primeiro ao último (inclusive os "-A")."""
+        ini, fim = ini.replace(".", ""), fim.replace(".", "")
+        arts = self.leis.get(lei, {}).get("arts", {})
+        ordem = list(arts)
+        if ini not in arts or fim not in arts or ordem.index(fim) < ordem.index(ini):
+            return rotulo
+        faixa = ordem[ordem.index(ini):ordem.index(fim) + 1]
+        if len(faixa) > 80:  # intervalo grande demais para a janela: só o primeiro artigo
+            return self.link(lei, ini, "", rotulo)
+        k = f"{lei}:{ini}~{fim}"
+        if k not in self.usados:
+            linhas = [l for n in faixa for l in arts[n]]
+            self.usados[k] = {"n": f'{self.leis[lei]["nome"]}, arts. {ini} a {fim}', "u": self.leis[lei]["url"],
+                              "l": linhas}
+        return (f'<a class="lei" href="{self.leis[lei]["url"]}#art{ini.replace("-", "").lower()}" '
+                f'data-k="{k}" data-u="">{rotulo}</a>')
+
     def paragrafo(self, par: str) -> str:
         if par.startswith(("#", "Marca para a prova", "<")) or "art" not in par:
             return par
@@ -168,9 +186,22 @@ class Linkador:
             lei = self.lei_para(par, m.start(), m.end())
             if not lei:
                 continue
+            nums = []  # (ini, fim, número, separador antes dele)
             for n in re.finditer(NUM, par[m.start(2):m.end()]):
                 a, b = m.start(2) + n.start(), m.start(2) + n.end()
-                trocas.append((a, b, self.link(lei, n.group(1) + (n.group(2) or ""), "", par[a:b])))
+                sep = par[nums[-1][1]:a].strip() if nums else ""
+                nums.append((a, b, n.group(1) + (n.group(2) or ""), sep))
+            i = 0
+            while i < len(nums):
+                a, b, num, _ = nums[i]
+                # intervalo ("arts. 11 a 17", "arts. 19–28"): um só link com todos os artigos
+                if i + 1 < len(nums) and nums[i + 1][3] in ("a", "–"):
+                    b2, fim = nums[i + 1][1], nums[i + 1][2]
+                    trocas.append((a, b2, self.link_intervalo(lei, num, fim, par[a:b2])))
+                    i += 2
+                    continue
+                trocas.append((a, b, self.link(lei, num, "", par[a:b])))
+                i += 1
         for m in CIT.finditer(par):
             lei = self.lei_para(par, m.start(), m.end())
             if not lei:
@@ -209,6 +240,8 @@ a.lei{color:inherit;text-decoration:underline dotted var(--ac);text-underline-of
 #pop-lei p{margin:.25rem 0}
 #pop-lei p.inc{padding-left:1rem}
 #pop-lei p.ali{padding-left:2rem}
+#pop-lei p.art{margin-top:.55rem}
+#pop-lei p.art:first-of-type{margin-top:.25rem}
 #pop-lei p.alvo{background:rgba(240,180,40,.22);border-radius:4px;padding-top:.1rem;padding-bottom:.1rem}
 #pop-lei .rod{margin-top:.6rem;font-size:.78rem;color:var(--mut)}
 """
@@ -217,7 +250,7 @@ JS = r"""<div id="pop-lei" role="dialog"></div><script>
 (function(){
 var pop=document.getElementById('pop-lei'),tm=null,atual=null;
 function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
-function classe(l){return /^[IVXLC]+ ?[-–]/.test(l)?'inc':(/^[a-z]\)/.test(l)?'ali':'')}
+function classe(l){return /^[IVXLC]+ ?[-–]/.test(l)?'inc':(/^[a-z]\)/.test(l)?'ali':(/^Art\. ?\d/.test(l)?'art':''))}
 function alvos(ls,u){if(!u)return[];var partes=u.split(/\s*,\s*/),i=0,res=[];
  partes.forEach(function(p){var re=p==='parágrafo único'?/^Parágrafo único/i:(p[0]==='§'?new RegExp('^§\\s*'+p.replace(/\D/g,'')+'\\s*º?\\b'):(/^[IVXLC]+$/.test(p)?new RegExp('^'+p+' ?[-–]'):new RegExp('^'+p+'\\)')));
   for(var j=i;j<ls.length;j++){if(re.test(ls[j])){i=j;res=[j];return}}});return res}
